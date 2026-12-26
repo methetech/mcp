@@ -1,0 +1,41 @@
+# MCP Tools Catalog Settings Reference
+
+> **Canonical Live Page:** https://methe.tech/help/gdp/settings-mcp-tools-catalog/  
+> **Turkish Version:** [https://methe.tech/yardim/gdp/ayarlar-mcp-arac-katalogu/](../../tr/help/help-settings-mcp-tools.md)  
+> **MCP `doc_id`:** `help-settings-mcp-tools` · **Updated:** 2026-12-26
+
+Control which hosted and local GDP MCP capabilities are exposed to ChatGPT, Claude, Gemini, and local IDE clients through exposure presets and per-tool switches.
+
+---
+
+## Choose an exposure preset and auto-enable policy
+
+The **Settings → MCP Tools** panel manages tool availability across every connected AI client without requiring manual JSON editing:
+
+- **`tools.exposure_preset`** — *MCP Tool Catalog Exposure Preset* (`Cloud Sync v1`, default: `Recommended`). Options:
+  - `Recommended (Read + Inspect Queue)`: Exposes repository reading, diff inspection, patch staging, verification checks, and safe diagnostics while keeping high-impact mutations bounded.
+  - `Read-Only Safe`: Restricts connected AI clients to non-mutating inspection, search, status, and proof-reading capabilities.
+  - `Full Developer Catalog`: Exposes the complete hosted and local capability surface, including `local_app`, `local_model`, `external_agent`, image transforms, and selective Git publication.
+  - `Custom Selection`: Automatically selected whenever you toggle individual tools on or off in the catalog list below.
+- **`tools.auto_enable_new`** — *Automatically enable newly added hosted MCP tools* (`Local Policy · Persistent`, default: `On`). When enabled, newly deployed GDP Cloud MCP capabilities become immediately discoverable without waiting for a Desktop package update; disable this if your workflow requires manually auditing every new tool before exposing it.
+
+## Understand per-tool toggles and immutable safety boundaries
+
+Below the two catalog controls, **Settings → MCP Tools** lists every live capability with its category badge (`core`, `repo`, `patch`, `checks`, `git`, `agents`, `apps`, `ai`) and read-only indicator:
+
+- **Core orientation tools stay enabled:** Essential inspection tools such as `inspect_server`, `inspect_authority`, and `list_repos` remain available so AI clients can always read active constraints instead of guessing.
+- **Toggling a tool on does not bypass local policy:** Enabling `request_git_publication`, `local_app`, `local_model`, or `submit_suggested_checks` makes the tool schema discoverable to your AI client; actual execution still enforces workspace approval, PathFence, Emergency Pause, Blocked Commands, and per-repo automation grants.
+- **Zero-update hosted expansion:** Because capabilities like `local_app` (powered by `local.app_bridge.v1`) live in the hosted MCP catalog, newly supported local desktop engines appear here automatically without reinstalling Windows MSIX, macOS, or Linux packages.
+
+> Changing a preset or individual tool toggle updates your active tool filter immediately after clicking **Apply Changes**; some AI clients cache their tool list until you start a fresh chat or refresh the connector.
+
+## Verify the active catalog from CLI or MCP
+
+Confirm that your AI client and local runtime agree on the exact enabled tool set before starting a multi-step workflow:
+
+```powershell
+gdp tools list
+gdp tools list --json
+```
+
+From inside an AI conversation, ask the assistant to call `search_tools` or `inspect_authority` to verify the exact live capability roster and active profile (`manual`, `assisted`, `autopilot_scoped`, or `hold_my_beer`).

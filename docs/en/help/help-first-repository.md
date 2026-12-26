@@ -1,0 +1,25 @@
+# Open your first repository in GDP
+
+> **Canonical Live Page:** https://methe.tech/help/gdp/open-and-target-your-first-repository/  
+> **Turkish Version:** [https://methe.tech/yardim/gdp/ilk-repositoryyi-acma-ve-hedefleme/](../../tr/help/help-first-repository.md)  
+> **MCP `doc_id`:** `help-first-repository` · **Updated:** 2026-12-25
+
+Approve only the intended repository root on your device and verify the active tab or remote client target separately before making changes.
+
+---
+
+## Approve a repository or project folder
+
+- **Windows (GDP Desktop):** Open **Inspect**, select **+** next to the repository tabs, and choose **Add Workspace Folder**. Select the root of the Git repository (or a regular project folder before initializing Git), approve only that folder, and verify the new tab name along with **Uncommitted Changes** and **All Files**.
+- **macOS & Linux (GDP Node):** Choose **Add Workspace** from the native Menu Bar or System Tray, run `gdp repo approve <path>` in your terminal, or add and remove approved folders directly inside **[GDP Web](https://gdp.methe.tech)**.
+
+> For your first run, choose a scratch repository. Always approve the exact project root rather than a broad parent folder containing unrelated repositories.
+
+## Confirm the target before requesting work
+
+1. Inside GDP Desktop or GDP Web, confirm the intended repository tab is active before pasting a diff, applying a patch, or running a terminal command.
+2. From a connected AI client, call `list_gdp_nodes` and `list_repos`, then select the exact device and repository explicitly before asking for edits or checks.
+
+## Recheck the target when you switch projects
+
+Switching tabs changes your local view, but a connected AI client tracks its own active device and repository selection. Whenever you switch projects, close or reopen a workspace, or change devices, confirm the active target again before submitting work.

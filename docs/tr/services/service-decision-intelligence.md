@@ -1,0 +1,64 @@
+# Veri ve Karar Zekâsı
+
+> **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/bilgi-veri-sistemleri/karar-zekasi/  
+> **İngilizce Sürüm:** [https://methe.tech/services/knowledge-data/decision-intelligence/](../../en/services/service-decision-intelligence.md)  
+> **MCP `doc_id`:** `service-decision-intelligence` · **Güncelleme:** 2026-12-26
+
+Operasyon verisini, metrikleri, analizi ve yapay zeka destekli yorumu bir araya getirerek kararların daha açık kanıtla alınmasını sağlayın.
+
+---
+
+Operasyon verisini, metrikleri, analizi ve yapay zeka destekli yorumu bir araya getirerek kararların daha açık kanıtla alınmasını sağlayın.
+
+## Bu hizmet ne için
+
+Bu hizmet önceki Veri Analizi ve Görselleştirme yaklaşımının evrimidir. Gerçek bir karar sürecini iyileştirdiği yerde veri hatları, metrikler, analiz katmanları, panolar, anomali tespiti, tahmin ve doğal dille veri erişimi geliştiriyorum.
+
+## Neler geliştirebilirim
+
+- veri kaynağı entegrasyonu
+- metrik ve semantik katman tasarımı
+- panolar ve operasyonel raporlama
+- anomali tespiti
+- tahmin ve senaryo desteği
+- yapay zeka destekli veri keşfi
+- doğal dil sorgu arayüzleri
+- veri kalitesi ve güncellik kontrolleri
+
+## Nasıl çalışıyorum
+
+- Panodan önce hangi kararın destekleneceğini tanımlarım.
+- Metrik tanımlarını açık tutar ve kaynaklara bağlarım.
+- Tahminleri geleceğin gerçeği değil, hatası ölçülebilen kestirimler olarak ele alırım.
+- Sonuç doğuran kararların sorumluluğunu uygun insan veya iş sürecinde tutarım.
+
+## Ne teslim ediyorum
+
+- veri modeli ve veri hattı
+- metrik tanımları
+- pano veya analitik arayüz
+- gerekiyorsa tahmin veya anomali modelleri
+- kalite kontrolleri
+- karar desteği dokümantasyonu
+
+## Başarı nasıl ölçülür
+
+- veri güncelliği
+- metrik tutarlılığı
+- veri kalitesi hata oranı
+- tahmin kullanıldığında tahmin hatası
+- karar vermeye hazır çıktıya ulaşma süresi
+
+## Sınırlar
+
+Karar zekâsı muhakemeyi destekler. İş sorumluluğunu modele devretmez ve bir tahminin doğru çıkacağını garanti etmez.
+
+## İlgili hizmetler
+
+- [Doküman ve Dil Zekâsı](https://methe.tech/hizmetler/bilgi-veri-sistemleri/dokuman-ve-dil-zekasi/)
+- [Ajan Entegrasyonu ve Çalıştırma Altyapısı](https://methe.tech/hizmetler/altyapi-entegrasyon/ajan-entegrasyonu-ve-calistirma-altyapisi/)
+- [Yapay Zeka Ekonomisi, FinOps ve Model Stratejisi](https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yapay-zeka-ekonomisi-finops-ve-model-stratejisi/)
+
+## Başlangıç
+
+İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.

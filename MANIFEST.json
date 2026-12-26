@@ -1,0 +1,32 @@
+{
+  "version": "1.1.0",
+  "server_name": "Me the Tech Public Docs MCP",
+  "public_docs_mcp_endpoint": "https://mcp.methe.tech",
+  "gdp_execution_mcp_endpoint": "https://mcp.methe.tech/gdp/mcp",
+  "feed_catalog_origin": "https://feed.methe.tech",
+  "github_repository": "https://github.com/methetech/mcp",
+  "github_feed_repository": "https://github.com/methetech/feed",
+  "tools": [
+    "inspect_methetech",
+    "search_docs",
+    "read_docs"
+  ],
+  "corpus_sha256": "9d59b820c9f6ef46a694a287cb54fcba60daac8bdce72224ef146321815f636d",
+  "counts": {
+    "en": 118,
+    "tr": 118,
+    "feed": 142
+  },
+  "feed_by_family": {
+    "rule": 18,
+    "eval": 71,
+    "policy": 6,
+    "prompt": 11,
+    "skill": 16,
+    "pack": 5,
+    "workflow": 7,
+    "agent": 5,
+    "profile": 2,
+    "connection": 1
+  }
+}

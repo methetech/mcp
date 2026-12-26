@@ -1,0 +1,64 @@
+# Enterprise Context Engineering
+
+> **Canonical Live Page:** https://methe.tech/services/knowledge-data/context-engineering/  
+> **Turkish Version:** [https://methe.tech/hizmetler/bilgi-veri-sistemleri/baglam-muhendisligi/](../../tr/services/service-context-engineering.md)  
+> **MCP `doc_id`:** `service-context-engineering` · **Updated:** 2026-12-26
+
+Engineer the information, instructions, memory, retrieval, and tool context a model needs to behave usefully in production.
+
+---
+
+Engineer the information, instructions, memory, retrieval, and tool context a model needs to behave usefully in production.
+
+## What this service is for
+
+Prompt wording is only one input to model behavior. Production systems also depend on retrieved knowledge, conversation or task state, schemas, tool descriptions, memory, source provenance, caching, and evaluation. This service owns that broader context layer.
+
+## What I can build
+
+- system and task instruction design
+- context assembly and filtering
+- retrieval integration
+- structured output schemas
+- tool context and tool-selection cues
+- memory and conversation-state policy
+- context caching and versioning
+- context evaluation and regression cases
+
+## How I approach the work
+
+- Treat prompts as versioned software inputs rather than magic wording.
+- Give the model only the context required for the task and preserve source identity where traceability matters.
+- Move important constraints into schemas, validation, tools, and runtime policy instead of trusting prose alone.
+- Evaluate behavior against representative tasks after context changes.
+
+## What you receive
+
+- context architecture
+- instruction and schema set
+- retrieval and memory policy
+- versioning model
+- evaluation dataset or test cases
+- integration guidance
+
+## How success is measured
+
+- task evaluation pass rate
+- unsupported-output rate
+- schema validity
+- regression rate after context changes
+- context cost per successful task
+
+## Boundaries
+
+Context engineering can reduce variability and unsupported output, but it cannot make a probabilistic model mathematically deterministic or eliminate every hallucination.
+
+## Related services
+
+- [Knowledge & Retrieval Systems](https://methe.tech/services/knowledge-data/knowledge-retrieval/)
+- [MCP, Tool & API Integration](https://methe.tech/services/infrastructure-integration/mcp-tool-api-integration/)
+- [AI Reliability & Evaluation Engineering](https://methe.tech/services/ai-operations-control/ai-reliability-evaluation/)
+
+## Start
+
+The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).

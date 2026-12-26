@@ -1,0 +1,68 @@
+# E-Ticaret SEO ve Performans Mühendisliği
+
+> **Canlı Kanonik Sayfa:** https://methe.tech/cozumler/ticaret/seo-performans/  
+> **İngilizce Sürüm:** [https://methe.tech/solutions/commerce/seo-performance/](../../en/services/service-commerce-seo-performance.md)  
+> **MCP `doc_id`:** `service-commerce-seo-performance` · **Güncelleme:** 2026-12-26
+
+E-ticarette crawlability, structured data, feed ve sayfa performansının teknik temelini sıralama garantisi vermeden iyileştirin.
+
+---
+
+## E-ticaret sayfalarını taranabilir, anlaşılabilir ve hızlı hale getirin
+
+E-ticaret sitelerinin teknik arama ve performans katmanında çalışıyorum. Taranabilirlik, ürün verisi, yapılandırılmış işaretleme, veri akışları, sayfa oluşturma ve sayfa hızını birlikte ele alıyorum.
+
+## Bu hizmet ne için
+
+Mağazada indeksleme sorunu, tutarsız ürün meta verisi, yavaş kategori veya ürün sayfaları, veri akışı hataları ya da platformdan kaynaklanan teknik SEO borcu varsa bu hizmet uygundur.
+
+## Neler geliştirebilir veya iyileştirebilirim
+
+- tarama ve indeksleme temelleri,
+- kanonik URL ve sayfalama davranışı,
+- ürün ve kuruluş yapılandırılmış verisi,
+- XML site haritaları,
+- satıcı ve ürün veri akışları,
+- meta veri üretim kuralları,
+- sayfa oluşturma stratejisi,
+- görsel ve dosya sunumu,
+- Core Web Vitals ile ilgili performans çalışmaları,
+- kategori ve ürün şablon performansı,
+- ölçüm ve gerileme kontrolleri.
+
+## Nasıl çalışıyorum
+
+Kontrol edebildiğim teknik sinyalleri garanti edemeyeceğim sıralama sonucundan ayırıyorum. Çalışmayı tarama verisi, render edilmiş çıktı, performans ölçümleri ve mevcut olduğunda arama platformunun tanılama verileriyle doğruluyorum.
+
+## Ne teslim ediyorum
+
+- teknik denetim bulguları,
+- uygulanmış düzeltmeler veya önceliklendirilmiş mühendislik planı,
+- yapılandırılmış veri ve ürün veri akışı değişiklikleri,
+- performans ölçümleri,
+- doğrulama kontrolleri,
+- izleme önerileri.
+
+## Başarı nasıl ölçülür
+
+- tarama ve indeksleme sağlığı
+- yapılandırılmış veri geçerliliği
+- veri akışı hata oranı
+- Core Web Vitals
+- yayın sonrası regresyon kontrolleri
+
+## Sınırlar
+
+Hiçbir SEO mühendisliği çalışması arama sıralaması, trafik seviyesi veya ticari sonucu garanti edemez. Arama motorları ve pazaryerleri kendi sıralama sistemlerini yönetir.
+
+İçerik stratejisi ve ücretli edinim aynı sonuçları etkileyebilir ancak açıkça kapsama alınmadıkça ayrı çalışma alanlarıdır.
+
+## İlgili hizmetler
+
+- [E-Ticaret Platform Mühendisliği](https://methe.tech/cozumler/ticaret/platform-muhendisligi/)
+- [E-Ticaret Geçiş ve Modernizasyon](https://methe.tech/cozumler/ticaret/gecis-ve-modernizasyon/)
+- [Uygulama ve Web Altyapısı](https://methe.tech/hizmetler/altyapi-entegrasyon/uygulama-ve-web-altyapisi/)
+
+## Başlangıç
+
+Mağaza adresini, platformu, mevcut arama veya veri akışı tanılama verilerini ve gözlemleyebildiğiniz performans problemlerini getirebilirsiniz.
