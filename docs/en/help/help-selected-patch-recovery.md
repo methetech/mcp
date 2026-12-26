@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/apply-selected-patch-paths-and-recover-them/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/selected-patch-pathlerini-uygulamak-ve-geri-almak/](../../tr/help/help-selected-patch-recovery.md)  
-> **MCP `doc_id`:** `help-selected-patch-recovery` · **Updated:** 2026-12-07
+> **MCP `doc_id`:** `help-selected-patch-recovery` · **Collection:** `help` · **Updated:** 2026-12-07
 
 A selected apply affects part of a patch. The native rollback action can affect more than the currently selected rows.
 
@@ -27,3 +27,5 @@ Other Desktop builds can expose a reverse-patch action for a selected fragment. 
 Run a check covering the applied files and read its result separately. A full-patch check can remain waiting after partial application.
 
 When prove_patch is available, it looks for matching durable full-apply evidence and patch-linked verification for the exact incoming ID and content hash. A successful selected-file check does not prove the full patch landed.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

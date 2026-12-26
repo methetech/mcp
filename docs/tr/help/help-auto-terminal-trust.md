@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/auto-terminal-guveni-ve-run-all-anlamak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/understand-auto-terminal-trust-and-run-all/](../../en/help/help-auto-terminal-trust.md)  
-> **MCP `doc_id`:** `help-auto-terminal-trust` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-auto-terminal-trust` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 Manual, Assisted, Scoped Autopilot ve Hold My Beer; Windows, macOS, Linux ve GDP Web genelinde açık otomasyon kapsamları tanımlar. Auto-Run ve Auto-Apply ayrı depo izinleridir.
 
@@ -43,3 +43,19 @@ Hold My Beer belirli yürütme sınırlarını artırır—örneğin 64 yerine 3
 
 1. Desktop veya GDP Web’de **Settings → Automation** bölümünü açın ve komut listelerinin altındaki **Effective Execution Policy** kartından etkin izinleri ve sabit platform korumalarını okuyun.
 2. Inspect’te seçili depo için **Per-Repository Consent** alanını kontrol edin; çünkü Manual, Assisted, Scoped Autopilot ve Hold My Beer aynı komut için farklı kararlar üretebilir.
+
+## Platforma Özgü Notlar (Windows, macOS ve Linux)
+
+### Windows (GDP Desktop + Node)
+
+- GDP Desktop Ayarlar → **Otomasyon** sayfasında Manuel, Destekli, Kapsamlı Otopilot veya Hold My Beer profilleriyle İzinli/Engelli komut listelerini yerelde ayarlayın; GDP Web güvenlik frenlerini görmek için sağa kaydırın.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Otomasyon profillerini ve Hold My Beer durumunu macOS Menü Çubuğundan veya GDP Web **Ayarlar**’dan yönetin; Engelli Komutlar ve Seatbelt izolasyonu Mac’inizde her zaman yerelde korunur.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Otomasyon profillerini ve güvenlik frenlerini Sistem Tepsisi / `gdp` CLI veya GDP Web **Ayarlar** üzerinden yönetin; yerel Engelli Komutlar ve `bubblewrap` izolasyonu uzaktan gevşetilemez.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

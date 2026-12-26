@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/blog/verify-a-public-web-release/  
 > **Turkish Version:** [https://methe.tech/blogum/web-yayinini-dogrulama/](../../tr/blog/blog-verify-a-public-web-release.md)  
-> **MCP `doc_id`:** `blog-verify-a-public-web-release` · **Updated:** 2026-12-06
+> **MCP `doc_id`:** `blog-verify-a-public-web-release` · **Collection:** `blog` · **Updated:** 2026-12-06
 
 Use the source revision, deployment identity and a public readback to verify what visitors receive after a web release.
 

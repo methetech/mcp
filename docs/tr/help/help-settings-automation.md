@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/ayarlar-otomasyon-ve-izolasyon/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/settings-automation-and-isolation/](../../en/help/help-settings-automation.md)  
-> **MCP `doc_id`:** `help-settings-automation` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-automation` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
 
 Ayarlar -> Otomasyon altındaki tüm yerel politika anahtarları: yürütme profilleri, Windows Çekirdek PSEC modları, eşzamanlılık ve zaman aşımı sınırları ile Ollama çıkarım izinleri.
 
@@ -54,3 +54,5 @@ Ayrıntılı onay kutuları ve sayısal üst sınırlar, kontrolden çıkan sür
 - **`local_inference.allow_agent_session`** — *Yerel LLM Ajan Oturumlarına İzin Ver (Ollama)* (varsayılan: `Off`). Yerel Ollama modelleriyle çalışan çok turlu Dış Ajan Çalışma Zamanı oturumlarını ayrıca sınırlar; tek turlu çıkarım izni ajan özerkliğini otomatik açmaz.
 - **`local_inference.max_concurrency`** — *En Fazla Eşzamanlı GPU İşi* (varsayılan: `1`, aralık `1`–`4`). Ekran kartı belleğinin (VRAM) dolmasını önlemek için tekil çıkarım, toplu işler ve Ollama ajan oturumları arasında ortak eşzamanlılık sınırı uygular.
 - **`local_inference.max_keep_alive_seconds`** — *En Fazla Bellekte Tutma Tavanı (saniye)* (varsayılan: `300`, aralık `0`–`3600`). Uzak çağrıların modelin bellekte kalması için isteyebileceği en uzun `keep_alive` süresini sınırlar.
+
+> **Yüzey:** `desktop` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-26

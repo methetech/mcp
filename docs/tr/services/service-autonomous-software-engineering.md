@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/urun-yazilim-muhendisligi/otonom-yazilim-muhendisligi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/product-software/autonomous-software-engineering/](../../en/services/service-autonomous-software-engineering.md)  
-> **MCP `doc_id`:** `service-autonomous-software-engineering` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-autonomous-software-engineering` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Yazılım işini uygulama, doğrulama ve kurtarma adımlarından geçirirken sorumluluğu açık tutan otonom geliştirme sistemleri.
 
@@ -60,3 +60,31 @@ Otonom yazılım mühendisliği insan sahipliğini ortadan kaldırmaz. Yayınlam
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+Yapay zeka destekli yazılım geliştirme akışları, doğrulama kapıları, bireysel IDE lisanslarının ötesine geçme ve depo yönetişimi hakkında sorular.
+
+### Otonom Yazılım Mühendisliği bir yazılım ekibi için pratikte ne anlama gelir?
+
+Otonom Yazılım Mühendisliği, kod deponuzu ve teslim hattınızı yapılandırılmış yapay zeka geliştirme akışları, otomatik test/linter kapıları, kapsamlı araç yetkileri ve inceleme kontrol noktalarıyla donatarak kod kalitesinden ödün vermeden hızlandırır.
+
+### Otonom Yazılım Mühendisliği sadece GitHub Copilot, Cursor veya Claude Code lisansı almaktan nasıl ayrılır?
+
+Bireysel editör lisansları tekil geliştiriciyi hızlandırır ancak mimari sapmayı, eksik testleri ve kontrolsüz yazmaları önlemez. Otonom Yazılım Mühendisliği ortak depo bağlam haritaları, otomatik doğrulama kapıları, kapsamlı MCP araçları ve ekip düzeyinde inceleme kuralları kurar.
+
+### Yapay zeka destekli kod değişikliklerinin sessiz hata veya güvenlik açığı üretmesini nasıl önlüyorsunuz?
+
+Her değişiklik birleştirme öncesinde deterministik derleme, tip kontrolü, test ve mimari doğrulama kapılarından geçer. Ajanlar yama üretip testleri koşar; birleştirme ve yayın yetkisi belirlediğiniz inceleme kurallarında kalır.
+
+### Test kapsamı düşük veya eski kod depolarında ajan destekli geliştirme güvenle uygulanabilir mi?
+
+Evet, kademeli olarak. Önce kritik modülleri karakterizasyon testleri, statik tip kontrolleri ve dar değişiklik sınırlarıyla güvenceye alıp ajanların kapsamlı yeniden yapılandırma öncesi küçük görevlerde kendini kanıtlamasını sağlıyoruz.
+
+### Bu çalışma için Git Diff Patcher (GDP) kullanmamız zorunlu mu?
+
+Hayır, ancak GDP mimarisindeki kanıt ve politika disiplini yaklaşımımıza yön verir. Ekibinizin mevcut araçlarına, CI/CD yapısına, MCP sunucularına veya GDP Desktop ortamına uygun kurulum yapabiliriz.
+
+### Bu yaklaşım en çok hangi tür kod depolarında verim sağlar?
+
+Açık kontratları, otomatik testleri ve tekrar eden bakım, geçiş veya özellik geliştirme iş yükü bulunan depolar; bağlam belgeleri ve doğrulama kapıları kurulduğunda en yüksek kazancı elde eder.

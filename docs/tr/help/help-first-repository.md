@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/ilk-repositoryyi-acma-ve-hedefleme/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/open-and-target-your-first-repository/](../../en/help/help-first-repository.md)  
-> **MCP `doc_id`:** `help-first-repository` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-first-repository` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 Cihazınızda yalnızca hedef depo kökünü onaylayın ve değişiklik yapmadan önce aktif sekme ile uzak istemci hedefini ayrı ayrı doğrulayın.
 
@@ -23,3 +23,22 @@ Cihazınızda yalnızca hedef depo kökünü onaylayın ve değişiklik yapmadan
 ## Proje değiştirince hedefi yeniden kontrol edin
 
 Sekme değiştirmek yerel görünümünüzü değiştirir, ancak bağlı yapay zekâ istemcisi kendi aktif cihaz ve depo seçimini ayrıca tutar. Proje değiştirdiğinizde, bir çalışma alanını kapatıp yeniden açtığınızda veya cihaz değiştirdiğinizde yeni iş göndermeden önce aktif hedefi tekrar doğrulayın.
+
+## Platforma Özgü Notlar (Windows, macOS ve Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Yerel bir Git deposunu onaylamak ve kararlı `repo_id` atamak için Ana Sayfa’da **Depo Ekle...** veya İncele’de **`+`** (`Ctrl+O`) tuşuna basın.
+- GDP Desktop’ta onaylanan depo anında GDP Web İncele ekranında da görünür (yukarıda sağa geçerek karşılaştırın).
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- İlk yerel klasörünüzü macOS Menü Çubuğundan (**Depo Ekle / Add Repository...**) veya Terminal’den (`gdp repo approve /depo/yolu`) onaylayın.
+- Bu deponun kaydedilmemiş dosyalarını, farklarını ve gelen yamalarını görmek için GDP Web İncele (`gdp.methe.tech/incele`) sayfasını açın.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Sistem Tepsisi veya CLI (`gdp repo approve /depo/yolu`) ile yerel bir depoyu onaylayın ve `gdp repo list` ile doğrulayın.
+- Farkları incelemek, seçili commit’leri hazırlamak ve yamaları görsel olarak denetlemek için GDP Web İncele’ye (`gdp.methe.tech/incele`) geçin.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

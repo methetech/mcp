@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/run-tests-and-checks/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/testleri-ve-kontrolleri-calistirma/](../../tr/help/help-run-checks.md)  
-> **MCP `doc_id`:** `help-run-checks` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-run-checks` · **Collection:** `help` · **Updated:** 2026-12-25
 
 Run executes the typed command; Run All executes pending suggested checks for the selected repository. Both Desktop Inspect and GDP Web stream live check output and never replace diff review.
 
@@ -29,3 +29,19 @@ When a connected MCP client submits `submit_suggested_checks`, group related che
 Use **Run** for one-off commands. **Always Run** executes the current command or selected check now and, only after successful execution and policy validation, adds its extracted prefix to **Global Allowed Commands**. That allowlist is local to the device and does not grant Auto-Run consent to a repository by itself. Review the prefix and the repository's **Auto-Run** toggle before enabling unattended runs.
 
 > Clearing the visible terminal lane (`Ctrl+L`) does not cancel running jobs or remove pending checks.
+
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- GDP Desktop’s Terminal Cockpit (`Ctrl+3`) streams live command output across Main and Auxiliary lanes under Windows PSEC — swipe right to view the equivalent live Terminal Cockpit in GDP Web.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Open GDP Web **Terminal** to watch live Seatbelt-sandboxed check runs on your Mac, approve queued commands, and read full stdout/stderr receipts with exit codes.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Open GDP Web **Terminal** to stream live `bubblewrap`-sandboxed test runs on your Linux machine, approve pending suggested checks, and capture structured verification receipts.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

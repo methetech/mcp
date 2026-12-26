@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/sss/#support  
 > **İngilizce Sürüm:** [https://methe.tech/faq/#support](../../en/faq/faq-support.md)  
-> **MCP `doc_id`:** `faq-support` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `faq-support` · **Koleksiyon:** `faq` · **Güncelleme:** 2026-12-26
 
 3 yanıtlanmış soru: Destek ve İletişim.
 

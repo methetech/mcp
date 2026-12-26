@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-gateway-token-kullanimini-anlamak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/understand-gdp-gateway-tokens/](../../en/help/help-gateway-tokens.md)  
-> **MCP `doc_id`:** `help-gateway-tokens` · **Güncelleme:** 2026-12-07
+> **MCP `doc_id`:** `help-gateway-tokens` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-07
 
 GDP Gateway Token, yapay zekâ modelinin token miktarını veya yerel yürütme iznini değil, yönetilen Gateway kullanımını ifade eder. Bir isteği yinelemeden önce kalan kotayı ve mevcut işin durumunu kontrol edin.
 
@@ -29,3 +29,5 @@ Yönetilen bir istek kota nedeniyle kabul edilemiyorsa ilgili hesabı, mevcut ko
 ## Kullanımı yerel işlem kanıtından ayırın
 
 Kalan kota, yerel yürütmeye, depo erişimine veya yayına izin vermez. Rezerve edilmiş ya da kesinleşmiş bir tüketim, yamanın uygulandığını, kontrolün geçtiğini veya commit'in pushlandığını kanıtlamaz. GDP Desktop'ta seçili çalışma alanını ve ilgili işlem kanıtını doğrulayın.
+
+> **Yüzey:** `cloud` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-07

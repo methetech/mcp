@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/sss/#pricing  
 > **İngilizce Sürüm:** [https://methe.tech/faq/#pricing](../../en/faq/faq-pricing.md)  
-> **MCP `doc_id`:** `faq-pricing` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `faq-pricing` · **Koleksiyon:** `faq` · **Güncelleme:** 2026-12-26
 
 2 yanıtlanmış soru: Fiyatlandırma.
 

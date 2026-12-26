@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/altyapi-entegrasyon/mcp-arac-ve-api-entegrasyonu/  
 > **İngilizce Sürüm:** [https://methe.tech/services/infrastructure-integration/mcp-tool-api-integration/](../../en/services/service-mcp-tool-api-integration.md)  
-> **MCP `doc_id`:** `service-mcp-tool-api-integration` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-mcp-tool-api-integration` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Yapay zeka sistemlerini açık araç şemaları, API'ler, MCP yüzeyleri, kimlik doğrulama ve kontrollü eylem sınırlarıyla gerçek yeteneklere bağlayın.
 
@@ -62,3 +62,31 @@ Bir aracın bağlanması her çağıranın tüm yetenekleri kullanabileceği anl
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+Özel MCP sunucuları, MCP vs OpenAPI eklentileri, OAuth 2.1 güvenliği, şema sürümleme ve kurumsal API köprüleri hakkında sorular.
+
+### Kurumumuz için özel bir MCP sunucusu geliştirdiğinizde kapsamda neler yer alır?
+
+Tip-güvenli araç sözleşmeleri, OAuth 2.1 / PKCE veya kapsamlı token doğrulaması, okuma/yazma yetki ayrımı, hız sınırlama, denetim günlüğü ve ChatGPT, Claude ile IDE istemcilerinde uyumluluk testleri yer alır.
+
+### Özel MCP sunucuları eski OpenAPI eklentilerinden veya tek sağlayıcıya bağlı function calling yapılarından nasıl ayrılır?
+
+Tek sağlayıcıya özel eklentiler entegrasyonu bir platforma kilitler ve çoğu zaman ham REST şemalarıyla bağlamı şişirir. MCP ise ChatGPT, Claude, Cursor ve özel ajanlarda ortak OAuth 2.1 kimliği ve niyet odaklı araçlarla çalışan açık standart sunar.
+
+### Mevcut tüm REST API uç noktalarımızı doğrudan MCP aracı olarak açmalı mıyız?
+
+Genellikle hayır. Yüzlerce düşük seviyeli uç noktayı ham açmak modeli karıştırır ve bağlamı şişirir. Bunun yerine net şemalı, niyet odaklı, güvenli varsayılanlı ve açık yazma sınırlarına sahip özlü MCP araçları tasarlıyoruz.
+
+### Bağlı yapay zeka istemcilerini bozmadan MCP araç şemalarını nasıl sürümlüyor ve güncelliyorsunuz?
+
+Geriye uyumlu şema genişletmeleri, açık kullanımdan kaldırma uyarıları, gerçek istemci yükleriyle çalışan kontrat testleri ve kademeli yayın süreçleriyle bağlı istemcilerin kesinti yaşamasını önlüyoruz.
+
+### Uzak bir MCP sunucusunda OAuth ve kullanıcı bazlı yetkiler nasıl korunur?
+
+Her çağrı gerçek kullanıcı veya sınırlı servis kimliğiyle doğrulanır, erişim anahtarları asla URL içinde taşınmaz ve her araç veriye dokunmadan önce backend yetki kontrolünü uygular.
+
+### MCP yanında standart REST/GraphQL API ve webhook entegrasyonlarını da yapıyor musunuz?
+
+Evet. Çoğu zaman hem klasik uygulamalara hem MCP istemcilerine aynı güvenilir kontratla hizmet veren ortak bir servis katmanı kuruyoruz.

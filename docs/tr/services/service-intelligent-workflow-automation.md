@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/otonom-sistemler/akilli-is-akisi-otomasyonu/  
 > **İngilizce Sürüm:** [https://methe.tech/services/autonomous-systems/intelligent-workflow-automation/](../../en/services/service-intelligent-workflow-automation.md)  
-> **MCP `doc_id`:** `service-intelligent-workflow-automation` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-intelligent-workflow-automation` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Tekrarlayan operasyonel işleri, akışın gerçekten ihtiyaç duyduğu karmaşıklığa göre API, olay, betik, kural, tarayıcı eylemi veya ajanlarla otomatikleştirin.
 
@@ -62,3 +62,31 @@ Otomasyonun sonucu iş yükü hacmine, kaynak sistemlerin davranışına, istisn
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+Deterministik entegrasyon ve hedefli yapay zeka otomasyonu, Zapier/Make/n8n geçiş eşiği ve mükerrer işlem koruması hakkında sorular.
+
+### Akıllı İş Akışı Otomasyonu klasik webhook veya zamanlanmış betiklerden nasıl ayrılır?
+
+Klasik betikler gelen e-posta, PDF, destek kaydı veya tedarikçi tablosu formatı değiştiğinde kırılır. Çekirdekte güvenilir deterministik API akışlarını koruyup yalnızca yapılandırılmamış verinin okunması veya sınıflandırılması gereken noktada yapay zeka kullanıyoruz.
+
+### Zapier, Make veya n8n yerine ne zaman kod tabanlı Akıllı İş Akışı Otomasyonuna geçmeliyiz?
+
+Kodsuz araçlar düşük hacimli basit bağlantılarda pratiktir. Karmaşık dallanma, sıkı idempotency, artan görev başı ücretler, hassas veri kontrolü veya Git üzerinde otomatik test ihtiyacı başladığında özel kod tabanlı akışlar çok daha sağlıklı olur.
+
+### Harici bir API akış ortasında zaman aşımına uğradığında çift fatura, e-posta veya CRM kaydı oluşmasını nasıl önlüyorsunuz?
+
+Veri değiştiren her adım deterministik idempotency anahtarları, kalıcı durum işaretleri ve güvenli tekrar kuyruklarıyla çalışır; ağ kesintisi sonrası yeniden deneme mükerrer tahsilat veya mesaj üretmez.
+
+### Otomasyon belirsiz veya istisnai bir kayıtla karşılaştığında ne olur?
+
+Tahmin yürütüp canlı veriyi bozmak yerine düşük güvenli veya kritik kayıtları tüm bağlamıyla birlikte yapılandırılmış bir inceleme kuyruğuna aktarır.
+
+### İlk aşamada en hızlı geri dönüşü hangi operasyonel süreçler verir?
+
+Sipariş ve fatura mutabakatı, belge alımı, katalog normalizasyonu, destek talebi sınıflandırma, CRM zenginleştirme ve sistemler arası raporlama genellikle en hızlı ve ölçülebilir rahatlamayı sağlar.
+
+### Canlıya alındıktan sonra otomasyonların sağlığını nasıl takip ederiz?
+
+Her iş akışı hata kuyruğu, yapılandırılmış çalışma günlükleri, şema sapması uyarıları ve net teknik dokümantasyonla teslim edilir.

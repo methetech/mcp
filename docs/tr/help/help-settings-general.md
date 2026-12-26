@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/ayarlar-genel-ve-gorunum/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/settings-general-and-appearance/](../../en/help/help-settings-general.md)  
-> **MCP `doc_id`:** `help-settings-general` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-general` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
 
 GDP Desktop ve bağlı Bulut Eşitleme (Cloud Sync v1) profillerindeki tüm Genel ayar anahtarları, varsayılan değerler, seçenekler ve kapsam rozetleri.
 
@@ -39,3 +39,5 @@ GDP Desktop içindeki her ayarın yanında, değişikliğin bağlı hesabınızl
 - **`general.startup_task`** — *Windows Oturum Başlangıcı Sahipliği* (`Local Security Policy · Pinned`, varsayılan: `Windows Managed`). Microsoft Store MSIX paketlerinde başlangıç izni kayıt defteri müdahalesi olmadan doğrudan **Windows Ayarları → Uygulamalar → Başlangıç** üzerinden yönetilir.
 
 > Tema, yoğunluk ve sistem tepsisi değişiklikleri **Apply Changes** düğmesine bastığınız anda uygulanır; Genel ayarların hiçbiri GDP Core’u yeniden başlatmayı veya etkin MCP oturumlarını kesmeyi gerektirmez.
+
+> **Yüzey:** `desktop` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-26

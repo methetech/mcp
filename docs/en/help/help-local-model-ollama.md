@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/use-local-llms-with-ollama/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/ollama-ile-yerel-modelleri-kullanmak/](../../tr/help/help-local-model-ollama.md)  
-> **MCP `doc_id`:** `help-local-model-ollama` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-local-model-ollama` · **Collection:** `help` · **Updated:** 2026-12-26
 
 How GDP’s local.inference.v1 broker connects connected AI clients to your installed Ollama models with SHA-256 digest pinning, shared GPU concurrency caps, and strict data-transfer ceilings.
 
@@ -37,3 +37,5 @@ Open **Settings → Automation** and scroll to the Local AI / Inference Broker b
 - **Inventory and health:** `health`, `discover`, and `inspect_model` (returns model metadata and exact SHA-256 digest; pass `expected_digest` on inference or batch calls to fail closed if the model tag changed).
 - **Execution and observation:** `infer` (single-turn chat with up to `64` messages, `256000` input characters, and strictly validated sampling options such as `temperature`, `top_p`, `seed`, `num_ctx`, `num_predict`), `batch_submit` (up to `200` inline items or `20000` manifest items with checkpointing), `batch_resume`, `observe`, `await` (wait up to 60 seconds per call), `read_result`, `cancel` (hard cancellation), and `list_jobs`.
 - **Data transfer ceiling (`Settings → Privacy → local_inference.data_transfer_mode`):** Choose `Metadata Only` (zero text leaves your machine — hashes and metrics only), `Local Artifact` (writes output inside a `PathFence`-validated repository path and returns metadata only), or `Remote Response` (applies your active `privacy_context_mode` redaction filter before returning masked text).
+
+> **Surface:** `cross-surface` · **Category:** `how-to` · **Source Reviewed:** 2026-12-26

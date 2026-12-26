@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/settings-developer-and-limits/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/ayarlar-gelistirici-ve-limitler/](../../tr/help/help-settings-developer.md)  
-> **MCP `doc_id`:** `help-settings-developer` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-developer` · **Collection:** `help` · **Updated:** 2026-12-26
 
 Configure rollback snapshot retention, ZIP archive defense limits, local MCP bridge binding (127.0.0.1:47831), read budgets, and verification lane ceilings.
 
@@ -44,3 +44,5 @@ Five settings control multi-step test plan ceilings and how many parallel termin
 - **`auto_terminal_parallel_execution_enabled`** — *Enable parallel verification lanes* (`Local Policy · Persistent`, default: `Off`). Allows non-conflicting checks to execute concurrently within the global process cap.
 - **`auto_terminal_global_process_limit`** — *Global concurrent verification process cap* (`Local Policy · Persistent`, default: `6`, range `1`–`64`; auto-boosted 5x to `30` under Hold My Beer).
 - **`developer.auxiliary_terminal_count`** — *Auxiliary Terminal Lanes (Alongside Primary)* (`Cloud Sync v1`, default: `2`, range `0`–`20`; auto-boosted to `10` under Hold My Beer). Sets how many auxiliary parallel terminal lanes sit beside the primary lane in Inspect Terminal.
+
+> **Surface:** `desktop` · **Category:** `reference` · **Source Reviewed:** 2026-12-26

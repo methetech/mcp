@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/gdp-authority-and-evidence/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-yetki-ve-kanit/](../../tr/help/help-authority-and-evidence.md)  
-> **MCP `doc_id`:** `help-authority-and-evidence` · **Updated:** 2026-12-06
+> **MCP `doc_id`:** `help-authority-and-evidence` · **Collection:** `help` · **Updated:** 2026-12-06
 
 A connected client can request work. GDP Desktop evaluates the workspace and local rules. Inspect shows what happened on the computer.
 
@@ -27,3 +27,5 @@ When exposed by the connection, inspect_authority separates tool visibility, run
 Scoped Autopilot uses explicit repository grants. Hold My Beer changes the default for approved repositories after confirmation. Repository boundaries and blocked command rules still apply.
 
 1. Use the automation guide to review Auto-Apply and Auto-Run. If you need to pause unattended work across repositories, use Emergency Pause All.
+
+> **Surface:** `cross-surface` · **Category:** `reference` · **Source Reviewed:** 2026-12-07

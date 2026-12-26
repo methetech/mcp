@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/chatgptyi-gdpye-baglama/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/connect-chatgpt-to-gdp/](../../en/help/help-connect-chatgpt.md)  
-> **MCP `doc_id`:** `help-connect-chatgpt` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-connect-chatgpt` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 Yerel GDP çalışması hesap gerektirmez. Uzak ChatGPT erişimi, oturum açmış Windows, macOS veya Linux GDP düğümünüze ulaşmak için resmî Git Diff Patcher eklentisini veya OAuth 2.1 destekli özel MCP sunucusunu kullanır.
 
@@ -29,3 +29,19 @@ Tam özel MCP desteği plana bağlıdır. Business, Enterprise ve Edu web üzeri
 Depoyu barındıran Windows, macOS veya Linux bilgisayarında GDP’yi çalışır durumda tutun. Konuşmada **Git Diff Patcher** eklentisini etkinleştirin; araçları görünmüyorsa araç keşfini yenileyin, kullanılabilir cihazları ve çalışma alanlarını listeleyip tam GDP düğümünü ve depo çalışma alanını seçin. Sunuluyorsa salt okunur bir depo durumu isteğiyle başlayın.
 
 Eklenti veya bağlayıcı yetkilendirmesi ve araçların görünmesi depoyu seçmez veya yerel politikayı aşmaz. Bir isteği tamamlanmış saymadan önce gelen yamaları, çalışma ağacı diff’ini ve kontrol çıktısını GDP Desktop **Inspect** veya **[GDP Web](https://gdp.methe.tech)** üzerinden inceleyin.
+
+## Platforma Özgü Notlar (Windows, macOS ve Linux)
+
+### Windows (GDP Desktop + Node)
+
+- ChatGPT’yi Me the Tech Hesap OAuth’u veya doğrudan `gdp://` Masaüstü aktarımıyla (Yerel Modda bile) `https://mcp.methe.tech/gdp/mcp` adresine bağlayın ve canlı çağrıları GDP Web **Geçit Etkinliği** ekranından doğrulayın (sağa kaydırın).
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- macOS Menü Çubuğu çalışma zamanınız Çevrimiçi iken ChatGPT’yi `https://mcp.methe.tech/gdp/mcp` adresine bağlayın; ardından her `list_repos`, `doctor_patch` ve `submit_patch` kanıtını GDP Web **Geçit Etkinliği** ekranında denetleyin.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Linux’ta `gdp-node` çevrimiçiyken (`gdp status`) ChatGPT’yi `https://mcp.methe.tech/gdp/mcp` adresine bağlayın; canlı araç yönlendirmesini ve yürütme kanıtlarını GDP Web **Geçit Etkinliği** sayfasında doğrulayın.
+
+> **Yüzey:** `cross-surface` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

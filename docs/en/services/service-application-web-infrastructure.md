@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/infrastructure-integration/application-web-infrastructure/  
 > **Turkish Version:** [https://methe.tech/hizmetler/altyapi-entegrasyon/uygulama-ve-web-altyapisi/](../../tr/services/service-application-web-infrastructure.md)  
-> **MCP `doc_id`:** `service-application-web-infrastructure` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-application-web-infrastructure` · **Collection:** `services` · **Updated:** 2026-12-26
 
 Build the runtime, deployment, API, edge, storage, and delivery foundations that keep modern applications operable after launch.
 
@@ -62,3 +62,31 @@ This service is engineering and implementation, not a blanket managed-hosting or
 ## Start
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
+
+## Frequently Asked Questions
+
+Questions on Cloudflare Workers and Pages versus VPS/containers, CDN caching, instant rollbacks, and security hardening.
+
+### What kinds of infrastructure problems do you solve under Application & Web Infrastructure?
+
+Slow TTFB and Core Web Vitals, fragile deployments, misconfigured caching or redirects, edge routing architecture on Cloudflare Workers/Pages, API gateways, PostgreSQL/D1 data modeling, and security hardening (CSP, headers, auth isolation).
+
+### When should a web workload run on Cloudflare Workers and Pages versus traditional VPS, EC2, or Kubernetes clusters?
+
+Cloudflare Workers and Pages excel for low-latency global routing, static/SSR frontends, edge caching, and lightweight APIs with minimal ops overhead. Traditional VMs or containers fit long-running stateful processes, native binaries, or specialized VPC workloads, and both pair cleanly.
+
+### Can you improve performance and reliability without a full platform rewrite?
+
+Yes. We often deliver major latency and stability wins by fixing caching layers, moving hot paths to edge workers, splitting heavy bundles, optimizing database queries, and introducing reproducible CI/CD checks around your existing stack.
+
+### How do you handle cache invalidation and zero-downtime rollbacks if a bad release slips through?
+
+Static bundles ship with immutable versioned hashes, dynamic edge caches use explicit invalidation tags, and deployments keep pinned previous release generations so reverting production traffic takes seconds without mixed-asset breakage.
+
+### How do you verify deployments before cutting production traffic over?
+
+We use deterministic builds, isolated staging verification, contract tests, and instant versioned rollback pins so production cutovers stay reversible and observable.
+
+### Do you lock us into proprietary hosting tooling?
+
+No. Everything is documented as clean infrastructure-as-code and standard scripts inside your own repositories so your team can operate and extend it independently.

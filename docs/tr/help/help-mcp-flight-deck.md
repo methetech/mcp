@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/flight-deck-ile-mcp-cagrilarini-preflight-etmek/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/preflight-mcp-calls-with-flight-deck/](../../en/help/help-mcp-flight-deck.md)  
-> **MCP `doc_id`:** `help-mcp-flight-deck` · **Güncelleme:** 2026-12-07
+> **MCP `doc_id`:** `help-mcp-flight-deck` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-07
 
 compile_invocation_plan en fazla 12 çağrının statik ön denetimidir; execute_plan ayrı olarak bir ila sekiz uygun salt okunur aracı çalıştırır.
 
@@ -25,3 +25,5 @@ compile_invocation_plan en fazla 12 önerilen çağrıyı inceler; doğrulama so
 execute_plan ayrı bir işlemdir. Bağımsız olarak sunulan bir ila sekiz salt okunur aracı sınırlı bir grupta çalıştırabilir. Hesap Modu aynı depodaki bağlamaları ve birleştirmeleri destekleyebilir; Gateway anlık görüntü modu bağlama veya birleştirme olmadan bağımsız okumaları destekler.
 
 Yürütmeden sonra her adımı, all_ok, requested_output_complete değerini ve varsa kısmi kaynak işaretlerini inceleyin. Başarılı bir plan önizlemesi yürütme kanıtı değildir; tamamlanan grup da istenen her alanın döndüğünü kanıtlamaz.
+
+> **Yüzey:** `cross-surface` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-07

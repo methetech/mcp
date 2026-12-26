@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/understand-gdp-cloud-and-gateway/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-cloud-ve-gatewayi-anlamak/](../../tr/help/help-cloud.md)  
-> **MCP `doc_id`:** `help-cloud` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-cloud` · **Collection:** `help` · **Updated:** 2026-12-25
 
 Local execution stays on your machine. Account-linked remote access uses browser OAuth, the Gateway relays requests and results, and GDP Web provides a full browser workbench for Inspect, Terminal, and Settings.
 
@@ -21,3 +21,5 @@ A request can wait for shared account capacity, device availability, local appro
 ## Review which context can travel
 
 Connected MCP and GDP Web workflows send selected repository context, diffs, and check results through the managed service. Approve only the repositories you intend to expose and review sensitive context before sharing it. Your local GDP Desktop or GDP Node runtime always holds final authority over repository files, sandboxed execution, and policy enforcement.
+
+> **Surface:** `cloud` · **Category:** `product-overview` · **Source Reviewed:** 2026-12-07

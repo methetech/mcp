@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/urun-yazilim-muhendisligi/yapay-zeka-yerlesik-urun-ve-etkilesim-muhendisligi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/product-software/ai-native-product-interaction/](../../en/services/service-ai-native-product-interaction.md)  
-> **MCP `doc_id`:** `service-ai-native-product-interaction` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-ai-native-product-interaction` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 İnsanların işi yazılıma devrettiği, sonuçları incelediği ve önemli kararlarda kontrolü koruduğu ürünler için etkileşim mühendisliği.
 
@@ -60,3 +60,31 @@ Bu hizmet duygu çıkarımı, biyometrik tahmin veya görünmez arayüzlerin her
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+İnsan-yapay zeka arayüzleri, sohbet dışı yapısal etkileşim kalıpları, inceleme ekranları ve kör onay riskini önleme hakkında sorular.
+
+### Yapay zeka özellikleri neden özel bir ürün etkileşim tasarımı gerektirir?
+
+Olasılıksal çıktılar, çok adımlı araç çağrıları ve belirsiz durumlar klasik form-buton kalıplarını zorlar. Kullanıcı sistemin ne yaptığını, önerinin hangi kanıta dayandığını ve eylemi nasıl düzenleyip onaylayacağını ya da geri alacağını net görmelidir.
+
+### Satır içi fark görünümleri, yapısal formlar veya komut paletleri ne zaman sohbet arayüzünden daha iyi sonuç verir?
+
+Kullanıcılar tekrar eden düzenleme, sınıflandırma, onay veya karşılaştırma işleri yaptığında yapısal arayüzler değişikliği ve kaynak kanıtını doğrudan gösterir; serbest sohbete göre hem süreyi hem inceleme hatasını ciddi biçimde azaltır.
+
+### Her yapay zeka etkileşimi bir sohbet kutusu mu olmalı?
+
+Çoğu zaman hayır. Yapılandırılmış işlerde sohbet yavaş ve belirsiz kalabilir. Satır içi öneriler, fark (diff) görünümleri, kapsamlı eylem menüleri ve inceleme listeleri bilişsel yükü çok daha iyi azaltır.
+
+### Kullanıcıların otomasyon alışkanlığıyla yapay zeka önerilerini okumadan onaylamasını nasıl önlüyorsunuz?
+
+İnceleme ekranlarında düşük güvenli alanlar vurgulanır, önerilen farkın yanında birebir kaynak alıntısı gösterilir, rutin okumalar geri dönüşsüz yazmalardan ayrılır ve kritik parametre değişikliklerinde açık doğrulama istenir.
+
+### Sadece statik tasarım ekranları mı teslim ediyorsunuz yoksa çalışan arayüz kodu da yazıyor musunuz?
+
+Gerçek üretim kısıtlarına göre tasarlıyor; klavye erişilebilirliği, duyarlı düzen ve gerçek durum yönetimi olan çalışan frontend bileşenleri teslim ediyoruz.
+
+### İnsan onaylı inceleme ekranlarında güveni nasıl tasarlıyorsunuz?
+
+Karar anında tam değişiklik farklarını, kaynak atıflarını, sınırları ve geri alınabilir eylem kontrollerini görünür tutarak kullanıcıların kapalı kutu özetleri körlemesine onaylamasını engelliyoruz.

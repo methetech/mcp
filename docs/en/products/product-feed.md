@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://feed.methe.tech/  
 > **Turkish Version:** [https://github.com/methetech/feed](../../tr/products/product-feed.md)  
-> **MCP `doc_id`:** `product-feed` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `product-feed` · **Collection:** `products` · **Updated:** 2026-12-26
 
 Open-source MIT catalog of 142 portable AI agent Skills, Prompts, Rules, Agents, Workflows, Policies, Profiles, Connections, Packs, and Conformance Evals.
 

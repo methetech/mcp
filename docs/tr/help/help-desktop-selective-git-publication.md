@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/secili-git-degisikliklerini-yayinlamak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/publish-selected-git-changes/](../../en/help/help-desktop-selective-git-publication.md)  
-> **MCP `doc_id`:** `help-desktop-selective-git-publication` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop-selective-git-publication` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 Commit’e yalnızca belirli dosya yolları girecekse bağlı ve desteklenen bir MCP istemcisinden seçili Git yayını kullanın. Commit’in yerelde kalacağını, mevcut uzak dala gönderileceğini veya yeni özel uzak depo başlatılacağını açıkça seçin.
 
@@ -35,3 +35,5 @@ GDP seçili yayın için geçici Git indeksi kullanır. İlgisiz staged yollar r
 `remote_head_changed` bildiriliyorsa tam upstream kurtarma bilgilerini okuyun. Başka bir çalışan yerel dalı zaten ilerletmiş olabilir. `sync_upstream` sunuluyorsa ve güvenli fast-forward mümkünse tam depoyu, dalı, uzak depoyu ve güncel yerel/uzak commit kimliklerini açıkça yetkilendirin. İşlem eski HEAD değerlerini, ayrışan geçmişi ve çakışan yerel işleri reddeder; stash, reset, commit, push veya force işlemi yapmaz. Senkronizasyondan sonra seçili dosyaları yeniden okuyup değişikliklerinizi doğrulayın ve yeni anlık görüntüyle yayın isteyin. Başka çalışan senkronizasyonu tamamlamışsa işlemi yinelemek yerine doğrulanmış güncel durumu kullanın.
 
 Uzak depo doğrulaması, commit’in Git’e ulaştığını gösterir. CI’ın, dağıtımın veya canlı sitenin revizyonu kabul ettiğini kanıtlamaz. Gerçek hedefi ayrıca kontrol edin.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

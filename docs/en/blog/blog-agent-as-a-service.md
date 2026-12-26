@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/blog/agent-as-a-service/  
 > **Turkish Version:** [https://methe.tech/blogum/hizmet-olarak-ajan-aaas/](../../tr/blog/blog-agent-as-a-service.md)  
-> **MCP `doc_id`:** `blog-agent-as-a-service` · **Updated:** 2026-02-28
+> **MCP `doc_id`:** `blog-agent-as-a-service` · **Collection:** `blog` · **Updated:** 2026-02-28
 
 Agent as a Service (AaaS) shifts software from manual tools to autonomous workers, eliminating the drudgery of SaaS interfaces by enabling AI entities to execute complex tasks and deliver direct outcomes without constant human operation.
 

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/refund-policy/  
 > **Turkish Version:** [https://methe.tech/iade-ve-iptal-politikasi/](../../tr/legal/legal-refund.md)  
-> **MCP `doc_id`:** `legal-refund` · **Updated:** 2026-09-24
+> **MCP `doc_id`:** `legal-refund` · **Collection:** `legal` · **Updated:** 2026-09-24
 
 Customer-first when something goes wrong, fair to everyone when a process is abused.
 

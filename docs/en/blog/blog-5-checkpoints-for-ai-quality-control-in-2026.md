@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/blog/5-checkpoints-for-ai-quality-control-in-2026/  
 > **Turkish Version:** [https://methe.tech/blogum/2026da-yapay-zeka-kalite-kontrolu-icin-5-madde/](../../tr/blog/blog-5-checkpoints-for-ai-quality-control-in-2026.md)  
-> **MCP `doc_id`:** `blog-5-checkpoints-for-ai-quality-control-in-2026` · **Updated:** 2026-04-08
+> **MCP `doc_id`:** `blog-5-checkpoints-for-ai-quality-control-in-2026` · **Collection:** `blog` · **Updated:** 2026-04-08
 
 Effective quality control requires a transition where we move beyond subjective text evaluation to enforce strict structural contracts and validate reasoning pauses while demanding explicit contextual grounding.
 

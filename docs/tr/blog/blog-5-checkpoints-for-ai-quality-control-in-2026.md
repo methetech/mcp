@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/blogum/2026da-yapay-zeka-kalite-kontrolu-icin-5-madde/  
 > **İngilizce Sürüm:** [https://methe.tech/blog/5-checkpoints-for-ai-quality-control-in-2026/](../../en/blog/blog-5-checkpoints-for-ai-quality-control-in-2026.md)  
-> **MCP `doc_id`:** `blog-5-checkpoints-for-ai-quality-control-in-2026` · **Güncelleme:** 2026-04-08
+> **MCP `doc_id`:** `blog-5-checkpoints-for-ai-quality-control-in-2026` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-04-08
 
 Etkili bir kalite kontrol süreci, öznel metin değerlendirmesinin ötesine geçtiğim, katı yapısal kuralları uyguladığım ve net bağlamsal temellere dayanırken akıl yürütme aşamalarını doğruladığım bir dönüşüm gerektiriyor.
 

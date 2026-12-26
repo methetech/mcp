@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/testleri-ve-kontrolleri-calistirma/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/run-tests-and-checks/](../../en/help/help-run-checks.md)  
-> **MCP `doc_id`:** `help-run-checks` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-run-checks` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 Run yazdığınız komutu, Run All ise seçili depodaki bekleyen önerilen kontrolleri çalıştırır. Hem Desktop Inspect hem GDP Web canlı kontrol çıktısı akıtır ve diff incelemesinin yerini tutmaz.
 
@@ -29,3 +29,19 @@ Bağlı bir MCP istemcisi `submit_suggested_checks` gönderdiğinde ilgili kontr
 Tek seferlik komutlar için **Run** kullanın. **Always Run** mevcut komutu veya seçili kontrolü hemen çalıştırır ve yalnızca başarılı yürütme ile politika doğrulamasından sonra çıkarılan komut başlangıcını **Global Allowed Commands** listesine ekler. Bu liste cihaza özeldir ve tek başına bir depoya Auto-Run izni vermez. Gözetimsiz çalıştırmayı açmadan önce komut başlangıcını ve deponun **Auto-Run** düğmesini inceleyin.
 
 > Görünür terminal alanını temizlemek (`Ctrl+L`) çalışan işleri iptal etmez veya bekleyen kontrolleri silmez.
+
+## Platforma Özgü Notlar (Windows, macOS ve Linux)
+
+### Windows (GDP Desktop + Node)
+
+- GDP Desktop Terminal Kokpiti (`Ctrl+3`), Windows PSEC altında Ana ve Yardımcı hatlarda canlı komut çıktısı akıtır — GDP Web’deki canlı Terminal Kokpiti karşılığı için sağa kaydırın.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Mac’inizde Seatbelt korumalı canlı denetimleri izlemek, bekleyen komutları onaylamak ve çıkış kodlarıyla tam standart çıktı ve hata (stdout/stderr) kanıtlarını okumak için GDP Web **Terminal**’i açın.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Linux makinenizdeki `bubblewrap` korumalı test koşularını canlı izlemek, bekleyen önerilen denetimleri onaylamak ve doğrulama kanıtlarını görmek için GDP Web **Terminal**’i açın.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

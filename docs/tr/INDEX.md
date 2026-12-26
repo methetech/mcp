@@ -1,25 +1,57 @@
 # Me the Tech Bilgi Tabanı Dizini (Türkçe)
 
-> [methe.tech/tr](https://methe.tech/tr) adresinde ve kimlik doğrulamasız halka açık `https://mcp.methe.tech` MCP sunucusunda sunulan canlı dokümantasyonun birebir yansımasıdır. [English index → `../en/INDEX.md`](../en/INDEX.md)
+> [methe.tech/tr](https://methe.tech/tr) adresinde ve kimlik doğrulamasız halka açık `https://mcp.methe.tech` MCP sunucusunda sunulan canlı dokümantasyonun eksiksiz yansımasıdır. [English index → `../en/INDEX.md`](../en/INDEX.md)
 
-## Felsefe ve Kimlik (1)
+## Hakkımda ve Felsefe (2)
 
+- [Hakkımda — Me the Tech Kimlik, Misyon ve Vizyon](./overview/about-me-the-tech.md) — Me the Tech; model zekâsını kontrollü ve gözlemlenebilir işe bağlayan ürünler ve yürütme altyapısı geliştirir. ([live](https://methe.tech/hakkimda/))
 - [Felsefem — "Ben", sizsiniz.](./overview/philosophy.md) — Me the Tech'teki 'Me' (Ben) aslında sizsiniz. Teknolojinin vizyonunuza hizmet etmesi gerektiğine inanan felsefemi keşfedin. ([live](https://methe.tech/hakkimda/felsefem/))
 
 ## Ekip (1)
 
-- [Me the Tech Ekibi](./overview/team-overview.md) — Me the Tech çekirdek ekibiyle tanışın: Mete, Eflatun Doğa, Onur ve Hamit. ([live](https://methe.tech/hakkimda/ekip/))
+- [Me the Tech Ekibi](./overview/team-overview.md) — Me the Tech çekirdek ekibiyle tanışın: Mete, Eflatun Doğa, Onur ve Hamit, ayrıca ekip SSS. ([live](https://methe.tech/hakkimda/ekip/))
 
-## Ürünler ve MCP Geçidi (5)
+## Ürünler ve MCP Geçidi (6)
 
+- [Me the Tech Ürün Portföyü](./products/products-catalog.md) — Tüm Me the Tech yazılım ürünlerinin özeti (GDP, Feed v1.0.0, Ekobol, Akademik Analiz Platformu, SRM Engine) ve ürün portföyü SSS. ([live](https://methe.tech/urunler/))
 - [Me the Tech MCP Geçidi ve Çift MCP Mimarisi](./products/gateway-mcp.md) — Me the Tech MCP Gateway, desteklenen yapay zeka istemcilerini yetkili GDP yüzeylerine bağlar. Yerel makinedeki işi GDP Desktop yürütür. ([live](https://mcp.methe.tech/tr))
 - [Git Diff Patcher (GDP)](./products/product-git-diff-patcher.md) — Desteklenen yapay zeka istemcilerini kendi makinenizdeki kod depolarına, araçlara, terminale ve çalışma akışlarına bağlar. ([live](https://mcp.methe.tech/tr/gdp))
 - [Ekobol](./products/product-ekobol.md) — Bir işletmenin birden fazla pazaryerinde satış yapabilmesi için büyük bir operasyon ekibi kurması gerekmemeli. Ekobol stok, katalog, fiyat, sipariş ve pazaryeri işlemlerini aynı çalışma düzeninde toplar. ([live](https://methe.tech/urunler/ekobol/))
 - [Me the Tech Feed (v1.0.0)](./products/product-feed.md) — 142 taşınabilir MIT lisanslı yapay zekâ ajan Becerisi, İstemi, Kuralı, Ajanı, İş Akışı, Politikası, Profili, Bağlantısı, Paketi ve Uygunluk Değerlendirmesinden oluşan açık kaynak katalog. ([live](https://feed.methe.tech/))
 - [Akademik Makale ve Medya Analiz Platformu](./products/product-academic-article-and-media-analysis-platform.md) — Kaynak bulmak araştırmanın yalnızca bir bölümüdür. Bu sistem akademik yayınlar ve medya kaynaklarındaki iddiaları izler, atıf yollarını görünür tutar ve çelişen kanıtların karşılaştırılmasını kolaylaştırır. ([live](https://methe.tech/urunler/akademik-makale-ve-medya-analiz-platformu/))
 
-## Yardım Merkezi (64)
+## GDP Teknik Referans (88 Araçlık Atlas, Fiyatlandırma, İndirme, Sürüm Notları) (13)
 
+- [GDP Tool Atlas — 88 Araç ve İş Akışı Reçeteleri](./reference/gdp-tool-atlas-overview.md) — 88 GDP MCP aracının tam grup dizini ve 6 çekirdek mühendislik iş akışı reçetesi. ([live](https://mcp.methe.tech/tr/gdp#tools))
+- [GDP Araçları: DÜĞÜM, KİMLİK VE POLİTİKA (14 Araç)](./reference/gdp-tools-target.md) — DÜĞÜM, KİMLİK VE POLİTİKA grubundaki 14 GDP aracı: list_gdp_nodes, select_gdp_node, get_selected_gdp_node, inspect_caller_identity, inspect_server, search_tools, inspect_tool, inspect_authority, inspect_limits, explain_policy_decision, explain_error, validate_tool_call, preview_tool_call, compile_invocation_plan. ([live](https://mcp.methe.tech/tr/gdp#tools))
+- [GDP Araçları: DEPO OKUMA VE TOPLU PLAN (14 Araç)](./reference/gdp-tools-read.md) — DEPO OKUMA VE TOPLU PLAN grubundaki 14 GDP aracı: list_repos, repo_summary, inspect_task_context, suggest_file_pack, list_files, read_file, read_files, read_folder, read_context, search_repo, git_status, git_diff, scout_read_batch, execute_plan. ([live](https://mcp.methe.tech/tr/gdp#tools))
+- [GDP Araçları: GÖRSEL VARLIK VE EKRAN GÖRÜNTÜSÜ (9 Araç)](./reference/gdp-tools-visual.md) — GÖRSEL VARLIK VE EKRAN GÖRÜNTÜSÜ grubundaki 9 GDP aracı: list_images, inspect_image, read_image, read_images, read_image_region, compare_images, capture_page_image, transform_image_asset, submit_image_asset. ([live](https://mcp.methe.tech/tr/gdp#tools))
+- [GDP Araçları: YAMA KABULÜ VE TERMİNAL KONTROLLERİ (13 Araç)](./reference/gdp-tools-execute.md) — YAMA KABULÜ VE TERMİNAL KONTROLLERİ grubundaki 13 GDP aracı: submit_patch, doctor_patch, submit_reviewer_reply, submit_suggested_checks, list_incoming_patches, list_suggested_checks, list_check_runs, read_check_run_output, await_gdp_cycle, inspect_operation, cancel_operation, list_activity_feed, inspect_restart_requirements. ([live](https://mcp.methe.tech/tr/gdp#tools))
+- [GDP Araçları: DOĞRULAMA, KANIT VE KURTARMA (10 Araç)](./reference/gdp-tools-proof.md) — DOĞRULAMA, KANIT VE KURTARMA grubundaki 10 GDP aracı: build_proof_obligations, verify_operation, verify_claim, prove_patch, audit_evidence_gaps, evidence_diff, semantic_idempotency_check, inspect_uncertainty, build_recovery_plan, rehearse_failure. ([live](https://mcp.methe.tech/tr/gdp#tools))
+- [GDP Araçları: SÜREKLİLİK, KOORDİNASYON VE AJANLAR (15 Araç)](./reference/gdp-tools-coordinate.md) — SÜREKLİLİK, KOORDİNASYON VE AJANLAR grubundaki 15 GDP aracı: discover_contexts, inspect_continuity, resume_context, checkpoint_context, complete_context, recall_context, inspect_workspace_coordination, manage_workspace_coordination, inspect_team_discussions, manage_team_discussions, inspect_workspace_chronicle, await_workspace_chronicle, prepare_planning_roles, assign_worker_scope, external_agent. ([live](https://mcp.methe.tech/tr/gdp#tools))
+- [GDP Araçları: GİT YAYINI VE YAYIN AKIŞI (9 Araç)](./reference/gdp-tools-publish.md) — GİT YAYINI VE YAYIN AKIŞI grubundaki 9 GDP aracı: probe_git_publication_admission, request_git_publication, inspect_git_publication, sync_upstream, inspect_newsroom, compose_newsroom_draft, inspect_wire, compose_wire_story, record_wire_story. ([live](https://mcp.methe.tech/tr/gdp#tools))
+- [GDP Araçları: BULUT VE ALTYAPI KÖPRÜLERİ (4 Araç)](./reference/gdp-tools-cloud.md) — BULUT VE ALTYAPI KÖPRÜLERİ grubundaki 4 GDP aracı: inspect_cloud, change_cloud, inspect_provider_inventory, manage_azure_vms. ([live](https://mcp.methe.tech/tr/gdp#tools))
+- [GDP MCP Uç Noktası ve OAuth 2.1 Bağlantı Sözleşmesi](./reference/gdp-mcp-endpoint.md) — https://mcp.methe.tech/gdp/mcp uç noktası için 4 adımlı OAuth 2.1 bağlantı sözleşmesi, güven sınırları ve uç nokta SSS. ([live](https://mcp.methe.tech/tr/gdp/mcp))
+- [GDP İndirme ve Kurulum — Windows, macOS ve Linux](./reference/gdp-download.md) — Windows (Store/winget), macOS (DMG/install.sh) ve Linux (.deb/install.sh) için resmi GDP v1.0.9.0 indirme linkleri, kurulum komutları ve SSS. ([live](https://mcp.methe.tech/gdp/indir))
+- [GDP Fiyatlandırma ve Gateway Planları (Free, Lite, Plus, Pro, Kurumsal)](./reference/gdp-pricing.md) — %0 yapay zekâ model komisyonuyla Free ($0), Lite ($2/ay), Plus ($5/ay), Pro ($10/ay) ve Kurumsal plan karşılaştırması, Gateway Token limitleri ve SSS. ([live](https://mcp.methe.tech/gdp/fiyatlandirma))
+- [GDP Sürüm Notları ve Değişiklik Geçmişi](./reference/gdp-releases.md) — GDP v1.0.9.0 dahil tüm yayınlanmış 9 sürümün yeni özellik, iyileştirme, hata düzeltme ve güvenlik notları. ([live](https://mcp.methe.tech/gdp/surum-notlari))
+
+## GDP ile AI Ekosistem Entegrasyonları (10)
+
+- [GDP ile AI Ekosistemi — OpenAI, Anthropic ve Google İçin Ortak Kontrol Düzlemi](./integrations/gdp-with-ecosystem.md) — Görevi bir sağlayıcıda başlatın, doğrulanmış bağlamı GDP üzerinden taşıyın ve yerel yetkiyi buluta devretmeden diğer sağlayıcıda kaldığınız yerden devam edin. ([live](https://mcp.methe.tech/gdp/ile))
+- [OpenAI ile GDP — ChatGPT ve Codex için Yerel Kontrol](./integrations/gdp-with-openai.md) — ChatGPT’yi resmî GDP eklentisi veya yönetilen MCP ile bağlayın; OpenAI Codex oturumlarını GDP Desktop onayı, Patch Doctor ve sağlayıcılar arası süreklilikle yönetin. ([live](https://mcp.methe.tech/gdp/ile/openai))
+- [Anthropic ile GDP — Claude ve Claude Code Kontrol Düzlemi](./integrations/gdp-with-anthropic.md) — Claude’un derin akıl yürütmesini ve Claude Code’un terminal iş akışlarını GDP Desktop yerel politikaları, Patch Doctor doğrulaması ve sağlayıcılar arası süreklilikle birleştirin. ([live](https://mcp.methe.tech/gdp/ile/anthropic))
+- [Google ile GDP — Gemini ve Antigravity için Yerel Kontrol](./integrations/gdp-with-google.md) — Gemini’nin geniş bağlam analizini ve Antigravity’nin ajan destekli IDE/CLI oturumlarını GDP Desktop yerel yetkisi, Patch Doctor ve sağlayıcılar arası devirle birleştirin. ([live](https://mcp.methe.tech/gdp/ile/google))
+- [ChatGPT ile GDP — Resmî Eklenti ve Yerel Depo Kontrolü](./integrations/gdp-with-chatgpt.md) — ChatGPT’yi onaylı Git Diff Patcher eklentisi veya yönetilen MCP uç noktasıyla yerel Git depolarınıza bağlayın; GDP Desktop politikası ve doğrulanabilir farklarla çalışın. ([live](https://mcp.methe.tech/gdp/ile/openai/chatgpt))
+- [OpenAI Codex ile GDP — Yerel Ajan Koordinasyonu ve Kanıt](./integrations/gdp-with-codex.md) — OpenAI Codex oturumlarını GDP MCP araçları, external_agent koordinasyonu, Patch Doctor doğrulaması ve sağlayıcılar arası süreklilikle yerel depolarınızda yönetin. ([live](https://mcp.methe.tech/gdp/ile/openai/codex))
+- [Claude ile GDP — Uzak MCP Bağlayıcısı ve Yerel Onay](./integrations/gdp-with-claude.md) — Claude ve Claude Desktop’ı GDP’nin yönetilen OAuth MCP uç noktasıyla yerel Git depolarınıza bağlayın; yürütme politikasını ve kanıtı GDP Desktop’ta yerel tutun. ([live](https://mcp.methe.tech/gdp/ile/anthropic/claude))
+- [Claude Code ile GDP — Terminal Koordinasyonu ve Doğrulama](./integrations/gdp-with-claude-code.md) — Claude Code terminal iş akışlarını GDP Desktop yerel politikası, çoklu ajan koordinasyonu, kanıt doğrulaması ve diğer araçlara kesintisiz devirle güçlendirin. ([live](https://mcp.methe.tech/gdp/ile/anthropic/claude-code))
+- [Gemini ile GDP — MCP ve Gemini CLI Yerel Kontrolü](./integrations/gdp-with-gemini.md) — Gemini CLI ve MCP destekli Gemini iş akışlarını GDP Desktop politikaları, yapısal dosya paketleri ve sağlayıcılar arası süreklilikle yerel depolarınıza bağlayın. ([live](https://mcp.methe.tech/gdp/ile/google/gemini))
+- [Antigravity ile GDP — Ajan Destekli IDE ve CLI Kontrol Düzlemi](./integrations/gdp-with-antigravity.md) — Antigravity IDE ve CLI iş akışlarını çoklu düğüm yönlendirmesi, süreklilik checkpoint’leri, Patch Doctor kanıtı ve sağlayıcılar arası devir için GDP MCP kontrol düzlemiyle birleştirin. ([live](https://mcp.methe.tech/gdp/ile/google/antigravity))
+
+## Yardım Merkezi (Windows / macOS / Linux Notlarıyla) (65)
+
+- [Me the Tech Yardım Merkezi — Görev Odaklı Rehber ve Dizin](./help/help-getting-started-index.md) — Önce yapmak istediğiniz işi seçin. Git Diff Patcher’ı (GDP) Windows, macOS, Linux ve GDP Web genelinde gerçek iş akışları, açık yetki sınırları ve pratik rehberlerle öğrenin. ([live](https://methe.tech/yardim/))
 - [Git Diff Patcher nedir?](./help/help-what-is-gdp.md) — Git Diff Patcher (GDP); Windows, macOS ve Linux üzerindeki Git depoları için yerel odaklı bir doğrulama ve kontrol düzlemidir. Depo, terminal ve politika yetkisi sizin bilgisayarınızda kalır. ([live](https://methe.tech/yardim/gdp/gdp-nedir/))
 - [Yama kuyrukta ama henüz uygulanmadı](./help/help-patch-queued-not-applied.md) — GDP Desktop’ta hedef depoyu açın. Yamanın Incoming Patch Files bölümünden çalışma ağacına nasıl geçtiğini kontrol edin. ([live](https://methe.tech/yardim/gdp/patch-kuyruga-alindi-ama-uygulanmadi/))
 - [GDP depomu göremiyor](./help/help-repository-not-visible.md) — Onaylanmamış yerel depo ile uzak istemcinin başka bir cihazı veya çalışma alanını hedeflemesini birbirinden ayırın. ([live](https://methe.tech/yardim/gdp/gdp-repositorymi-goremiyor/))
@@ -85,8 +117,15 @@
 - [GDP Web’i platformlar arası uzak çalışma tezgâhı olarak kullanın](./help/help-gdp-web-remote-workbench.md) — GDP Web’in (gdp.methe.tech) macOS ve Linux için birincil görsel çalışma tezgâhı, Windows içinse yerel güvenlik sınırlarına saygılı uzak kontrol ekranı olarak nasıl çalıştığını öğrenin. ([live](https://methe.tech/yardim/gdp/gdp-web-uzak-calisma-tezgahini-kullanmak/))
 - [Korumalı alan, yol çiti ve Git hatalarını giderin](./help/help-troubleshoot-git-and-sandbox-errors.md) — Wsl/E_ACCESSDENIED (4294967295), invalid_argv0, bubblewrap sınama hataları, yol çiti engelleri, satır uyuşmazlıkları ve engellenen Git yayınlama kontrolleri için doğrulanmış çözümler. ([live](https://methe.tech/yardim/gdp/sandbox-ve-git-hatalarini-gidermek/))
 
-## Mühendislik Hizmetleri ve Ticaret Çözümleri (29)
+## Mühendislik Hizmetleri ve Ticaret Çözümleri (36)
 
+- [Me the Tech Mühendislik Hizmetleri ve Ticaret Çözümleri](./services/services-overview.md) — 5 yapay zekâ mühendislik alanı, Buradan Başlayın hazırlık değerlendirmesi, Ticaret Çözümleri ve genel hizmet SSS. ([live](https://methe.tech/hizmetler/))
+- [Ürün ve Yazılım Mühendisliği](./services/service-domain-product-software.md) — Dijital ürünler, web uygulamaları, iç araçlar ve üretimde kullanılan yazılımlar. ([live](https://methe.tech/hizmetler/urun-yazilim-muhendisligi/))
+- [Otonom Sistemler](./services/service-domain-autonomous-systems.md) — İşi ilerleten, araç kullanan ve karar ya da onay gerektiğinde insanı sürece dahil eden sistemler. ([live](https://methe.tech/hizmetler/otonom-sistemler/))
+- [Bilgi ve Veri Sistemleri](./services/service-domain-knowledge-data.md) — Dağınık bilgiyi insanların ve yazılımların arayabildiği, kullanabildiği ve sürdürebildiği sistemler. ([live](https://methe.tech/hizmetler/bilgi-veri-sistemleri/))
+- [Altyapı ve Entegrasyon](./services/service-domain-infrastructure-integration.md) — İşi birbirine bağlayan API’ler, MCP araçları, servis entegrasyonları ve özel ya da hibrit ortamlar. ([live](https://methe.tech/hizmetler/altyapi-entegrasyon/))
+- [Yapay Zeka Operasyonları ve Kontrol](./services/service-domain-ai-operations-control.md) — Yapay zeka sistemlerini gerçek işlerde değerlendirmek, izlemek ve sınırlarını yönetmek için gereken katmanlar. ([live](https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/))
+- [Ticaret Sistemleri](./services/service-solution-commerce.md) —  ([live](https://methe.tech/cozumler/ticaret/))
 - [Ajan Entegrasyonu ve Çalıştırma Altyapısı](./services/service-agent-execution-fabric.md) — Modellerin, ajanların, araçların, çalışma alanlarının ve sağlayıcıların kimlik, yönlendirme ve yetkiyi tek katmanda eritmeden birlikte çalışmasını sağlayan çalışma altyapısı. ([live](https://methe.tech/hizmetler/altyapi-entegrasyon/ajan-entegrasyonu-ve-calistirma-altyapisi/))
 - [Ajan Sistemleri Mühendisliği ve Orkestrasyon](./services/service-agentic-orchestration.md) — Plan yapabilen, izinli araçları kullanabilen, uzman işi koordine edebilen, ilerlemeyi doğrulayabilen ve sahipliği kaybetmeden kurtarılabilen sınırlandırılmış ajan sistemleri. ([live](https://methe.tech/hizmetler/otonom-sistemler/orkestrasyon/))
 - [AgentOps ve Yapay Zeka Kontrol Düzlemi](./services/service-agentops-control-plane.md) — Dağınık otomasyon yerine açık registry, yönlendirme, politika, kuyruk, kurtarma, kanıt ve durum kontrolleriyle ajan sistemlerini işletin. ([live](https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/agentops-ve-yapay-zeka-kontrol-duzlemi/))
@@ -117,7 +156,7 @@
 - [Özel, Hibrit ve Egemen Yapay Zeka Altyapısı](./services/service-private-hybrid-ai.md) — Modeli, veriyi ve çalıştırmayı gizlilik, gecikme, maliyet ve operasyonel sahipliğe en uygun ortamlara yerleştiren yapay zeka dağıtımları. ([live](https://methe.tech/hizmetler/altyapi-entegrasyon/ozel-hibrit-ve-egemen-yapay-zeka-altyapisi/))
 - [Yapay Zeka İzlenebilirliği ve Teknik Yönetişim](./services/service-technical-ai-governance-audit-readiness.md) — Yapay zeka sistemlerini envanter, sahiplik, veri akışı, kontrol, karar, model değişikliği ve teknik kanıtı dokümante ederek daha incelenebilir hale getirin. ([live](https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yapay-zeka-izlenebilirligi-ve-teknik-yonetisim/))
 
-## Sıkça Sorulan Sorular (SSS) (6)
+## Tüm Site Geneli ve Sayfa Bazlı SSS’ler (12)
 
 - [SSS: Genel](./faq/faq-general.md) — 4 yanıtlanmış soru: Genel. ([live](https://methe.tech/sss/#general))
 - [SSS: Ürünler, GDP ve MCP](./faq/faq-products.md) — 5 yanıtlanmış soru: Ürünler, GDP ve MCP. ([live](https://methe.tech/sss/#products))
@@ -125,6 +164,12 @@
 - [SSS: Hizmetler ve Süreç](./faq/faq-services.md) — 4 yanıtlanmış soru: Hizmetler ve Süreç. ([live](https://methe.tech/sss/#services))
 - [SSS: Fiyatlandırma](./faq/faq-pricing.md) — 2 yanıtlanmış soru: Fiyatlandırma. ([live](https://methe.tech/sss/#pricing))
 - [SSS: Destek ve İletişim](./faq/faq-support.md) — 3 yanıtlanmış soru: Destek ve İletişim. ([live](https://methe.tech/sss/#support))
+- [SSS: GDP Platformu, MCP Geçidi, Uç Nokta, İndirme ve Fiyatlandırma](./faq/faq-gdp-platform.md) — 47 adet sayfa bazlı yanıtlanmış soru (6 kaynak bölüm). ([live](https://mcp.methe.tech/tr/gdp))
+- [SSS: OpenAI, Anthropic ve Google ile GDP (ChatGPT, Codex, Claude, Gemini, Antigravity)](./faq/faq-gdp-integrations.md) — 102 adet sayfa bazlı yanıtlanmış soru (10 kaynak bölüm). ([live](https://mcp.methe.tech/gdp/ile))
+- [SSS: Ürün Portföyü, Ekobol ve Akademik Analiz Platformu](./faq/faq-products-portfolio.md) — 21 adet sayfa bazlı yanıtlanmış soru (3 kaynak bölüm). ([live](https://methe.tech/urunler/))
+- [SSS: Mühendislik Hizmet Alanları ve Ticaret Çözümleri](./faq/faq-services-domains.md) — 46 adet sayfa bazlı yanıtlanmış soru (7 kaynak bölüm). ([live](https://methe.tech/hizmetler/))
+- [SSS: Tüm 29 Mühendislik ve Ticaret Hizmet Sayfası](./faq/faq-services-details.md) — 176 adet sayfa bazlı yanıtlanmış soru (29 kaynak bölüm). ([live](https://methe.tech/hizmetler/))
+- [SSS: Me the Tech Hakkında ve Çekirdek Ekip](./faq/faq-company-and-team.md) — 12 adet sayfa bazlı yanıtlanmış soru (2 kaynak bölüm). ([live](https://methe.tech/hakkimda/))
 
 ## Mühendislik Blogu (5)
 

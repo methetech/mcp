@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-hesabinizi-anlamak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/understand-your-gdp-account/](../../en/help/help-gdp-account-overview.md)  
-> **MCP `doc_id`:** `help-gdp-account-overview` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-gdp-account-overview` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 GDP Free ile hesap olmadan yerelde çalışabilirsiniz. Oturum açmak Windows, macOS veya Linux düğümünüzü uzak MCP istemcilerine, GDP Web’e ve hesaba özel plan limitlerine bağlar.
 
@@ -23,3 +23,22 @@ Tüm platformlarda günlük depo incelemesi, terminal kontrolleri ve uzak cihaz 
 ## Yerel sonucu Inspect’te okuyun
 
 GDP Desktop içindeki **Inspect** ekranında veya [GDP Web](https://gdp.methe.tech) üzerinde hedef depoyu seçin. Gelen yamaya, çalışma ağacı diff’ine ve terminal çıktısına doğrudan bakın. Etkin abonelik veya çevrimiçi cihaz, depoda neyin değiştiğini kanıtlamaz.
+
+## Platforma Özgü Notlar (Windows, macOS ve Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Kenar çubuğundaki **Account • Ready (Hesap Hazır)** göstergesi ve Ana Sayfa **Hesap** kartı, GDP Desktop’ın Me the Tech hesabına mı bağlı olduğunu yoksa hesapsız Yerel Modda mı çalıştığını net gösterir.
+- Bağlı cihaz filonuzu ve onaylı depolarınızı görmek için sağa kaydırıp GDP Web Genel Bakış’a geçin.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- macOS Menü Çubuğundan (veya `gdp login` / `gdp logout`) oturum açıp kapatın; hesap genelindeki cihaz bağlarını ve plan durumunu **GDP Web Genel Bakış** ekranında izleyin.
+- Yerel depo onay yetkisi her zaman Mac’inizde kalır; bulut profili bu yetkiyi genişletemez.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Sistem Tepsisi veya `gdp login` ile kimlik doğrulayın (`gdp status` aktif hesap bağını gösterir) ve bağlı düğümleri **GDP Web Genel Bakış** üzerinden izleyin.
+- Yalnızca tek makinede yerel CLI akışı istediğinizde Linux’ta hesapsız Yerel Mod da kullanılabilir.
+
+> **Yüzey:** `cloud` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-07

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/work-with-external-coding-agents/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/harici-kodlama-ajanlariyla-calismak/](../../tr/help/help-external-agent-runtime.md)  
-> **MCP `doc_id`:** `help-external-agent-runtime` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-external-agent-runtime` · **Collection:** `help` · **Updated:** 2026-12-25
 
 GDP bridges supported local coding agent sessions through your authorized Windows, macOS, or Linux node. Discover the runtime and its effective permissions before creating or messaging a session.
 
@@ -31,3 +31,5 @@ To send a new instruction or cancel a running turn, GDP uses an exact session an
 A session created successfully, an accepted message, or a completed agent turn is not proof that the requested change succeeded. A turn can end with an error, cancellation, or incomplete work. Read its final status and the relevant available output.
 
 Inspect the actual repository changes, verification commands, and exit statuses through GDP Desktop **Inspect** or **[GDP Web](https://gdp.methe.tech)**. Confirm the changed paths match the assignment, preserve other work in the repository, and request publication only when explicitly intended and allowed. If an agent fails, keep any verified progress, reconcile the exact session result, and decide whether to resume it or hand off a new bounded task.
+
+> **Surface:** `cross-surface` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

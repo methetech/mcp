@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yonetilen-ajan-operasyonlari/  
 > **İngilizce Sürüm:** [https://methe.tech/services/ai-operations-control/managed-agentic-operations/](../../en/services/service-managed-agentic-operations.md)  
-> **MCP `doc_id`:** `service-managed-agentic-operations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-managed-agentic-operations` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Tanımlanmış ajan iş akışlarını izleme, istisna sahipliği, politika incelemesi, kurtarma ve sürekli iyileştirmeyle devam eden bir hizmet olarak işletin.
 
@@ -62,3 +62,31 @@ Yönetilen Ajan Operasyonları gözetimsiz çalışma veya sınırsız kullanıl
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+Canlı ajan sistemlerinin sürekli bakımı, tam zamanlı istihdam karşılaştırması, model sürüm sonlandırma geçişleri ve sahiplik hakkında sorular.
+
+### Yönetilen Ajan Operasyonları bir sistem canlıya çıktıktan sonra neleri kapsar?
+
+Çalışma sağlığı ve gecikme takibi, gerçek veriler değiştikçe değerlendirme testlerinin güncellenmesi, yeni model sürümlerinin kontrollü geçişi, maliyet ayarı ve API/şema sapmalarının sessiz bozulma yaratmadan çözülmesini kapsar.
+
+### Tam zamanlı yapay zeka platform mühendisi işe almak yerine ne zaman Yönetilen Ajan Operasyonları daha mantıklıdır?
+
+Bir ila beş kritik yapay zeka akışı işleten ekipler için yalnızca test bakımı, model geçişleri ve entegrasyon takibi adına tam zamanlı kıdemli platform istihdamı çoğu zaman erken kalır. Yönetilen operasyon iç hacim büyüyene kadar öngörülebilir kapsamda kıdemli mühendislik sağlar.
+
+### Sağlayıcı bir modeli kullanımdan kaldırmadan önce canlı sistemi bozmadan geçişi nasıl yönetiyorsunuz?
+
+Sağlayıcı takvimlerini önceden izliyor, aday yeni sürümleri haftalar öncesinden sabit regresyon test setinizde kıyaslıyor, gerekiyorsa şema veya prompt ayarı yapıp yalnızca test denkliği kanıtlandığında trafiği geçiriyoruz.
+
+### Yönetilen operasyon kapsamında kod depolarımızın ve altyapımızın sahipliği bizde kalır mı?
+
+Evet. Her şey kendi bulut hesaplarınızda ve kod depolarınızda tam şeffaflıkla çalışır; sistemin yaşaması için kapalı bir kutuya bağımlı olmazsınız.
+
+### Başka bir ekibin kurduğu mevcut bir yapay zeka akışının bakımını devralabilir misiniz?
+
+Evet. Önce mevcut riskleri, eksik testleri ve yetki sınırlarını çıkaran kısa bir mimari denetimle başlayıp ardından sürekli operasyon sorumluluğunu üstleniyoruz.
+
+### Kapsam, yanıt beklentileri ve yeni özellik talepleri nasıl ayrılır?
+
+Her yönetilen çalışma başlangıcında operasyon kapsamı, düzenli inceleme ritmi, hata eskalasyon kuralları ile rutin bakım ve yeni geliştirme sınırları açıkça tanımlanır.

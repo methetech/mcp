@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/ayarlar-calisma-zamani-ve-baglanti/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/settings-runtime-and-connection/](../../en/help/help-settings-runtime.md)  
-> **MCP `doc_id`:** `help-settings-runtime` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-runtime` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
 
 GDP Node’un arka plan sağlık kontrollerini nasıl zamanladığını, açık durdurmaları nasıl koruduğunu ve GDP Gateway bağlantısını nasıl canlı tuttuğunu yönetin.
 
@@ -31,3 +31,5 @@ GDP Desktop, yerel işçileri toparlarken bilgisayarınızı asla yeniden başla
 
 - **`node.restart_distinction`** — *Uygulama Yeniden Başlatma ve Windows Yeniden Başlatma Farkı* (`Local Security Policy · Pinned`, varsayılan: `Safe Quiesce`). **Restart Safely** düğmesine tıklamak veya `gdp restart` çalıştırmak yalnızca yerel GDP Core ve GDP Node işçilerini düzenli biçimde durdurup yeniden başlatır; Windows’u yeniden başlatmaz ve Microsoft Store paket sahipliğine dokunmaz.
 - **Önce `gdp doctor` kullanın:** **Ana Sayfa → Sağlık ve Tanılama** ekranında Çekirdek çevrimiçi fakat Aktarım çevrimdışı görünüyorsa, aktif kontrol kayıtlarını ve yama kuyruğu durumunu korumak için yeniden başlatmadan önce ağ bağlantısını ve `node.gateway_keep_alive_enabled` ayarını kontrol edin.
+
+> **Yüzey:** `desktop` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-26

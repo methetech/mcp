@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/install-gdp-desktop-on-windows/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-desktopu-windowsta-kurmak/](../../tr/help/help-desktop-installation.md)  
-> **MCP `doc_id`:** `help-desktop-installation` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop-installation` · **Collection:** `help` · **Updated:** 2026-12-25
 
 GDP distributes native packages for Windows (Microsoft Store MSIX), macOS Apple Silicon (.dmg, .tar.gz, install.sh), and Linux x86_64 (.deb, .tar.gz, install.sh). Always confirm the installed version on your device.
 
@@ -49,3 +49,22 @@ GDP Free supports local work without a Me the Tech account. The [first-run guide
 On **Windows**, Microsoft Store manages signed MSIX updates according to Store rollout availability. Open **Home → Updates → Check for Updates** and follow the Microsoft Store link when offered. Do not overwrite a Store-managed package with an unrelated updater or repeatedly uninstall and reinstall to chase a staged rollout.
 
 On **macOS** and **Linux**, trigger **Check for Updates** from the Menu Bar or System Tray (or run `gdp update check`), then update by re-running the official `install.sh` command or installing the latest `.dmg` or `.deb` package from the Download page. Before updating or troubleshooting any package on any OS, save uncommitted work and verify that no patch or publication job is mid-flight.
+
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Install via Microsoft Store (`winget install 9NFZG9ZRZ1Z0`) or the signed MSIX package on Windows 10 (19041+) / Windows 11.
+- Installs both the native Win32 GDP Desktop workbench (`Home`, `Inspect`, `Settings`) and the background `gdp` CLI/Node runtime with automatic Store updates.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Install on Apple Silicon (M1–M4, macOS 13+) using the signed `.dmg` installer or the SHA-256 verified Terminal `install.sh` script from `mcp.methe.tech/gdp/download`.
+- Runs as a native macOS Menu Bar app + `gdp` CLI; once online, use GDP Web (`gdp.methe.tech`) for the full visual Inspect, Terminal, and Settings workbench.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Install on Linux `x86_64` via the `.deb` package, `.tar.gz` archive, or SHA-256 verified `install.sh` script.
+- Runs cleanly via System Tray + `systemd --user` service + `gdp` CLI; manage repositories, diffs, and checks visually in GDP Web (`gdp.methe.tech`).
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

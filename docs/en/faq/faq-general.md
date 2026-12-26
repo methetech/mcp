@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/faq/#general  
 > **Turkish Version:** [https://methe.tech/sss/#general](../../tr/faq/faq-general.md)  
-> **MCP `doc_id`:** `faq-general` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `faq-general` · **Collection:** `faq` · **Updated:** 2026-12-26
 
 4 answered questions about General.
 

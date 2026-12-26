@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/ayarlar-mcp-arac-katalogu/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/settings-mcp-tools-catalog/](../../en/help/help-settings-mcp-tools.md)  
-> **MCP `doc_id`:** `help-settings-mcp-tools` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-mcp-tools` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
 
 Erişim ön ayarları ve araç bazlı anahtarlarla ChatGPT, Claude, Gemini ve yerel IDE istemcilerine hangi barındırılan ve yerel GDP MCP yeteneklerinin açılacağını yönetin.
 
@@ -39,3 +39,5 @@ gdp tools list --json
 ```
 
 Bir yapay zekâ sohbeti içinden de `search_tools` veya `inspect_authority` çağrısı isteyerek canlı yetenek listesini ve etkin otomasyon profilini (`manual`, `assisted`, `autopilot_scoped` veya `hold_my_beer`) doğrulayabilirsiniz.
+
+> **Yüzey:** `desktop` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-26

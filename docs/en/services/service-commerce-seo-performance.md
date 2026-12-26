@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/solutions/commerce/seo-performance/  
 > **Turkish Version:** [https://methe.tech/cozumler/ticaret/seo-performans/](../../tr/services/service-commerce-seo-performance.md)  
-> **MCP `doc_id`:** `service-commerce-seo-performance` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-commerce-seo-performance` · **Collection:** `services` · **Updated:** 2026-12-26
 
 Improve commerce crawlability, structured data, feeds, page performance and technical search foundations without ranking guarantees.
 
@@ -66,3 +66,31 @@ Content strategy and paid acquisition can affect the same outcomes but are separ
 ## Start
 
 Bring the store URL, platform, search or feed diagnostics and the performance problems you can already observe.
+
+## Frequently Asked Questions
+
+Questions on technical commerce SEO, balancing edge caching with live price/stock accuracy, retired SKU handling, and AI search (GEO).
+
+### What technical SEO problems hurt e-commerce sites the most?
+
+Faceted filter URL explosions wasting crawl budget, duplicate canonicals across variants, slow JavaScript-heavy product pages failing Core Web Vitals, missing Product/Offer structured data, and broken redirect chains after catalog updates.
+
+### How do you balance fast edge caching with real-time price and stock accuracy on product pages?
+
+Static or edge-cached product HTML delivers fast LCP and clean crawlability, while lightweight stock/price hydration or event-driven cache revalidation keeps live availability and Offer structured data accurate without slowing page load.
+
+### How do you handle faceted navigation and product variants cleanly for search engines?
+
+We design clear canonicalization, indexable curated landing combinations where real search demand exists, and strict crawl-exclusion and parameter rules on noisy sort and multi-filter URLs.
+
+### How do you handle out-of-stock or discontinued SKUs without bleeding organic search equity?
+
+Temporarily out-of-stock products remain live with clear availability status and related alternatives, while permanently retired SKUs either redirect permanently (301) to the closest successor or category or return an explicit 410 so crawl budget focuses on active inventory.
+
+### Do you optimize for AI answer engines (GEO) as well as Google and Bing?
+
+Yes. Clean server-rendered HTML, accurate Product/Offer/Breadcrumb/FAQ structured data, fast edge TTFB, unambiguous specs, and clean crawler policies help both traditional search engines and AI shopping/answer engines read your catalog accurately.
+
+### How do you verify performance and SEO fixes?
+
+With real Core Web Vitals telemetry, Lighthouse/Chrome audits, automated sitemap/canonical/hreflang checks, and strict structured-data validation rather than vanity scorecards.

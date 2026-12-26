@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/patch-was-rejected/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/patch-reddedildi/](../../tr/help/help-patch-rejected.md)  
-> **MCP `doc_id`:** `help-patch-rejected` · **Updated:** 2026-12-07
+> **MCP `doc_id`:** `help-patch-rejected` · **Collection:** `help` · **Updated:** 2026-12-07
 
 Use the error from Patch Doctor or the status bar to decide whether the diff needs repair or the connector needs attention.
 
@@ -28,3 +28,5 @@ A held_stale_file_fingerprint or CONCURRENT_MODIFICATION result means supplied b
 
 1. If the connector could not deliver a valid diff, first confirm whether a previous attempt already arrived or changed files.
 2. Paste the diff into Patch Input or use Browse, then review and preflight it locally. Applying from Patch Input still uses the local checks.
+
+> **Surface:** `desktop` · **Category:** `troubleshooting` · **Source Reviewed:** 2026-12-07

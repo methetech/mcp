@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/sss/#services  
 > **İngilizce Sürüm:** [https://methe.tech/faq/#services](../../en/faq/faq-services.md)  
-> **MCP `doc_id`:** `faq-services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `faq-services` · **Koleksiyon:** `faq` · **Güncelleme:** 2026-12-26
 
 4 yanıtlanmış soru: Hizmetler ve Süreç.
 

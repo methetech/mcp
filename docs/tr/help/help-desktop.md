@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-desktopi-anlamak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/understand-gdp-desktop/](../../en/help/help-desktop.md)  
-> **MCP `doc_id`:** `help-desktop` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 Deneme amaçlı bir Git deposunda tek satırlık yamayı uygulayıp sonucu doğrulayın. Yerel çalışma Me the Tech hesabı gerektirmez.
 
@@ -38,3 +38,5 @@ Diff ve kontrol sonucu iki ayrı bilgidir. Diff beklediğiniz düzenlemenin bulu
 ## GDP güncellemelerini kontrol edin
 
 Native Windows GDP Desktop’ta **Home** sayfasını açıp **Updates** kartını kontrol edin (kurulu sürümünüz sol alt kenar çubuğu altbilgisinde de görünür). **Check for Updates** ile kurulu paketinizi yayımlanan en güncel sürümle karşılaştırın ve sunuluyorsa Microsoft Store’u açın. macOS ve Linux’ta Menü Çubuğu ya da Sistem Tepsisinden **Check for Updates** çalıştırın veya terminalde `gdp update check` komutunu kullanın. Güncellemeden sonra GDP’yi yeniden açıp kurulu sürümü doğrulayın.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

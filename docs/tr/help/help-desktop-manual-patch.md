@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-desktopta-yamayi-duzenlemek/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/edit-a-patch-in-gdp-desktop/](../../en/help/help-desktop-manual-patch.md)  
-> **MCP `doc_id`:** `help-desktop-manual-patch` · **Güncelleme:** 2026-12-07
+> **MCP `doc_id`:** `help-desktop-manual-patch` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-07
 
 Patch Input düzenlenebilir gelen yama panelidir. Yamayı yapıştırın veya açın, hedefi inceleyin ve mevcut içeriği gözden geçirdikten sonra Apply kullanın.
 
@@ -27,3 +27,5 @@ Elle inceleme istiyorsanız onay penceresine güvenmeden önce Auto-Apply ve etk
 ## Yeniden denemeden önce yama tabanını kontrol edin
 
 Patch Doctor veya Apply uyumsuzluk bildirirse depo durumunu yenileyin, etkilenen dosyayı okuyup değişiklik bloğunu güncel içerikle karşılaştırın. Yalnızca nedeni giderdikten sonra tekrar deneyin. Oluşan diff’i ve kontrolleri ayrı doğrulayın.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

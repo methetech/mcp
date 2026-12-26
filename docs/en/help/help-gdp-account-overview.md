@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/understand-your-gdp-account/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-hesabinizi-anlamak/](../../tr/help/help-gdp-account-overview.md)  
-> **MCP `doc_id`:** `help-gdp-account-overview` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-gdp-account-overview` · **Collection:** `help` · **Updated:** 2026-12-25
 
 GDP Free supports local work without an account. Signing in links your Windows, macOS, or Linux node to remote MCP clients, GDP Web, and account-specific plan limits.
 
@@ -23,3 +23,22 @@ For live day-to-day repository work, terminal checks, and remote device settings
 ## Read the local outcome in Inspect
 
 Select the intended repository in GDP Desktop **Inspect** or [GDP Web](https://gdp.methe.tech). Read the incoming patch, working-tree diff, and terminal output directly. An active subscription or an online device does not prove what changed inside a repository.
+
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- The sidebar **Account • Ready (Hesap Hazır)** indicator and Home **Account** card confirm whether GDP Desktop is linked to Me the Tech Cloud or running in accountless Local Mode.
+- Swipe right to see your linked fleet, approved repos, and active plan state in GDP Web Overview.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Sign in or switch accounts from the macOS Menu Bar (or `gdp login` / `gdp logout`), then open **GDP Web Overview** to inspect account-wide device bindings and entitlements.
+- Local repository approval authority always stays pinned on your Mac, never escalated by the cloud profile.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Authenticate via System Tray or `gdp login` (`gdp status` shows active account binding), and monitor linked nodes and usage in **GDP Web Overview**.
+- Accountless Local Mode remains available on Linux whenever you only need local CLI or single-machine workflows.
+
+> **Surface:** `cloud` · **Category:** `reference` · **Source Reviewed:** 2026-12-07

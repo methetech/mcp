@@ -1,0 +1,32 @@
+# Me the Tech — Open Knowledge Base & Public Docs MCP
+
+> Official, versioned bilingual (EN + TR) documentation mirror behind https://methe.tech, https://mcp.methe.tech, and https://feed.methe.tech.
+
+## Live MCP Endpoints
+- Public Docs & Knowledge MCP (zero-auth, read-only): https://mcp.methe.tech
+- Git Diff Patcher (GDP) Execution MCP (OAuth 2.1 + Local Node): https://mcp.methe.tech/gdp/mcp
+
+## Public Docs MCP Tools (3 read-only tools)
+- inspect_methetech: Identity, philosophy, products, dual-MCP architecture, services, team, site map, and catalog browsing (topic="catalog").
+- search_docs: Bilingual EN/TR + Feed multi-query search (up to 5 queries/call) with optional 1-roundtrip inline reading (include_top_docs=0..3).
+- read_docs: Batch-read 1–6 documents, exact #section_id slices, or Feed v1.0.0 MIT artifacts with partial-failure resilience.
+
+## Corpus Totals
+- English documentation: 157 documents (docs/en/INDEX.md)
+- Turkish documentation: 157 documents (docs/tr/INDEX.md)
+- GDP Tool Atlas: 88 structured tools across 8 families
+- Page & Ecosystem FAQs: 47 page FAQ suites + 10 AI integration FAQ suites + 6 general FAQ categories
+- Me the Tech Feed (canonical at https://github.com/methetech/feed): 142 released MIT v1.0.0 artifacts indexed live at https://mcp.methe.tech
+
+## Key Entry Points
+- English README: README.md
+- Turkish README: README.tr.md
+- English Index: docs/en/INDEX.md
+- Turkish Index: docs/tr/INDEX.md
+- GDP Tool Atlas: docs/en/reference/gdp-tool-atlas-overview.md
+- GDP Pricing & Plans: docs/en/reference/gdp-pricing.md
+- GDP Download (Win/macOS/Linux): docs/en/reference/gdp-download.md
+- GDP × AI Ecosystem (OpenAI, Anthropic, Google): docs/en/integrations/gdp-with-ecosystem.md
+- Complete Platform FAQs: docs/en/faq/faq-gdp-platform.md
+- Complete Integration FAQs: docs/en/faq/faq-gdp-integrations.md
+- Corpus Manifest: MANIFEST.json (sha256: cc99c226575ffeeb52063e7f194df2f1f37679c3fd035047eefff24cd0facc7b)

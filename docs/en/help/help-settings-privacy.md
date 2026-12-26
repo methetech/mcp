@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/settings-privacy-and-security/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/ayarlar-gizlilik-ve-guvenlik/](../../tr/help/help-settings-privacy.md)  
-> **MCP `doc_id`:** `help-settings-privacy` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-privacy` · **Collection:** `help` · **Updated:** 2026-12-26
 
 Every privacy and confirmation setting in GDP Desktop, explaining how outbound context redaction, custom secret terms, and Local AI return ceilings stay pinned locally.
 
@@ -36,3 +36,5 @@ When running local Ollama models through `local_model`, you control how much loc
   - `Metadata Only (Hashes & Metrics)`: Returns only SHA-256 digests, token counts, timings, and completion status — zero generated text leaves your machine.
   - `Local Artifact (Repo File Only)`: Writes generated output into an explicitly approved `PathFence`-validated file inside the repository and returns only artifact metadata remotely.
   - `Remote Response (Privacy Masked)`: Applies your active `privacy_context_mode` redaction filter before returning masked text to the remote caller.
+
+> **Surface:** `desktop` · **Category:** `reference` · **Source Reviewed:** 2026-12-26

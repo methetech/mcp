@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/faq/#technical  
 > **Turkish Version:** [https://methe.tech/sss/#technical](../../tr/faq/faq-technical.md)  
-> **MCP `doc_id`:** `faq-technical` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `faq-technical` · **Collection:** `faq` · **Updated:** 2026-12-26
 
 11 answered questions about Technical Details.
 

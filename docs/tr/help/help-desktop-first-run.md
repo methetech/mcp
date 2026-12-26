@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-desktop-ilk-acilis/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/start-gdp-desktop-for-the-first-time/](../../en/help/help-desktop-first-run.md)  
-> **MCP `doc_id`:** `help-desktop-first-run` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop-first-run` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 Yerel bir depo veya klasör ve salt okunur durum kontrolüyle başlayın; oturum açmak Windows, macOS veya Linux düğümünüzü GDP Web’e ve uzak yapay zekâ istemcilerine bağlar.
 
@@ -28,3 +28,22 @@ Bir yapay zekâ istemcisini bağladıktan sonra kullanılabilir düğümleri ve 
 ## İlk oturumu doğrulayın
 
 Salt okunur bir `git_status` kontrolüyle başlayın ve onayladığınız deneme çalışma alanını döndürdüğünü doğrulayın. Ardından beklenen çıktısını bildiğiniz basit bir doğrulama komutu (örneğin `git diff --check`) çalıştırıp herhangi bir değişiklik uygulamadan önce sonucu **Inspect** veya **GDP Web** üzerinden inceleyin.
+
+## Platforma Özgü Notlar (Windows, macOS ve Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Başlat menüsünden GDP Desktop’ı açın; yerel/hesapsız inceleme için **Hesapsız Devam Et**, GDP Web ve çoklu cihaz senkronizasyonu için **Giriş Yap** seçeneğini belirleyin.
+- Windows düğümünüz oturum açıp çevrimiçi olduğunda GDP Web Genel Bakış karşılığını görmek için yukarıdaki görseli kaydırın.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Menü Çubuğu çalışma zamanını başlatmak için Uygulamalar’dan **Git Diff Patcher**’ı açın ve Mac’inizi bağlamak için **Giriş Yap (Sign In)** seçeneğine tıklayın (veya `gdp login` çalıştırın).
+- Menü Çubuğundan **GDP Web**’i (`gdp.methe.tech`) açıp Mac düğümünüzün Çevrimiçi göründüğünü doğrulayın.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Kullanıcı servisinin aktif olduğunu doğrulayın (`systemctl --user status gdp-node`) ve Sistem Tepsisi veya `gdp login` ile giriş yapın (ya da `gdp status` ile yerel modu kullanın).
+- Linux iş istasyonunuzun Çevrimiçi ve senkronize olduğunu doğrulamak için **GDP Web**’i (`gdp.methe.tech`) açın.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

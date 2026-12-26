@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/gdp-cant-see-my-repository/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-repositorymi-goremiyor/](../../tr/help/help-repository-not-visible.md)  
-> **MCP `doc_id`:** `help-repository-not-visible` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-repository-not-visible` · **Collection:** `help` · **Updated:** 2026-12-25
 
 Separate an unapproved local repository from a remote client targeting a different device or workspace.
 
@@ -27,3 +27,22 @@ Separate an unapproved local repository from a remote client targeting a differe
 
 1. Compare the device name and repository path selected in your AI client against the approved workspace shown in Inspect or GDP Web.
 2. Start with a read-only `git_status` check. If the repository is still missing, confirm the node heartbeat is fresh, you selected the right device ID, and the folder is still approved. Never submit a patch until the intended workspace is confirmed visible.
+
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Confirm two things locally: (1) Home shows **Node: Running** and **Connected**, and (2) the target repository is approved as a tab in **Inspect**.
+- Swipe right to check in GDP Web Devices that your AI client selected the exact Windows node hosting that repository.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Verify the macOS Menu Bar shows Online and run `gdp repo list` to confirm the folder is approved on this Mac.
+- Check GDP Web **Devices** to ensure your AI conversation targeted your `MacBook` node rather than another linked machine.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Run `gdp status` and `gdp repo list` (approve missing folders via `gdp repo approve <path>`) and confirm `systemd --user` is active.
+- Inspect GDP Web **Devices** to confirm the Linux node is Online and reports the expected approved workspace count.
+
+> **Surface:** `desktop` · **Category:** `troubleshooting` · **Source Reviewed:** 2026-12-07

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/solutions/commerce/migration-modernization/  
 > **Turkish Version:** [https://methe.tech/cozumler/ticaret/gecis-ve-modernizasyon/](../../tr/services/service-commerce-migration-modernization.md)  
-> **MCP `doc_id`:** `service-commerce-migration-modernization` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-commerce-migration-modernization` · **Collection:** `services` · **Updated:** 2026-12-26
 
 Move commerce systems through staged data migration, URL planning, dry runs, cutover validation, reconciliation and rollback preparation.
 
@@ -70,3 +70,31 @@ The engineering goal is to make the expected loss, risk and recovery behavior ex
 ## Start
 
 Bring the source platform, intended destination, data volume, integrations and the parts of the operation that cannot tolerate ambiguity during cutover.
+
+## Frequently Asked Questions
+
+Questions on zero-surprise platform migrations from WooCommerce, Magento, Ticimax, or legacy PHP, password/order continuity, and phased cutovers.
+
+### How do you migrate an active store without losing SEO rankings or dropping orders?
+
+We crawl and freeze the full legacy URL inventory before build, test 1-to-1 permanent 301 redirect rules automatically, run parallel staging validation on catalog/customer/order data, and cut over in verifiable stages with rollback pins.
+
+### Can you migrate stores off legacy WooCommerce, Magento, Ticimax, or custom PHP stacks onto modern architectures?
+
+Yes. We extract catalog, variant, redirect, customer, and order histories from legacy WooCommerce, Magento, Ticimax, or custom databases into modern platforms or edge storefronts with automated parity checks before cutover.
+
+### Do we have to migrate everything in a risky big-bang launch?
+
+Usually no. Whenever architecture permits, we prefer strangler-fig or route-family phased migrations so high-value storefronts, landing pages, and checkout layers transition cleanly with real traffic verification at each step.
+
+### What happens to active customer accounts, saved passwords, and in-flight orders during migration?
+
+Non-exportable password hashes transition via secure reset or first-login verification flows, while cutover windows run delta synchronization so orders placed right before DNS switch reconcile cleanly without double fulfillment.
+
+### How is historical customer, order, and SKU data verified during migration?
+
+We write repeatable migration scripts with row-count, checksum, financial-total, and referential-integrity assertions so every dry run proves data parity before final cutover.
+
+### What happens immediately after cutover day?
+
+We actively monitor live HTTP 404/5xx logs, redirect hits, checkout conversion, webhook health, and sitemap/IndexNow discovery so any edge-case mismatch is fixed within minutes rather than weeks.

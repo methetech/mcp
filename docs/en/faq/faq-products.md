@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/faq/#products  
 > **Turkish Version:** [https://methe.tech/sss/#products](../../tr/faq/faq-products.md)  
-> **MCP `doc_id`:** `faq-products` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `faq-products` · **Collection:** `faq` · **Updated:** 2026-12-26
 
 5 answered questions about Products, GDP & MCP.
 

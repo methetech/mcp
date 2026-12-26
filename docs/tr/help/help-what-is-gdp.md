@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-nedir/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/what-is-gdp/](../../en/help/help-what-is-gdp.md)  
-> **MCP `doc_id`:** `help-what-is-gdp` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-what-is-gdp` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 Git Diff Patcher (GDP); Windows, macOS ve Linux üzerindeki Git depoları için yerel odaklı bir doğrulama ve kontrol düzlemidir. Depo, terminal ve politika yetkisi sizin bilgisayarınızda kalır.
 
@@ -23,3 +23,22 @@ Tam cihazı ve çalışma alanını seçin, önerilen diff’i Patch Doctor ön 
 ## Sonucu kendi bilgisayarınızda okuyun
 
 Kuyruğa alınan öneri, diske yazılan yama, geçen korumalı kontrol ve uzak depoda doğrulanan Git push dört ayrı olaydır. Gerçekte ne olduğunu anlamak için yalnızca asistan özetine değil, her zaman yerel GDP kanıtlarına, çalışma ağacı diff’ine ve tam kontrol ya da yayın kayıtlarına bakın.
+
+## Platforma Özgü Notlar (Windows, macOS ve Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Windows hem yerel C++20 Win32 **GDP Desktop** çalışma tezgâhıyla hem de tarayıcıdan **GDP Web** (`gdp.methe.tech`) erişimiyle gelir — iki yüzeyi yan yana görmek için yukarıdaki görseli kaydırın.
+- Hesapsız Yerel Modda veya hesap bağlantılı Bulut Modunda PSEC çekirdek izolasyonu ve isteğe bağlı WSL2 aracısıyla çalışır.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- macOS (Apple Silicon), hafif yerel **Menü Çubuğu çalışma zamanı + `gdp` CLI** ikilisini tam görsel İncele, Terminal ve Ayarlar tezgâhınız olan **GDP Web** ile birleştirir.
+- Yapay zekâ istemcileri `https://mcp.methe.tech/gdp/mcp` üzerinden bağlanırken Mac’inizde Seatbelt izolasyonu ve yerel onay sınırları korunur.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Linux (`x86_64`), yerel **Sistem Tepsisi / `systemd --user` çalışma zamanı + `gdp` CLI** ikilisini görsel fark inceleme, canlı terminal ve uzaktan denetim için **GDP Web** ile birleştirir.
+- Uzak yapay zekâ istemcilerine sınırsız kabuk erişimi vermeden yerelde `bubblewrap` süreç izolasyonunu zorunlu kılar.
+
+> **Yüzey:** `cross-surface` · **Kategori:** `concept` · **Kaynak Doğrulama:** 2026-12-07

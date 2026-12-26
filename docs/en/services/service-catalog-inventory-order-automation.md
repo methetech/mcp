@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/solutions/commerce/catalog-inventory-order-automation/  
 > **Turkish Version:** [https://methe.tech/cozumler/ticaret/katalog-stok-siparis-otomasyonu/](../../tr/services/service-catalog-inventory-order-automation.md)  
-> **MCP `doc_id`:** `service-catalog-inventory-order-automation` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-catalog-inventory-order-automation` · **Collection:** `services` · **Updated:** 2026-12-26
 
 Automate catalog, inventory and order flows with explicit source ownership, idempotency, reconciliation and exception handling.
 
@@ -68,3 +68,31 @@ Ekobol may support suitable operational flows but is not required.
 ## Start
 
 Bring the systems that hold products, stock and orders, plus examples of where their current state diverges.
+
+## Frequently Asked Questions
+
+Questions on overselling prevention, Logo/Mikro/Paraşüt ERP bridges, bundle/kit inventory math, and AI-assisted catalog cleanup.
+
+### How do you prevent overselling when stock moves across storefronts, warehouses, and marketplaces?
+
+We establish a clear inventory source of truth with atomic stock reservations at checkout, near-real-time event propagation to connected channels, and safety buffers plus scheduled reconciliation sweeps.
+
+### Can you connect inventory and order automation with Turkish ERP and accounting systems like Logo, Mikro, or Paraşüt?
+
+Yes. We engineer resilient API or batch synchronization adapters with explicit master-data ownership, conflict queues, and automated reconciliation so stock levels, e-invoices, and order statuses stay aligned with systems like Logo, Mikro, or Paraşüt.
+
+### How do you handle product bundles, kits, and shared-component inventory without miscounting stock?
+
+Parent bundles compute sellable stock dynamically from underlying component inventory so selling a single component or kit atomically recalculates available quantities across your storefront and connected marketplaces.
+
+### Can AI safely help clean messy supplier catalogs and variant attributes?
+
+Yes, under strict schema validation. AI pipelines can normalize attributes, map categories, and flag missing specs or pricing anomalies while deterministic validation rules verify SKUs, barcodes, and margins before publishing.
+
+### What parts of order fulfillment can be automated reliably?
+
+Order ingestion into a unified format, warehouse or carrier routing, shipping label triggers, tracking status sync back to customers and marketplaces, and structured cancellation or return restocking.
+
+### How do you handle sync conflicts if both an ERP and storefront update a product record?
+
+We assign explicit field-level ownership (for example, ERP owns stock and tax codes while commerce owns marketing copy) and route unexpected conflicts into an alertable review queue instead of silent overwrites.

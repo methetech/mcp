@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/manage-gdp-cloud-billing/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-cloud-faturalandirmayi-yonetmek/](../../tr/help/help-manage-billing.md)  
-> **MCP `doc_id`:** `help-manage-billing` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-manage-billing` · **Collection:** `help` · **Updated:** 2026-12-25
 
 Manage your GDP Cloud subscription from the Me the Tech account that owns it. Paid checkouts support Creem and Lemon Squeezy, with live portal access depending on the subscription provider.
 
@@ -23,3 +23,5 @@ For **Creem**-billed subscriptions, use the customer management link included in
 ## Check your account after a change
 
 Return to [GDP Cloud](https://methe.tech/profile/gdp-cloud) after making a billing change and confirm the updated subscription status, active plan, and quota period. After cancellation, check the paid entitlement end date rather than assuming access stops immediately. If the provider webhook is still propagating, wait briefly and refresh instead of starting a second subscription. Never share private customer portal URLs or payment details in chat.
+
+> **Surface:** `cloud` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/review-and-export-proofloop-evidence/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/proofloop-evidence-incelemek-ve-context-export-almak/](../../tr/help/help-proofloop-context-export.md)  
-> **MCP `doc_id`:** `help-proofloop-context-export` · **Updated:** 2026-12-07
+> **MCP `doc_id`:** `help-proofloop-context-export` · **Collection:** `help` · **Updated:** 2026-12-07
 
 A handoff carries verified task state, not execution authority. ProofLoop and Context Export controls vary by Desktop build.
 
@@ -25,3 +25,5 @@ Remove credentials, private paths, unnecessary source material and unrelated out
 ## Review the destination and draft
 
 Open the intended conversation or provider and inspect the draft before sending. A handoff is not a new authorization, tool execution or proof of completion. Recheck the selected repository and outstanding receipts when work resumes.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

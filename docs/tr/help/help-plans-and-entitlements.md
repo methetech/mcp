@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-planlari-ve-entitlementi-anlamak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/understand-gdp-plans-and-entitlements/](../../en/help/help-plans-and-entitlements.md)  
-> **MCP `doc_id`:** `help-plans-and-entitlements` · **Güncelleme:** 2026-12-06
+> **MCP `doc_id`:** `help-plans-and-entitlements` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-06
 
 Planları karşılaştırmak için fiyatlandırma sayfasına, hesabınıza uygulanan abonelik ve kullanım sınırları için Me the Tech hesabınıza bakın.
 
@@ -21,3 +21,5 @@ Plan, barındırılan hizmet kullanımını ve kapasitesini etkileyebilir; GDP F
 ## Ödeme sonrası hesap durumunu doğrulayın
 
 Ödeme sonrasında planı, abonelik durumunu ve güncel kota döneminin etkin hakkını doğrulayın. Ödeme yönlendirmesi tek başına beklenen hakkın etkinleştiğini kanıtlamaz. Onay bekliyorsa yeni bir ödeme başlatmadan önce aynı hesabı yeniden kontrol edin. Mevcut abonelik işlemleri için faturalandırma kılavuzunu kullanın.
+
+> **Yüzey:** `cloud` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-07

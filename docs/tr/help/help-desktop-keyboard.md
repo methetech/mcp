@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-desktop-klavye-kisayollari/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/gdp-desktop-keyboard-shortcuts/](../../en/help/help-desktop-keyboard.md)  
-> **MCP `doc_id`:** `help-desktop-keyboard` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop-keyboard` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 Klavye kısayolları odağa göre değişebilir. Kurulu sürümün F1 veya Ctrl+/ kısayol kılavuzu her zaman esas alınmalıdır.
 
@@ -23,3 +23,5 @@ Native Windows GDP Desktop’ta kenar çubuğunda üç ana sayfa bulunur: **Home
 **Ctrl+B** kenar çubuğunu akıcı biçimde daraltır veya genişletir; **F11** kenarlıksız tam ekranı açıp kapatır. Inspect terminalinde **Enter** yazılan komutu çalıştırır, **Shift+Enter** yeni satır ekler, **Yukarı/Aşağı** komut geçmişinde gezinir, **Ctrl+R** geriye dönük geçmiş araması yapar, **Tab** komut tamamlamayı tetikler, **Ctrl+C** seçime göre kopyalar veya işlemi iptal eder, **Ctrl+F** ile **F3** çıktıda arama yapar ve **Ctrl+L** çalışan işleri durdurmadan görünür terminal alanını temizler.
 
 **Settings** ekranında **Ok** tuşları ve **Delete**, Allowed/Blocked komut kuralı etiketleri arasında doğrudan klavyeyle gezinip kural silmenizi sağlar. Bazı tuşların davranışı hangi bölmenin odakta olduğuna bağlı olduğundan, emin olmadığınız bir kısayoldan önce **F1** / **Ctrl+/** kılavuzunu kontrol edin.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

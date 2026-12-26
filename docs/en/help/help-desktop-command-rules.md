@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/manage-allowed-and-blocked-commands/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/izin-verilen-ve-engellenen-komutlari-yonetmek/](../../tr/help/help-desktop-command-rules.md)  
-> **MCP `doc_id`:** `help-desktop-command-rules` · **Updated:** 2026-12-07
+> **MCP `doc_id`:** `help-desktop-command-rules` · **Collection:** `help` · **Updated:** 2026-12-07
 
 Allowed and Blocked Commands apply across repositories in one GDP Desktop installation; they are not configured per profile or per repository.
 
@@ -30,3 +30,5 @@ Use the narrowest command prefix you need. An allowlist match satisfies only tha
 
 Use Run for one reviewed manual command and Run All for pending suggested checks. Read each command's own result. A policy-blocked command did not run; a nonzero exit code after execution means the command ran and reported a failure.
 Always Run is not a silent shortcut for all suggested checks; it runs the selected command or check now and may add a prefix only after successful execution and policy validation.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

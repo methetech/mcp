@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/use-gdp-rollback-history/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-geri-alma-gecmisini-kullanmak/](../../tr/help/help-rollback-history.md)  
-> **MCP `doc_id`:** `help-rollback-history` · **Updated:** 2026-12-06
+> **MCP `doc_id`:** `help-rollback-history` · **Collection:** `help` · **Updated:** 2026-12-06
 
 An Inspect rollback can return files covered by a GDP patch to their pre-apply state. Review later edits in those files before you use it.
 
@@ -28,3 +28,5 @@ If concurrent_modification is reported, read the affected paths and preserve lat
 2. Check Incoming Patch Files. A reverted patch may be available for review again. Decide whether you want to review or reject it before applying anything. A local snapshot restore does not revert a remote Git commit or roll back a deployment; verify those targets separately if the change was already published.
 
 > Use GDP rollback for an applied GDP patch. Discard operates on local Git changes and can have a broader effect.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/ai-operations-control/ai-economics-finops-model-strategy/  
 > **Turkish Version:** [https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yapay-zeka-ekonomisi-finops-ve-model-stratejisi/](../../tr/services/service-ai-finops-model-routing.md)  
-> **MCP `doc_id`:** `service-ai-finops-model-routing` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-ai-finops-model-routing` · **Collection:** `services` · **Updated:** 2026-12-26
 
 Control AI operating cost by routing work according to task requirements, model capability, latency, context size, cache behavior, and measurable outcome.
 
@@ -64,3 +64,31 @@ Lower model cost is not valuable if task quality collapses. Optimization is judg
 ## Start
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
+
+## Frequently Asked Questions
+
+Questions on cutting LLM spend, prompt caching versus smaller-model routing, protecting edge-case quality, and unit-cost visibility.
+
+### Where does most wasted AI API spend come from in production systems?
+
+Sending every simple classification or formatting task to the largest frontier model, repeating uncached system prompts and bloated context windows, and letting unguarded retries loop silently.
+
+### How much savings come from prompt caching and context pruning versus switching to smaller models?
+
+Both compound cleanly: stabilizing static prefixes for prompt caching and trimming irrelevant context frequently lowers input spend immediately with zero quality change, while routing routine triage or extraction to smaller models delivers another major tier of unit-cost savings.
+
+### How does model routing cut costs without degrading user-facing quality?
+
+We benchmark tasks across model tiers and route routine extraction, triage, or summarization to fast small models while reserving frontier reasoning models strictly for hard decisions, verified continuously by evals.
+
+### How do you prevent cost-saving model routing from silently breaking complex edge cases?
+
+Confidence thresholds, schema checks, and continuous golden-set evals monitor quality per model tier, automatically escalating ambiguous or high-value inputs to stronger reasoning models whenever fast tiers fall short.
+
+### Can we track AI cost per customer, feature, or workflow?
+
+Yes. We instrument token and tool metering per tenant, endpoint, and workflow stage alongside hard budget alerts and rate limits so unit economics stay transparent before bills spike.
+
+### Does AI FinOps lock us to one provider to get lower rates?
+
+No. Multi-provider routing and clean abstraction layers improve resilience against outages and preserve pricing leverage across Google Gemini, Anthropic Claude, OpenAI, and open-weights endpoints.

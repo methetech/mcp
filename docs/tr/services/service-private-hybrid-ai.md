@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/altyapi-entegrasyon/ozel-hibrit-ve-egemen-yapay-zeka-altyapisi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/infrastructure-integration/private-hybrid-sovereign-ai/](../../en/services/service-private-hybrid-ai.md)  
-> **MCP `doc_id`:** `service-private-hybrid-ai` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-private-hybrid-ai` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Modeli, veriyi ve çalıştırmayı gizlilik, gecikme, maliyet ve operasyonel sahipliğe en uygun ortamlara yerleştiren yapay zeka dağıtımları.
 
@@ -62,3 +62,31 @@ Bazı iş yükleri yönetilen model API'lerine uygundur. Bazıları yerel infere
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+Egemen kurulumlar, vLLM/Ollama vs kurumsal bulut uç noktaları, kişisel veri maskeleme ve bölgesel veri yerleşimi hakkında sorular.
+
+### Bir kurum ne zaman Özel, Hibrit veya Egemen Yapay Zeka Altyapısına ihtiyaç duyar?
+
+Düzenlemeye tabi müşteri verileri, gizli kaynak kodlar, fikri mülkiyet veya bölgesel veri yerleşimi kuralları hassas verinin paylaşımlı genel uç noktalara gitmesine izin vermediğinde ya da öngörülebilir kendi sunucu maliyeti öne çıktığında bu mimari gerekir.
+
+### vLLM veya Ollama ile açık ağırlıklı model barındırmak Vertex AI veya Azure OpenAI gibi kurumsal bulut uç noktalarına göre ne zaman avantajlıdır?
+
+Düşük veya dalgalı trafikte sıfır GPU bakım yüküyle bölgesel kurumsal bulut API servisleri genelde daha ekonomiktir. Sürekli yüksek hacim, kapalı ağ (air-gap) zorunluluğu veya özel eğitilmiş modellerde kendi GPU barındırmanız öne çıkar.
+
+### Hibrit yapay zeka topolojisi pratikte nasıl çalışır?
+
+Hassas sınıflandırma, maskeleme, vektörleme veya gizli belge işleri kendi özel ağınızda açık ağırlıklı modellerde çalışır; yalnızca hassas olmayan veya anonimleştirilmiş iş yükleri gerektiğinde bölgesel kurumsal bulut uç noktalarına yönlendirilir.
+
+### Hibrit yapıda buluta yedek yönlendirme yapılırken kişisel verilerin (KVKK/PII) sızmasını nasıl önlüyorsunuz?
+
+Özel ağınız içindeki otomatik sınıflandırma ve maskeleme geçidi kişisel verileri, kimlik bilgilerini ve kısıtlı alanları dış bölgesel modele çıkmadan önce temizler veya yer tutucularla değiştirir.
+
+### Hangi barındırma ortamlarına kurulum yapabiliyorsunuz?
+
+Güvenlik politikanıza ve mevcut ekibinize göre Google Cloud (Vertex AI / özel VPC), AWS, Azure, adanmış GPU sunucuları veya kurum içi (on-premise) donanımlar üzerinde kurulum yapabiliyoruz.
+
+### Modeli kendi sunucumuzda barındırmak mevzuat uyumunu tek başına sağlar mı?
+
+Hiçbir altyapı tercihi tek başına tam uyum garantisi vermez. Kendi barındırmanız dışa veri çıkışını sınırlar; tam uyum için erişim kontrolü, saklama süresi, denetim kaydı ve hukuki değerlendirme birlikte ele alınmalıdır.

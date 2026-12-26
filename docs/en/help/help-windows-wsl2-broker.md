@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/use-wsl2-broker-on-windows/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/windowsta-wsl2-aracisini-kullanmak/](../../tr/help/help-windows-wsl2-broker.md)  
-> **MCP `doc_id`:** `help-windows-wsl2-broker` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-windows-wsl2-broker` · **Collection:** `help` · **Updated:** 2026-12-26
 
 Resolve Wsl/E_ACCESSDENIED (exit 4294967295) cleanly on Windows by granting repo-scoped non-root WSL2 broker access via gdp wsl-broker.
 
@@ -44,3 +44,5 @@ Every brokered execution enforces hard security boundaries that cannot be bypass
 - **Scrubbed environment & Job custody:** Sets `WSLENV=""`, strips host secrets/tokens into a minimal system environment with an isolated temporary scratch directory, and enforces Windows Job Object custody (`active_after_teardown=0`), bounded timeouts, and bounded output capture.
 - **Safe NOCA command allowlist:** Secret-revealing or destructive NOCA flags and subcommands (`credentials read/put/delete/migrate`, `vm destroy`, `gateway destroy`, `sandbox destroy`, `--skip-image-verification`, `--api-key`, `--password-stdin`) remain permanently blocked.
 - **Verify live backend routing:** After granting, run `wsl --list --verbose` from Inspect Terminal or `submit_suggested_checks` and verify the receipt reports backend `host_wsl_broker_v1` with exit code `0`.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-26

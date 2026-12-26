@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/what-is-gdp/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-nedir/](../../tr/help/help-what-is-gdp.md)  
-> **MCP `doc_id`:** `help-what-is-gdp` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-what-is-gdp` · **Collection:** `help` · **Updated:** 2026-12-25
 
 Git Diff Patcher (GDP) is a local-first verification and control plane for Git repositories on Windows, macOS, and Linux. You keep repository, terminal, and policy authority on your machine.
 
@@ -23,3 +23,22 @@ Select the exact device and workspace, review the proposed diff with Patch Docto
 ## Read the result on your machine
 
 A queued proposal, a patch written to disk, a passing sandboxed check, and a confirmed Git push are four separate events. Always use the local GDP evidence, working-tree diff, and exact check or publication receipts—never an assistant's summary alone—to determine what actually happened.
+
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Windows ships with both the native C++20 Win32 **GDP Desktop** workbench and full browser access via **GDP Web** (`gdp.methe.tech`) — swipe right above to preview both surfaces side by side.
+- Works in accountless Local Mode or account-linked Cloud Mode with PSEC kernel isolation and optional WSL2 broker.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- macOS (Apple Silicon) pairs a lightweight native **Menu Bar runtime + `gdp` CLI** with **GDP Web** as your full visual Inspect, Terminal, and Settings workbench.
+- Enforces macOS Seatbelt isolation and local approval boundaries on your Mac while AI clients connect via `https://mcp.methe.tech/gdp/mcp`.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Linux (`x86_64`) pairs a native **System Tray / `systemd --user` runtime + `gdp` CLI** with **GDP Web** for full visual diff review, terminal streaming, and remote supervision.
+- Enforces `bubblewrap` process isolation locally without exposing unrestricted shell access to remote AI clients.
+
+> **Surface:** `cross-surface` · **Category:** `concept` · **Source Reviewed:** 2026-12-07

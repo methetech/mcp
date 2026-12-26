@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/edit-a-patch-in-gdp-desktop/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-desktopta-yamayi-duzenlemek/](../../tr/help/help-desktop-manual-patch.md)  
-> **MCP `doc_id`:** `help-desktop-manual-patch` · **Updated:** 2026-12-07
+> **MCP `doc_id`:** `help-desktop-manual-patch` · **Collection:** `help` · **Updated:** 2026-12-07
 
 Patch Input is the editable incoming-patch panel. Paste or browse a patch, inspect the target and use Apply only after reviewing the current content.
 
@@ -27,3 +27,5 @@ If you want manual review, check Auto-Apply and the effective automation profile
 ## Recheck the patch base before retrying
 
 If Patch Doctor or Apply reports a mismatch, refresh repository state, read the affected file and compare the hunk with the current contents. Retry only after addressing the cause. Verify the resulting diff and checks separately.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

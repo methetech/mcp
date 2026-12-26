@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/blog/google-antigravity-user-manual-2026/  
 > **Turkish Version:** [https://methe.tech/blogum/google-antigravity-kullanim-kilavuzu-2026/](../../tr/blog/blog-google-antigravity-user-manual-2026.md)  
-> **MCP `doc_id`:** `blog-google-antigravity-user-manual-2026` · **Updated:** 2026-04-13
+> **MCP `doc_id`:** `blog-google-antigravity-user-manual-2026` · **Collection:** `blog` · **Updated:** 2026-04-13
 
 Google Antigravity is a central mission control where autonomous agents execute the entire development cycle from editor to terminal via planning artifacts, allowing me to manage my projects from an architectural layer.
 

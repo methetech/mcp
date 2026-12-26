@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/faq/#services  
 > **Turkish Version:** [https://methe.tech/sss/#services](../../tr/faq/faq-services.md)  
-> **MCP `doc_id`:** `faq-services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `faq-services` · **Collection:** `faq` · **Updated:** 2026-12-26
 
 4 answered questions about Services and Process.
 

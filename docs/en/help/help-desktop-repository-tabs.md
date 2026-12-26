@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/manage-repository-tabs-in-gdp-desktop/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-desktop-depo-sekmelerini-yonetmek/](../../tr/help/help-desktop-repository-tabs.md)  
-> **MCP `doc_id`:** `help-desktop-repository-tabs` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop-repository-tabs` · **Collection:** `help` · **Updated:** 2026-12-25
 
 In Windows GDP Desktop, closing a live repository tab can remove its approval after confirmation; on macOS and Linux, manage workspaces from the Menu Bar, System Tray, CLI, or GDP Web. Repository files always remain on disk.
 
@@ -23,3 +23,22 @@ Click any tab—or drag tabs, including **edge-drag scrolling** when your tab ba
 In Windows GDP Desktop, closing a live repository tab opens **Remove Approved Repository**. Confirm only if you intend to revoke GDP's approval for that folder—files on disk are never deleted. Cancel if you only meant to switch tabs.
 
 On macOS and Linux, remove an approved folder from the Menu Bar / System Tray, with `gdp repo remove <path>`, or from **[GDP Web](https://gdp.methe.tech)**. Always check the confirmation prompt and verify your remaining approved workspaces afterward rather than assuming approval state from a closed window.
+
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Switch repositories instantly in GDP Desktop using the top tab strip, `Ctrl+PgUp`/`Ctrl+PgDn`, `Ctrl+K` quick switcher, or right-click tab context menu.
+- Swipe right to see the synchronized repository switcher bar in GDP Web Inspect (`Ctrl+K`).
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Add or remove approved repositories via the macOS Menu Bar (or `gdp repo approve` / `gdp repo remove`), then jump between them in GDP Web using the top repo tabs or `⌘K`.
+- Each repository keeps its own stable `repo_id` regardless of tab order.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Manage approved workspaces via System Tray or `gdp repo approve` / `gdp repo remove`, then switch repositories visually in GDP Web with the top strip or `Ctrl+K`.
+- Tab state and uncommitted file lists stay responsive across multi-repo switches.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

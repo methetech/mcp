@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-desktopu-windowsta-kurmak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/install-gdp-desktop-on-windows/](../../en/help/help-desktop-installation.md)  
-> **MCP `doc_id`:** `help-desktop-installation` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop-installation` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 GDP; Windows (Microsoft Store MSIX), macOS Apple Silicon (.dmg, .tar.gz, install.sh) ve Linux x86_64 (.deb, .tar.gz, install.sh) için yerel paketler sunar. Cihazınızda gerçekten kurulu olan sürümü her zaman doğrulayın.
 
@@ -49,3 +49,22 @@ GDP Free, Me the Tech hesabı olmadan yerel kullanımı destekler. [İlk açıl�
 **Windows**’ta imzalı MSIX güncellemelerini Store dağıtım takvimine göre Microsoft Store yönetir. **Home → Updates → Check for Updates** yolunu kullanın ve sunuluyorsa Microsoft Store bağlantısını açın. Store paketini başka kanalın güncelleyicisiyle değiştirmeye çalışmayın veya kademeli dağıtımı zorlamak için uygulamayı tekrar tekrar kaldırıp kurmayın.
 
 **macOS** ve **Linux**’ta Menü Çubuğu veya Sistem Tepsisinden **Check for Updates** çalıştırın (veya `gdp update check` komutunu kullanın), ardından resmî `install.sh` komutunu yeniden çalıştırarak ya da İndirme sayfasından en son `.dmg` veya `.deb` paketini kurarak güncelleyin. Hangi işletim sisteminde olursanız olun güncelleme veya sorun giderme öncesinde depo değişikliklerinizi koruyun ve devam eden bir yama ya da yayın işi olmadığından emin olun.
+
+## Platforma Özgü Notlar (Windows, macOS ve Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Windows 10 (19041+) veya Windows 11’de Microsoft Store (`winget install 9NFZG9ZRZ1Z0`) ya da imzalı MSIX paketiyle kurun.
+- Hem yerel Win32 GDP Desktop çalışma tezgâhını (`Ana Sayfa`, `İncele`, `Ayarlar`) hem de otomatik Store güncellemeli yerel `gdp` CLI/Node çalışma zamanını birlikte kurar.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Apple Silicon (M1–M4, macOS 13+) üzerinde `mcp.methe.tech/gdp/indir` sayfasındaki imzalı `.dmg` paketini veya SHA-256 doğrulamalı Terminal `install.sh` betiğini kullanın.
+- Yerel macOS Menü Çubuğu uygulaması ve `gdp` CLI olarak çalışır; çevrimiçi olduğunda tam görsel İncele, Terminal ve Ayarlar tezgâhı için GDP Web (`gdp.methe.tech`) kullanılır.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Linux `x86_64` üzerinde `.deb` paketi, `.tar.gz` arşivi veya SHA-256 doğrulamalı `install.sh` betiğiyle kurun.
+- Sistem Tepsisi, `systemd --user` servisi ve `gdp` CLI ile çalışır; depoları, farkları ve denetimleri görsel olarak GDP Web (`gdp.methe.tech`) üzerinden yönetirsiniz.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

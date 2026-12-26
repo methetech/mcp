@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/suggested-check-failed-oldu-veya-calismadi/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/suggested-check-failed-or-did-not-run/](../../en/help/help-suggested-check-failed.md)  
-> **MCP `doc_id`:** `help-suggested-check-failed` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-suggested-check-failed` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 GDP Desktop veya GDP Web’de doğru depoyu açın; gerçek nedeni bulmak için kontrol kimliğini, sandbox arka ucunu ve çıkış meta verilerini inceleyin.
 
@@ -31,3 +31,22 @@ GDP Desktop veya GDP Web’de doğru depoyu açın; gerçek nedeni bulmak için 
 
 1. Başarısız testi, çalışma ortamını veya dar kapsamlı aracı/politika gereksinimini GDP güvenlik sınırlarını devre dışı bırakmadan giderin. Yeniden göndermeden önce bekleyen kontrol kimliğini netleştirin veya **Run** ile tek bir elle kontrol çalıştırın.
 2. Yeni sonucu yama durumundan ayrı değerlendirin. Terminali temizlemek (`Ctrl+L`) yalnızca ekrandaki çıktıyı siler. Tekrarlanabilir bir GDP çalışma zamanı veya sandbox hatasıyla karşılaşırsanız, GDP Desktop’taki **Feedback** düğmesinden veya bağlı asistanınızdan açıkça `feedback` aracıyla gizli verileri maskelenmiş bir rapor göndermesini isteyerek bildirebilirsiniz.
+
+## Platforma Özgü Notlar (Windows, macOS ve Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Masaüstü Terminal Kokpiti’nde (`Ctrl+3`) kesin çıkış kodlarını, ANSI hata çıktısını ve koruma katmanını (`windows_psec_v1` PSEC çekirdek kafesi veya WSL2 için isteğe bağlı `gdp wsl-broker`) inceleyin.
+- Aynı yapılandırılmış denetim koşularını GDP Web Terminal’de görmek için sağa kaydırın.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- macOS’taki denetimler **macOS Seatbelt** (`sandbox-exec`) sınırı içinde çalışır; başarısız hücreyi açıp çıkış kodunu ve politika reddi farkını görmek için GDP Web **Terminal**’i kullanın.
+- Bekleyen denetimleri onaylayabilir veya düzeltilmiş komutları doğrudan GDP Web Terminal’den yeniden çalıştırabilirsiniz.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Linux’taki denetimler **bubblewrap (`bwrap`)** izolasyonu içinde çalışır; hata çıktısını (stderr), çıkış kodunu ve koruma katmanı (sandbox) bilgisini okumak için GDP Web **Terminal**’de ilgili koşuyu genişletin.
+- Dağıtımınızda `bwrap` ön koşullarını doğrulamak gerekirse `gdp doctor` çalıştırın.
+
+> **Yüzey:** `desktop` · **Kategori:** `troubleshooting` · **Kaynak Doğrulama:** 2026-12-07

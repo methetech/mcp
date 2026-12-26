@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/choose-gdp-desktop-mcp-tools/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-desktop-mcp-araclarini-secmek/](../../tr/help/help-desktop-mcp-tool-exposure.md)  
-> **MCP `doc_id`:** `help-desktop-mcp-tool-exposure` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop-mcp-tool-exposure` · **Collection:** `help` · **Updated:** 2026-12-25
 
 MCP catalog settings control tool exposure on Windows Desktop and remotely in GDP Web Settings for macOS and Linux; repository approval, local node capabilities, and execution policy remain separate.
 
@@ -25,3 +25,19 @@ Use `inspect_server`, when exposed, to read the effective live catalog for your 
 ## Compare hosted catalog presets
 
 Check the effective enabled tools after switching presets or updating GDP Node. The hosted catalog can evolve independently of the installed package version, and different AI clients may filter or display tools differently. Verify the live enabled tool list rather than assuming a preset contains a fixed static set, and disable `tools.auto_enable_new` if you want to review every new capability manually before exposing it.
+
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- GDP Desktop Settings → **MCP Tools** lets you pick Recommended, Read-Only, or Full presets, search tools, toggle `tools.auto_enable_new`, and disable individual tools — swipe right for GDP Web’s synced catalog controls.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Configure cloud-synced MCP exposure presets and per-device tool overrides on macOS through GDP Web **Settings** (or inspect active tools via `gdp tools list`).
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Manage MCP catalog presets, context byte caps, and per-device tool overrides on Linux via GDP Web **Settings** or verify locally with `gdp tools list`.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

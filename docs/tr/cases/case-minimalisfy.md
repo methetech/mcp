@@ -2,12 +2,18 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/referanslar/minimalisfy/  
 > **İngilizce Sürüm:** [https://methe.tech/references/minimalisfy/](../../en/cases/case-minimalisfy.md)  
-> **MCP `doc_id`:** `case-minimalisfy` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `case-minimalisfy` · **Koleksiyon:** `cases` · **Güncelleme:** 2026-12-26
 
 Minimalisfy markası için tasarladığım otonom yapay zeka ekosistemini inceleyin. 2000'den fazla ürünü çoklu kanallarda sıfır gecikmeyle otomatize ediyorum.
 
 ---
 
+## Yönetici Özeti ve Temel Katmanlar
+
+Küçük bir ticaret markasında mağaza, görsel kimlik, katalog, stok ve günlük operasyon birbirinden kopuk parçalara dönüşebilir. Minimalisfy çalışmasında bu parçaları tek sistem olarak ele aldım ve müşterinin gördüğü yüzü sade tuttum.
+
+- **Sonuç:** Tutarlı bir marka yüzeyi ile birbirine bağlı katalog ve stok operasyonu.
+- **Temel Yetenekler:** Minimal Mağaza · Otomatik Katalog İşlemleri · Bağlı Ticaret
 ## Problem
 
 Minimalisfy halihazırda fiziksel üretim yapan, ancak dijital dünyada varlık göstermeyen ve internete henüz açılmamış bir markaydı. Onları devasa e-ticaret dünyasına taşımak demek; binlerce ürünün profesyonel fotoğraf stüdyosu çekimini yapmak, satışa uygun pazarlama metinlerini yazmak ve Trendyol, Hepsiburada gibi çoklu pazar yerlerine entegre etmek anlamına geliyordu. Bu ölçekteki bir lansman, geleneksel yöntemlerle aylar sürecek bir insan operasyonu ve çok ciddi bir maliyet demekti. Sorun sadece marka için bir web sitesi kurmak değil, onları yapay zekanın gücüyle tanıştırarak tamamen fiziksel olan bir üretim gücünü sıfırdan devasa ve otonom bir dijital envantere dönüştürecek bir başarı hikayesi yazmaktı.

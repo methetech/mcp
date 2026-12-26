@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-desktop-git-islemlerini-kullanmak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/use-git-actions-in-gdp-desktop/](../../en/help/help-git-workspace-actions.md)  
-> **MCP `doc_id`:** `help-git-workspace-actions` · **Güncelleme:** 2026-12-07
+> **MCP `doc_id`:** `help-git-workspace-actions` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-07
 
 Native Inspect’te Commit ve Push depo genelindeki değişiklikleri dahil edebilir. Bir dosya satırını seçmek işlemin kapsamını daraltmaz.
 
@@ -29,3 +29,5 @@ Native çalışma alanı fast-forward-only pull ister. Önce yerel değişiklikl
 Native çalışma alanında Discard Local Changes, izlenen çalışma ağacı dosyalarını Git indeksinden geri yükler ve izlenmeyen dosyaları kaldırır. Tek satır seçmek bu kapsamı daraltmaz. Diğer Desktop sürümleri izlenen dosyaları HEAD’den geri yükleyebilir. Onayı okuyun ve işlemden önce saklamanız gereken işi koruyun.
 
 Uygulanmış GDP yaması için ayrı GDP geri alma akışını kullanın. Her iki işlemden sonra oluşan diff’i inceleyin.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

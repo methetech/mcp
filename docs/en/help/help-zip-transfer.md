@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/export-and-import-repository-zip-safely/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/repository-zip-dosyalarini-guvenle-export-ve-import-etmek/](../../tr/help/help-zip-transfer.md)  
-> **MCP `doc_id`:** `help-zip-transfer` · **Updated:** 2026-12-07
+> **MCP `doc_id`:** `help-zip-transfer` · **Collection:** `help` · **Updated:** 2026-12-07
 
 Native ZIP export filters repository contents. ZIP import writes files as it reads them, so an error can leave partial changes.
 
@@ -27,3 +27,5 @@ In native Inspect, select the destination repository and use Browse to choose a 
 ## Check for files already written after an error
 
 A later validation or filesystem error can leave earlier entries written or the current file partly written. The native ZIP import path does not create the pre-apply rollback snapshot used for ordinary patches. Inspect the current files before retrying and restore only what needs restoration from your separate recovery copy.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

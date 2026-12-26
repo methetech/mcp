@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/ollama-ile-yerel-modelleri-kullanmak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/use-local-llms-with-ollama/](../../en/help/help-local-model-ollama.md)  
-> **MCP `doc_id`:** `help-local-model-ollama` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-local-model-ollama` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
 
 GDP’nin local.inference.v1 aracısı ile bulut veya IDE ajanlarını kurulu Ollama modellerinize SHA-256 özet kilidi, ortak GPU sınırı ve veri aktarım tavanıyla güvenle bağlayın.
 
@@ -37,3 +37,5 @@ GDP’nin `local_model` MCP aracı, güvenilir yerel yetenek `local.inference.v1
 - **Envanter ve sağlık:** `health`, `discover` ve `inspect_model` (model üst verisini ve kesin SHA-256 özetini döndürür; model etiketi değiştiyse koşulsuz durması için çıkarım veya toplu iş çağrılarına `expected_digest` ekleyebilirsiniz).
 - **Çalıştırma ve izleme:** `infer` (`64` mesaja ve `256000` girdi karakterine kadar tek turlu sohbet; `temperature`, `top_p`, `seed`, `num_ctx`, `num_predict` gibi sıkı doğrulanan parametreler), `batch_submit` (`200` satır içi veya `20000` bildirim öğesine kadar kontrol noktalı toplu iş), `batch_resume`, `observe`, `await` (çağrı başına en fazla 60 saniye bekleme), `read_result`, `cancel` (anında iptal) ve `list_jobs`.
 - **Veri aktarım tavanı (`Ayarlar → Gizlilik → local_inference.data_transfer_mode`):** `Metadata Only` (makinenizden hiçbir metin çıkmaz; yalnızca özetler ve ölçütler döner), `Local Artifact` (çıktıyı yol çitiyle doğrulanmış depo içi bir dosyaya yazar ve uzaktan yalnızca üst veri döndürür) veya `Remote Response` (maskelenmiş metni döndürmeden önce etkin `privacy_context_mode` filtresini uygular) seçeneklerinden birini belirleyin.
+
+> **Yüzey:** `cross-surface` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-26

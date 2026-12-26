@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/understand-auto-terminal-trust-and-run-all/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/auto-terminal-guveni-ve-run-all-anlamak/](../../tr/help/help-auto-terminal-trust.md)  
-> **MCP `doc_id`:** `help-auto-terminal-trust` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-auto-terminal-trust` · **Collection:** `help` · **Updated:** 2026-12-25
 
 Manual, Assisted, Scoped Autopilot, and Hold My Beer define clear automation scopes across Windows, macOS, Linux, and GDP Web. Auto-Run and Auto-Apply stay separate per-repository grants.
 
@@ -43,3 +43,19 @@ The **isolation profile** is separate from the automation profile. Raw shell or 
 
 1. Open **Settings → Automation** on Desktop or GDP Web and inspect the **Effective Execution Policy** card below the command lists to review active permissions and pinned platform guards.
 2. Check **Per-Repository Consent** for the exact repository selected in Inspect, because Manual, Assisted, Scoped Autopilot, and Hold My Beer can reach different admission decisions for the same command.
+
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Configure Manual, Assisted, Scoped Autopilot, or Hold My Beer plus Allowed/Blocked command lists locally in GDP Desktop Settings → **Automation**; swipe right to see the synchronized safety-brake controls in GDP Web.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Adjust automation profiles and Hold My Beer from the macOS Menu Bar or GDP Web **Settings**; Blocked Commands and Seatbelt OS isolation always remain locally enforced on your Mac.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Manage automation profiles and safety brakes via System Tray / `gdp` CLI or GDP Web **Settings**; local fail-closed Blocked Commands and `bubblewrap` isolation cannot be weakened remotely.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

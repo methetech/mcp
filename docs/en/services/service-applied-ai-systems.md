@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/product-software/applied-ai-systems/  
 > **Turkish Version:** [https://methe.tech/hizmetler/urun-yazilim-muhendisligi/uygulamali-yapay-zeka-sistemleri/](../../tr/services/service-applied-ai-systems.md)  
-> **MCP `doc_id`:** `service-applied-ai-systems` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-applied-ai-systems` · **Collection:** `services` · **Updated:** 2026-12-26
 
 Purpose-built AI systems for products and workflows that do not fit a generic model wrapper.
 
@@ -59,3 +59,31 @@ AI does not automatically improve a product. Accuracy, privacy, performance, and
 ## Start
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
+
+## Frequently Asked Questions
+
+Questions on integrating practical AI capabilities into production software products, build-vs-buy choices, and runtime reliability.
+
+### How does Applied AI Systems Engineering differ from prototyping a chatbot?
+
+Prototypes ignore edge cases, latency budgets, evaluation, and failure modes. Applied AI Systems Engineering wires models into real application state with typed input/output contracts, permission checks, fallback paths, and automated regression testing.
+
+### When should a team build custom Applied AI Systems instead of buying vertical AI SaaS?
+
+Off-the-shelf AI SaaS makes sense for generic workflows with low differentiation. Custom Applied AI Systems pay off when proprietary operational data, strict domain contracts, internal ERP or database mutations, or predictable per-task unit economics are core advantages.
+
+### Can you embed AI capabilities into our existing backend and database?
+
+Yes. We design clean service boundaries around your existing APIs and databases so AI workflows read scoped operational data and write back through validated domain rules rather than bypassing your core logic.
+
+### How do you handle LLM timeouts, rate limits, or malformed JSON inside live product requests?
+
+Production Applied AI endpoints enforce strict schema validation with bounded retries, secondary model fallback routing, deterministic degraded states, and circuit breakers so an upstream model hiccup never breaks core application flows.
+
+### How do you choose between commercial frontier models and open-weights models?
+
+We match model tiers to task complexity, latency targets, data residency constraints, and unit economics, designing clean provider abstractions so you can swap or route models as pricing and capabilities evolve.
+
+### How do you validate quality before shipping an applied AI feature to users?
+
+We construct task-specific evaluation cases from real domain inputs and test schema validity, factual grounding, refusal behavior, and latency before releasing to production.

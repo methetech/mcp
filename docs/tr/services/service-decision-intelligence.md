@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/bilgi-veri-sistemleri/karar-zekasi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/knowledge-data/decision-intelligence/](../../en/services/service-decision-intelligence.md)  
-> **MCP `doc_id`:** `service-decision-intelligence` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-decision-intelligence` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Operasyon verisini, metrikleri, analizi ve yapay zeka destekli yorumu bir araya getirerek kararların daha açık kanıtla alınmasını sağlayın.
 
@@ -62,3 +62,31 @@ Karar zekâsı muhakemeyi destekler. İş sorumluluğunu modele devretmez ve bir
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+Operasyonel analitik, Power BI/Looker/Metabase uyumu, güvenli doğal dil SQL sınırları ve yalın veri altyapısı hakkında sorular.
+
+### Veri ve Karar Zekâsı standart statik grafik panelleri kurmaktan nasıl ayrılır?
+
+Farklı departmanlarda birbiriyle çelişen grafikler karar süreçlerini yavaşlatır. Önce metrik tanımlarını, veri modellerini ve kaynak izlenebilirliğini tek tutarlı katmanda birleştiriyoruz.
+
+### Veri ve Karar Zekâsı Power BI, Looker veya Metabase gibi mevcut BI araçlarımızla nasıl birlikte çalışır?
+
+Mevcut BI araçlarını çöpe atmak yerine alt katmanda mutabık veri modellerini, ortak metrik tanımlarını ve kontrollü doğal dil sorgu katmanını kuruyoruz; böylece hem paneller hem yapay zeka özetleri aynı rakamı üretir.
+
+### Pazaryerleri, CRM, faturalandırma ve web analitiği verilerini tek yapıda birleştirebilir misiniz?
+
+Evet. Farklı SaaS, ticaret ve veritabanı kaynaklarını sorgulanabilir, mutabık analitik tablolara toplayan temiz veri hatları kuruyoruz.
+
+### Doğal dilden SQL üreten yapay zeka özelliklerinin hatalı tablo birleştirmesini veya yetkisiz veriyi okumasını nasıl engelliyorsunuz?
+
+Yapay zeka sorguları asla canlı operasyon veritabanı üzerinde serbest ham SQL çalıştırmaz. Yalnızca salt okunur, rol bazlı yetkili analitik görünümler ve önceden onaylı metrik tanımları üzerinde satır limitli çalışır.
+
+### Yapay zeka sayı uydurmadan Karar Zekâsı içinde nerede devreye girer?
+
+Tüm sayısal hesaplamalar deterministik olarak SQL veya kod tarafında yapılır. Yapay zeka yalnızca onaylı metrik katmanı üzerinde doğal dil sorgulama, anomali açıklaması ve kaynak satırlara bağlı yönetici özetlerinde kullanılır.
+
+### Küçük veya orta ölçekli ekipler bu yapıyı yüksek veri ambarı maliyeti olmadan işletebilir mi?
+
+Evet. Gerçek veri hacminize uygun olarak PostgreSQL, DuckDB, BigQuery veya hafif kenar/bulut hatlarıyla gereksiz altyapı maliyeti yaratmadan yalın bir mimari kuruyoruz.

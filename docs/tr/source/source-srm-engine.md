@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/kaynak/srm-engine/  
 > **İngilizce Sürüm:** [https://methe.tech/source/srm-engine/](../../en/source/source-srm-engine.md)  
-> **MCP `doc_id`:** `source-srm-engine` · **Güncelleme:** 2026-02-28
+> **MCP `doc_id`:** `source-srm-engine` · **Koleksiyon:** `source` · **Güncelleme:** 2026-02-28
 
 Mevcut bir görseli parçalayıp, PBR materyallerinden kamera ayarlarına kadar her detayını makine tarafından okunabilir bir XML şablonuna dökerek DALL-E, Flux ve Gemini gibi modellerde üretim sağlayan, açık kaynak kod depoları için geliştirilmiş yapay zeka sistem komutu.
 

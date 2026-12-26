@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/use-gdp-desktop-diff-preview/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-desktop-diff-preview-kullanmak/](../../tr/help/help-desktop-diff-preview.md)  
-> **MCP `doc_id`:** `help-desktop-diff-preview` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop-diff-preview` · **Collection:** `help` · **Updated:** 2026-12-25
 
 Diff Preview follows the selected file rows in Uncommitted Changes or All Files and streams long diffs lazily. A preview or copied fragment is never an applied patch or a Git commit.
 
@@ -27,3 +27,19 @@ Use **Send Diff to Patch Input** to load the displayed text into **Patch Input**
 The file row menu offers **Open in Default Editor**, **Show in Explorer** (or **Show Target in Explorer**), **Copy Relative Path**, and **Copy Full Path**. An incoming patch row also offers **Apply Selected File(s)**.
 
 Keep scope boundaries clear: **Unapply to Incoming** routes through rollback snapshots and may cover more than the highlighted rows, and **Discard Local Changes** can affect broader working-tree state than a preview filter. Always read the operation result and compare the live diff before taking your next action.
+
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- GDP Desktop Inspect supports Uncommitted Changes, All Files source preview, lazy diff loading, and `Ctrl+2` Diff Focus — swipe right to compare with GDP Web’s unified & side-by-side split diff.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Use GDP Web **Inspect** (`gdp.methe.tech/inspect`) on macOS for syntax-highlighted unified diff, side-by-side split diff, All Files explorer, and `⌘K` file/repo navigation.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Use GDP Web **Inspect** (`gdp.methe.tech/inspect`) on Linux for unified/split diff review, All Files source browsing, and `Ctrl+K` navigation backed by your local `gdp-node` daemon.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

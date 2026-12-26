@@ -1,25 +1,57 @@
 # Me the Tech Knowledge Base Index (English)
 
-> Mirror of live documentation served at [methe.tech](https://methe.tech/) and via the zero-auth public MCP server `https://mcp.methe.tech`. [Türkçe dizin → `../tr/INDEX.md`](../tr/INDEX.md)
+> Complete mirror of live documentation served at [methe.tech](https://methe.tech/) and via the zero-auth public MCP server `https://mcp.methe.tech`. [Türkçe dizin → `../tr/INDEX.md`](../tr/INDEX.md)
 
-## Philosophy & Identity (1)
+## About & Philosophy (2)
 
+- [About Me the Tech — Identity, Mission & Vision](./overview/about-me-the-tech.md) — Me the Tech builds reusable AI software and execution infrastructure for controlled, observable real-world work. ([live](https://methe.tech/about/))
 - [Philosophy — "Me" is who you are.](./overview/philosophy.md) — The 'Me' in Me the Tech is actually you. Discover the philosophy behind my approach; where technology exists to serve your vision. ([live](https://methe.tech/about/philosophy/))
 
 ## Team (1)
 
-- [Me the Tech Team](./overview/team-overview.md) — Meet the core team behind Me the Tech: Mete, Eflatun Doğa, Onur, and Hamit. ([live](https://methe.tech/about/team/))
+- [Me the Tech Team](./overview/team-overview.md) — Meet the core team behind Me the Tech: Mete, Eflatun Doğa, Onur, and Hamit, plus team FAQ. ([live](https://methe.tech/about/team/))
 
-## Products & MCP Gateway (5)
+## Products & MCP Gateway (6)
 
+- [Me the Tech Products Portfolio](./products/products-catalog.md) — Overview of all Me the Tech software products (GDP, Feed v1.0.0, Ekobol, Academic Analysis Platform, SRM Engine) and portfolio FAQ. ([live](https://methe.tech/products/))
 - [Me the Tech MCP Gateway & Dual-MCP Architecture](./products/gateway-mcp.md) — Me the Tech’s hosted MCP layer connects supported AI clients to authorized capabilities, while GDP connects intelligence to local execution. ([live](https://mcp.methe.tech/))
 - [Git Diff Patcher (GDP)](./products/product-git-diff-patcher.md) — Connects supported AI clients to repositories, tools, terminals, and workflows on your own machine. ([live](https://mcp.methe.tech/gdp))
 - [Ekobol](./products/product-ekobol.md) — A small retailer should be able to work across several marketplaces without first building a large operations team. Ekobol brings inventory, catalog work, pricing, orders, and marketplace operations into one operating system. ([live](https://methe.tech/products/ekobol/))
 - [Me the Tech Feed (v1.0.0)](./products/product-feed.md) — Open-source MIT catalog of 142 portable AI agent Skills, Prompts, Rules, Agents, Workflows, Policies, Profiles, Connections, Packs, and Conformance Evals. ([live](https://feed.methe.tech/))
 - [Academic Article and Media Analysis Platform](./products/product-academic-article-and-media-analysis-platform.md) — Finding sources is only part of research. This system follows claims across academic papers and media sources, keeps citation paths visible, and makes conflicting evidence easier to compare. ([live](https://methe.tech/products/academic-article-and-media-analysis-platform/))
 
-## Help Center (64)
+## GDP Technical Reference (88-Tool Atlas, Pricing, Download, Releases) (13)
 
+- [GDP Tool Atlas — All 88 Tools & Workflow Recipes](./reference/gdp-tool-atlas-overview.md) — Complete index of all 88 GDP MCP tools across 8 families plus 6 core engineering workflow recipes. ([live](https://mcp.methe.tech/gdp#tools))
+- [GDP Tools: NODE, IDENTITY & POLICY (14 Tools)](./reference/gdp-tools-target.md) — 14 GDP tools in NODE, IDENTITY & POLICY: list_gdp_nodes, select_gdp_node, get_selected_gdp_node, inspect_caller_identity, inspect_server, search_tools, inspect_tool, inspect_authority, inspect_limits, explain_policy_decision, explain_error, validate_tool_call, preview_tool_call, compile_invocation_plan. ([live](https://mcp.methe.tech/gdp#tools))
+- [GDP Tools: REPOSITORY READ & BATCH PLANS (14 Tools)](./reference/gdp-tools-read.md) — 14 GDP tools in REPOSITORY READ & BATCH PLANS: list_repos, repo_summary, inspect_task_context, suggest_file_pack, list_files, read_file, read_files, read_folder, read_context, search_repo, git_status, git_diff, scout_read_batch, execute_plan. ([live](https://mcp.methe.tech/gdp#tools))
+- [GDP Tools: VISUAL ASSETS & PAGE CAPTURE (9 Tools)](./reference/gdp-tools-visual.md) — 9 GDP tools in VISUAL ASSETS & PAGE CAPTURE: list_images, inspect_image, read_image, read_images, read_image_region, compare_images, capture_page_image, transform_image_asset, submit_image_asset. ([live](https://mcp.methe.tech/gdp#tools))
+- [GDP Tools: PATCH INTAKE & TERMINAL CHECKS (13 Tools)](./reference/gdp-tools-execute.md) — 13 GDP tools in PATCH INTAKE & TERMINAL CHECKS: submit_patch, doctor_patch, submit_reviewer_reply, submit_suggested_checks, list_incoming_patches, list_suggested_checks, list_check_runs, read_check_run_output, await_gdp_cycle, inspect_operation, cancel_operation, list_activity_feed, inspect_restart_requirements. ([live](https://mcp.methe.tech/gdp#tools))
+- [GDP Tools: VERIFICATION, PROOF & RECOVERY (10 Tools)](./reference/gdp-tools-proof.md) — 10 GDP tools in VERIFICATION, PROOF & RECOVERY: build_proof_obligations, verify_operation, verify_claim, prove_patch, audit_evidence_gaps, evidence_diff, semantic_idempotency_check, inspect_uncertainty, build_recovery_plan, rehearse_failure. ([live](https://mcp.methe.tech/gdp#tools))
+- [GDP Tools: CONTINUITY, COORDINATION & AGENTS (15 Tools)](./reference/gdp-tools-coordinate.md) — 15 GDP tools in CONTINUITY, COORDINATION & AGENTS: discover_contexts, inspect_continuity, resume_context, checkpoint_context, complete_context, recall_context, inspect_workspace_coordination, manage_workspace_coordination, inspect_team_discussions, manage_team_discussions, inspect_workspace_chronicle, await_workspace_chronicle, prepare_planning_roles, assign_worker_scope, external_agent. ([live](https://mcp.methe.tech/gdp#tools))
+- [GDP Tools: GIT PUBLICATION & NEWSROOM (9 Tools)](./reference/gdp-tools-publish.md) — 9 GDP tools in GIT PUBLICATION & NEWSROOM: probe_git_publication_admission, request_git_publication, inspect_git_publication, sync_upstream, inspect_newsroom, compose_newsroom_draft, inspect_wire, compose_wire_story, record_wire_story. ([live](https://mcp.methe.tech/gdp#tools))
+- [GDP Tools: CLOUD & INFRASTRUCTURE BRIDGES (4 Tools)](./reference/gdp-tools-cloud.md) — 4 GDP tools in CLOUD & INFRASTRUCTURE BRIDGES: inspect_cloud, change_cloud, inspect_provider_inventory, manage_azure_vms. ([live](https://mcp.methe.tech/gdp#tools))
+- [GDP MCP Endpoint & OAuth 2.1 Connection Contract](./reference/gdp-mcp-endpoint.md) — 4-step OAuth 2.1 connection contract, trust boundaries, and endpoint FAQ for https://mcp.methe.tech/gdp/mcp. ([live](https://mcp.methe.tech/gdp/mcp))
+- [Download & Install GDP — Windows, macOS & Linux](./reference/gdp-download.md) — Official GDP v1.0.9.0 download links, install commands (Store/winget, DMG/install.sh, .deb/install.sh), platform notes, and FAQ. ([live](https://mcp.methe.tech/gdp/download))
+- [GDP Pricing & Gateway Plans (Free, Lite, Plus, Pro, Enterprise)](./reference/gdp-pricing.md) — Full comparison of Free ($0), Lite ($2/mo), Plus ($5/mo), Pro ($10/mo), and Enterprise Gateway plans with 0% AI model markup and pricing FAQ. ([live](https://mcp.methe.tech/gdp/pricing))
+- [GDP Release Notes & Changelog](./reference/gdp-releases.md) — Complete changelog across all 9 published GDP releases including v1.0.9.0 (new features, improvements, fixes, security). ([live](https://mcp.methe.tech/gdp/releases))
+
+## GDP × AI Ecosystem Integrations (10)
+
+- [GDP With AI Ecosystem — Shared Control Plane for OpenAI, Anthropic & Google](./integrations/gdp-with-ecosystem.md) — Start a mission on one provider, carry verified context through GDP, and continue cleanly on another without repeating yourself or moving local authority into the cloud. ([live](https://mcp.methe.tech/gdp/with))
+- [GDP with OpenAI — ChatGPT & Codex Local Control](./integrations/gdp-with-openai.md) — Connect ChatGPT via the official GDP Plugin or hosted MCP and coordinate OpenAI Codex locally under GDP Desktop approval, Patch Doctor, and cross-provider continuity. ([live](https://mcp.methe.tech/gdp/with/openai))
+- [GDP with Anthropic — Claude & Claude Code Control Plane](./integrations/gdp-with-anthropic.md) — Pair Claude’s deep reasoning and Claude Code’s terminal workflows with GDP Desktop local policies, Patch Doctor verification, and cross-provider continuity. ([live](https://mcp.methe.tech/gdp/with/anthropic))
+- [GDP with Google — Gemini & Antigravity Local Control](./integrations/gdp-with-google.md) — Pair Gemini’s wide-context analysis with Antigravity’s agentic IDE/CLI sessions under GDP Desktop local authority, Patch Doctor, and cross-provider handoffs. ([live](https://mcp.methe.tech/gdp/with/google))
+- [GDP with ChatGPT — Official Plugin & Local Repo Control](./integrations/gdp-with-chatgpt.md) — Connect ChatGPT to your local Git repositories through the approved Git Diff Patcher plugin or hosted MCP endpoint with GDP Desktop local policy and verifiable diffs. ([live](https://mcp.methe.tech/gdp/with/openai/chatgpt))
+- [GDP with OpenAI Codex — Local Agent Coordination & Proof](./integrations/gdp-with-codex.md) — Run OpenAI Codex against local repositories with GDP MCP tools, external_agent orchestration, Patch Doctor verification, and cross-provider continuity. ([live](https://mcp.methe.tech/gdp/with/openai/codex))
+- [GDP with Claude — Remote MCP Connector & Local Approval](./integrations/gdp-with-claude.md) — Connect Claude and Claude Desktop to local Git repositories via GDP’s hosted OAuth MCP endpoint while keeping execution policy and proof local in GDP Desktop. ([live](https://mcp.methe.tech/gdp/with/anthropic/claude))
+- [GDP with Claude Code — Terminal Coordination & Verification](./integrations/gdp-with-claude-code.md) — Pair Claude Code terminal workflows with GDP Desktop local policy, multi-agent coordination, proof verification, and seamless handoffs to ChatGPT, Codex, or Antigravity. ([live](https://mcp.methe.tech/gdp/with/anthropic/claude-code))
+- [GDP with Gemini — MCP & Gemini CLI Local Control](./integrations/gdp-with-gemini.md) — Connect Gemini CLI and MCP-capable Gemini workflows to your local repositories with GDP Desktop policies, structured file packs, and cross-provider continuity. ([live](https://mcp.methe.tech/gdp/with/google/gemini))
+- [GDP with Antigravity — Agentic IDE & CLI Control Plane](./integrations/gdp-with-antigravity.md) — Pair Antigravity IDE and CLI workflows with GDP’s hosted MCP control plane for multi-node routing, continuity checkpoints, Patch Doctor proof, and cross-provider handoffs. ([live](https://mcp.methe.tech/gdp/with/google/antigravity))
+
+## Help Center (with Windows / macOS / Linux Notes) (65)
+
+- [Me the Tech Help Center — Task-First Guide & Index](./help/help-getting-started-index.md) — Start with what you want to accomplish. Learn Git Diff Patcher (GDP) across Windows, macOS, Linux, and GDP Web through real workflows, clear authority boundaries, and practical guides. ([live](https://methe.tech/help/))
 - [What is Git Diff Patcher?](./help/help-what-is-gdp.md) — Git Diff Patcher (GDP) is a local-first verification and control plane for Git repositories on Windows, macOS, and Linux. You keep repository, terminal, and policy authority on your machine. ([live](https://methe.tech/help/gdp/what-is-gdp/))
 - [A patch is queued but has not been applied](./help/help-patch-queued-not-applied.md) — Open the target repository in GDP Desktop and follow the patch from Incoming Patch Files to the working tree. ([live](https://methe.tech/help/gdp/patch-is-queued-but-not-applied/))
 - [GDP cannot see my repository](./help/help-repository-not-visible.md) — Separate an unapproved local repository from a remote client targeting a different device or workspace. ([live](https://methe.tech/help/gdp/gdp-cant-see-my-repository/))
@@ -85,8 +117,15 @@
 - [Use GDP Web as Your Cross-Platform Remote Workbench](./help/help-gdp-web-remote-workbench.md) — How GDP Web (gdp.methe.tech) acts as the primary visual workbench for macOS and Linux and as a synchronized remote console for Windows while respecting local device security pins. ([live](https://methe.tech/help/gdp/use-gdp-web-remote-workbench/))
 - [Troubleshoot Sandbox, PathFence, and Git Errors](./help/help-troubleshoot-git-and-sandbox-errors.md) — Exact causes and verified fixes for Wsl/E_ACCESSDENIED (4294967295), invalid_argv0, bubblewrap probe failures, PathFence blocks, hunk mismatches, and blocked Git push/publish checks. ([live](https://methe.tech/help/gdp/troubleshoot-sandbox-and-git-errors/))
 
-## Engineering Services & Commerce Solutions (29)
+## Engineering Services & Commerce Solutions (36)
 
+- [Me the Tech Engineering Services & Commerce Solutions](./services/services-overview.md) — 5 AI engineering domains, Start Here readiness assessment, Commerce Solutions, and services FAQ. ([live](https://methe.tech/services/))
+- [Product & Software Engineering](./services/service-domain-product-software.md) — Digital products, web applications, internal tools, and production software. ([live](https://methe.tech/services/product-software/))
+- [Autonomous Systems](./services/service-domain-autonomous-systems.md) — Systems that carry work forward, use tools, and involve people where judgment or approval is needed. ([live](https://methe.tech/services/autonomous-systems/))
+- [Knowledge & Data Systems](./services/service-domain-knowledge-data.md) — Systems that turn scattered information into something people and software can search, use, and maintain. ([live](https://methe.tech/services/knowledge-data/))
+- [Infrastructure & Integration](./services/service-domain-infrastructure-integration.md) — APIs, MCP tools, service integrations, and private or hybrid environments that connect the work. ([live](https://methe.tech/services/infrastructure-integration/))
+- [AI Operations & Control](./services/service-domain-ai-operations-control.md) — The evaluation, monitoring, and control layers needed to run AI systems in real operations. ([live](https://methe.tech/services/ai-operations-control/))
+- [Commerce](./services/service-solution-commerce.md) —  ([live](https://methe.tech/solutions/commerce/))
 - [Agent Integration & Execution Fabric](./services/service-agent-execution-fabric.md) — Create the connective runtime that lets models, agents, tools, workspaces, and providers cooperate without collapsing identity, routing, and authority into one layer. ([live](https://methe.tech/services/infrastructure-integration/agent-execution-fabric/))
 - [Agentic Systems Engineering & Orchestration](./services/service-agentic-orchestration.md) — Bounded agent systems that can plan, use approved tools, coordinate specialized work, verify progress, and recover without losing ownership. ([live](https://methe.tech/services/autonomous-systems/orchestration/))
 - [AgentOps & AI Control Plane](./services/service-agentops-control-plane.md) — Operate agentic systems through explicit registry, routing, policy, queue, recovery, evidence, and status controls instead of scattered automation. ([live](https://methe.tech/services/ai-operations-control/agentops-control-plane/))
@@ -117,7 +156,7 @@
 - [Private, Hybrid & Sovereign AI Infrastructure](./services/service-private-hybrid-ai.md) — Design AI deployments that place models, data, and execution in the environments that best fit privacy, latency, cost, and operational ownership. ([live](https://methe.tech/services/infrastructure-integration/private-hybrid-sovereign-ai/))
 - [AI Traceability & Technical Governance](./services/service-technical-ai-governance-audit-readiness.md) — Make AI systems easier to review by documenting inventory, ownership, data flows, controls, decisions, model changes, and technical evidence. ([live](https://methe.tech/services/ai-operations-control/ai-traceability-technical-governance/))
 
-## Frequently Asked Questions (6)
+## Complete Site-Wide & Page-Specific FAQs (12)
 
 - [FAQ: General](./faq/faq-general.md) — 4 answered questions about General. ([live](https://methe.tech/faq/#general))
 - [FAQ: Products, GDP & MCP](./faq/faq-products.md) — 5 answered questions about Products, GDP & MCP. ([live](https://methe.tech/faq/#products))
@@ -125,6 +164,12 @@
 - [FAQ: Services and Process](./faq/faq-services.md) — 4 answered questions about Services and Process. ([live](https://methe.tech/faq/#services))
 - [FAQ: Pricing](./faq/faq-pricing.md) — 2 answered questions about Pricing. ([live](https://methe.tech/faq/#pricing))
 - [FAQ: Support and Contact](./faq/faq-support.md) — 3 answered questions about Support and Contact. ([live](https://methe.tech/faq/#support))
+- [FAQ: GDP Platform, MCP Gateway, Endpoint, Download & Pricing](./faq/faq-gdp-platform.md) — 47 page-specific answered questions across 6 source sections. ([live](https://mcp.methe.tech/gdp))
+- [FAQ: GDP With OpenAI, Anthropic & Google (ChatGPT, Codex, Claude, Gemini, Antigravity)](./faq/faq-gdp-integrations.md) — 102 page-specific answered questions across 10 source sections. ([live](https://mcp.methe.tech/gdp/with))
+- [FAQ: Products Portfolio, Ekobol & Academic Analysis Platform](./faq/faq-products-portfolio.md) — 21 page-specific answered questions across 3 source sections. ([live](https://methe.tech/products/))
+- [FAQ: Engineering Services Domains & Commerce Solutions](./faq/faq-services-domains.md) — 46 page-specific answered questions across 7 source sections. ([live](https://methe.tech/services/))
+- [FAQ: All 29 Engineering & Commerce Service Pages](./faq/faq-services-details.md) — 176 page-specific answered questions across 29 source sections. ([live](https://methe.tech/services/))
+- [FAQ: About Me the Tech & Core Team](./faq/faq-company-and-team.md) — 12 page-specific answered questions across 2 source sections. ([live](https://methe.tech/about/))
 
 ## Engineering Blog (5)
 

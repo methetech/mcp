@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/start-gdp-desktop-for-the-first-time/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-desktop-ilk-acilis/](../../tr/help/help-desktop-first-run.md)  
-> **MCP `doc_id`:** `help-desktop-first-run` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop-first-run` · **Collection:** `help` · **Updated:** 2026-12-25
 
 Start with a local repository or folder and a read-only status check; signing in links your Windows, macOS, or Linux node to GDP Web and remote AI clients.
 
@@ -28,3 +28,22 @@ After connecting an AI client, list available nodes and repositories and select 
 ## Verify the first session
 
 Start with a read-only `git_status` check and verify that it reports the practice workspace you approved. Then run one simple verification command whose expected output you know (such as `git diff --check`) and inspect the result in **Inspect** or **GDP Web** before applying any proposed change.
+
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Open GDP Desktop from Start and pick **Continue without Account** for offline/local review or **Sign In** to connect GDP Web and multi-device cloud sync.
+- Swipe right above to compare with the GDP Web Overview once your Windows node is signed in and online.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Launch **Git Diff Patcher** from Applications to start the Menu Bar runtime, then click **Sign In** (or run `gdp login`) to bind your Mac.
+- Open **GDP Web** (`gdp.methe.tech`) from the Menu Bar to verify your `MacBook` node appears Online and ready.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Verify the user service is active (`systemctl --user status gdp-node`) and sign in via System Tray or `gdp login` (or use local mode with `gdp status`).
+- Open **GDP Web** (`gdp.methe.tech`) to confirm your Linux workstation is Online and synchronized.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

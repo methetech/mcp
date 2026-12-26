@@ -2,12 +2,18 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/referanslar/kaktus-doktoru/  
 > **İngilizce Sürüm:** [https://methe.tech/references/cactus-doctor/](../../en/cases/case-kaktus-doktoru.md)  
-> **MCP `doc_id`:** `case-kaktus-doktoru` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `case-kaktus-doktoru` · **Koleksiyon:** `cases` · **Güncelleme:** 2026-12-26
 
 Kaktüs Doktoru e-ticaret platformu için tasarladığım otonom yapay zeka ve edge-native veritabanı altyapısını inceleyin. 1.800 kaktüs türünün sözlük içeriğini ve 15 basamaklı taksonomiyi kurdum.
 
 ---
 
+## Yönetici Özeti ve Temel Katmanlar
+
+Kaktüs Doktoru’nda taksonomi, bakım bilgisi, ürün verisi, teşhis rehberliği, fiyat ve stok bilgisinin birbiriyle tutarlı kalması gerekir. Botanik bilgisini ürün kataloğunun yanında duran içerik olarak değil, operasyonel veri olarak ele alıyorum.
+
+- **Sonuç:** Tür bilgisiyle bağlantılı ürün verisi, teşhis rehberliği ve seçilmiş stok yapısı.
+- **Temel Yetenekler:** Botanik Bilgi Grafiği · Yapay Zeka Destekli Teşhis Akışı · Entegre Ticaret
 ## Problem
 
 Kaktüs Doktoru, yaklaşık 1.800 kaktüs türünü kapsayan ansiklopedik bir bitki sözlüğünün ve 15 seviyeli kapsamlı bir botanik taksonomi ağacının oluşturulmasını gerektiriyordu. Bu ölçekteki bilimsel içeriklerin, tür bilgilerinin ve bakım yönergelerinin manuel olarak hazırlanması ve güncel tutulması, yıllar sürebilecek ciddi bir operasyonel yük oluşturuyordu.

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/iade-ve-iptal-politikasi/  
 > **İngilizce Sürüm:** [https://methe.tech/refund-policy/](../../en/legal/legal-refund.md)  
-> **MCP `doc_id`:** `legal-refund` · **Güncelleme:** 2026-09-24
+> **MCP `doc_id`:** `legal-refund` · **Koleksiyon:** `legal` · **Güncelleme:** 2026-09-24
 
 Bir sorun olduğunda kullanıcıdan yana; süreç kötüye kullanıldığında herkes için adil.
 

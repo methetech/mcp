@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/sss/#products  
 > **İngilizce Sürüm:** [https://methe.tech/faq/#products](../../en/faq/faq-products.md)  
-> **MCP `doc_id`:** `faq-products` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `faq-products` · **Koleksiyon:** `faq` · **Güncelleme:** 2026-12-26
 
 5 yanıtlanmış soru: Ürünler, GDP ve MCP.
 

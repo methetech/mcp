@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-cloud-faturalandirmayi-yonetmek/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/manage-gdp-cloud-billing/](../../en/help/help-manage-billing.md)  
-> **MCP `doc_id`:** `help-manage-billing` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-manage-billing` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 GDP Cloud aboneliğinizi aboneliğe sahip Me the Tech hesabından yönetin. Ücretli ödemeler Creem ve Lemon Squeezy’yi destekler; canlı portal erişimi abonelik sağlayıcısına göre değişir.
 
@@ -23,3 +23,5 @@ Lemon Squeezy aboneliğiniz için **Faturalandırmayı yönet** sunulduğunda t�
 ## Değişiklikten sonra hesabınızı kontrol edin
 
 Herhangi bir faturalandırma değişikliğinden sonra [GDP Cloud](https://methe.tech/profil/gdp-bulut) sayfasına dönüp güncel abonelik durumunu, etkin planı ve kota dönemini doğrulayın. İptal sonrasında erişimin hemen kesildiğini varsaymak yerine ücretli hakkın bitiş tarihini kontrol edin. Sağlayıcı bildirimi henüz yansımadıysa ikinci bir abonelik açmak yerine kısa süre bekleyip sayfayı yenileyin. Özel müşteri portalı URL’lerini veya ödeme bilgilerini asla sohbette paylaşmayın.
+
+> **Yüzey:** `cloud` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/otonom-sistemler/tarayici-ve-eski-sistem-is-akisi-otomasyonu/  
 > **İngilizce Sürüm:** [https://methe.tech/services/autonomous-systems/browser-legacy-automation/](../../en/services/service-browser-legacy-automation.md)  
-> **MCP `doc_id`:** `service-browser-legacy-automation` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-browser-legacy-automation` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Temiz bir API bulunmadığında veya yetersiz kaldığında portal, masaüstü yüzeyi ve eski sistemlerde sıkışmış işleri otomatikleştirin.
 
@@ -60,3 +60,31 @@ Arayüz otomasyonu, kararlı bir API entegrasyonuna göre ekran değişiklikleri
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+API sunmayan web portalları, Playwright vs klasik RPA farkı, 2FA duraklatma ve güvenlik sınırları hakkında sorular.
+
+### Tarayıcı ve Eski Sistem Otomasyonu ne zaman doğru yaklaşımdır?
+
+Tarayıcı ve Eski Sistem Otomasyonu; iş ortaklığı portalları, tedarikçi ekranları veya eski ERP yazılımları API sunmadığında ve her hafta saatlerce tekrar eden manuel veri girişi yarattığında en pratik mühendislik köprüsüdür.
+
+### Modern Playwright tabanlı otomasyon UiPath veya Automation Anywhere gibi klasik RPA araçlarından nasıl ayrılır?
+
+Klasik RPA paketleri çoğu zaman yüksek bot lisans maliyetleri, ağır sanal masaüstü yükü ve kırılgan ekran kayıt bakımı getirir. Git üzerinde sürümlenen Playwright ve hibrit API koşucuları lisans yükünü düşürür ve modern bulut hatlarına temiz biçimde entegre olur.
+
+### Portal arayüzü değiştiğinde tarayıcı otomasyonunun hemen bozulmasını nasıl azaltıyorsunuz?
+
+Kırılgan piksel koordinatları yerine semantik seçiciler, yapısal durum doğrulamaları ve adım sonrası kontrol mekanizmaları kullanıyor; karşı ekran kontratı değiştiğinde sessizce hatalı işlem yapmak yerine anında uyarı üretiyoruz.
+
+### Dış bir portal sonradan CAPTCHA eklerse veya oturum politikasını değiştirirse otomasyon ne yapar?
+
+Otomasyonlarımız asla CAPTCHA veya bot engellerini aşmaya çalışmaz. Portalda yeni bir doğrulama kapısı belirdiğinde akış güvenli kontrol noktasında durur ve yetkili operatörü manuel doğrulama veya resmi dışa aktarma yolu için uyarır.
+
+### Otomatik tarayıcı oturumlarında kimlik bilgileri ve güvenlik nasıl yönetilir?
+
+Çalıştırmalar izole tarayıcı profillerinde, kapsamlı kimlik bilgileri, izinli alan adı sınırları ve tam işlem günlükleriyle yürütülür; her portal adımı geriye dönük izlenebilir kalır.
+
+### Tarayıcı otomasyonu 2FA doğrulaması veya son gönderim onayı için duraklayabilir mi?
+
+Evet. Hassas akışlarda sistem veriyi hazırlayıp alanları doldurabilir, tutarlılığı doğrulayabilir ve kimlik doğrulama veya nihai gönderim için insan onay noktasında güvenle bekleyebilir.

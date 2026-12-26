@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/diagnose-gdp-desktop-connection/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-desktop-baglantisini-teshis-etmek/](../../tr/help/help-desktop-connection-diagnostics.md)  
-> **MCP `doc_id`:** `help-desktop-connection-diagnostics` · **Updated:** 2026-12-07
+> **MCP `doc_id`:** `help-desktop-connection-diagnostics` · **Collection:** `help` · **Updated:** 2026-12-07
 
 A reachable MCP server does not by itself prove that a local node or repository workspace is ready.
 
@@ -27,3 +27,22 @@ If a request returns an op_cap_* Account Mode timeout, preserve the exact operat
 ## If the client cannot reach GDP
 
 Check the configured MCP endpoint, network access and the authorization flow offered by the client. For compatible remote clients, follow the [general MCP connection guide](https://mcp.methe.tech/gdp/mcp). Verify a linked Me the Tech account only when using account-linked access. Refresh tool discovery after changing the connection.
+
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Home → **Health & Diagnostics** separates Core, Worker/Node, Gateway Transport, and DPAPI credential status, with one-click **Safe Recovery**, **Copy Report**, and expandable **Details**.
+- Swipe right to compare with GDP Web Devices showing live heartbeat freshness across your linked machines.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Inspect Menu Bar connection status and run `gdp doctor` in Terminal for exact transport/auth diagnostics without leaving your shell.
+- Confirm online lease state, latency, and last heartbeat for your Mac inside GDP Web **Devices**.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Run `gdp doctor` alongside `systemctl --user status gdp-node` and `journalctl --user -u gdp-node -n 50` to pinpoint local daemon vs gateway transport issues.
+- Verify the live lease and online badge for your Linux node in GDP Web **Devices**.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

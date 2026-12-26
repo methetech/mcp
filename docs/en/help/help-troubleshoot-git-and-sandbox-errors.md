@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/troubleshoot-sandbox-and-git-errors/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/sandbox-ve-git-hatalarini-gidermek/](../../tr/help/help-troubleshoot-git-and-sandbox-errors.md)  
-> **MCP `doc_id`:** `help-troubleshoot-git-and-sandbox-errors` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-troubleshoot-git-and-sandbox-errors` · **Collection:** `help` · **Updated:** 2026-12-26
 
 Exact causes and verified fixes for Wsl/E_ACCESSDENIED (4294967295), invalid_argv0, bubblewrap probe failures, PathFence blocks, hunk mismatches, and blocked Git push/publish checks.
 
@@ -34,3 +34,5 @@ When a patch or selective Git publication fails preflight validation, inspect th
 - **`blocked_by_profile` on `git push` or `request_git_publication`:** Non-force `git push` and unattended selective publication require **Hold My Beer** (`hold_my_beer`) or explicit local operator confirmation. Destructive commands (`git push --force`, `git reset --hard`, `git clean -fdx`) remain permanently blocked under every profile.
 - **Dirty working tree or staged-index collision during selective publish:** Check `git status` in Inspect or via `gdp repo status`, make sure your exact intended `paths` match modified files without overlapping unrelated uncommitted edits, and verify `probe_git_publication_admission` before calling `request_git_publication`.
 - **`gateway_result_timeout`:** A remote call timed out waiting for the relay response, which does **not** prove the local command failed or stopped. Always call `inspect_operation` or `gdp checks list` to reconcile live local state before retrying any mutating action.
+
+> **Surface:** `cross-surface` · **Category:** `troubleshooting` · **Source Reviewed:** 2026-12-26

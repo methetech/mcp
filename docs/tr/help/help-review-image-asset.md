@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gorsel-asset-degisikligini-incelemek/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/review-an-image-asset-change/](../../en/help/help-review-image-asset.md)  
-> **MCP `doc_id`:** `help-review-image-asset` · **Güncelleme:** 2026-12-07
+> **MCP `doc_id`:** `help-review-image-asset` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-07
 
 Desteklenen bir rotada görsel araçları, hedef depo dosyasını değiştirmeden bekleyen inceleme kaydı oluşturur.
 
@@ -23,3 +23,5 @@ Kaynak güvenli bir PNG/JPEG depo yolu veya gönderilen görsel verisi olabilir.
 Kuyruğa alınmış görseli uygulamak veya reddetmek MCP çağrısından ayrı ve desteklenen yerel bir inceleme yüzeyi gerektirir. İncelenen native Store Shell kaynağında Image Asset Review paneli görünmüyor; kurulu sürümünüzde inceleme işlemi yoksa kaydı beklemede bırakın. Yerel uygulamadan sonra hedefi ve diff’i kontrol edin.
 
 Yetki kontrolü execution_admissible=false bildirdiği sürece bu araçları seçili Account Mode rotasında yeniden denemeyin. Desteklenen bir rota veya yerel inceleme yüzeyi sunulursa uygulama ya da ret işleminden önce onu ayrıca doğrulayın.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

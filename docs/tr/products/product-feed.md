@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://feed.methe.tech/  
 > **İngilizce Sürüm:** [https://github.com/methetech/feed](../../en/products/product-feed.md)  
-> **MCP `doc_id`:** `product-feed` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `product-feed` · **Koleksiyon:** `products` · **Güncelleme:** 2026-12-26
 
 142 taşınabilir MIT lisanslı yapay zekâ ajan Becerisi, İstemi, Kuralı, Ajanı, İş Akışı, Politikası, Profili, Bağlantısı, Paketi ve Uygunluk Değerlendirmesinden oluşan açık kaynak katalog.
 

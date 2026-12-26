@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/gdp-cli-command-reference/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-cli-komut-referansi/](../../tr/help/help-gdp-cli-reference.md)  
-> **MCP `doc_id`:** `help-gdp-cli-reference` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-gdp-cli-reference` · **Collection:** `help` · **Updated:** 2026-12-26
 
 Every supported gdp subcommand, global flag (--json, --quiet, --no-color), and local zero-TCP IPC transport boundary across Windows, macOS, and Linux.
 
@@ -89,3 +89,5 @@ gdp wsl-broker list | status | grant | revoke
 gdp app-bridge list | grant <app_id> [--repo <id>] [--no-code-exec] | revoke <app_id>
 gdp completion powershell | bash | zsh
 ```
+
+> **Surface:** `cross-surface` · **Category:** `reference` · **Source Reviewed:** 2026-12-26

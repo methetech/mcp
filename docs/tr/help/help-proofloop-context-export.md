@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/proofloop-evidence-incelemek-ve-context-export-almak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/review-and-export-proofloop-evidence/](../../en/help/help-proofloop-context-export.md)  
-> **MCP `doc_id`:** `help-proofloop-context-export` · **Güncelleme:** 2026-12-07
+> **MCP `doc_id`:** `help-proofloop-context-export` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-07
 
 Devir, doğrulanmış görev durumunu taşır; yürütme yetkisini taşımaz. ProofLoop ve Context Export kontrolleri Desktop sürümüne göre değişir.
 
@@ -25,3 +25,5 @@ Kimlik bilgilerini, özel yolları, gereksiz kaynak içeriğini ve ilgisiz çık
 ## Hedefi ve taslağı inceleyin
 
 Hedef sohbeti veya sağlayıcıyı açın ve göndermeden önce taslağı inceleyin. Devir yeni yetki, araç yürütmesi veya tamamlanma kanıtı değildir. İşe devam ederken seçili depoyu ve sonuç bekleyen işlem kayıtlarını yeniden doğrulayın.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

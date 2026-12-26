@@ -2,9 +2,9 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hakkimda/ekip/  
 > **İngilizce Sürüm:** [https://methe.tech/about/team/](../../en/overview/team-overview.md)  
-> **MCP `doc_id`:** `team-overview` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `team-overview` · **Koleksiyon:** `team` · **Güncelleme:** 2026-12-26
 
-Me the Tech çekirdek ekibiyle tanışın: Mete, Eflatun Doğa, Onur ve Hamit.
+Me the Tech çekirdek ekibiyle tanışın: Mete, Eflatun Doğa, Onur ve Hamit, ayrıca ekip SSS.
 
 ---
 
@@ -19,7 +19,6 @@ Ben Mete, Me the Tech'in kurucu ortağıyım. Yapay zeka modellerinin geliştiri
 - **Profil:** https://methe.tech/hakkimda/ekip/mete/
 - **Email:** `mete@methe.tech`
 - **GitHub:** https://github.com/MeteAvci
-- **CV:** https://methe.tech/hakkimda/ekip/mete/ozgecmis/
 
 ## Eflatun Doğa
 
@@ -54,3 +53,31 @@ Ben Hamit. Me the Tech'te satış ve iş geliştirme süreçlerini yürütüyoru
 - **Odak:** Pazar araştırması, müşteri ilişkileri ve teknoloji ürünlerinde ticari büyüme.
 - **Uzmanlıklar:** İş Geliştirme, Pazar Araştırması, Veri Analizi, Ürün Geliştirme, Proje Koordinasyonu
 - **Profil:** https://methe.tech/hakkimda/ekip/hamit/
+
+## Sıkça Sorulan Sorular
+
+Mete, Eflatun Doğa, Onur ve Hamit’in mühendislik, mimari ve iş birliği süreçlerindeki rol dağılımı.
+
+### Güncel Me the Tech ekibinde kimler yer alıyor?
+
+Güncel Me the Tech ekip dizininde dört çekirdek üye bulunur: Mete (Kurucu Ortak, AI/ML Geliştirici ve İş Operasyon Yöneticisi), Eflatun Doğa (Kurucu Ortak, Full-Stack Geliştirici ve Sistem Mimarı), Onur (Full-Stack Geliştirici ve Sistem Tasarım Mühendisi) ve Hamit (Satış ve İş Geliştirme Sorumlusu).
+
+### Müşteriler doğrudan kodu yazan mühendislerle mi iletişim kurar?
+
+Evet. Mühendisleri teknik olmayan ara katmanların arkasına saklamıyoruz. Keşif, mimari kapsam, uygulama incelemeleri ve canlıya geçiş süreçleri doğrudan sistemi kuran mühendislerle yürütülür.
+
+### Dört kişilik çekirdek ekip kendi ürünleri ile müşteri projelerini nasıl dengeliyor?
+
+GDP kontrol düzlemi ve Ekobol ticaret senkronizasyonu gibi kendi ürünlerimizden doğan mimari birikim müşteri projelerini hızlandırır; ayrıca eşzamanlı özel proje sayısını sınırlayarak her işe kıdemli mühendislik odağı ayırıyoruz.
+
+### Ekiple teknik keşif ve ticari kapsam süreci nasıl başlar?
+
+İletişim sayfası veya ücretsiz 60 dakikalık keşif görüşmesiyle başlayabilirsiniz. Ticari eşgüdüm ve planlama Hamit ile ilerlerken teknik kısıtlarınız, depolarınız veya iş akışlarınız doğrudan mühendislerimizle incelenir.
+
+### Me the Tech ekibi hangi dillerde ve saat dilimlerinde çalışır?
+
+Ekibimiz GMT+3 saat diliminden ana dil düzeyinde Türkçe ve İngilizce çalışır; Türkiye ve Avrupa mesai saatleriyle doğrudan örtüşür ve planlı görüşmelerle uluslararası ekiplere uyum sağlar.
+
+### Ekip sayfasında yer almak hukuki hissedarlık veya şirket ortaklığı anlamına mı gelir?
+
+Hayır. Me the Tech kamuya açık kayıtlarında belirtildiği gibi ekip üyeliği, kurucu ortaklık, hissedarlık ve hukuki şirket kayıtları birbirinden ayrı tutulan kayıtlardır.

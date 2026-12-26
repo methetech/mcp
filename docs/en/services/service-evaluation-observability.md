@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/ai-operations-control/ai-reliability-evaluation/  
 > **Turkish Version:** [https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yapay-zeka-guvenilirligi-ve-degerlendirme/](../../tr/services/service-evaluation-observability.md)  
-> **MCP `doc_id`:** `service-evaluation-observability` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-evaluation-observability` · **Collection:** `services` · **Updated:** 2026-12-26
 
 Measure what AI and agentic systems actually do through task-level evaluation, traces, regression checks, failure replay, and production evidence.
 
@@ -62,3 +62,31 @@ Evaluation reduces uncertainty; it does not prove universal correctness. Metrics
 ## Start
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
+
+## Frequently Asked Questions
+
+Questions on automated AI evals, LangSmith/Langfuse integration versus Git-native CI harnesses, flaky LLM-judge prevention, and tracing.
+
+### How do you test non-deterministic AI systems reliably?
+
+We layer deterministic assertions (schema validity, tool arguments, forbidden actions, latency, token bounds) with rubric-based evaluations on curated golden test sets, running them automatically on every prompt, retrieval, or model change.
+
+### Do you integrate with tools like LangSmith, Langfuse, or Braintrust, or build in-house eval harnesses?
+
+We support both approaches. Teams already running Langfuse, LangSmith, or OpenTelemetry keep their existing observability stack, while teams requiring zero third-party data egress receive Git-native CI eval runners and self-hosted structured trace storage.
+
+### How do you avoid flaky LLM-as-a-judge scores that create false alarms in CI/CD?
+
+Release gates anchor on deterministic checks first (JSON schemas, citations, forbidden tool arguments, numerical invariants) and constrain LLM-judge rubrics to narrow binary criteria calibrated against human-labeled golden examples.
+
+### What telemetry do you capture in production without leaking sensitive user data?
+
+Structured traces capturing prompt/config versions, tool outcomes, latency, token usage, and failure categories, paired with PII redaction rules and scoped retention policies.
+
+### Can you set up evals for an AI system we already built in-house?
+
+Yes. We frequently audit existing live AI workflows, turn real production failure cases into repeatable regression suites, and wire automated quality gates into your CI/CD pipeline.
+
+### How quickly do evaluation suites catch silent upstream model drift?
+
+Scheduled canary runs against pinned evaluation tasks detect accuracy drops, formatting regressions, or latency spikes as soon as an upstream provider updates a model snapshot.

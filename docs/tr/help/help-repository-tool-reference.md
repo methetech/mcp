@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-repository-arac-referansi/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/gdp-repository-tool-reference/](../../en/help/help-repository-tool-reference.md)  
-> **MCP `doc_id`:** `help-repository-tool-reference` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-repository-tool-reference` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 Kullanılabilir araçlar bağlantınıza, yerel GDP düğümünüzün yeteneklerine ve seçili çalışma alanına göre değişir. Her zaman o oturumda keşfedilen canlı araç listesini esas alın.
 
@@ -42,3 +42,5 @@ Hazır olma kontrolü için `probe_git_publication_admission`, açık `commit`, 
 `gdp-capability/1` kullanan barındırılan bir bağlantıda tam cihazı ve çalışma alanını seçmek için `select_gdp_node` kullanın. Araç `routing_enforced` ve Signed Execution Context desteği bildirirse Gateway, yönlendirilen işi o cihaz ve çalışma alanına kriptografik olarak bağlar.
 
 Yerel bir istek göndermeden önce güncel seçimi `get_selected_gdp_node` ile doğrulayın; cihaz, depo veya istemci oturumu değiştiğinde tekrar kontrol edin. `compile_invocation_plan` araçları çağırmadan en fazla 12 önerilen çağrının statik ön denetimini yapar; `execute_plan` ise bağımsız olarak sunulan bir ila sekiz salt okunur işlemi sınırlı bir grupta yürütür. Toplu bir çıktıya güvenmeden önce `all_ok`, `requested_output_complete` ve kısmi kaynak işaretlerini inceleyin—statik doğrulama yerel onayın veya yürütme sonrası kanıtın yerini tutmaz.
+
+> **Yüzey:** `cross-surface` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-07

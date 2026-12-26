@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/macos-apple-silicon-setup-and-menubar/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/macos-apple-silicon-kurulum-ve-menu-cubugu/](../../tr/help/help-macos-install-and-menubar.md)  
-> **MCP `doc_id`:** `help-macos-install-and-menubar` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-macos-install-and-menubar` · **Collection:** `help` · **Updated:** 2026-12-26
 
 Complete macOS Apple Silicon setup guide covering .dmg/.tar.gz installation, user LaunchAgent management, the native Menu Bar app, AF_UNIX socket security, and GDP Web pairing.
 
@@ -39,3 +39,5 @@ macOS local security mirrors Windows strictness using native Darwin primitives:
 - **User-private `AF_UNIX` IPC (zero TCP):** The `gdp` CLI and Menu Bar app communicate strictly over `~/Library/Application Support/GDP/Node/core.sock` using 4-byte length-prefixed UTF-8 JSON frames (max `1 MiB`). Before connecting, GDP verifies fail-closed that neither the directory nor the socket is a symlink, the mode is `0600`, and the owner UID matches `getuid()`.
 - **macOS Keychain & Seatbelt (`sandbox-exec`):** Linked account credentials are stored securely in macOS Keychain via the native keychain helper rather than plaintext files, and terminal isolation probes strictly `/usr/bin/sandbox-exec` (never a `PATH`-planted binary) for workspace-scoped Seatbelt confinement.
 - **Safe in-place upgrades:** Download the newest macOS archive from `https://methe.tech/gdp/download` and re-run `./install.sh`. The script automatically runs `launchctl bootout`, replaces `~/Applications/GDP Node.app`, refreshes the LaunchAgent, and preserves your approved repositories and settings. Logs live in `~/Library/Logs/GDP/Node/` (`0700`).
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-26

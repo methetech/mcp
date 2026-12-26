@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-desktop-cihazlarini-yonetmek/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/manage-gdp-desktop-devices/](../../en/help/help-manage-devices.md)  
-> **MCP `doc_id`:** `help-manage-devices` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-manage-devices` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 Eşleştirilmiş Windows, macOS ve Linux düğümlerini GDP Cloud ve GDP Web’den yönetin. Her cihaz işletim sistemini, kurulum kanalını ve sürümünü bildirir; canary dışa aktarımı yalnızca tanı meta verisi içerir.
 
@@ -25,3 +25,5 @@ Hesap erişimini kaldırmak GDP’yi bilgisayardan kaldırmaz veya depo dosyalar
 **GDP cihazlarınız** bölümündeki **Durum anlık görüntüsü dışa aktar (Canary snapshot)** işlemi `gdp-multidevice-canary-snapshot.json` dosyasını indirir. Gizlilik odaklı bu özet; düğüm sayısını ve yönlendirme kuralının etkinliğini (`routing_enforced`); düğüm kimliği (node ID), çevrimiçi durumu, istemci sürümü, kaynak parmak izi, yönlendirme dönemi ve çalışma zamanı sürüm değerlerini; ayrıca çalışma alanı kimliği, aktif durumu, Git dalı (branch), son commit (HEAD), değişmiş dosya durumu ve proje eşleşmesini içerir. Cihazın görünen adını, son görülme zamanını, depo dosyalarının içeriğini veya Etkinlik kayıtlarını içermez.
 
 **Son cihaz etkinlikleri** hesap sayfasında ayrı gösterilir ve son cihaz güvenliği olaylarını kaydeder. Beklediğiniz bir makine listede görünmüyorsa listeyi yenileyin ve o cihazdaki GDP’nin çalışır durumda olup tam olarak aynı Me the Tech hesabında oturum açtığını doğrulayın.
+
+> **Yüzey:** `cloud` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

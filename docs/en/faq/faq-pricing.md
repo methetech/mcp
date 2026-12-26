@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/faq/#pricing  
 > **Turkish Version:** [https://methe.tech/sss/#pricing](../../tr/faq/faq-pricing.md)  
-> **MCP `doc_id`:** `faq-pricing` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `faq-pricing` · **Collection:** `faq` · **Updated:** 2026-12-26
 
 2 answered questions about Pricing.
 

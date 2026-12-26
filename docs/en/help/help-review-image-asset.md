@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/review-an-image-asset-change/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gorsel-asset-degisikligini-incelemek/](../../tr/help/help-review-image-asset.md)  
-> **MCP `doc_id`:** `help-review-image-asset` · **Updated:** 2026-12-07
+> **MCP `doc_id`:** `help-review-image-asset` · **Collection:** `help` · **Updated:** 2026-12-07
 
 On a supported route, image tools stage a pending review item without changing the target repository file.
 
@@ -23,3 +23,5 @@ The source may be a safe PNG/JPEG repository path or supplied image data. Confir
 Applying or rejecting a staged image is separate from the MCP call and requires a supported local review surface. The inspected native Store Shell source does not expose an Image Asset Review panel; if your installed build has no review action, leave the item pending. After a local apply, inspect the target and diff.
 
 Do not retry these tools through the selected Account Mode route while its authority check reports execution_admissible=false. If a supported route or local review surface becomes available, verify it independently before applying or rejecting an item.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

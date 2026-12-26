@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/suggested-check-failed-or-did-not-run/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/suggested-check-failed-oldu-veya-calismadi/](../../tr/help/help-suggested-check-failed.md)  
-> **MCP `doc_id`:** `help-suggested-check-failed` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-suggested-check-failed` · **Collection:** `help` · **Updated:** 2026-12-25
 
 Open the exact repository in GDP Desktop or GDP Web and inspect the check ID, sandbox backend, and exit metadata to diagnose the real cause.
 
@@ -31,3 +31,22 @@ Open the exact repository in GDP Desktop or GDP Web and inspect the check ID, sa
 
 1. Fix the failing test, runtime environment, or narrow broker/policy requirement without bypassing GDP's security boundaries. Reconcile any still-pending check ID before re-submitting, or run a single manual check with **Run**.
 2. Read the fresh result separately from patch status. Clearing the terminal (`Ctrl+L`) only clears visible output. If a check hits a reproducible GDP runtime or sandbox defect, you can send a redacted diagnostic report directly via the **Feedback** button in GDP Desktop or by explicitly asking your connected assistant to file a report through the `feedback` tool.
+
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Inspect exact exit codes, ANSI failure output, and sandbox backend (`windows_psec_v1` PSEC kernel cage, or opt-in `host_wsl_broker_v1` via `gdp wsl-broker` for WSL2 commands) in Desktop Terminal Cockpit (`Ctrl+3`).
+- Swipe right to inspect the same structured check runs and exit codes in GDP Web Terminal.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Checks on macOS execute inside the **macOS Seatbelt** (`sandbox-exec`) boundary; open GDP Web **Terminal** to expand the failing cell, inspect exit codes, and distinguish test failures from policy refusals.
+- You can approve pending checks or rerun corrected commands directly from GDP Web Terminal.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Checks on Linux execute inside **bubblewrap (`bwrap`)** isolation; expand the exact check run in GDP Web **Terminal** to read stderr, exit status, and sandbox backend metadata.
+- Use `gdp doctor` if `bwrap` user-namespace prerequisites need verification on your distro.
+
+> **Surface:** `desktop` · **Category:** `troubleshooting` · **Source Reviewed:** 2026-12-07

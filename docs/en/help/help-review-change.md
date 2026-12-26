@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/review-a-proposed-change/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/onerilen-degisikligi-inceleme/](../../tr/help/help-review-change.md)  
-> **MCP `doc_id`:** `help-review-change` · **Updated:** 2026-12-07
+> **MCP `doc_id`:** `help-review-change` · **Collection:** `help` · **Updated:** 2026-12-07
 
 Open the correct repository tab in GDP Desktop and follow the patch from the incoming queue to the working tree.
 
@@ -27,3 +27,19 @@ Rejecting an incoming item is different from undoing a change already written to
 
 1. Open the affected files under Uncommitted Changes and read Diff Preview. If you applied selected files, check which files remain incoming.
 2. If the change needs verification, open its check result and confirm the command and exit status. A check suggestion can remain queued after the patch is applied.
+
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- In GDP Desktop Inspect, right-click any diff or incoming patch to run **Patch Doctor (Preflight Check)**, apply selected files, or reject cleanly — or perform the exact same review in GDP Web (swipe right).
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Incoming patches stay strictly queued (`queued=true, applied=false`) on your Mac until you run Patch Doctor and click Apply in GDP Web Inspect (or allow bounded automation via policy).
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Inspect incoming diffs, run offline Patch Doctor preflight validation, and approve or reject file writes on your Linux node directly from GDP Web Inspect.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

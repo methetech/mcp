@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/macos-apple-silicon-kurulum-ve-menu-cubugu/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/macos-apple-silicon-setup-and-menubar/](../../en/help/help-macos-install-and-menubar.md)  
-> **MCP `doc_id`:** `help-macos-install-and-menubar` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-macos-install-and-menubar` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
 
 .dmg ve .tar.gz kurulumu, kullanıcı LaunchAgent yönetimi, yerel Menü Çubuğu uygulaması, AF_UNIX soket güvenliği ve GDP Web eşleştirmesini kapsayan eksiksiz macOS rehberi.
 
@@ -39,3 +39,5 @@ macOS yerel güvenliği, Windows’taki sıkı sınırları doğal Darwin mekani
 - **Kullanıcıya özel `AF_UNIX` IPC (sıfır TCP):** `gdp` CLI ve Menü Çubuğu uygulaması yalnızca `~/Library/Application Support/GDP/Node/core.sock` üzerinden 4 bayt uzunluk önekli UTF-8 JSON çerçeveleriyle (en fazla `1 MiB`) haberleşir. GDP bağlanmadan önce ne klasörün ne soketin sembolik bağlantı olmadığını, izinlerin `0600` olduğunu ve sahip kimliğinin `getuid()` ile eşleştiğini koşulsuz doğrular.
 - **macOS Anahtar Zinciri ve Seatbelt (`sandbox-exec`):** Bağlı hesap kimlik bilgileri düz metin dosyalar yerine yerel yardımcı aracılığıyla macOS Anahtar Zinciri’nde (Keychain) saklanır; terminal izolasyonu ise `PATH` üzerinden taklit edilememesi için yalnızca `/usr/bin/sandbox-exec` sistem ikili dosyasını doğrular.
 - **Güvenli yerinde güncellemeler:** En güncel macOS arşivini `https://methe.tech/gdp/download` adresinden indirip `./install.sh` betiğini yeniden çalıştırın. Betik otomatik olarak `launchctl bootout` uygular, `~/Applications/GDP Node.app` paketini yeniler, LaunchAgent’ı günceller ve onaylı depolarınız ile ayarlarınızı korur. Günlükler `0700` izinli `~/Library/Logs/GDP/Node/` dizinindedir.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-26

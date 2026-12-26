@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/settings-runtime-and-connection/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/ayarlar-calisma-zamani-ve-baglanti/](../../tr/help/help-settings-runtime.md)  
-> **MCP `doc_id`:** `help-settings-runtime` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-runtime` · **Collection:** `help` · **Updated:** 2026-12-26
 
 Control how GDP Node schedules background health checks, preserves explicit stops, and maintains a low-latency authenticated channel to GDP Gateway.
 
@@ -31,3 +31,5 @@ GDP Desktop never reboots your computer or bypasses operating system update pipe
 
 - **`node.restart_distinction`** — *Application Restart vs. Windows Reboot* (`Local Security Policy · Pinned`, default: `Safe Quiesce`). Clicking **Restart Safely** or running `gdp restart` quiesces local GDP Core and GDP Node workers, drains in-flight IPC frames cleanly, and relaunches the runtime without rebooting Windows or overwriting Microsoft Store package ownership.
 - **When to use `gdp doctor` first:** If **Home → Health & Diagnostics** shows Core online but Transport offline, inspect network connectivity and `node.gateway_keep_alive_enabled` before restarting workers so you preserve active check logs and patch queue state.
+
+> **Surface:** `desktop` · **Category:** `reference` · **Source Reviewed:** 2026-12-26

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/recover-when-apply-all-stops/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/apply-all-yarida-kalirsa-kurtarmak/](../../tr/help/help-apply-all-recovery.md)  
-> **MCP `doc_id`:** `help-apply-all-recovery` · **Updated:** 2026-12-07
+> **MCP `doc_id`:** `help-apply-all-recovery` · **Collection:** `help` · **Updated:** 2026-12-07
 
 Apply All is not an atomic transaction. Inspect the individual outcomes and current diff before retrying.
 
@@ -25,3 +25,5 @@ After an error, refresh Inspect. Review Uncommitted Changes and compare the curr
 ## Continue without replaying successful items
 
 Fix failed patches against current files, including changes made by other items. Reconcile any ambiguous applied or queued state before submitting another request. Apply a corrected item individually and verify the result before continuing. Use rollback only after reviewing its actual file scope and preserving later work. Verify associated checks separately.
+
+> **Surface:** `desktop` · **Category:** `troubleshooting` · **Source Reviewed:** 2026-12-07

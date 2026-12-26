@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/preflight-mcp-calls-with-flight-deck/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/flight-deck-ile-mcp-cagrilarini-preflight-etmek/](../../tr/help/help-mcp-flight-deck.md)  
-> **MCP `doc_id`:** `help-mcp-flight-deck` · **Updated:** 2026-12-07
+> **MCP `doc_id`:** `help-mcp-flight-deck` · **Collection:** `help` · **Updated:** 2026-12-07
 
 compile_invocation_plan is a static dry run of up to 12 calls; execute_plan separately runs one to eight eligible read-only tools.
 
@@ -25,3 +25,5 @@ compile_invocation_plan reviews up to 12 proposed calls and returns validation r
 execute_plan is a separate operation. It can run one to eight independently exposed read-only tools in a bounded batch. Account Mode can support same-repository bindings and joins; Gateway snapshot mode supports independent reads without binding or joins.
 
 After execution, inspect each step, all_ok, requested_output_complete and any partial-source flags. A successful plan preview is not execution evidence, and a completed batch is not proof that every requested field was returned.
+
+> **Surface:** `cross-surface` · **Category:** `reference` · **Source Reviewed:** 2026-12-07

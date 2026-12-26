@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/ayarlar-calisma-alanlari-ve-yoksayma-kurallari/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/settings-workspaces-and-ignore-rules/](../../en/help/help-settings-workspaces.md)  
-> **MCP `doc_id`:** `help-settings-workspaces` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-workspaces` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
 
 GDP’nin .gitignore, .gdpignore, onay değişmezlerini ve hassas dosya korumasını durum okumaları, yama dışa aktarımları, gelen kuyruklar ve ZIP arşivlerinde nasıl uyguladığını öğrenin.
 
@@ -37,3 +37,5 @@ Bir depoda etkin Otomatik Uygulama (Auto-Apply) izni veya Hold My Beer açık ol
 - **Engellenen yol kaçışları:** Mutlak yollar, Windows sürücü/UNC önekleri, `..` üst dizin geçişleri, kontrol karakterleri, `.git` iç dosyaları, sembolik bağlantılar (symlink) ve NTFS birleşim noktaları reddedilir; buna karşılık zararsız Windows Bulut Dosyaları / OneDrive isteğe bağlı yer tutucuları desteklenir.
 - **Korunan yazma kontrol dosyaları:** Güvenilmeyen bir yamanın yoksayma kurallarını veya Git kancalarını zayıflatmasını önlemek için `.gdpignore`, `.gitattributes` ve `.gitmodules` dosyalarının otomatik akışlarla değiştirilmesi engellenir.
 - **Yerleşik hassas dosya koruması:** `.env`, `.env.*`, `.dev.vars`, `id_rsa`, `id_ed25519`, `credentials.json`, `secrets.json`, `.npmrc`, `.netrc`, `kubeconfig`, `terraform.tfstate` ve özel anahtar uzantıları (`.pem`, `.key`, `.pfx`, `.p12`, `.kdbx`) `path_fence.py` tarafından otomatik olarak yalıtılır.
+
+> **Yüzey:** `desktop` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-26

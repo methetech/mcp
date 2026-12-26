@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-yetki-ve-kanit/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/gdp-authority-and-evidence/](../../en/help/help-authority-and-evidence.md)  
-> **MCP `doc_id`:** `help-authority-and-evidence` · **Güncelleme:** 2026-12-06
+> **MCP `doc_id`:** `help-authority-and-evidence` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-06
 
 Bağlı istemci iş isteyebilir. GDP Desktop, çalışma alanını ve yerel kuralları değerlendirir. Bilgisayarda ne olduğunu Inspect’ten görebilirsiniz.
 
@@ -27,3 +27,5 @@ Bağlantı sunuyorsa inspect_authority, tam bir araç için görünürlüğü, �
 Scoped Autopilot açıkça depo bazında verdiğiniz izinleri kullanır. Hold My Beer, onaydan sonra onaylı depoların varsayılan davranışını değiştirir. Depo sınırları ve engellenen komut kuralları geçerliliğini korur.
 
 1. Auto-Apply ve Auto-Run kapsamını otomasyon kılavuzundan kontrol edin. Tüm depolarda gözetimsiz işi duraklatmanız gerekirse Emergency Pause All’ı kullanın.
+
+> **Yüzey:** `cross-surface` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-07

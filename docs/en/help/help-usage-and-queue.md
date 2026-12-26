@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/understand-gdp-cloud-usage-and-queue/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-cloud-kullanim-ve-kuyrugunu-anlamak/](../../tr/help/help-usage-and-queue.md)  
-> **MCP `doc_id`:** `help-usage-and-queue` · **Updated:** 2026-12-07
+> **MCP `doc_id`:** `help-usage-and-queue` · **Collection:** `help` · **Updated:** 2026-12-07
 
 Cloud usage, hosted job status and the local Inspect queue describe different parts of the workflow. Read the exact queue reason before retrying.
 
@@ -21,3 +21,5 @@ If a client or account view shows a Cloud job, read its status and reason. A job
 ## Confirm the local outcome in Inspect
 
 Open the target repository in Desktop. Use Incoming Patch Files for the proposal, the diff for applied changes and the terminal for check results. A hosted usage count or job status does not confirm a local file change or passing check.
+
+> **Surface:** `cloud` · **Category:** `reference` · **Source Reviewed:** 2026-12-07

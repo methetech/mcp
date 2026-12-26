@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/publish-selected-git-changes/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/secili-git-degisikliklerini-yayinlamak/](../../tr/help/help-desktop-selective-git-publication.md)  
-> **MCP `doc_id`:** `help-desktop-selective-git-publication` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop-selective-git-publication` · **Collection:** `help` · **Updated:** 2026-12-25
 
 Use selective Git publication through a supported, linked MCP client when only specific paths should go into a commit. Decide explicitly whether that commit should stay local, push to an existing remote, or bootstrap a new private remote.
 
@@ -35,3 +35,5 @@ GDP uses a temporary Git index for selective publication. Unrelated staged paths
 If `remote_head_changed` is reported, read the exact upstream recovery information. Another worker may already have advanced the local branch. When `sync_upstream` is available and a safe fast-forward is possible, authorize the exact repository, branch, remote, and current local and remote commit IDs. The operation rejects stale heads, divergence, and overlapping local work; it does not stash, reset, commit, push, or force anything. After synchronization, reread the selected files, verify your changes, and request publication against the new snapshot. If another worker already synchronized it, use the verified current state instead of repeating the sync.
 
 Remote confirmation means the commit reached Git. It does not prove CI, a deployment, or a production site accepted the revision. Check the actual target separately.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

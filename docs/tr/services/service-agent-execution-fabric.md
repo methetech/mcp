@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/altyapi-entegrasyon/ajan-entegrasyonu-ve-calistirma-altyapisi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/infrastructure-integration/agent-execution-fabric/](../../en/services/service-agent-execution-fabric.md)  
-> **MCP `doc_id`:** `service-agent-execution-fabric` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-agent-execution-fabric` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Modellerin, ajanların, araçların, çalışma alanlarının ve sağlayıcıların kimlik, yönlendirme ve yetkiyi tek katmanda eritmeden birlikte çalışmasını sağlayan çalışma altyapısı.
 
@@ -62,3 +62,31 @@ Ajan sistemleri yürütme birden fazla sağlayıcıya, araca, repoya, cihaza vey
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+Çalıştırma düzlemleri, klasik kuyruklarla farkı, yarım kalan iş kurtarma, kilitleme ve hibrit bulut-yerel yürütme hakkında sorular.
+
+### Ajan Çalıştırma Altyapısı basit bir API çağrısının çözemediği hangi sorunları çözer?
+
+Gerçek ajan işleri uzun süren araçları, tekrar denemeleri, eşzamanlı işçileri, kapsamlı yetkileri ve sıkı zaman aşımı sınırlarını içerir. Çalıştırma altyapısı dağınık araç çağrılarını dayanıklı, gözlemlenebilir ve güvenli iş birimlerine dönüştürür.
+
+### Ajan Çalıştırma Altyapısı AWS Lambda veya Celery gibi standart iş kuyruklarından nasıl ayrılır?
+
+Standart kuyruklar kısa ömürlü izole işleri koşturur ancak ajan hedef kilitlemesi, etkileşimli insan onay duraklatması veya hibrit yerel-bulut yönlendirmesi sunmaz. Ajan Çalıştırma Altyapısı kalıcı kontrol noktaları, hedef kilitleri, politika kapıları ve birleşik araç telemetrisi ekler.
+
+### Bu altyapı hem bulut işçilerini hem yerel makineleri birlikte koordine edebilir mi?
+
+Evet. Kendi GDP mimarimizde olduğu gibi bulut yönlendirmesini ve kuyruklamayı, yerel güvenlik sınırlarını bozmadan yetkili yerel yürütme düğümleriyle hibrit biçimde kurabiliyoruz.
+
+### Uzun süren bir araç veya işçi işlemin ortasında çökerse tamamlanan ilerleme nasıl korunur?
+
+Çalıştırma adımları belirgin kilit süreleriyle kalıcı kontrol noktaları ve nabız kayıtları tutar; kesinti yaşayan görev son doğrulanmış adımdan devam eder ya da güvenli geri alma planını çalıştırır.
+
+### Eşzamanlılık çakışmalarını ve kısmi hataları nasıl yönetiyorsunuz?
+
+Tekrar-güvenli (idempotent) anahtarlar, hedef kilitleri (lease), sınırlı kuyruklar, açık durum geçişleri ve kurtarma planlarıyla tekrarlanan işlerin veriyi bozmasını engelliyoruz.
+
+### Çalıştırma katmanında ne tür gözlemlenebilirlik bulunur?
+
+Her işlem kimliğine bağlı yapılandırılmış zaman çizelgesi, araç çağrı kayıtları, gecikme dökümleri, çıkış kodları ve doğrulanabilir çalıştırma kanıtları üretilir.

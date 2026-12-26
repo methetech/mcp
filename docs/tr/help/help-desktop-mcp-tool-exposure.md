@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-desktop-mcp-araclarini-secmek/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/choose-gdp-desktop-mcp-tools/](../../en/help/help-desktop-mcp-tool-exposure.md)  
-> **MCP `doc_id`:** `help-desktop-mcp-tool-exposure` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop-mcp-tool-exposure` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 MCP katalog ayarları araç görünürlüğünü Windows Desktop’ta ve macOS/Linux için GDP Web Ayarlar’da yönetir; depo onayı, yerel düğüm yetenekleri ve yürütme politikası ayrı kalır.
 
@@ -25,3 +25,19 @@ Sunuluyorsa oturumunuzdaki etkin canlı kataloğu okumak için `inspect_server` 
 ## Barındırılan katalog hazır ayarlarını karşılaştırın
 
 Hazır ayarı değiştirdikten veya GDP Node’u güncelledikten sonra etkin araç listesini kontrol edin. Barındırılan katalog kurulu paket sürümünden bağımsız gelişebilir ve farklı yapay zekâ istemcileri araçları farklı biçimde filtreleyebilir. Sabit bir liste varsaymak yerine canlı etkin araç setini doğrulayın ve her yeni yeteneği açmadan önce elle incelemek istiyorsanız `tools.auto_enable_new` ayarını kapatın.
+
+## Platforma Özgü Notlar (Windows, macOS ve Linux)
+
+### Windows (GDP Desktop + Node)
+
+- GDP Desktop Ayarlar → **MCP Araçları** sayfasında Önerilen, Salt Okunur veya Tam ön ayarlarını seçebilir, araç arayabilir ve `tools.auto_enable_new` ayarını yönetebilirsiniz — GDP Web’deki karşılığı için sağa kaydırın.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- macOS’ta bulutla senkronize MCP araç ön ayarlarını ve cihaz bazlı ayarları GDP Web **Ayarlar** üzerinden yapılandırın (veya `gdp tools list` ile etkin araçları listeleyin).
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Linux’ta MCP katalog ön ayarlarını, bağlam sınırlarını ve cihaz bazlı araç ayarlarını GDP Web **Ayarlar** üzerinden yönetin veya `gdp tools list` ile yerelde doğrulayın.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

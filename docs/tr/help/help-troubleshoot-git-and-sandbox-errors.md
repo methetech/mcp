@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/sandbox-ve-git-hatalarini-gidermek/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/troubleshoot-sandbox-and-git-errors/](../../en/help/help-troubleshoot-git-and-sandbox-errors.md)  
-> **MCP `doc_id`:** `help-troubleshoot-git-and-sandbox-errors` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-troubleshoot-git-and-sandbox-errors` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
 
 Wsl/E_ACCESSDENIED (4294967295), invalid_argv0, bubblewrap sınama hataları, yol çiti engelleri, satır uyuşmazlıkları ve engellenen Git yayınlama kontrolleri için doğrulanmış çözümler.
 
@@ -34,3 +34,5 @@ Bir yama veya seçici Git yayınlama adımı ön kontrol aşamasında reddedildi
 - **`git push` veya `request_git_publication` için `blocked_by_profile`:** Zorlamasız `git push` ve gözetimsiz seçici yayınlama için **Hold My Beer** (`hold_my_beer`) profili veya açık yerel onay gerekir. Yıkıcı komutlar (`git push --force`, `git reset --hard`, `git clean -fdx`) tüm profillerde kalıcı olarak engellidir.
 - **Seçici yayınlama sırasında kirli çalışma ağacı veya sahnelenmiş çakışma:** İncele’de veya `gdp repo status` ile `git status` çıktısını kontrol edin, `paths` listesinin yalnızca hedeflediğiniz dosyaları kapsadığını doğrulayın ve `request_git_publication` çağrısından önce `probe_git_publication_admission` çalıştırın.
 - **`gateway_result_timeout`:** Uzak çağrı aktarım yanıtını beklerken zaman aşımına uğramıştır; bu yerel komutun başarısız olduğu veya durduğu anlamına **gelmez**. Değişiklik yapan bir işlemi tekrar denemeden önce mutlaka `inspect_operation` veya `gdp checks list` ile canlı yerel durumu kontrol edin.
+
+> **Yüzey:** `cross-surface` · **Kategori:** `troubleshooting` · **Kaynak Doğrulama:** 2026-12-26

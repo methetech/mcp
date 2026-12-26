@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/blog/antigravity-tips/  
 > **Turkish Version:** [https://methe.tech/blogum/antigravity-ipuclari/](../../tr/blog/blog-antigravity-tips.md)  
-> **MCP `doc_id`:** `blog-antigravity-tips` · **Updated:** 2026-03-06
+> **MCP `doc_id`:** `blog-antigravity-tips` · **Collection:** `blog` · **Updated:** 2026-03-06
 
 Discover everything you need to maximize your Antigravity experience, from GPU launch arguments and settings.json configurations to the art of AI interaction and multi-model quota management.
 

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/settings-automation-and-isolation/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/ayarlar-otomasyon-ve-izolasyon/](../../tr/help/help-settings-automation.md)  
-> **MCP `doc_id`:** `help-settings-automation` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-automation` · **Collection:** `help` · **Updated:** 2026-12-26
 
 Every Local Policy setting under Settings -> Automation, including execution profiles, Windows Kernel PSEC modes, concurrency and timeout ceilings, and Ollama inference permissions.
 
@@ -54,3 +54,5 @@ The bottom block of **Settings → Automation** governs GDP’s loopback-pinned 
 - **`local_inference.allow_agent_session`** — *Allow Local LLM Agent Sessions (Ollama)* (default: `Off`). Separately gates multi-turn External Agent Runtime sessions backed by Ollama models so native inference never implicitly grants agent autonomy.
 - **`local_inference.max_concurrency`** — *Local AI Max Concurrent GPU Jobs* (default: `1`, range `1`–`4`). Shared semaphore across native inference, batch jobs, and local Ollama agent sessions to prevent VRAM exhaustion.
 - **`local_inference.max_keep_alive_seconds`** — *Local AI Max Keep-Alive Ceiling (seconds)* (default: `300`, range `0`–`3600`). Caps the maximum model residency `keep_alive` duration remote callers may request.
+
+> **Surface:** `desktop` · **Category:** `reference` · **Source Reviewed:** 2026-12-26

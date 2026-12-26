@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-web-uzak-calisma-tezgahini-kullanmak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/use-gdp-web-remote-workbench/](../../en/help/help-gdp-web-remote-workbench.md)  
-> **MCP `doc_id`:** `help-gdp-web-remote-workbench` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-gdp-web-remote-workbench` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
 
 GDP Web’in (gdp.methe.tech) macOS ve Linux için birincil görsel çalışma tezgâhı, Windows içinse yerel güvenlik sınırlarına saygılı uzak kontrol ekranı olarak nasıl çalıştığını öğrenin.
 
@@ -32,3 +32,5 @@ GDP Web bilinçli olarak tek yönlü güvenlik sınırıyla tasarlanmıştır: i
 
 - **GDP Web’den uzaktan yapabilecekleriniz:** **Acil Duraklatmayı (Emergency Pause)** anında devreye alma, çalışan terminal kontrollerini iptal etme, gelen yamaları reddetme, cihazı yeniden adlandırma veya bağlantısını kesme, `Cloud Sync v1` tercihlerini (tema, dil, geri alma sayısı) değiştirme ve denetim kayıtlarını inceleme.
 - **Yalnızca yerel makinede sabitlenen işlemler:** Yerel güvenlik kuralları (`Local Security Policy · Pinned`) ve yerel yürütme politikaları (`Local Policy · Persistent`) — örneğin `gateway_approval_policy`, `privacy_context_mode`, `automation.isolation_profile`, **Hold My Beer** onayı, **Engellenen Komutlar** ve diskten yeni bir yerel klasör onaylama — doğrudan fiziksel makineden (GDP Desktop, macOS Menü Çubuğu, Linux Tepsisi veya yerel `gdp` CLI) onay gerektirir.
+
+> **Yüzey:** `cross-surface` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-26

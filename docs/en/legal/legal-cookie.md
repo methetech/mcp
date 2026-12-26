@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/cookie-policy/  
 > **Turkish Version:** [https://methe.tech/cerez-politikasi/](../../tr/legal/legal-cookie.md)  
-> **MCP `doc_id`:** `legal-cookie` · **Updated:** 2026-02-19
+> **MCP `doc_id`:** `legal-cookie` · **Collection:** `legal` · **Updated:** 2026-02-19
 
 Cookie and browser-storage preferences remain under your control.
 

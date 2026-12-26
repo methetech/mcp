@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/patch-reddedildi/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/patch-was-rejected/](../../en/help/help-patch-rejected.md)  
-> **MCP `doc_id`:** `help-patch-rejected` · **Güncelleme:** 2026-12-07
+> **MCP `doc_id`:** `help-patch-rejected` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-07
 
 Diff’in mi düzeltilmesi gerektiğini yoksa sorunun bağlantıda mı olduğunu Patch Doctor sonucundan veya durum çubuğundan anlayın.
 
@@ -28,3 +28,5 @@ held_stale_file_fingerprint ya da CONCURRENT_MODIFICATION sonucu, verilen temel 
 
 1. Bağlantı geçerli bir diff’i teslim edemediyse önce önceki denemenin kuyruğa ulaşıp ulaşmadığını ve dosyaları değiştirip değiştirmediğini kontrol edin.
 2. Diff’i Patch Input’a yapıştırın veya Browse’u kullanın. Yamayı yerelde inceleyip ön kontrolden geçirin. Patch Input’tan uygularken de yerel kontroller geçerlidir.
+
+> **Yüzey:** `desktop` · **Kategori:** `troubleshooting` · **Kaynak Doğrulama:** 2026-12-07

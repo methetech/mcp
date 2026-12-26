@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/settings-workspaces-and-ignore-rules/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/ayarlar-calisma-alanlari-ve-yoksayma-kurallari/](../../tr/help/help-settings-workspaces.md)  
-> **MCP `doc_id`:** `help-settings-workspaces` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-workspaces` · **Collection:** `help` · **Updated:** 2026-12-26
 
 How GDP enforces .gitignore, .gdpignore, approval invariants, and sensitive-file fencing across status reads, patch exports, incoming queues, and ZIP snapshots.
 
@@ -37,3 +37,5 @@ Even when a repository has an active Auto-Apply grant or Hold My Beer enabled, G
 - **Blocked path escapes:** Absolute paths, Windows drive/UNC prefixes, `..` traversal, control characters, `.git` internals, symlinks, and NTFS junctions/reparse points are rejected (while benign Windows Cloud Files / OneDrive on-demand placeholders remain supported).
 - **Protected write control files:** Patches are never allowed to mutate `.gdpignore`, `.gitattributes`, or `.gitmodules` through automated flows so an untrusted diff cannot weaken ignore rules or Git hooks.
 - **Built-in sensitive file protection:** Secret files such as `.env`, `.env.*`, `.dev.vars`, `id_rsa`, `id_ed25519`, `credentials.json`, `secrets.json`, `.npmrc`, `.netrc`, `kubeconfig`, `terraform.tfstate`, and private key extensions (`.pem`, `.key`, `.pfx`, `.p12`, `.kdbx`) are fenced automatically by `path_fence.py`.
+
+> **Surface:** `desktop` · **Category:** `reference` · **Source Reviewed:** 2026-12-26

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/knowledge-data/decision-intelligence/  
 > **Turkish Version:** [https://methe.tech/hizmetler/bilgi-veri-sistemleri/karar-zekasi/](../../tr/services/service-decision-intelligence.md)  
-> **MCP `doc_id`:** `service-decision-intelligence` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-decision-intelligence` · **Collection:** `services` · **Updated:** 2026-12-26
 
 Connect operational data, metrics, analysis, and AI-assisted interpretation so decisions can be made with clearer evidence.
 
@@ -62,3 +62,31 @@ Decision intelligence supports judgment. It does not transfer business accountab
 ## Start
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
+
+## Frequently Asked Questions
+
+Questions on operational analytics, complementing BI suites like Power BI or Looker, safe text-to-SQL boundaries, and lean data stacks.
+
+### How is Data & Decision Intelligence different from building static BI charts?
+
+Charts that disagree across departments slow teams down. We start by unifying metric definitions, data models, and lineage so operational dashboards, alerts, and AI-assisted analysis all query one consistent source of truth.
+
+### How does Data & Decision Intelligence work alongside Power BI, Looker, or Metabase?
+
+Rather than discarding existing BI tools, we establish the reconciled data models, shared semantic metric definitions, and governed natural-language query layer underneath so BI dashboards and AI summaries report identical numbers.
+
+### Can you connect operational data from marketplaces, CRM, billing, and web analytics?
+
+Yes. We design clean ingestion and modeling pipelines that reconcile disparate SaaS, commerce, and database sources into queryable analytical tables.
+
+### How do you prevent text-to-SQL AI features from generating wrong joins or exposing restricted tables?
+
+AI query interfaces never execute unrestricted raw SQL against production operational databases. Queries run strictly against read-only, role-scoped analytical views and approved metric definitions with row caps and SQL inspection.
+
+### Where does AI help in Decision Intelligence without inventing numbers?
+
+Calculations stay strictly deterministic in SQL or code. AI assists with natural-language exploration over approved semantic metrics, anomaly explanations linked to underlying rows, and concise executive summaries.
+
+### Can small or mid-sized teams run this without an expensive enterprise warehouse stack?
+
+Yes. We right-size the architecture around your real data volume using lean PostgreSQL, DuckDB, BigQuery, or Cloudflare-backed pipelines rather than over-engineering unnecessary infrastructure.

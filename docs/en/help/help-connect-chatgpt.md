@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/connect-chatgpt-to-gdp/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/chatgptyi-gdpye-baglama/](../../tr/help/help-connect-chatgpt.md)  
-> **MCP `doc_id`:** `help-connect-chatgpt` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-connect-chatgpt` · **Collection:** `help` · **Updated:** 2026-12-25
 
 Local GDP work needs no account. Remote ChatGPT access uses the official Git Diff Patcher plugin or a custom MCP server with OAuth 2.1 to reach your signed-in Windows, macOS, or Linux GDP node.
 
@@ -29,3 +29,19 @@ For the retained custom-app publishing flow, an admin or owner selects the inten
 Keep GDP running on the Windows, macOS, or Linux computer that owns the repository. Enable **Git Diff Patcher** for the conversation, refresh tool discovery if its tools are missing, list the available devices and workspaces, and select the exact GDP node and repository workspace. Start with a read-only repository status request when available.
 
 Plugin or connector authorization and tool visibility do not select a repository or bypass local policy. Review incoming patches, working-tree diffs, and check output in GDP Desktop **Inspect** or **[GDP Web](https://gdp.methe.tech)** before treating any request as complete.
+
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Connect ChatGPT to `https://mcp.methe.tech/gdp/mcp` using either Me the Tech Account OAuth or direct `gdp://` Desktop handoff (even in Local Mode), and verify live calls in GDP Web **Gateway Activity** (swipe right).
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Connect ChatGPT to `https://mcp.methe.tech/gdp/mcp` while your macOS Menu Bar runtime is Online, then audit every `list_repos`, `doctor_patch`, and `submit_patch` receipt in GDP Web **Gateway Activity**.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Connect ChatGPT to `https://mcp.methe.tech/gdp/mcp` with `gdp-node` online on Linux (`gdp status`), then confirm live tool routing and execution receipts in GDP Web **Gateway Activity**.
+
+> **Surface:** `cross-surface` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

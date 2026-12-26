@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-veri-akisi-ve-gizlilik/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/gdp-data-flow-and-privacy/](../../en/help/help-data-and-privacy.md)  
-> **MCP `doc_id`:** `help-data-and-privacy` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-data-and-privacy` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 GDP; depo, yerel model ve yerel uygulama işlerini bilgisayarınızda yürütür. Hesaba bağlı MCP ve GDP Web oturumları seçili çalışma alanı verilerini açık gizlilik ve maskeleme kurallarıyla aktarır.
 
@@ -35,3 +35,5 @@ Geçici araç çağrısı yükleri ile bilinçli saklanan kayıtlar ayrıdır. G
 - Yama veya ZIP arşivi paylaşmadan önce içeriğini açıp kontrol edin; izlenen dosyalarla uygun izlenmeyen dosyalar dahil olabilir.
 - Ekran görüntüsü paylaşmadan önce gerektiğinde hesap e-postasını, yerel kullanıcı adlarını/yollarını, terminal çıktısını ve özel kaynak kodunu gizleyin.
 - Kimlik bilgilerini, `.env` sırlarını ve özel anahtarları istemlerden, checkpoint’lerden ve dışa aktarımlardan uzak tutun.
+
+> **Yüzey:** `cross-surface` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-07

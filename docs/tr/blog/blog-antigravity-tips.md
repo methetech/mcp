@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/blogum/antigravity-ipuclari/  
 > **İngilizce Sürüm:** [https://methe.tech/blog/antigravity-tips/](../../en/blog/blog-antigravity-tips.md)  
-> **MCP `doc_id`:** `blog-antigravity-tips` · **Güncelleme:** 2026-03-06
+> **MCP `doc_id`:** `blog-antigravity-tips` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-03-06
 
 GPU başlatma argümanlarından settings.json optimizasyonuna, yapay zeka etkileşim sanatından çoklu model kota yönetimine kadar Antigravity'den maksimum verim almanın yolları.
 

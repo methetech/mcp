@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yapay-zeka-guvenilirligi-ve-degerlendirme/  
 > **İngilizce Sürüm:** [https://methe.tech/services/ai-operations-control/ai-reliability-evaluation/](../../en/services/service-evaluation-observability.md)  
-> **MCP `doc_id`:** `service-evaluation-observability` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-evaluation-observability` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Yapay zeka ve ajan sistemlerinin gerçekte ne yaptığını görev düzeyinde değerlendirme, trace, regresyon kontrolü, hata tekrarı ve üretim kanıtıyla ölçün.
 
@@ -62,3 +62,31 @@ Değerlendirme belirsizliği azaltır; evrensel doğruluk kanıtlamaz. Metrikler
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+Otomatik değerlendirme testleri, LangSmith/Langfuse uyumu vs Git tabanlı CI testleri ve kararsız yargıç skorlarını önleme hakkında sorular.
+
+### Deterministik olmayan yapay zeka sistemlerini güvenilir biçimde nasıl test ediyorsunuz?
+
+Deterministik kontrolleri (şema geçerliliği, araç parametreleri, yasaklı eylemler, gecikme ve token sınırları) kürasyonlu referans veri setleri üzerindeki ölçüt değerlendirmeleriyle birleştirip her değişiklikte otomatik koşuyoruz.
+
+### LangSmith, Langfuse veya Braintrust gibi araçlarla mı çalışıyorsunuz yoksa kurum içi test çatısı mı kuruyorsunuz?
+
+Her ikisini de destekliyoruz. Halihazırda Langfuse, LangSmith veya OpenTelemetry kullanan ekipler mevcut panellerini korur; dışa veri çıkarmak istemeyen ekiplere Git tabanlı CI değerlendirme koşucuları ve kendi barındırdıkları izleme kayıtları kuruyoruz.
+
+### CI/CD hattında yanlış alarm üreten tutarsız LLM-as-a-judge puanlarını nasıl önlüyorsunuz?
+
+Yayın kapılarını önce deterministik kontrollere (şema, kaynak atfı, yasaklı parametreler, sayısal doğrulama) dayandırıyor; model tabanlı değerlendirmeyi ise insan etiketli örneklerle kalibre edilmiş dar ikili ölçütlerle sınırlıyoruz.
+
+### Canlı ortamda hassas kullanıcı verisini sızdırmadan hangi telemetriyi topluyorsunuz?
+
+Prompt/yapılandırma sürümleri, araç sonuçları, gecikme, token kullanımı ve hata kategorilerini kapsayan yapılandırılmış izleme kayıtları; kişisel veri maskeleme ve sınırlı saklama kurallarıyla birlikte kurulur.
+
+### Halihazırda şirket içinde geliştirdiğimiz bir yapay zeka sistemi için değerlendirme paketi kurabilir misiniz?
+
+Evet. Mevcut canlı akışları inceleyip gerçek üretim hatalarını tekrarlanabilir regresyon testlerine dönüştürüyor ve CI/CD hattınıza otomatik kalite kapısı olarak bağlıyoruz.
+
+### Değerlendirme paketleri sağlayıcı kaynaklı model sapmalarını nasıl yakalar?
+
+Sabitlenmiş test senaryolarına karşı düzenli çalışan kanarya kontrolleri, sağlayıcı tarafındaki sessiz model güncellemelerinin yarattığı doğruluk düşüşlerini veya format bozulmalarını erken yakalar.

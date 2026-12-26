@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/source/srm-engine/  
 > **Turkish Version:** [https://methe.tech/kaynak/srm-engine/](../../tr/source/source-srm-engine.md)  
-> **MCP `doc_id`:** `source-srm-engine` · **Updated:** 2026-02-28
+> **MCP `doc_id`:** `source-srm-engine` · **Collection:** `source` · **Updated:** 2026-02-28
 
 An advanced AI system prompt designed for open source projects that deconstructs an existing image, turning everything from PBR materials to camera settings into a machine-readable XML manifest to ensure reproducible generation across models like DALL-E, Flux, and Gemini.
 

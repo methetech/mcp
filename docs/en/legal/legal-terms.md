@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/terms/  
 > **Turkish Version:** [https://methe.tech/kullanim-kosullari/](../../tr/legal/legal-terms.md)  
-> **MCP `doc_id`:** `legal-terms` · **Updated:** 2026-09-25
+> **MCP `doc_id`:** `legal-terms` · **Collection:** `legal` · **Updated:** 2026-09-25
 
 The rules of engagement for a transparent partnership.
 

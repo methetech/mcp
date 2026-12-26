@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/cozumler/ticaret/pazaryeri-kanal-entegrasyonu/  
 > **İngilizce Sürüm:** [https://methe.tech/solutions/commerce/marketplace-channel-integration/](../../en/services/service-marketplace-channel-integration.md)  
-> **MCP `doc_id`:** `service-marketplace-channel-integration` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-marketplace-channel-integration` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Pazaryeri ve satış kanallarını ürün eşleme, sipariş akışı, rate-limit yönetimi ve operasyonel kurtarmayla bağlayın.
 
@@ -68,3 +68,31 @@ Ticari kurallar ve API davranışı ilgili kanala bağlıdır.
 ## Başlangıç
 
 Bağlamak istediğiniz kanalları, mevcut ürün ve sipariş kaynaklarını ve platforma özgü istisna örneklerini getirebilirsiniz.
+
+## Sıkça Sorulan Sorular
+
+Trendyol ve Hepsiburada API entegrasyonu, Entegra/Dopigo/Propars karşılaştırması, kategori şema değişimleri ve kesinti dayanıklılığı hakkında sorular.
+
+### Özel pazaryeri entegrasyonları günlük gerçek satış hacminde neden sıkça sorun çıkarır?
+
+Pazaryeri API servisleri sıkı hız limitleri, sık değişen kategori şemaları, geçici kesintiler ve stok/sipariş gecikmelerine bağlı ceza kuralları içerir. Kuyruklama, akıllı tekrar ve uyarı olmayan basit betikler sessizce veri kaybeder.
+
+### Entegra, Dopigo veya Propars gibi hazır entegratörler yerine ne zaman özel Pazaryeri ve Kanal Entegrasyonu kurulmalıdır?
+
+Standart perakende operasyonlarında Entegra, Dopigo veya Propars pratik çözümler sunar. Anlık ERP bağlantısı, dinamik marj formülleri, yüksek SKU hacminde toplu hız veya aracı darboğazı olmadan doğrudan kontrol gerektiğinde özel entegrasyon öne çıkar.
+
+### Pazaryerine özel komisyon, kategori ve fiyat kurallarını nasıl yönetiyorsunuz?
+
+Ana ürün kataloğunu kanal eşleştirme katmanından ayırıyoruz; böylece ana veriyi çoğaltmadan her pazaryeri için kendi kategori özellikleri, komisyon oranı ve marj korumalı fiyat kuralları çalışır.
+
+### Pazaryerlerindeki ani kategori ve özellik şeması değişikliklerinin ürünleri sessizce reddetmesini nasıl önlüyorsunuz?
+
+Şema doğrulayıcılar ve senkronizasyon izleme katmanı reddedilen kayıtları anında yakalar, kesin pazaryeri hata kodlarını operatör kuyruğuna düşürür ve kategori güncellemelerini kanal adaptöründe izole eder.
+
+### Hangi satış kanallarını entegre edebiliyorsunuz?
+
+Trendyol, Hepsiburada gibi büyük yerel ve global pazaryerleri, özel B2B bayi portalları, ürün beslemeleri (Google/Meta feed) ve kendi doğrudan mağazanız tek entegrasyon katmanında birleştirilebilir.
+
+### Bir pazaryeri API servisi geçici olarak kesildiğinde sipariş veya stok kaybı olur mu?
+
+Hayır. Giden güncellemeler dayanıklı kuyruklarda bekletilir, tekrar-güvenli anahtarlarla kanal döndüğünde otomatik eşitlenir ve uzun kesintilerde operatör uyarısı tetiklenir.

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/understand-gdp-desktop/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-desktopi-anlamak/](../../tr/help/help-desktop.md)  
-> **MCP `doc_id`:** `help-desktop` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop` · **Collection:** `help` · **Updated:** 2026-12-25
 
 Use a scratch Git repository to go from a one-line patch to a verified local change. Local work works without a Me the Tech account.
 
@@ -38,3 +38,5 @@ Keep the diff and check result separate. The diff confirms the expected edit is 
 ## Check for GDP updates
 
 In native Windows GDP Desktop, open **Home** and check the **Updates** card (your installed version also appears in the bottom-left sidebar footer). Use **Check for Updates** to compare your installed package with the latest published release and open Microsoft Store when offered. On macOS and Linux, use **Check for Updates** in the Menu Bar or System Tray, or run `gdp update check`. After updating, reopen GDP and verify the installed version.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/kullanim-kosullari/  
 > **İngilizce Sürüm:** [https://methe.tech/terms/](../../en/legal/legal-terms.md)  
-> **MCP `doc_id`:** `legal-terms` · **Güncelleme:** 2026-09-25
+> **MCP `doc_id`:** `legal-terms` · **Koleksiyon:** `legal` · **Güncelleme:** 2026-09-25
 
 Şeffaf bir ortaklığın kuralları.
 

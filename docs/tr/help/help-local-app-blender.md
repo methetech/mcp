@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/blender-ve-yerel-uygulamalari-otomasyonla-yonetmek/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/automate-blender-and-local-apps/](../../en/help/help-local-app-blender.md)  
-> **MCP `doc_id`:** `help-local-app-blender` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-local-app-blender` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
 
 GDP’nin kalıcı yerel uygulama köprüsü sayesinde üçüncü taraf eklenti kurmadan Blender’ı canlı arayüz veya arka plan modunda nasıl güvenli biçimde yöneteceğinizi öğrenin.
 
@@ -43,3 +43,5 @@ gdp app-bridge revoke blender --repo <repo_id>
 ```
 
 **Acil Duraklatma (Emergency Pause)** açıldığında tüm çalışma alanlarındaki `local_app` işlemleri anında durur.
+
+> **Yüzey:** `cross-surface` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-26

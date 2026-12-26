@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/solutions/commerce/marketplace-channel-integration/  
 > **Turkish Version:** [https://methe.tech/cozumler/ticaret/pazaryeri-kanal-entegrasyonu/](../../tr/services/service-marketplace-channel-integration.md)  
-> **MCP `doc_id`:** `service-marketplace-channel-integration` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-marketplace-channel-integration` · **Collection:** `services` · **Updated:** 2026-12-26
 
 Connect marketplaces and sales channels with explicit product mapping, order flow, rate-limit handling and operational recovery.
 
@@ -68,3 +68,31 @@ Commercial rules and API behavior remain subject to each channel.
 ## Start
 
 Bring the channels you need to connect, current product and order sources, and examples of platform-specific exceptions.
+
+## Frequently Asked Questions
+
+Questions on integrating Trendyol, Hepsiburada, and multi-channel APIs, custom connectors versus Entegra/Dopigo/Propars, and schema changes.
+
+### Why do custom marketplace integrations fail under real daily selling volume?
+
+Marketplace APIs impose strict rate limits, category schema updates, occasional downtime, and strict SLA penalties for missed orders or stale stock. Fragile scripts fail silently instead of queueing, retrying, and alerting cleanly.
+
+### When should a seller build custom Marketplace & Channel Integration instead of relying solely on Entegra, Dopigo, or Propars?
+
+Standard integrators like Entegra, Dopigo, or Propars work well for straightforward retail setups. Custom integration outperforms once you require real-time ERP coupling, dynamic margin formulas, high-SKU batch throughput, or direct operational ownership without third-party bottlenecks.
+
+### How do you handle marketplace-specific commissions, categories, and price rules?
+
+We separate core product catalog data from channel-specific mapping layers so each marketplace keeps its own category attributes, fee structure, and margin-protected pricing rules without duplicating your product master.
+
+### How do you prevent sudden marketplace category-attribute changes from silently blocking product listings?
+
+Schema validators and sync monitors catch rejected payloads immediately, parse exact marketplace error codes into actionable operator queues, and isolate taxonomy adjustments inside channel-specific mapping adapters.
+
+### Which channels can you connect?
+
+Major Turkish and international marketplaces, custom B2B dealer portals, Google Shopping / Meta product feeds, and your own direct storefront through one maintainable integration layer.
+
+### What happens if a marketplace API goes down temporarily?
+
+Outbound updates queue durably with exponential backoff, idempotency protection, and operator alerts so updates catch up automatically once the channel recovers without losing orders.

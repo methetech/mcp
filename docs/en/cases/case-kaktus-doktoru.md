@@ -2,12 +2,18 @@
 
 > **Canonical Live Page:** https://methe.tech/references/cactus-doctor/  
 > **Turkish Version:** [https://methe.tech/referanslar/kaktus-doktoru/](../../tr/cases/case-kaktus-doktoru.md)  
-> **MCP `doc_id`:** `case-kaktus-doktoru` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `case-kaktus-doktoru` · **Collection:** `cases` · **Updated:** 2026-12-26
 
 My autonomous AI and edge-native database framework for Kaktüs Doktoru. 1,800 cactus species enriched dynamically via Vertex AI with 15-level taxonomy.
 
 ---
 
+## Executive Summary & Key Pillars
+
+Taxonomy, care guidance, product data, diagnostic logic, pricing, and stock all need to agree inside Kaktüs Doktoru. I treat botanical knowledge as operational data rather than content that sits beside the product catalog.
+
+- **Outcome:** Species-aware product data connected to diagnostic guidance and curated inventory.
+- **Key Capabilities:** Botanical Knowledge Graph · AI Diagnostic Flow · Integrated Commerce
 ## The Challenge
 
 Kaktüs Doktoru required the creation of an encyclopedic plant dictionary covering approximately 1,800 cactus species and a comprehensive 15-level botanical taxonomy tree. Manually drafting and maintaining scientific content, species information, and care guidelines at this scale posed a severe operational burden that could take years.

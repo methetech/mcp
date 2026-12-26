@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/bilgi-veri-sistemleri/dokuman-ve-dil-zekasi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/knowledge-data/document-language-intelligence/](../../en/services/service-document-language-intelligence.md)  
-> **MCP `doc_id`:** `service-document-language-intelligence` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-document-language-intelligence` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Metin, doküman ve dil yoğun iş akışlarını aranabilir, yapılandırılmış ve incelenebilir bilgi sistemlerine dönüştürün.
 
@@ -62,3 +62,31 @@ Dil modelleri yorumlamaya yardımcı olabilir, ancak sözleşme, sağlık kaydı
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+Yapısal veri çıkarımı, şablon tabanlı OCR farkı, düşük kaliteli taramalar ve Türkçe/İngilizce belge işleme hakkında sorular.
+
+### Hangi tür belgeler yapısal operasyon verisine dönüştürülebilir?
+
+Faturalar, sipariş formları, sözleşmeler, teknik veri sayfaları, akademik makaleler, ürün katalogları ve müşteri yazışmaları dahil tablolu veya taranmış PDF belgeler işlenebilir.
+
+### Yapay zeka destekli yapısal çıkarım klasik şablon tabanlı OCR araçlarından nasıl ayrılır?
+
+Klasik şablon OCR sistemleri bir tedarikçi tablo sütununu kaydırdığında veya PDF düzenini değiştirdiğinde bozulur. Çok kipli çıkarımı katı JSON şemaları ve deterministik matematik kontrolleriyle birleştirmek yeni şablonlara uyum sağlarken kritik rakamları doğrular.
+
+### Finansal veya sözleşme alanlarında çıkarım doğruluğunu nasıl kontrol ediyorsunuz?
+
+Sıkı JSON şema doğrulaması, deterministik çapraz kontroller (satır toplamı kontrolü, tarih/tutar tutarlılığı, vergi numarası biçimi) ve uyuşmazlık durumunda insan inceleme kuyruğuna yönlendirme uyguluyoruz.
+
+### Düşük çözünürlüklü taramalar, el yazısı notlar veya birleştirilmiş çok sayfalı PDF dosyaları nasıl işlenir?
+
+Alım hattı önce sayfaları ayırıp sınıflandırır, okunabilirlik ve alan güven puanını ölçer, çapraz tutarlılık kontrollerini koşar ve okunamayan ya da çelişkili belgeleri otomatik olarak insan doğrulama kuyruğuna aktarır.
+
+### Doküman hatları Türkçe dil yapısını ve karışık TR/EN belgeleri sorunsuz işler mi?
+
+Evet. Türkçe ve İngilizce iş terminolojisi, karakter yapısı, sayı/tarih biçimleri ve çok dilli belge düzenleri üzerinde doğrudan test edilmiş hatlar kuruyoruz.
+
+### Doğrulanmış çıktılar hangi sistemlere aktarılır?
+
+Onaylanan yapısal veriler kaynak sayfa referanslarıyla birlikte temiz API bağlantıları üzerinden doğrudan ERP, veritabanı, muhasebe yazılımı veya inceleme panelinize aktarılır.

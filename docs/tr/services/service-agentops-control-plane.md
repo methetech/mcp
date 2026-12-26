@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/agentops-ve-yapay-zeka-kontrol-duzlemi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/ai-operations-control/agentops-control-plane/](../../en/services/service-agentops-control-plane.md)  
-> **MCP `doc_id`:** `service-agentops-control-plane` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-agentops-control-plane` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Dağınık otomasyon yerine açık registry, yönlendirme, politika, kuyruk, kurtarma, kanıt ve durum kontrolleriyle ajan sistemlerini işletin.
 
@@ -62,3 +62,31 @@ Kontrol düzlemi çalıştırmayı koordine eder ve gözlemler. Karşı sistem i
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+Canlı ajan kontrol düzlemi, hazır LLM geçit araçlarından farkı, güvenli kapanma (fail-closed) davranışı ve acil müdahale hakkında sorular.
+
+### AgentOps Kontrol Düzlemi nedir ve bir ekip buna ne zaman ihtiyaç duyar?
+
+Bir kurumda birden fazla ajan, araç veya otonom akış canlıya çıktığında dağınık betikler hızla izlenemez hale gelir. AgentOps Kontrol Düzlemi; kimlik, araç yetkileri, çalışma durumu, denetim günlükleri, acil durdurma anahtarları ve sürüm yönetimini tek merkezde toplar.
+
+### Özel bir AgentOps Kontrol Düzlemi hazır LLM gateway veya gözlemlenebilirlik SaaS araçlarından nasıl ayrılır?
+
+Hazır LLM geçitleri model çağrılarını iyi kaydeder ancak kuruma özel yazma onaylarını, yerel düğüm kilitlerini veya iç ERP/kod deposu yetki sınırlarını yönetemez. Üretim düzeyi kontrol düzlemi telemetriyi gerçek yürütme yetkisiyle birleştirir.
+
+### Tek kontrol düzlemi hem etkileşimli istemcileri hem arka plan ajanlarını yönetebilir mi?
+
+Evet. Araç çağrılarını ve yetki kurallarını ortak bir geçit ve politika katmanından geçirerek hem kullanıcı destekli asistanlarda hem otonom arka plan görevlerinde tutarlı denetim sağlarsınız.
+
+### Kontrol düzleminin kendisinde ağ kesintisi veya bağımlılık arızası olursa ajanlar ne yapar?
+
+Politika doğrulaması erişilemez olduğunda kritik yazma eylemleri varsayılan olarak kapalı konumda (fail-closed) durur; önceden onaylı salt okunur yollar ise kontrollü biçimde operatör uyarısıyla ilerler.
+
+### Canlı bir kontrol düzleminde hangi acil müdahale mekanizmaları bulunur?
+
+Araç bazlı anlık kapatma anahtarları, hız ve bütçe devre kesicileri, anında politika sıkılaştırma, sürüm geri alma ve kuyruk/aktif işlem görünürlüğü yer alır.
+
+### Bu hizmet Git Diff Patcher (GDP) ile nasıl ilişkilidir?
+
+GDP, yazılım ve depo operasyonları için bu kontrol düzlemi disiplininin canlı kanıtıdır. Aynı kesin hedefleme, politika modları ve gözlemlenebilir kanıt mimarisini kurumsal ajan sistemlerine uyarlıyoruz.

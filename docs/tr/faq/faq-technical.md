@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/sss/#technical  
 > **İngilizce Sürüm:** [https://methe.tech/faq/#technical](../../en/faq/faq-technical.md)  
-> **MCP `doc_id`:** `faq-technical` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `faq-technical` · **Koleksiyon:** `faq` · **Güncelleme:** 2026-12-26
 
 11 yanıtlanmış soru: Teknik Detaylar.
 

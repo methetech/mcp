@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/harici-kodlama-ajanlariyla-calismak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/work-with-external-coding-agents/](../../en/help/help-external-agent-runtime.md)  
-> **MCP `doc_id`:** `help-external-agent-runtime` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-external-agent-runtime` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 GDP, yetkili Windows, macOS veya Linux düğümünüz üzerinden desteklenen yerel kodlama ajanı oturumlarına köprü olur. Oturum oluşturmadan veya mesaj göndermeden önce çalışma zamanını ve etkin izinleri kontrol edin.
 
@@ -31,3 +31,5 @@ Yeni talimat göndermek veya çalışan turu iptal etmek için GDP tam oturum ki
 Oturumun oluşturulması, mesajın kabul edilmesi veya ajan turunun tamamlanması, istenen değişikliğin başarıyla gerçekleştiğinin kanıtı değildir. Tur hata, iptal veya eksik işle sonuçlanabilir. Son durumu ve ilgili kullanılabilir çıktıyı okuyun.
 
 GDP Desktop **Inspect** veya **[GDP Web](https://gdp.methe.tech)** üzerinden gerçek depo değişikliklerini, doğrulama komutlarını ve çıkış durumlarını inceleyin. Değişen yolların görevle eşleştiğini doğrulayın, depodaki diğer işleri koruyun ve yalnızca amaçlanmış ve izin verilmişse Git yayını isteyin. Ajan başarısız olursa doğrulanmış ilerlemeyi koruyun, tam oturumun sonucunu netleştirin ve aynı oturuma devam etmeye veya yeni bir sınırlı görev devretmeye karar verin.
+
+> **Yüzey:** `cross-surface` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

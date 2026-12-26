@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/urun-yazilim-muhendisligi/uygulamali-yapay-zeka-sistemleri/  
 > **İngilizce Sürüm:** [https://methe.tech/services/product-software/applied-ai-systems/](../../en/services/service-applied-ai-systems.md)  
-> **MCP `doc_id`:** `service-applied-ai-systems` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-applied-ai-systems` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Genel bir model entegrasyonunun yetmediği ürün ve iş akışları için amaca özel yapay zeka sistemleri.
 
@@ -59,3 +59,31 @@ Yapay zeka bir ürünü otomatik olarak iyileştirmez. Doğruluk, gizlilik, perf
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+Pratik yapay zeka yeteneklerini canlı yazılım ürünlerine entegre etme, özel geliştirme vs SaaS tercihi ve güvenilirlik hakkında sorular.
+
+### Uygulamalı Yapay Zeka Sistemleri Mühendisliği bir sohbet prototipi yapmaktan nasıl ayrılır?
+
+Prototipler uç durumları, gecikme bütçelerini, değerlendirme testlerini ve hata kurtarmayı göz ardı eder. Uygulamalı mühendislikte modeller tip-güvenli sözleşmeler, yetki kontrolleri, geri dönüş yolları ve otomatik testlerle canlı uygulama durumuna bağlanır.
+
+### Hazır bir dikey yapay zeka SaaS aracı almak yerine ne zaman özel Uygulamalı Yapay Zeka Sistemi kurmalıyız?
+
+Standart ve ayrıştırıcı olmayan işlerde hazır SaaS mantıklıdır. Özel Uygulamalı Yapay Zeka Sistemleri; özgün iş verisi, katı alan kuralları, iç ERP/veritabanı yazma akışları veya öngörülebilir birim maliyet rekabet avantajı olduğunda öne çıkar.
+
+### Yapay zeka özelliklerini mevcut backend ve veritabanımıza entegre edebilir misiniz?
+
+Evet. Mevcut API ve veritabanlarınızın etrafında temiz servis sınırları kuruyoruz; böylece yapay zeka akışları çekirdek iş kurallarınızı atlamadan doğrulanmış veriyle çalışır.
+
+### Canlı ürün isteklerinde model zaman aşımı, hız limiti veya bozuk JSON çıktılarını nasıl yönetiyorsunuz?
+
+Canlı uç noktalar sıkı şema doğrulaması, sınırlı tekrar denemesi, yedek model yönlendirmesi, kontrollü geri dönüş durumları ve devre kesicilerle korunur; sağlayıcı aksaklığı çekirdek uygulamayı çökertmez.
+
+### Ticari modeller ile açık ağırlıklı modeller arasında nasıl seçim yapıyorsunuz?
+
+Model seçimini görev karmaşıklığına, gecikme hedefine, veri gizliliği kısıtlarına ve birim maliyete göre belirliyor; sağlayıcı değişikliğine izin veren esnek soyutlama katmanları kuruyoruz.
+
+### Bir yapay zeka özelliğini kullanıcılara açmadan önce kalitesini nasıl doğruluyorsunuz?
+
+Gerçek iş verilerinden oluşturulmuş değerlendirme setleriyle şema uyumu, kaynak tutarlılığı, hata/reddetme davranışı ve yanıt süresini canlıya almadan önce otomatik olarak test ediyoruz.

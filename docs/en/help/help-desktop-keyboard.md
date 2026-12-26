@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/gdp-desktop-keyboard-shortcuts/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-desktop-klavye-kisayollari/](../../tr/help/help-desktop-keyboard.md)  
-> **MCP `doc_id`:** `help-desktop-keyboard` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop-keyboard` · **Collection:** `help` · **Updated:** 2026-12-25
 
 Keyboard shortcuts depend on focus. The installed build's F1 or Ctrl+/ shortcut guide is always authoritative.
 
@@ -23,3 +23,5 @@ In native Windows GDP Desktop, there are three primary sidebar pages: press **Al
 **Ctrl+B** smoothly collapses or expands the sidebar, and **F11** toggles borderless fullscreen. In the Inspect terminal, **Enter** runs the typed command, **Shift+Enter** inserts a newline, **Up/Down** browses command history, **Ctrl+R** runs reverse history search, **Tab** completes commands, **Ctrl+C** cancels or copies according to selection, **Ctrl+F** and **F3** search output, and **Ctrl+L** clears the visible lane without stopping running jobs.
 
 In **Settings**, **Arrow** keys and **Delete** let you navigate and remove Allowed/Blocked command rule chips directly from the keyboard. Review the installed **F1** / **Ctrl+/** guide before using an unfamiliar shortcut, because several bindings depend on which pane holds focus.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/bilgi-veri-sistemleri/bilgi-ve-erisim-sistemleri/  
 > **İngilizce Sürüm:** [https://methe.tech/services/knowledge-data/knowledge-retrieval/](../../en/services/service-knowledge-retrieval.md)  
-> **MCP `doc_id`:** `service-knowledge-retrieval` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-knowledge-retrieval` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Uygulamaları ve yapay zeka iş akışlarını, kaynağı ve güncelliği izlenebilen onaylı bilgiyle buluşturan erişim sistemleri.
 
@@ -62,3 +62,31 @@ RAG doğru çıktıyı garanti etmez. Kaynak kapsamı, erişim kalitesi, izinler
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+Hibrit BM25 + vektör RAG mimarisi, yalnızca vektör veritabanı sınırları, kaynak yoksa yanıt vermeme kuralı ve erişim yetkileri hakkında sorular.
+
+### Sadece vektör aramasına dayalı basit RAG kurulumları kurumsal belgelerde neden sıkça yetersiz kalır?
+
+Salt vektör benzerliği ürün kodlarını, madde numaralarını, kesin terimleri ve güncel revizyonları kolayca kaçırabilir. Canlı Bilgi ve Erişim Sistemleri; kelime bazlı arama (BM25), anlamsal vektörler, meta veri filtreleme ve yeniden sıralamayı birlikte kullanır.
+
+### Hibrit BM25 + vektör ve yeniden sıralama (rerank) yapısı yalnızca Pinecone benzeri salt vektör aramasına göre neden daha isabetlidir?
+
+Salt vektör araması genel anlamı yakalar ama kesin parça kodlarında, mevzuat maddelerinde ve nadir teknik terimlerde ıskalayabilir. Kelime bazlı BM25 eşleşmesini vektör araması, meta veri filtreleri ve rerank katmanıyla birleştirmek gerçek kurumsal belgelerde isabeti belirgin biçimde yükseltir.
+
+### Kaynak belgeler güncellendiğinde dizinlerin bayat kalmasını nasıl önlüyorsunuz?
+
+Belge özetleri, sürüm meta verileri ve güncelleme/silme tetikleyicilerine bağlı artımlı indeksleme hatları kuruyoruz; böylece yürürlükten kalkmış belgeler yanıtlara karışmaz.
+
+### Bilgi tabanında bir soruyu yanıtlayacak yeterli kanıt bulunmadığında sistem ne yapar?
+
+Arama hattında minimum ilgililik eşikleri ve açık çekimser kalma kuralları uygulanır; ilgisiz parçalardan yanıt uydurmak yerine doğrulanmış kaynak bulunamadığı net biçimde bildirilir.
+
+### Üretilen yanıtlar her zaman tam kaynak belgeye ve bölüme bağlanabilir mi?
+
+Evet. Her bilgi parçası belge kimliği, bölüm başlığı ve sürüm bilgisiyle saklanır; böylece dayanaksız metin yerine doğrulanabilir kaynak atıflı yanıtlar üretilir.
+
+### Departman veya müşteri bazlı belge yetkileri arama sırasında nasıl korunur?
+
+Erişim yetki listeleri belge meta verisiyle birlikte dizinlenir ve herhangi bir parça modele ulaşmadan önce sorgu katmanında kesin olarak filtrelenir.

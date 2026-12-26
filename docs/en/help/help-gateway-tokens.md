@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/understand-gdp-gateway-tokens/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-gateway-token-kullanimini-anlamak/](../../tr/help/help-gateway-tokens.md)  
-> **MCP `doc_id`:** `help-gateway-tokens` · **Updated:** 2026-12-07
+> **MCP `doc_id`:** `help-gateway-tokens` · **Collection:** `help` · **Updated:** 2026-12-07
 
 GDP Gateway Tokens describe managed Gateway usage, not AI model tokens or local execution permission. Check your remaining quota and the status of existing work before repeating a request.
 
@@ -29,3 +29,5 @@ Keep requested data focused on the repository, files and evidence needed for the
 ## Separate usage from local proof
 
 Quota availability does not authorize local execution, repository access, or publication. A reserved or settled amount does not prove that a patch was applied, a check passed, or a commit was pushed. Verify the selected workspace and the corresponding operation evidence in GDP Desktop.
+
+> **Surface:** `cloud` · **Category:** `reference` · **Source Reviewed:** 2026-12-07

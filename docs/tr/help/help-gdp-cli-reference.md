@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-cli-komut-referansi/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/gdp-cli-command-reference/](../../en/help/help-gdp-cli-reference.md)  
-> **MCP `doc_id`:** `help-gdp-cli-reference` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-gdp-cli-reference` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
 
 Windows, macOS ve Linux’ta desteklenen tüm gdp alt komutları, genel bayraklar (--json, --quiet, --no-color) ve sıfır TCP’li yerel IPC aktarım sınırları.
 
@@ -89,3 +89,5 @@ gdp wsl-broker list | status | grant | revoke
 gdp app-bridge list | grant <app_id> [--repo <id>] [--no-code-exec] | revoke <app_id>
 gdp completion powershell | bash | zsh
 ```
+
+> **Yüzey:** `cross-surface` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-26

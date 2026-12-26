@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/onerilen-degisikligi-inceleme/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/review-a-proposed-change/](../../en/help/help-review-change.md)  
-> **MCP `doc_id`:** `help-review-change` · **Güncelleme:** 2026-12-07
+> **MCP `doc_id`:** `help-review-change` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-07
 
 GDP Desktop’ta doğru depo sekmesini açın ve yamanın gelen iş kuyruğundan çalışma ağacına geçişini takip edin.
 
@@ -27,3 +27,19 @@ Gelen kaydı reddetmek, diske yazılmış değişikliği geri almaktan farklıd�
 
 1. Değişen dosyaları Uncommitted Changes altında açıp Diff Preview’u okuyun. Yalnızca seçili dosyaları uyguladıysanız gelenler arasında nelerin kaldığını kontrol edin.
 2. Değişiklik doğrulama gerektiriyorsa çalıştırılan komutu ve çıkış durumunu sonuçtan okuyun. Yama uygulanmış olsa bile önerilen kontrol hâlâ kuyrukta olabilir.
+
+## Platforma Özgü Notlar (Windows, macOS ve Linux)
+
+### Windows (GDP Desktop + Node)
+
+- GDP Desktop İncele’de herhangi bir farka veya gelen yamaya sağ tıklayıp **Patch Doctor (Ön Kontrol)** çalıştırabilir, seçili dosyaları uygulayabilir veya reddedebilirsiniz — aynı incelemeyi GDP Web’de de yapabilirsiniz (sağa kaydırın).
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Gelen yamalar, GDP Web İncele ekranında Patch Doctor çalıştırıp Uygula diyene kadar (veya sınırlı otomasyon politikası izin verene kadar) Mac’inizde kuyrukta bekleyen (henüz uygulanmamış — `queued=true, applied=false`) durumda kalır.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Linux düğümünüzdeki gelen farkları inceleyin, çevrimdışı Patch Doctor ön doğrulamasını çalıştırın ve dosya yazımlarını doğrudan GDP Web İncele ekranından onaylayın veya reddedin.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

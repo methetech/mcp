@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/linux-setup-systemd-and-bubblewrap/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/linux-kurulum-systemd-ve-bubblewrap/](../../tr/help/help-linux-install-and-systemd.md)  
-> **MCP `doc_id`:** `help-linux-install-and-systemd` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-linux-install-and-systemd` · **Collection:** `help` · **Updated:** 2026-12-26
 
 Complete Linux setup guide covering ~/.local/opt/gdp installation, hardened user systemd unit, bubblewrap/Landlock isolation, user-private AF_UNIX sockets, and GDP Web.
 
@@ -40,3 +40,5 @@ When running on a Linux desktop environment (GNOME, KDE Plasma, or Wayland/X11 s
 - **Autostart tray and `gdp://` links:** `install.sh` installs `~/.config/autostart/gdp-tray.desktop` and registers `~/.local/share/applications/gdp-protocol.desktop` via `xdg-mime` for `x-scheme-handler/gdp` so browser account sign-in links route back cleanly to `gdp-control --protocol-url`.
 - **Full workbench via GDP Web:** Open `https://gdp.methe.tech` to inspect diffs, review incoming patches, run checks, and toggle automation brakes backed by your local Linux `gdp-node.service`.
 - **Upgrade without losing state:** Download the latest Linux `.tar.gz` and re-run `./install.sh`. The installer stops `gdp-node.service` and `gdp-tray` gracefully, replaces ELF binaries atomically under `~/.local/opt/gdp`, reloads `systemd`, and restarts the service while keeping your approved repositories and policies intact.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-26

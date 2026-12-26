@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/izin-verilen-ve-engellenen-komutlari-yonetmek/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/manage-allowed-and-blocked-commands/](../../en/help/help-desktop-command-rules.md)  
-> **MCP `doc_id`:** `help-desktop-command-rules` · **Güncelleme:** 2026-12-07
+> **MCP `doc_id`:** `help-desktop-command-rules` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-07
 
 İzin Verilen Komutlar (Allowed Commands) ve Engellenen Komutlar (Blocked Commands) listeleri bir GDP Desktop kurulumundaki tüm depolara uygulanır; profil veya depo başına ayrı değildir.
 
@@ -30,3 +30,5 @@ Gereken en dar komut başlangıcını kullanın. İzin listesi eşleşmesi yaln�
 
 İncelediğiniz tek elle komut için Çalıştır’ı (Run), bekleyen önerilen kontroller için Tümünü Çalıştır’ı (Run All) kullanın. Her komutun kendi sonucunu okuyun. Politika tarafından engellenen komut çalıştırılmamıştır; çalıştırma sonrasındaki sıfır dışı çıkış kodu komutun çalıştığını ve hata bildirdiğini gösterir.
 Her Zaman Çalıştır (Always Run) bütün önerilen kontrolleri sessizce çalıştıran bir kısayol değildir; seçili komutu veya kontrolü şimdi çalıştırır ve yalnızca başarılı yürütme ile politika doğrulamasından sonra izin başlangıcı ekler.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

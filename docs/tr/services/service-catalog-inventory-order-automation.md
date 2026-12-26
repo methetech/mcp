@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/cozumler/ticaret/katalog-stok-siparis-otomasyonu/  
 > **İngilizce Sürüm:** [https://methe.tech/solutions/commerce/catalog-inventory-order-automation/](../../en/services/service-catalog-inventory-order-automation.md)  
-> **MCP `doc_id`:** `service-catalog-inventory-order-automation` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-catalog-inventory-order-automation` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Katalog, stok ve sipariş akışlarını source ownership, idempotency, reconciliation ve exception yönetimiyle otomatikleştirin.
 
@@ -68,3 +68,31 @@ Ekobol uygun operasyon akışlarını destekleyebilir ancak zorunlu değildir.
 ## Başlangıç
 
 Ürün, stok ve sipariş bilgisini tutan sistemleri ve mevcut durumlarının nerede ayrıştığını gösteren örnekleri getirebilirsiniz.
+
+## Sıkça Sorulan Sorular
+
+Aşırı satış önleme, Logo/Mikro/Paraşüt ERP entegrasyonu, paket/set ürün stok hesabı ve katalog normalizasyonu hakkında sorular.
+
+### Mağaza, depo ve pazaryerleri arasında stok hareket ederken aşırı satışı nasıl engelliyorsunuz?
+
+Ödeme anında atomik stok rezervasyonu, bağlı kanallara hızlı olay aktarımı, güvenlik tamponları ve düzenli mutabakat taramalarıyla tek yetkili stok kaynağı kuruyoruz.
+
+### Stok ve sipariş otomasyonunu Logo, Mikro veya Paraşüt gibi ERP ve ön muhasebe yazılımlarıyla bağlayabilir misiniz?
+
+Evet. Ana veri sahipliği netleştirilmiş, çakışma kuyruklu ve otomatik mutabakatlı API veya toplu senkronizasyon köprüleriyle stok, e-fatura ve sipariş durumlarını Logo, Mikro veya Paraşüt ile uyumlu tutuyoruz.
+
+### Paket (bundle), set ve ortak bileşenli ürünlerde stok sayım hatasını nasıl önlüyorsunuz?
+
+Set ürünlerin satılabilir stoğu alt bileşenlerin gerçek stoğundan dinamik hesaplanır; tek bir bileşen veya set satıldığında bağlı mağaza ve pazaryerlerindeki kalan adetler atomik olarak güncellenir.
+
+### Yapay zeka dağınık tedarikçi kataloglarını ve varyant özelliklerini güvenli biçimde temizleyebilir mi?
+
+Evet, sıkı şema doğrulaması altında. Yapay zeka kategori eşleştirme, özellik normalizasyonu ve eksik alan tespitini hızlandırırken SKU, barkod ve marj kuralları yayın öncesi deterministik olarak doğrulanır.
+
+### Sipariş karşılama sürecinin hangi adımları güvenilir biçimde otomatize edilebilir?
+
+Çoklu kanal siparişlerinin tek formatta toplanması, depo veya kargo yönlendirmesi, kargo takip durumlarının kanallara geri yazılması ile iptal/iade stok güncellemeleri otomatize edilebilir.
+
+### Hem ERP hem mağaza aynı ürün kaydını güncellerse veri çakışması nasıl yönetilir?
+
+Alan bazlı net veri sahipliği tanımlanır (örneğin stok ve vergi kodu ERP tarafında, ürün açıklaması ticaret tarafında) ve beklenmedik çakışmalar sessiz ezilmek yerine uyarı üreten inceleme kuyruğuna alınır.

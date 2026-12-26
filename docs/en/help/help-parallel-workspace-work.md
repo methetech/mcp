@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/coordinate-parallel-work-in-gdp/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdpde-paralel-calismayi-koordine-etmek/](../../tr/help/help-parallel-workspace-work.md)  
-> **MCP `doc_id`:** `help-parallel-workspace-work` · **Updated:** 2026-12-06
+> **MCP `doc_id`:** `help-parallel-workspace-work` · **Collection:** `help` · **Updated:** 2026-12-06
 
 Parallel work can reduce unnecessary waiting, but each task, repository scope, operation and result must remain independently identifiable.
 
@@ -33,3 +33,5 @@ Parallel scheduling is not guaranteed admission or completion. Read the individu
 When an operation is pending or its outcome is uncertain, leave that exact mutation scope alone until its receipt or postcondition can be checked. Continue independent work only where it cannot conflict. Do not submit identical mutations to fill the waiting time.
 
 Review the combined changes and run the appropriate integration checks before requesting publication. Select only the intended commit paths and preserve uncommitted changes belonging to another task. Save material decisions, verified results and the next action in a checkpoint for each ongoing Lane. Confirm the actual deployment or other requested outcome separately from Git publication.
+
+> **Surface:** `cross-surface` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

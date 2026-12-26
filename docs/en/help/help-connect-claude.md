@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/connect-claude-to-gdp/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/claudeu-gdpye-baglamak/](../../tr/help/help-connect-claude.md)  
-> **MCP `doc_id`:** `help-connect-claude` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-connect-claude` · **Collection:** `help` · **Updated:** 2026-12-25
 
 Local GDP work does not require an account. Claude remote connectors use the public GDP MCP endpoint and link directly to your signed-in Windows, macOS, or Linux GDP node.
 
@@ -27,3 +27,19 @@ For an individual Free, Pro, Max, or Ultra account, open **Customize → Connect
 In the conversation, use the **+ menu → Connectors** to enable **Git Diff Patcher**. Refresh tool discovery if GDP tools are missing. List the available devices and workspaces, then select the exact GDP node and repository workspace. Begin with a read-only `git_status` check when available.
 
 If the connector is authorized but your repository is missing, confirm GDP is running, signed in with the same Me the Tech account, and that the folder is approved. Verify incoming patches, working-tree diffs, and terminal results directly in GDP Desktop **Inspect** or **[GDP Web](https://gdp.methe.tech)**—connector authorization alone never proves a local change ran.
+
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Add Claude using the single canonical endpoint `https://mcp.methe.tech/gdp/mcp` (Desktop handoff or account-linked OAuth), confirm allowed tools in Settings → **MCP Tools**, and inspect receipts in GDP Web **Gateway Activity** (swipe right).
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Connect Claude to `https://mcp.methe.tech/gdp/mcp` with your macOS Menu Bar runtime Online, select your Mac node if you have multiple devices, and verify tool receipts in GDP Web **Gateway Activity**.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Connect Claude to `https://mcp.methe.tech/gdp/mcp` while your Linux `gdp-node` service is Online, then confirm exact node targeting and receipts in GDP Web **Gateway Activity**.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

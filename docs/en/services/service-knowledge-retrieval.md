@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/knowledge-data/knowledge-retrieval/  
 > **Turkish Version:** [https://methe.tech/hizmetler/bilgi-veri-sistemleri/bilgi-ve-erisim-sistemleri/](../../tr/services/service-knowledge-retrieval.md)  
-> **MCP `doc_id`:** `service-knowledge-retrieval` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-knowledge-retrieval` · **Collection:** `services` · **Updated:** 2026-12-26
 
 Build retrieval systems that connect applications and AI workflows to approved knowledge with provenance, freshness, and measurable search quality.
 
@@ -62,3 +62,31 @@ RAG does not guarantee factual output. Source coverage, retrieval quality, permi
 ## Start
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
+
+## Frequently Asked Questions
+
+Questions on hybrid BM25 plus vector RAG, standalone vector DB limits, abstention rules, citations, and access-controlled search.
+
+### Why does naive vector-only RAG often fail on technical or business documents?
+
+Pure vector similarity frequently misses exact SKU codes, legal clause numbers, product identifiers, and recent updates. Production Knowledge & Retrieval combines lexical search (BM25), semantic embeddings, metadata filtering, reranking, and freshness pipelines.
+
+### How does hybrid BM25 plus vector search with reranking compare to standalone Pinecone-only RAG?
+
+Vector-only databases capture broad semantic meaning but struggle with exact part numbers, rare Turkish/English terms, and clause references. Pairing lexical BM25 matching with dense embeddings, metadata filters, and reranking materially improves precision on enterprise corpora.
+
+### How do you keep indexed knowledge synchronized when source documents change?
+
+We build incremental ingestion pipelines tied to document checksums, version metadata, and deletion/update webhooks so stale or retired policies stop surfacing in answers.
+
+### What happens when the knowledge base does not contain enough evidence to answer a question?
+
+Retrieval pipelines enforce minimum relevance thresholds and explicit abstention rules so the system reports that no verified source was found rather than fabricating an answer from weak or unrelated passages.
+
+### Can answers always link back to the exact source document and section?
+
+Yes. Every retrieved chunk preserves provenance metadata (document ID, section, revision, timestamp), enabling verifiable inline citations rather than ungrounded answers.
+
+### How do you enforce department or customer-level permissions during retrieval?
+
+Access control lists are indexed alongside document metadata and enforced strictly at query time before any passage is passed to the ranking or generation layer.

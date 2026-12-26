@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-geri-alma-gecmisini-kullanmak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/use-gdp-rollback-history/](../../en/help/help-rollback-history.md)  
-> **MCP `doc_id`:** `help-rollback-history` · **Güncelleme:** 2026-12-06
+> **MCP `doc_id`:** `help-rollback-history` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-06
 
 Inspect’te geri alma, GDP yamasının kapsadığı dosyaları uygulama öncesindeki hâline döndürebilir. Önce o dosyalarda sonradan yaptığınız düzenlemeleri kontrol edin.
 
@@ -28,3 +28,5 @@ concurrent_modification bildirilirse etkilenen dosya yollarını okuyun ve sonra
 2. Incoming Patch Files bölümüne bakın. Geri alınan yama yeniden incelemeye açılabilir. Tekrar uygulamadan önce incelemek mi, reddetmek mi istediğinize karar verin. Yerel anlık görüntüyü geri yüklemek uzak Git commit’ini tersine çevirmez veya dağıtımı geri almaz; değişiklik yayımlandıysa bu hedefleri ayrı doğrulayın.
 
 > GDP’nin geri alma işlemini uygulanmış GDP yaması için kullanın. Discard, yerel Git değişikliklerini etkiler ve kapsamı daha geniş olabilir.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

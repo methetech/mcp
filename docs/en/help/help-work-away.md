@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/keep-work-moving-while-you-are-away/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/bilgisayar-basinda-degilken-ilerlemeye-devam-etme/](../../tr/help/help-work-away.md)  
-> **MCP `doc_id`:** `help-work-away` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-work-away` · **Collection:** `help` · **Updated:** 2026-12-25
 
 Review your effective automation policy, approved repositories, and Emergency Pause before stepping away—and supervise or pause live work from GDP Web on any device.
 
@@ -21,3 +21,19 @@ A running local worker and an eligible queue item are separate conditions. Verif
 ## Read the results when you return
 
 Open the intended repository in **Inspect** or **GDP Web**. Compare incoming items, the working-tree diff, and each individual check run's exit status and output. Reconcile any uncertain operation using its exact receipt before retrying, and verify Git publication or external deployments separately. Unattended automation never authorizes arbitrary actions outside your approved repository scope and local security boundaries.
+
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Set your bounded automation envelope in GDP Desktop before stepping away, then supervise execution or hit **Emergency Pause** remotely from GDP Web on any desktop or phone (swipe right).
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- Keep the macOS Menu Bar runtime active while away and use GDP Web **Settings** to monitor live policy state or trigger asymmetric safety brakes (Pause / downgrade automation) instantly.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- With `systemd --user` keeping `gdp-node` running cleanly on Linux, GDP Web **Settings** gives you remote visibility and one-click Emergency Pause across every approved repository.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

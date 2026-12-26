@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/autonomous-systems/browser-legacy-automation/  
 > **Turkish Version:** [https://methe.tech/hizmetler/otonom-sistemler/tarayici-ve-eski-sistem-is-akisi-otomasyonu/](../../tr/services/service-browser-legacy-automation.md)  
-> **MCP `doc_id`:** `service-browser-legacy-automation` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-browser-legacy-automation` · **Collection:** `services` · **Updated:** 2026-12-26
 
 Automate work trapped in portals, desktop surfaces, and legacy systems when a clean API is unavailable or incomplete.
 
@@ -60,3 +60,31 @@ UI automation is inherently more sensitive to interface changes than stable API 
 ## Start
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
+
+## Frequently Asked Questions
+
+Questions on automating web portals and legacy interfaces, Playwright versus enterprise RPA suites, and strict anti-bot/2FA boundaries.
+
+### When is Browser & Legacy Workflow Automation the right approach?
+
+Browser & Legacy Workflow Automation is the pragmatic bridge when critical partner portals, government forms, supplier backends, or legacy ERP tools offer no API or prohibit database integration, yet consume hours of repetitive manual entry every week.
+
+### How does modern Playwright-based automation compare to traditional RPA suites like UiPath or Automation Anywhere?
+
+Traditional RPA suites often bring steep per-bot licensing, heavy virtual-desktop overhead, and brittle screen-recorder maintenance. Version-controlled Playwright and API-first hybrid runners lower licensing overhead, support automated Git testing, and integrate cleanly with cloud pipelines.
+
+### How do you keep browser automation from breaking every time a portal changes layout?
+
+We rely on semantic anchors, structural state checks, explicit post-action verification, and controlled fallback diagnostics instead of brittle pixel coordinates, and alert immediately when an upstream screen contract changes.
+
+### What happens if an external portal adds a CAPTCHA, changes login policy, or restricts automated runs?
+
+Automated runners never bypass CAPTCHAs, anti-bot gates, or unauthorized access controls. When a portal introduces a new gate, the runner halts cleanly at its checkpoint and alerts an authorized operator to authenticate or move to a supported export path.
+
+### How are credentials, sessions, and security handled for automated browser runs?
+
+Runs execute inside isolated browser profiles with scoped credentials, strict domain allowlists, and full action audit trails so every portal interaction stays traceable and tightly bounded.
+
+### Can browser automation pause for 2FA or human review before final submission?
+
+Yes. Sensitive flows can prepare data, fill forms, validate totals, and pause cleanly at a human checkpoint for authentication or final submission approval.

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/blogum/google-antigravity-kullanim-kilavuzu-2026/  
 > **İngilizce Sürüm:** [https://methe.tech/blog/google-antigravity-user-manual-2026/](../../en/blog/blog-google-antigravity-user-manual-2026.md)  
-> **MCP `doc_id`:** `blog-google-antigravity-user-manual-2026` · **Güncelleme:** 2026-04-13
+> **MCP `doc_id`:** `blog-google-antigravity-user-manual-2026` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-04-13
 
 Google Antigravity, otonom ajanların planlama adımları üzerinden editörden terminale kadar tüm geliştirme döngüsünü bizzat yürüttüğü, yazılım projelerimi bir mimari katmandan yönetmemi sağlayan merkezi bir görev kontrol merkezidir.
 

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-cloud-kullanim-ve-kuyrugunu-anlamak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/understand-gdp-cloud-usage-and-queue/](../../en/help/help-usage-and-queue.md)  
-> **MCP `doc_id`:** `help-usage-and-queue` · **Güncelleme:** 2026-12-07
+> **MCP `doc_id`:** `help-usage-and-queue` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-07
 
 Cloud kullanımı, barındırılan işin durumu ve Inspect’teki yerel kuyruk akışın farklı bölümleridir. Yeniden denemeden önce bekleme nedenini okuyun.
 
@@ -21,3 +21,5 @@ Güncel kaynak ölçüm modelinde Gateway Token hem veriyi hem de altyapı çal�
 ## Yerel sonucu Inspect’te doğrulayın
 
 Desktop’ta hedef depoyu açın. Öneriyi Incoming Patch Files bölümünden, uygulanan değişiklikleri diff’ten ve kontrolleri terminalden doğrulayın. Kullanım sayacı veya Cloud işinin durumu, yerelde dosya değiştiğini ya da kontrolün geçtiğini tek başına göstermez.
+
+> **Yüzey:** `cloud` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-07

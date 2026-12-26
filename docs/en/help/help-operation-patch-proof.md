@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/verify-operations-and-patches-with-gdp-proof/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-proof-ile-operation-ve-patch-dogrulamak/](../../tr/help/help-operation-patch-proof.md)  
-> **MCP `doc_id`:** `help-operation-patch-proof` · **Updated:** 2026-12-07
+> **MCP `doc_id`:** `help-operation-patch-proof` · **Collection:** `help` · **Updated:** 2026-12-07
 
 Start with the exact repository and operation. The patch result, command result, and optional MCP proof each answer a different question.
 
@@ -32,3 +32,5 @@ If prove_patch is available, use the incoming_id and exact lowercase SHA-256 con
 
 1. Compare the latest working-tree diff and the check output with the outcome you expected.
 2. If evidence is incomplete, find the missing apply or check result before retrying. One passing command cannot substitute for a full patch apply record.
+
+> **Surface:** `cross-surface` · **Category:** `reference` · **Source Reviewed:** 2026-12-07

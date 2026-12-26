@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/solutions/commerce/platform-engineering/  
 > **Turkish Version:** [https://methe.tech/cozumler/ticaret/platform-muhendisligi/](../../tr/services/service-commerce-platform-engineering.md)  
-> **MCP `doc_id`:** `service-commerce-platform-engineering` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-commerce-platform-engineering` · **Collection:** `services` · **Updated:** 2026-12-26
 
 Build commerce platforms around clear catalog, inventory, order, customer and integration contracts rather than isolated storefront features.
 
@@ -68,3 +68,31 @@ Ekobol may support delivery where its product capabilities fit. It is not requir
 ## Start
 
 Bring the platforms you use today, the systems that own commerce data and the operational problems you want to remove.
+
+## Frequently Asked Questions
+
+Questions on storefront architecture, choosing between Shopify/ikas/Ticimax/WooCommerce and custom headless, and keeping mobile speed intact.
+
+### When should a commerce brand invest in custom Platform Engineering versus off-the-shelf templates?
+
+When theme hacks and conflicting plugins cause slow load times, broken catalog logic, fragile checkout flows, or painful ERP/marketplace sync. Clean platform engineering replaces patchwork plugins with explicit storefront and backend contracts.
+
+### How do you decide between Shopify, ikas, Ticimax, WooCommerce, and a custom headless storefront?
+
+Hosted platforms like Shopify, ikas, or Ticimax fit teams with standard retail workflows who prioritize quick launch and minimal ops. Custom or headless storefronts earn their keep when complex B2B pricing, custom ERP rules, extreme speed, or proprietary buyer flows outgrow platform limits.
+
+### Do you build custom storefronts, headless architectures, or work with existing platforms?
+
+We match the architecture to your team size and operational complexity, whether building a lean high-speed custom storefront on modern edge infrastructure or stabilizing and extending an existing commerce core.
+
+### How do you keep third-party marketing scripts and tracking pixels from hurting storefront Core Web Vitals?
+
+We audit script necessity, shift eligible conversion events to server-side pipelines, defer non-critical third-party tags cleanly, and enforce page-weight budgets so marketing updates never silently degrade mobile speed.
+
+### How do you keep product, variant, pricing, and inventory state consistent across the platform?
+
+We define a single authoritative schema for catalog and inventory state with strict API validation and idempotent sync jobs so the storefront, admin, and external channels never drift out of sync.
+
+### How do you ensure fast mobile performance under campaign traffic spikes?
+
+Edge caching for catalog and landing pages, minimal client JavaScript, optimized responsive media, and decoupled checkout/order APIs prevent campaign bursts from taking down browsing.

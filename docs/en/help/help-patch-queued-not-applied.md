@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/patch-is-queued-but-not-applied/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/patch-kuyruga-alindi-ama-uygulanmadi/](../../tr/help/help-patch-queued-not-applied.md)  
-> **MCP `doc_id`:** `help-patch-queued-not-applied` · **Updated:** 2026-12-06
+> **MCP `doc_id`:** `help-patch-queued-not-applied` · **Collection:** `help` · **Updated:** 2026-12-06
 
 Open the target repository in GDP Desktop and follow the patch from Incoming Patch Files to the working tree.
 
@@ -28,3 +28,5 @@ Open the target repository in GDP Desktop and follow the patch from Incoming Pat
 
 1. If the connector timed out or reported a failure, check both Incoming Patch Files and the current diff first. Preserve the original incoming ID or capability operation ID when returned. Use inspect_operation when available; for a cloud timeout follow the exact node-scoped receipt lookup described in the operation proof guide. A missing result does not prove the submission never happened.
 2. Continue with the existing item if it is still waiting. If the status bar reports an apply error, use the rejected-patch guide to diagnose it.
+
+> **Surface:** `desktop` · **Category:** `troubleshooting` · **Source Reviewed:** 2026-12-07

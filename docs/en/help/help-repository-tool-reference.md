@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/gdp-repository-tool-reference/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-repository-arac-referansi/](../../tr/help/help-repository-tool-reference.md)  
-> **MCP `doc_id`:** `help-repository-tool-reference` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-repository-tool-reference` · **Collection:** `help` · **Updated:** 2026-12-25
 
 Tool availability depends on your connection, local GDP node capabilities, and selected workspace. Rely on the live tools discovered for your current session.
 
@@ -42,3 +42,5 @@ Use `probe_git_publication_admission` to check publication readiness, `request_g
 On a hosted connection using `gdp-capability/1`, use `select_gdp_node` to choose the exact device and workspace. When the tool reports `routing_enforced` and Signed Execution Context support, the Gateway cryptographically binds routed work to that exact device and workspace.
 
 Before sending a local request, verify the active selection with `get_selected_gdp_node`. Re-verify after switching devices, repositories, or client sessions. `compile_invocation_plan` runs a static dry run of up to 12 proposed calls without invoking tools; `execute_plan` runs one to eight independently exposed read-only calls in a bounded batch. Always check `all_ok`, `requested_output_complete`, and partial-source flags before trusting a batch output—static validation never replaces local approval or post-execution evidence.
+
+> **Surface:** `cross-surface` · **Category:** `reference` · **Source Reviewed:** 2026-12-07

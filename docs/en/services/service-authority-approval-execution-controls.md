@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/ai-operations-control/authority-approval-execution-controls/  
 > **Turkish Version:** [https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yetki-onay-ve-calistirma-kontrolleri/](../../tr/services/service-authority-approval-execution-controls.md)  
-> **MCP `doc_id`:** `service-authority-approval-execution-controls` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-authority-approval-execution-controls` · **Collection:** `services` · **Updated:** 2026-12-26
 
 Define when an AI system may act, what scope it may use, when authority expires, and how uncertain effects are handled.
 
@@ -64,3 +64,31 @@ This service is not penetration testing, red teaming, SOC work, or general cyber
 ## Start
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
+
+## Frequently Asked Questions
+
+Questions on least-privilege tool scoping, deterministic controls versus guardrail classifiers, prompt-injection defense, and approval fatigue.
+
+### Why are system prompt instructions not enough to enforce AI security?
+
+Prompts are advisory and vulnerable to prompt injection or model mistakes. Real security enforces permissions outside the model: typed tool boundaries, scoped credentials, deterministic policy checks, and explicit approval gates before side effects run.
+
+### How do deterministic execution controls compare to guardrail classifiers like Llama Guard or prompt filters?
+
+Classifier guardrails add useful content moderation but remain probabilistic and bypassable under adversarial inputs. Deterministic execution controls enforce hard non-bypassable permissions, allowlists, schema bounds, and human sign-off outside the model.
+
+### How do you structure tiered approval policies for different risk levels?
+
+Read-only inspection can proceed freely within authorized scopes, reversible drafts can run with audit logging, and high-impact actions (payments, deletes, external sends, production writes) require explicit human confirmation on exact parameters.
+
+### How do you handle time-sensitive approvals without creating approval fatigue or blocking urgent workflows?
+
+Approvals are scoped strictly to irreversible or high-value actions, presented with exact diffs and risk summaries in concise prompts, and configured with safe timeout defaults that fail closed rather than auto-approving.
+
+### How do you protect agents that read untrusted external emails, web pages, or documents?
+
+We treat all external content strictly as untrusted data, strip implicit tool escalation paths, validate outbound targets against allowlists, and require out-of-band confirmation before untrusted inputs can trigger state changes.
+
+### Can these controls integrate with our existing identity provider and RBAC roles?
+
+Yes. Execution authority maps directly to user identity and least-privilege roles rather than giving an AI agent a single shared admin key.

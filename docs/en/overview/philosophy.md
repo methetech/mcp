@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/about/philosophy/  
 > **Turkish Version:** [https://methe.tech/hakkimda/felsefem/](../../tr/overview/philosophy.md)  
-> **MCP `doc_id`:** `philosophy` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `philosophy` · **Collection:** `philosophy` · **Updated:** 2026-12-26
 
 The 'Me' in Me the Tech is actually you. Discover the philosophy behind my approach; where technology exists to serve your vision.
 

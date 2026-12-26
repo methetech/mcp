@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/privacy-policy/  
 > **Turkish Version:** [https://methe.tech/gizlilik-politikasi/](../../tr/legal/legal-privacy.md)  
-> **MCP `doc_id`:** `legal-privacy` · **Updated:** 2026-07-16
+> **MCP `doc_id`:** `legal-privacy` · **Collection:** `legal` · **Updated:** 2026-07-16
 
 Your data is not a commodity. It is a responsibility I take seriously.
 

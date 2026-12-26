@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/autonomous-systems/human-agent-operating-models/  
 > **Turkish Version:** [https://methe.tech/hizmetler/otonom-sistemler/insan-ve-ajan-isletim-modeli-muhendisligi/](../../tr/services/service-human-agent-operating-models.md)  
-> **MCP `doc_id`:** `service-human-agent-operating-models` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-human-agent-operating-models` · **Collection:** `services` · **Updated:** 2026-12-26
 
 Define who owns work when people and AI systems share tasks, authority, context, review, and recovery.
 
@@ -64,3 +64,31 @@ This is systems and operating-model engineering. It is not employment-law advice
 ## Start
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
+
+## Frequently Asked Questions
+
+Questions on team roles, replacing shadow AI with formal governance, approval handoffs, and preventing reviewer bottlenecks.
+
+### Why does introducing AI agents require changing the operating model, not just installing tools?
+
+When teams drop AI tools onto unchanged processes, people either ignore them or spend more time checking noisy outputs than doing the work. A clear operating model defines who owns prompts, what agents can draft versus execute, and how exceptions escalate.
+
+### How does a structured Human-Agent Operating Model differ from ad-hoc shadow AI usage across departments?
+
+Shadow AI scatters company data across personal chat accounts with zero audit trail or shared quality standards. A formal Human-Agent Operating Model pairs approved tooling with explicit draft-versus-execute boundaries and accountable process owners.
+
+### How do you decide which actions stay human-approved versus automated?
+
+We classify every workflow action by reversibility, financial or reputational impact, and verifiability. Reversible, verifiable work can run with bounded autonomy, while irreversible or policy-sensitive actions keep explicit human sign-off.
+
+### How do you handle reviewer bottlenecks when human-in-the-loop queues grow too large?
+
+We measure review queue latency and agreement rates over time. High-agreement, low-risk patterns move to concise batch-review summaries or narrower automated thresholds so human attention stays focused on genuine exceptions.
+
+### What does a good human-agent handoff look like?
+
+Instead of dumping raw chat transcripts, the agent hands over a structured summary: what was checked, what changed, what evidence passed, and the exact decision required from the human reviewer.
+
+### Do you help train our team on the new workflow boundaries?
+
+Yes. Operating models only stick when operators understand the limits of the system. We document playbooks, escalation paths, and review routines tailored to the actual people running the work.

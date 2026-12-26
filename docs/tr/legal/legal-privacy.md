@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/gizlilik-politikasi/  
 > **İngilizce Sürüm:** [https://methe.tech/privacy-policy/](../../en/legal/legal-privacy.md)  
-> **MCP `doc_id`:** `legal-privacy` · **Güncelleme:** 2026-07-16
+> **MCP `doc_id`:** `legal-privacy` · **Koleksiyon:** `legal` · **Güncelleme:** 2026-07-16
 
 Veriniz bir meta değil. Ciddiye aldığım bir sorumluluktur.
 

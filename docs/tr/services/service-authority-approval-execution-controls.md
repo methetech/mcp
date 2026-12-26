@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yetki-onay-ve-calistirma-kontrolleri/  
 > **İngilizce Sürüm:** [https://methe.tech/services/ai-operations-control/authority-approval-execution-controls/](../../en/services/service-authority-approval-execution-controls.md)  
-> **MCP `doc_id`:** `service-authority-approval-execution-controls` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-authority-approval-execution-controls` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Bir yapay zeka sisteminin ne zaman eyleme geçebileceğini, hangi kapsamı kullanabileceğini, yetkinin ne zaman sona ereceğini ve belirsiz etkilerin nasıl yönetileceğini tanımlayın.
 
@@ -64,3 +64,31 @@ Bu hizmet penetrasyon testi, red team, SOC veya genel siber güvenlik danışman
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+En az yetki ilkesi, deterministik yetki kontrolleri vs sınıflandırıcı filtreler, onay yorgunluğu ve prompt enjeksiyonu savunması hakkında sorular.
+
+### Yapay zeka güvenliği için sistem promptuna kural yazmak neden yeterli değildir?
+
+Prompt kuralları tavsiye niteliğindedir ve prompt enjeksiyonuna ya da model hatasına açıktır. Gerçek güvenlik modelin dışında uygulanır: tip-güvenli araç sınırları, kapsamlı kimlik bilgileri, deterministik politika kontrolleri ve yan etki öncesi açık onay kapıları.
+
+### Deterministik yürütme kontrolleri Llama Guard veya prompt filtreleri gibi sınıflandırıcılardan nasıl ayrılır?
+
+Sınıflandırıcı filtreler içerik denetiminde faydalıdır ancak olasılıksal yapıları nedeniyle saldırgan girdilerle aşılabilir. Deterministik yürütme kontrolleri izin listelerini, şema sınırlarını ve insan onayını modelin dışında kesin olarak uygular.
+
+### Farklı risk düzeyleri için kademeli onay politikalarını nasıl kuruyorsunuz?
+
+Salt okunur incelemeler yetkili kapsam içinde serbest ilerler, geri alınabilir taslaklar kayıt altına alınır; ödeme, silme, dış gönderim veya canlı yazma gibi kritik eylemler kesin parametreler üzerinde açık insan onayı ister.
+
+### Acil iş akışlarını kilitlemeden ve onay yorgunluğu yaratmadan insan onayını nasıl yönetiyorsunuz?
+
+Onay kapıları yalnızca geri dönüşsüz veya yüksek etkili işlemlerde devreye girer; karar ekranı tam değişiklik farkını özetler ve zaman aşımı durumları otomatik onaylamak yerine güvenli biçimde beklemede kalır.
+
+### Güvenilmeyen e-posta, web sayfası veya belgeleri okuyan ajanları nasıl koruyorsunuz?
+
+Tüm dış içerikleri katı biçimde veri olarak ele alıyor, örtük yetki yükseltme yollarını kapatıyor, hedef adresleri izin listeleriyle sınırlıyor ve dış girdilerin tek başına durum değiştirmesini engelliyoruz.
+
+### Bu kontroller mevcut kimlik sağlayıcımız ve rol (RBAC) yapımızla entegre olur mu?
+
+Evet. Ajanlara ortak bir yönetici anahtarı vermek yerine çalıştırma yetkilerini doğrudan kullanıcı kimliğine ve en az yetki rollerine bağlıyoruz.

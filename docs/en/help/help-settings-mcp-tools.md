@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/settings-mcp-tools-catalog/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/ayarlar-mcp-arac-katalogu/](../../tr/help/help-settings-mcp-tools.md)  
-> **MCP `doc_id`:** `help-settings-mcp-tools` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-mcp-tools` · **Collection:** `help` · **Updated:** 2026-12-26
 
 Control which hosted and local GDP MCP capabilities are exposed to ChatGPT, Claude, Gemini, and local IDE clients through exposure presets and per-tool switches.
 
@@ -39,3 +39,5 @@ gdp tools list --json
 ```
 
 From inside an AI conversation, ask the assistant to call `search_tools` or `inspect_authority` to verify the exact live capability roster and active profile (`manual`, `assisted`, `autopilot_scoped`, or `hold_my_beer`).
+
+> **Surface:** `desktop` · **Category:** `reference` · **Source Reviewed:** 2026-12-26

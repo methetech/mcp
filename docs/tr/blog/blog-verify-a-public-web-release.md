@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/blogum/web-yayinini-dogrulama/  
 > **İngilizce Sürüm:** [https://methe.tech/blog/verify-a-public-web-release/](../../en/blog/blog-verify-a-public-web-release.md)  
-> **MCP `doc_id`:** `blog-verify-a-public-web-release` · **Güncelleme:** 2026-12-06
+> **MCP `doc_id`:** `blog-verify-a-public-web-release` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-12-06
 
 Web yayını sonrasında ziyaretçilerin ne gördüğünü kaynak revizyonu, dağıtım kimliği ve canlı URL üzerinden doğrulayın.
 

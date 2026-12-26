@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/cerez-politikasi/  
 > **İngilizce Sürüm:** [https://methe.tech/cookie-policy/](../../en/legal/legal-cookie.md)  
-> **MCP `doc_id`:** `legal-cookie` · **Güncelleme:** 2026-02-19
+> **MCP `doc_id`:** `legal-cookie` · **Koleksiyon:** `legal` · **Güncelleme:** 2026-02-19
 
 Çerez ve tarayıcı depolama tercihleri sizin kontrolünüzde.
 

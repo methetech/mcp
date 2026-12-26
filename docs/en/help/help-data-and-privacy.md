@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/gdp-data-flow-and-privacy/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-veri-akisi-ve-gizlilik/](../../tr/help/help-data-and-privacy.md)  
-> **MCP `doc_id`:** `help-data-and-privacy` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-data-and-privacy` · **Collection:** `help` · **Updated:** 2026-12-25
 
 GDP executes repository, local-model, and local-app work on your computer. Account-linked MCP and GDP Web sessions transmit selected workspace data under explicit privacy and redaction rules.
 
@@ -35,3 +35,5 @@ Transient tool-call payloads and intentionally saved records are distinct. Once 
 - Before sharing a patch or ZIP archive, inspect its exact contents—tracked files and eligible untracked files may be included.
 - Before sharing screenshots, redact account emails, local usernames/paths, terminal output, and private source code where appropriate.
 - Keep credentials, `.env` secrets, and private keys out of prompts, checkpoints, and exports.
+
+> **Surface:** `cross-surface` · **Category:** `reference` · **Source Reviewed:** 2026-12-07

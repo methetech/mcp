@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/claudeu-gdpye-baglamak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/connect-claude-to-gdp/](../../en/help/help-connect-claude.md)  
-> **MCP `doc_id`:** `help-connect-claude` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-connect-claude` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
 
 Yerel GDP çalışması hesap gerektirmez. Claude uzak bağlayıcıları herkese açık GDP MCP uç noktasını kullanır ve oturum açmış Windows, macOS ya da Linux GDP düğümünüze doğrudan bağlanır.
 
@@ -27,3 +27,19 @@ Bireysel Free, Pro, Max veya Ultra hesabında **Customize → Connectors** böl�
 Konuşmada **+ menüsü → Connectors** yolunu kullanarak **Git Diff Patcher** bağlayıcısını etkinleştirin. GDP araçları görünmüyorsa araç keşfini yenileyin. Kullanılabilir cihazları ve çalışma alanlarını listeleyip tam GDP düğümünü ve depo çalışma alanını seçin. Sunuluyorsa salt okunur bir `git_status` isteğiyle başlayın.
 
 Bağlayıcı yetkili olduğu halde deponuz görünmüyorsa GDP’nin çalıştığını, aynı Me the Tech hesabıyla oturum açtığını ve klasörün onaylı olduğunu kontrol edin. Gelen yamaları, çalışma ağacı diff’ini ve terminal sonuçlarını doğrudan GDP Desktop **Inspect** veya **[GDP Web](https://gdp.methe.tech)** ekranından doğrulayın; bağlayıcı yetkilendirmesi tek başına yerel bir değişikliğin çalıştığını kanıtlamaz.
+
+## Platforma Özgü Notlar (Windows, macOS ve Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Claude’u tek yetkili uç nokta olan `https://mcp.methe.tech/gdp/mcp` ile bağlayın (Masaüstü aktarımı veya hesap OAuth’u), Ayarlar → **MCP Araçları** bölümünü doğrulayın ve kanıtları GDP Web **Geçit Etkinliği** ekranında izleyin (sağa kaydırın).
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- macOS Menü Çubuğu çalışma zamanınız Çevrimiçi iken Claude’u `https://mcp.methe.tech/gdp/mcp` adresine bağlayın; birden fazla cihazınız varsa Mac düğümünüzü seçin ve kanıtları GDP Web **Geçit Etkinliği** ekranında doğrulayın.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Linux `gdp-node` servisiniz Çevrimiçi iken Claude’u `https://mcp.methe.tech/gdp/mcp` adresine bağlayın; hedef düğüm eşleşmesini ve kanıtları GDP Web **Geçit Etkinliği** sayfasında doğrulayın.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

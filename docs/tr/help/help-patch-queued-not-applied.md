@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/patch-kuyruga-alindi-ama-uygulanmadi/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/patch-is-queued-but-not-applied/](../../en/help/help-patch-queued-not-applied.md)  
-> **MCP `doc_id`:** `help-patch-queued-not-applied` · **Güncelleme:** 2026-12-06
+> **MCP `doc_id`:** `help-patch-queued-not-applied` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-06
 
 GDP Desktop’ta hedef depoyu açın. Yamanın Incoming Patch Files bölümünden çalışma ağacına nasıl geçtiğini kontrol edin.
 
@@ -28,3 +28,5 @@ GDP Desktop’ta hedef depoyu açın. Yamanın Incoming Patch Files bölümünde
 
 1. Bağlantı zaman aşımına uğradıysa veya hata bildirdiyse önce Incoming Patch Files ile güncel diff’e bakın. Döndürüldüyse asıl gelen yama kimliğini veya yetenek işlem kimliğini saklayın. Varsa inspect_operation kullanın; bulut zaman aşımında işlem doğrulama kılavuzundaki tam düğüm kapsamlı kayıt sorgusunu izleyin. Sonuç bulunamaması isteğin hiç gerçekleşmediğini kanıtlamaz.
 2. Yama hâlâ bekliyorsa mevcut kayıtla devam edin. Durum çubuğu uygulama hatası gösteriyorsa reddedilen yama kılavuzundaki adımları izleyin.
+
+> **Yüzey:** `desktop` · **Kategori:** `troubleshooting` · **Kaynak Doğrulama:** 2026-12-07

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/understand-gdp-plans-and-entitlements/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-planlari-ve-entitlementi-anlamak/](../../tr/help/help-plans-and-entitlements.md)  
-> **MCP `doc_id`:** `help-plans-and-entitlements` · **Updated:** 2026-12-06
+> **MCP `doc_id`:** `help-plans-and-entitlements` · **Collection:** `help` · **Updated:** 2026-12-06
 
 Use the pricing page for plan comparisons and your Me the Tech account for the subscription and usage limits that apply to you.
 
@@ -21,3 +21,5 @@ A plan can affect hosted usage and capacity; GDP Free also supports local work w
 ## Confirm what changed after checkout
 
 After checkout, verify the plan, subscription status and effective allowance for the current quota period. A checkout redirect alone does not prove the expected entitlement was activated. If confirmation is pending, check the same account again before starting another checkout. For an existing subscription, use the billing guide.
+
+> **Surface:** `cloud` · **Category:** `reference` · **Source Reviewed:** 2026-12-07

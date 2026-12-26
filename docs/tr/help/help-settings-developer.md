@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/ayarlar-gelistirici-ve-limitler/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/settings-developer-and-limits/](../../en/help/help-settings-developer.md)  
-> **MCP `doc_id`:** `help-settings-developer` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-developer` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
 
 Geri alma anlık görüntüsü saklama, ZIP arşivi koruma sınırları, yerel MCP köprü bağlaması (127.0.0.1:47831), bağlam bütçeleri ve doğrulama hattı tavanlarını yapılandırın.
 
@@ -44,3 +44,5 @@ Altı ayar, çok adımlı test planı sınırlarını ve İncele Terminal Kokpit
 - **`auto_terminal_parallel_execution_enabled`** — *Paralel doğrulama hatlarını etkinleştir* (`Local Policy · Persistent`, varsayılan: `Off`). Çakışmayan doğrulama adımlarının küresel süreç sınırı içinde eşzamanlı çalışmasına izin verir.
 - **`auto_terminal_global_process_limit`** — *Küresel eşzamanlı doğrulama süreç sınırı* (`Local Policy · Persistent`, varsayılan: `6`, aralık `1`–`64`; Hold My Beer altında 5 kat artışla `30`).
 - **`developer.auxiliary_terminal_count`** — *Yardımcı Terminal Hatları (Birincil Hat Yanında)* (`Cloud Sync v1`, varsayılan: `2`, aralık `0`–`20`; Hold My Beer altında `10`). Birincil hat meşgulken İncele Terminal’de kaç paralel yardımcı terminal hattının hazır tutulacağını belirler.
+
+> **Yüzey:** `desktop` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-26

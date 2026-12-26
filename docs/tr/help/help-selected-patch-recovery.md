@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/selected-patch-pathlerini-uygulamak-ve-geri-almak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/apply-selected-patch-paths-and-recover-them/](../../en/help/help-selected-patch-recovery.md)  
-> **MCP `doc_id`:** `help-selected-patch-recovery` · **Güncelleme:** 2026-12-07
+> **MCP `doc_id`:** `help-selected-patch-recovery` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-07
 
 Seçili uygulama yamanın bir bölümünü etkiler. Native geri alma işlemi seçili satırlardan daha geniş kapsamlı olabilir.
 
@@ -27,3 +27,5 @@ Diğer Desktop sürümleri seçili bir parça için ters yama işlemi sunabilir.
 Uygulanan dosyaları kapsayan bir kontrol çalıştırıp sonucunu ayrı okuyun. Tam yamaya bağlı kontrol, kısmi uygulama sonrasında bekleyebilir.
 
 prove_patch kullanılabiliyorsa tam gelen yama kimliği ve içerik hash’iyle eşleşen kalıcı tam uygulama kaydını ve yamaya bağlı doğrulamayı arar. Seçili dosyalardaki başarılı kontrol, yamanın tamamının uygulandığını kanıtlamaz.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

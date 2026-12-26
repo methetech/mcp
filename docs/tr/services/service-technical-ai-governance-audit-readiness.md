@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yapay-zeka-izlenebilirligi-ve-teknik-yonetisim/  
 > **İngilizce Sürüm:** [https://methe.tech/services/ai-operations-control/ai-traceability-technical-governance/](../../en/services/service-technical-ai-governance-audit-readiness.md)  
-> **MCP `doc_id`:** `service-technical-ai-governance-audit-readiness` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-technical-ai-governance-audit-readiness` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Yapay zeka sistemlerini envanter, sahiplik, veri akışı, kontrol, karar, model değişikliği ve teknik kanıtı dokümante ederek daha incelenebilir hale getirin.
 
@@ -64,3 +64,31 @@ Bu teknik yönetişim mühendisliğidir. Hukuki danışmanlık, sertifikasyon, y
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+Çalışma zamanı kanıt zinciri, statik politika belgelerinden farkı, KVKK/GDPR saklama dengesi ve denetim hazırlığı hakkında sorular.
+
+### Denetçiler ve kurumsal güvenlik ekipleri pratikte hangi teknik kayıtları görmek ister?
+
+Bir eylemi kimin onayladığını, çıktıyı hangi model ve prompt sürümünün ürettiğini, hangi kaynak verinin kullanıldığını, hangi koruma kontrollerinin çalıştığını ve sorun anında geri dönüş mekanizmasını görmek isterler. Bu kanıt zincirini çalışma zamanına gömüyoruz.
+
+### Teknik Yapay Zeka Yönetişimi danışmanlara sadece statik politika PDF dosyası yazdırmaktan nasıl ayrılır?
+
+Statik politika belgeleri niyeti anlatır ancak canlı sistemde gerçek denetim kaydı ve kontrol yoksa kurumsal güvenlik incelemelerinde tıkanır. Teknik yönetişim sürümlü ayarları, değişmez günlükleri ve dışa aktarılabilir kanıt paketlerini doğrudan sisteme gömer.
+
+### Teknik yönetişim geliştirme hızını yavaşlatır mı?
+
+Otomatik kurulduğunda hayır. Sürümlü yapılandırmalar, değiştirilemez çalışma günlükleri ve otomatik test raporları manuel tablolara kıyasla kurumsal onayları ve hata ayıklamayı hızlandırır.
+
+### Uzun süreli denetim kaydı tutma ihtiyacını KVKK ve GDPR veri minimizasyonu ile nasıl dengeliyorsunuz?
+
+Denetim kayıtları değişmez operasyon meta verisini (aktör, zaman, politika sürümü, doğrulama sonucu) ham kişisel veriden ayırır; maskeleme, şifreleme ve hukuki saklama takviminize uygun otomatik silme kuralları uygulanır.
+
+### Haftalar sonra belirli bir yapay zeka çıktısının tam girdilerine ve araç çağrılarına ulaşılabilir mi?
+
+Evet. Korelasyon kimlikleri üzerinden kullanıcı isteği, kullanılan belge sürümü, araç parametreleri, onay zamanı ve doğrulama kanıtları saklama süreniz boyunca izlenebilir.
+
+### KVKK, GDPR, EU AI Act veya ISO için resmi hukuki sertifikasyon veriyor musunuz?
+
+Hayır. Biz hukuki sertifikasyon kurumu değil mühendislik ekibiyiz. Hukuk ve uyum ekiplerinizin doğru değerlendirme yapabilmesi için gereken doğrulanabilir teknik kontrolleri, dokümantasyonu ve denetim kayıtlarını kuruyoruz.

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/continue-a-long-conversation/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/uzun-konusmaya-yeni-sohbette-devam-etme/](../../tr/help/help-continue-conversation.md)  
-> **MCP `doc_id`:** `help-continue-conversation` · **Updated:** 2026-12-07
+> **MCP `doc_id`:** `help-continue-conversation` · **Collection:** `help` · **Updated:** 2026-12-07
 
 A handoff helps a new conversation continue. Use the current repository and results to confirm what is still valid.
 
@@ -37,3 +37,5 @@ If the goal changed, write the new goal explicitly and keep it separate from the
 A saved context carries information, not execution authority. It does not transfer credentials, repository approval, claims or leases, and it does not prove that a patch, check, push or deployment succeeded. Inspect the exact existing operation when an outcome is uncertain rather than automatically submitting it again.
 
 Only mark the saved task complete after its requested outcome has been verified. A conversation ending or a completion record by itself is not evidence that the work succeeded.
+
+> **Surface:** `cross-surface` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

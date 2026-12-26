@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/cozumler/ticaret/gecis-ve-modernizasyon/  
 > **İngilizce Sürüm:** [https://methe.tech/solutions/commerce/migration-modernization/](../../en/services/service-commerce-migration-modernization.md)  
-> **MCP `doc_id`:** `service-commerce-migration-modernization` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-commerce-migration-modernization` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 E-ticaret sistemlerini aşamalı veri taşıma, URL planı, dry run, cutover doğrulaması, reconciliation ve rollback hazırlığıyla taşıyın.
 
@@ -70,3 +70,31 @@ Mühendislik hedefi canlı sistemde değişiklik yapmadan önce beklenen kaybı,
 ## Başlangıç
 
 Kaynak platformu, hedef platformu, veri hacmini, entegrasyonları ve canlıya geçiş sırasında belirsizliğe toleransı olmayan operasyon parçalarını getirebilirsiniz.
+
+## Sıkça Sorulan Sorular
+
+WooCommerce, Magento, Ticimax veya eski PHP yapılardan geçiş, müşteri hesabı/sipariş sürekliliği, veri mutabakatı ve kademeli canlıya alma hakkında sorular.
+
+### Aktif bir mağazayı organik SEO sıralamasını ve sipariş akışını kaybetmeden nasıl taşıyorsunuz?
+
+Geliştirme öncesi tüm eski URL envanterini donduruyor, birebir kalıcı 301 yönlendirme haritasını otomatik test ediyor, katalog/müşteri/sipariş verisini hazırlık ortamında doğruluyor ve geri alınabilir aşamalarla geçiş yapıyoruz.
+
+### Eski WooCommerce, Magento, Ticimax veya özel PHP mağazalarını modern altyapılara taşıyabilir misiniz?
+
+Evet. WooCommerce, Magento, Ticimax veya özel veritabanlarındaki katalog, varyant, yönlendirme, müşteri ve sipariş geçmişlerini geçiş öncesinde otomatik veri denkliği doğrulamasıyla modern mağaza mimarilerine aktarıyoruz.
+
+### Her şeyi tek bir riskli gecede taşımak zorunda mıyız?
+
+Çoğu zaman hayır. Mimari elverdiği sürece rota ailesi bazlı kademeli geçişi tercih ediyoruz; böylece her katman gerçek trafik ve doğrulama kanıtıyla güvenle devredilir.
+
+### Geçiş sırasında mevcut müşteri hesapları, şifreler ve yoldaki aktif siparişler nasıl korunur?
+
+Dışa aktarılamayan şifre özetleri güvenli tek adımlı yenileme akışıyla devredilir; DNS geçişi hemen öncesinde delta senkronizasyonu koşularak geçiş penceresindeki siparişlerin çiftlenmeden veya kaybolmadan aktarılması sağlanır.
+
+### Geçiş sırasında eski müşteri, sipariş ve SKU verilerinin doğruluğu nasıl kanıtlanır?
+
+Satır sayısı, özet (checksum), tutar toplamı ve ilişki bütünlüğü doğrulaması yapan tekrarlanabilir geçiş betikleriyle son geçişten önce birebir veri denkliği kanıtlanır.
+
+### Canlıya geçiş gününün hemen sonrasında neler takip edilir?
+
+Canlı 404/5xx günlükleri, 301 yönlendirme isabetleri, ödeme akışı, webhook sağlığı ve site haritası/IndexNow taraması yakından izlenerek olası uç sapmalar anında kapatılır.

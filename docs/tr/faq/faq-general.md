@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/sss/#general  
 > **İngilizce Sürüm:** [https://methe.tech/faq/#general](../../en/faq/faq-general.md)  
-> **MCP `doc_id`:** `faq-general` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `faq-general` · **Koleksiyon:** `faq` · **Güncelleme:** 2026-12-26
 
 4 yanıtlanmış soru: Genel.
 

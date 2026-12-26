@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/use-git-actions-in-gdp-desktop/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-desktop-git-islemlerini-kullanmak/](../../tr/help/help-git-workspace-actions.md)  
-> **MCP `doc_id`:** `help-git-workspace-actions` · **Updated:** 2026-12-07
+> **MCP `doc_id`:** `help-git-workspace-actions` · **Collection:** `help` · **Updated:** 2026-12-07
 
 Native Inspect Commit and Push can include changes across the repository. A highlighted file does not narrow the Git action.
 
@@ -29,3 +29,5 @@ The native workbench requests a fast-forward-only pull. Review local changes, th
 In the native workbench, Discard Local Changes restores tracked working-tree files from the Git index and removes untracked files. A highlighted row does not limit this scope. Other Desktop builds may restore tracked files from HEAD instead. Read the confirmation and preserve any work you need before proceeding.
 
 Use the separate GDP rollback workflow for an applied GDP patch. After either operation, inspect the resulting diff.
+
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07

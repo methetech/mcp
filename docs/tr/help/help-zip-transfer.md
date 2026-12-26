@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/repository-zip-dosyalarini-guvenle-export-ve-import-etmek/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/export-and-import-repository-zip-safely/](../../en/help/help-zip-transfer.md)  
-> **MCP `doc_id`:** `help-zip-transfer` · **Güncelleme:** 2026-12-07
+> **MCP `doc_id`:** `help-zip-transfer` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-07
 
 Native ZIP dışa aktarma depo içeriğini filtreler. ZIP içe aktarma dosyaları okudukça yazar; hata kısmi değişiklik bırakabilir.
 
@@ -27,3 +27,5 @@ Native Inspect’te hedef depoyu seçip Browse ile ZIP seçin. Bu işlem doğrud
 ## Hata sonrası yazılmış dosyaları kontrol edin
 
 Sonraki bir doğrulama veya dosya sistemi hatası, önceki kayıtları yazılmış veya geçerli dosyayı kısmen yazılmış bırakabilir. Native ZIP içe aktarma, olağan yamalar için kullanılan uygulama öncesi geri alma anlık görüntüsünü oluşturmaz. Yinelemeden önce mevcut dosyaları inceleyin; ayrı kurtarma kopyanızdan yalnızca gerekli olanları geri yükleyin.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

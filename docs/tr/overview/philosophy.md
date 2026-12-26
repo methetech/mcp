@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hakkimda/felsefem/  
 > **İngilizce Sürüm:** [https://methe.tech/about/philosophy/](../../en/overview/philosophy.md)  
-> **MCP `doc_id`:** `philosophy` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `philosophy` · **Koleksiyon:** `philosophy` · **Güncelleme:** 2026-12-26
 
 Me the Tech'teki 'Me' (Ben) aslında sizsiniz. Teknolojinin vizyonunuza hizmet etmesi gerektiğine inanan felsefemi keşfedin.
 

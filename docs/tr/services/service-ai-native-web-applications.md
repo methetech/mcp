@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/urun-yazilim-muhendisligi/yapay-zeka-yerlesik-web-ve-uygulama-muhendisligi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/product-software/ai-native-web-applications/](../../en/services/service-ai-native-web-applications.md)  
-> **MCP `doc_id`:** `service-ai-native-web-applications` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-ai-native-web-applications` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 Yapay zeka yeteneklerinin arayüze sonradan eklenmediği, ürün mimarisinin doğal bir parçası olduğu web ve uygulama sistemleri.
 
@@ -60,3 +60,31 @@ AI-native, her etkileşimin konuşmaya veya otonomiye dönüşmesi anlamına gel
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+Hızlı, sürdürülebilir, SEO uyumlu yapay zeka web uygulamaları, kenar mimarisi ve açık uç nokta güvenliği hakkında sorular.
+
+### Bir web uygulamasını sadece sohbet penceresi eklemek yerine gerçekten AI-native yapan nedir?
+
+Gerçek bir AI-native web uygulamasında yapay zeka veri akışına, aramaya, yapılandırılmış düzenleme veya görev yürütme süreçlerine akışlı arayüz durumları ve net kullanıcı kontrolüyle doğrudan gömülür; temel gezinme hızı korunur.
+
+### Yapay zeka web uygulamalarında ağır SPA mimarileri yerine neden sıkça Astro veya kenar işleme öneriyorsunuz?
+
+Statik ve kenar işlenen rotalar herkese açık sayfalarda ağır JavaScript paketleri yüklemeden saniye altı TTFB ve temiz taranabilir HTML sunar; etkileşimli yapay zeka panelleri ise yalnızca akışlı durumun gerektiği ekranlarda yüklenir.
+
+### Yapay zeka özellikleri Core Web Vitals veya SEO performansımızı düşürür mü?
+
+Doğru mimariyle hayır. Herkese açık içerik katmanını etkileşimli yapay zeka uç noktalarından ayırıyor, gereksiz istemci JS yükünden kaçınıyor ve temiz semantik HTML ile yüksek LCP/CLS performansı koruyoruz.
+
+### Herkese açık yapay zeka özelliklerinde kötüye kullanımı ve kontrolden çıkan model faturalarını nasıl önlüyorsunuz?
+
+Açık uç noktalar istek modele ulaşmadan önce sunucu tarafı oturum veya IP/kullanıcı hız sınırları, sıkı girdi boyut limitleri, uygun yerlerde yanıt önbelleği ve sert token bütçeleriyle korunur.
+
+### Kullanıcı arayüzünde yavaş model yanıtlarını nasıl yönetiyorsunuz?
+
+Akışlı (streaming) yanıtlar, gerçek durum göstergeli arka plan görevleri, akıcı durum geçişleri ve açık iptal/tekrar deneme kontrolleriyle kullanıcıyı donuk ekranlarda bekletmiyoruz.
+
+### Çok dilli veya çok bölgeli web uygulamaları da geliştiriyor musunuz?
+
+Evet. İlk günden itibaren temiz kanonik URL yapısı, karşılıklı hreflang uyumu, yerelleştirilmiş meta veriler ve kenar önbellekleme ile çok dilli uygulamalar kuruyoruz.

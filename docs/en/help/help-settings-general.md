@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/settings-general-and-appearance/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/ayarlar-genel-ve-gorunum/](../../tr/help/help-settings-general.md)  
-> **MCP `doc_id`:** `help-settings-general` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-general` · **Collection:** `help` · **Updated:** 2026-12-26
 
 Every General setting key, default value, allowed option, and ownership scope badge across GDP Desktop and linked Cloud Sync v1 profiles.
 
@@ -39,3 +39,5 @@ The lower section of **Settings → General** controls how GDP stays resident in
 - **`general.startup_task`** — *Windows Sign-In Startup Ownership* (`Local Security Policy · Pinned`, default: `Windows Managed`). For Microsoft Store MSIX installations, sign-in startup is owned strictly by **Windows Settings → Apps → Startup** rather than hidden registry run keys.
 
 > Theme, density, and tray toggles apply immediately when you click **Apply Changes**; none of the General settings require restarting GDP Core or disconnecting active MCP sessions.
+
+> **Surface:** `desktop` · **Category:** `reference` · **Source Reviewed:** 2026-12-26

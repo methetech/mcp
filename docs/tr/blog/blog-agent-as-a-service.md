@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/blogum/hizmet-olarak-ajan-aaas/  
 > **İngilizce Sürüm:** [https://methe.tech/blog/agent-as-a-service/](../../en/blog/blog-agent-as-a-service.md)  
-> **MCP `doc_id`:** `blog-agent-as-a-service` · **Güncelleme:** 2026-02-28
+> **MCP `doc_id`:** `blog-agent-as-a-service` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-02-28
 
 Hizmet Olarak Ajan (AaaS), yazılımı manuel araçlardan otonom çalışanlara dönüştürerek yapay zeka varlıklarının karmaşık görevleri yerine getirmesini ve sürekli insan müdahalesi olmadan doğrudan sonuçlar üretmesini sağlar; böylece SaaS arayüzlerinin yorucu işlerini ortadan kaldırır.
 

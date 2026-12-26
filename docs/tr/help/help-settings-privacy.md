@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/ayarlar-gizlilik-ve-guvenlik/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/settings-privacy-and-security/](../../en/help/help-settings-privacy.md)  
-> **MCP `doc_id`:** `help-settings-privacy` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-privacy` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
 
 GDP Desktop’taki tüm gizlilik ve onay ayarları: dışa giden içerik sansürleme, özel gizli terimler ve Yerel Yapay Zekâ yanıt sınırlarının yerel cihazda nasıl sabitlendiğini öğrenin.
 
@@ -36,3 +36,5 @@ Depo parçaları, günlükler veya tanılama verileri bir yapay zekâ istemcisin
   - `Metadata Only (Hashes & Metrics)`: Yalnızca SHA-256 özetlerini, belirteç sayılarını, süreleri ve tamamlanma durumunu döndürür; üretilen hiçbir metin cihazınızdan çıkmaz.
   - `Local Artifact (Repo File Only)`: Üretilen çıktıyı depo içindeki yol çitiyle doğrulanmış bir dosyaya yazar ve uzaktaki istemciye yalnızca dosya üst verisini iletir.
   - `Remote Response (Privacy Masked)`: Maskelenmiş metni uzak çağırana döndürmeden önce etkin `privacy_context_mode` sansür filtresini uygular.
+
+> **Yüzey:** `desktop` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-26

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/otonom-sistemler/insan-ve-ajan-isletim-modeli-muhendisligi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/autonomous-systems/human-agent-operating-models/](../../en/services/service-human-agent-operating-models.md)  
-> **MCP `doc_id`:** `service-human-agent-operating-models` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-human-agent-operating-models` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
 İnsanlarla yapay zeka sistemleri görevi, yetkiyi, bağlamı, incelemeyi ve kurtarmayı paylaştığında işin kime ait olduğunu açıkça tanımlayın.
 
@@ -64,3 +64,31 @@ Bu çalışma sistem ve işletim modeli mühendisliğidir. İş hukuku danışma
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Sıkça Sorulan Sorular
+
+Ekip rolleri, kontrolsüz gölge yapay zeka kullanımını yönetişime alma, onay devri ve inceleme darboğazlarını önleme hakkında sorular.
+
+### Yapay zeka ajanlarını kullanmak neden sadece araç kurmak değil işletim modeli tasarımı gerektirir?
+
+Mevcut süreçler değişmeden yeni araçlar eklendiğinde ekipler ya aracı kullanmaz ya da dağınık çıktıları kontrol ederken daha çok vakit kaybeder. Net bir işletim modeli ajanların neleri taslaklayıp neleri yürüteceğini ve sorumluluğun kimde olduğunu belirler.
+
+### Yapılandırılmış bir İnsan-Ajan İşletim Modeli departmanlardaki kontrolsüz gölge yapay zeka kullanımından nasıl ayrılır?
+
+Gölge yapay zeka kurumsal veriyi kişisel sohbet hesaplarına dağıtır ve sıfır denetim izi bırakır. Resmi bir İnsan-Ajan İşletim Modeli onaylı araçları açık taslak/uygulama sınırları ve sorumlu süreç sahipleriyle birleştirir.
+
+### Hangi eylemlerin insan onayında kalacağına, hangilerinin otomatikleşeceğine nasıl karar veriyorsunuz?
+
+Her eylemi geri alınabilirlik, mali/itibar etkisi ve mekanik doğrulanabilirlik açısından sınıflandırıyoruz. Geri alınabilir ve doğrulanabilir adımlar sınırlı otonomiyle ilerlerken kritik adımlar açık insan onayında kalır.
+
+### İnsan onay kuyrukları büyüyüp ekip için darboğaz oluşturursa bunu nasıl çözüyorsunuz?
+
+İnceleme bekleme sürelerini ve onay uyum oranlarını ölçüyoruz. Sürekli onaylanan düşük riskli kalıplar toplu inceleme özetlerine veya dar otomatik eşiklere alınarak insan dikkati gerçek istisnalara odaklanır.
+
+### İyi tasarlanmış bir insan-ajan devri nasıl görünür?
+
+Uzun sohbet dökümleri yerine ajanın neleri kontrol ettiğini, hangi değişiklikleri hazırladığını, hangi doğrulama kanıtlarının geçtiğini ve insandan beklenen tek net kararı gösteren yapılandırılmış bir özet sunar.
+
+### Yeni iş akışı sınırlarını ekibimize aktarma konusunda destek veriyor musunuz?
+
+Evet. İşletim modeli ancak kullanan ekip sınırları net anladığında yaşar; gerçek operatörlere uygun uygulama rehberleri ve inceleme rutinleri hazırlıyoruz.

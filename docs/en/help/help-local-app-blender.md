@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/automate-blender-and-local-apps/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/blender-ve-yerel-uygulamalari-otomasyonla-yonetmek/](../../tr/help/help-local-app-blender.md)  
-> **MCP `doc_id`:** `help-local-app-blender` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-local-app-blender` · **Collection:** `help` · **Updated:** 2026-12-26
 
 How GDP’s single permanent local application bridge runs Blender in live GUI or headless mode with zero third-party plugins, strict PathFence staging, and non-overridable safety guardrails.
 
@@ -43,3 +43,5 @@ gdp app-bridge revoke blender --repo <repo_id>
 ```
 
 Enabling **Emergency Pause** immediately halts all `local_app` operations across every workspace.
+
+> **Surface:** `cross-surface` · **Category:** `how-to` · **Source Reviewed:** 2026-12-26

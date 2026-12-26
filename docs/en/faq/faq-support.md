@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/faq/#support  
 > **Turkish Version:** [https://methe.tech/sss/#support](../../tr/faq/faq-support.md)  
-> **MCP `doc_id`:** `faq-support` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `faq-support` · **Collection:** `faq` · **Updated:** 2026-12-26
 
 3 answered questions about Support and Contact.
 

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/windowsta-wsl2-aracisini-kullanmak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/use-wsl2-broker-on-windows/](../../en/help/help-windows-wsl2-broker.md)  
-> **MCP `doc_id`:** `help-windows-wsl2-broker` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-windows-wsl2-broker` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
 
 Windows’ta Wsl/E_ACCESSDENIED (çıkış 4294967295) hatasını gdp wsl-broker ile depo kapsamlı, root olmayan yetkili aracı izni vererek güvenli biçimde çözün.
 
@@ -44,3 +44,5 @@ Aracı üzerinden geçen her çalıştırma, Hold My Beer açıkken dahi aşıla
 - **Temizlenmiş ortam ve süreç denetimi:** `WSLENV=""` ayarlanır, ana sistem sırları ve belirteçleri ortamdan tamamen arındırılır, çalıştırma başına yalıtılmış geçici klasör kullanılır ve Windows Job Object (`active_after_teardown=0`), zaman aşımı ile çıktı boyutu sınırları zorunlu tutulur.
 - **Güvenli NOCA komut listesi:** Sır okuyan veya yıkıcı NOCA bayrakları ile alt komutları (`credentials read/put/delete/migrate`, `vm destroy`, `gateway destroy`, `sandbox destroy`, `--skip-image-verification`, `--api-key`, `--password-stdin`) kalıcı olarak engellidir.
 - **Canlı arka uç doğrulaması:** İzin verdikten sonra İncele Terminali’nden veya `submit_suggested_checks` üzerinden `wsl --list --verbose` çalıştırın; sonuç kaydında arka ucun `host_wsl_broker_v1` ve çıkış kodunun `0` olduğunu doğrulayın.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-26

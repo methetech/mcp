@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdpde-paralel-calismayi-koordine-etmek/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/coordinate-parallel-work-in-gdp/](../../en/help/help-parallel-workspace-work.md)  
-> **MCP `doc_id`:** `help-parallel-workspace-work` · **Güncelleme:** 2026-12-06
+> **MCP `doc_id`:** `help-parallel-workspace-work` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-06
 
 Paralel çalışma gereksiz beklemeyi azaltabilir; ancak her görev, depo kapsamı, işlem ve sonuç bağımsız biçimde tanımlanabilmelidir.
 
@@ -33,3 +33,5 @@ Paralel zamanlama işlemin kabul edileceğini veya tamamlanacağını garanti et
 Bir işlem bekliyorsa veya sonucu belirsizse ilgili işlem kaydı ya da gerçekleşmesi beklenen sonuç doğrulanana kadar tam değişiklik kapsamına dokunmayın. Yalnızca çakışma yaratmayan bağımsız çalışmayı sürdürün. Bekleme süresini doldurmak için aynı değişiklik isteklerini yeniden göndermeyin.
 
 Git yayını istemeden önce birleştirilmiş değişiklikleri inceleyin ve uygun entegrasyon kontrollerini çalıştırın. Yalnızca amaçlanan commit yollarını seçin; başka göreve ait commit edilmemiş değişiklikleri koruyun. Devam eden her Lane için önemli kararları, doğrulanmış sonuçları ve sonraki adımı checkpoint’e kaydedin. Gerçek canlı yayını veya istenen diğer sonucu Git yayınından ayrı doğrulayın.
+
+> **Yüzey:** `cross-surface` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07

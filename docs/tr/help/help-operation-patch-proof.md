@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-proof-ile-operation-ve-patch-dogrulamak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/verify-operations-and-patches-with-gdp-proof/](../../en/help/help-operation-patch-proof.md)  
-> **MCP `doc_id`:** `help-operation-patch-proof` · **Güncelleme:** 2026-12-07
+> **MCP `doc_id`:** `help-operation-patch-proof` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-07
 
 Doğru depo ve işlemle başlayın. Yama sonucu, komut sonucu ve MCP doğrulaması farklı soruları yanıtlar.
 
@@ -32,3 +32,5 @@ prove_patch kullanılabiliyorsa kontrol ettiğiniz yama sürümünün incoming_i
 
 1. Güncel çalışma ağacı diff’ini ve kontrol çıktısını beklediğiniz sonuçla karşılaştırın.
 2. Kayıt eksikse tekrar denemeden önce hangi uygulama veya kontrol sonucunun eksik olduğunu bulun. Bir komutun başarıyla çalışması, yamanın tamamının uygulandığını göstermez.
+
+> **Yüzey:** `cross-surface` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-07

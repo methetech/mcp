@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/linux-kurulum-systemd-ve-bubblewrap/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/linux-setup-systemd-and-bubblewrap/](../../en/help/help-linux-install-and-systemd.md)  
-> **MCP `doc_id`:** `help-linux-install-and-systemd` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-linux-install-and-systemd` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
 
 ~/.local/opt/gdp kurulumu, sıkılaştırılmış kullanıcı systemd servisi, bubblewrap/Landlock koruması, kullanıcıya özel AF_UNIX soketi ve GDP Web kullanımı için eksiksiz Linux rehberi.
 
@@ -40,3 +40,5 @@ Linux masaüstü ortamlarında (GNOME, KDE Plasma veya Wayland/X11 oturumları):
 - **Otomatik başlayan tepsi ve `gdp://` bağlantıları:** `install.sh`, `~/.config/autostart/gdp-tray.desktop` dosyasını kurar ve tarayıcı hesap eşleştirme bağlantılarının `gdp-control --protocol-url` yoluna yönlenmesi için `~/.local/share/applications/gdp-protocol.desktop` dosyasını `xdg-mime` ile `x-scheme-handler/gdp` için kaydeder.
 - **GDP Web ile tam çalışma tezgâhı:** Yerel `gdp-node.service` yetkinize bağlı olarak farkları incelemek, gelen yamaları yönetmek, kontrolleri çalıştırmak ve otomasyon frenlerini açıp kapatmak için `https://gdp.methe.tech` adresini kullanın.
 - **Veri kaybetmeden yükseltin:** En güncel Linux `.tar.gz` arşivini indirip `./install.sh` betiğini yeniden çalıştırın. Betik `gdp-node.service` ve `gdp-tray` süreçlerini düzenli biçimde durdurur, `~/.local/opt/gdp` içindeki ELF ikili dosyalarını yeniler ve onaylı depolarınız ile politikalarınızı koruyarak servisi yeniden başlatır.
+
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-26
