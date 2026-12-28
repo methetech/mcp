@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/cozumler/ticaret/pazaryeri-kanal-entegrasyonu/  
 > **İngilizce Sürüm:** [https://methe.tech/solutions/commerce/marketplace-channel-integration/](../../en/services/service-marketplace-channel-integration.md)  
-> **MCP `doc_id`:** `service-marketplace-channel-integration` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-marketplace-channel-integration` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Pazaryeri ve satış kanallarını ürün eşleme, sipariş akışı, rate-limit yönetimi ve operasyonel kurtarmayla bağlayın.
 
@@ -69,6 +69,15 @@ Ticari kurallar ve API davranışı ilgili kanala bağlıdır.
 
 Bağlamak istediğiniz kanalları, mevcut ürün ve sipariş kaynaklarını ve platforma özgü istisna örneklerini getirebilirsiniz.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: solution_service
+- Çalışma aşamaları: connect, operate, prove
+- Ürün varlıkları (kapsama bağlı): Ekobol
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Trendyol ve Hepsiburada API entegrasyonu, Entegra/Dopigo/Propars karşılaştırması, kategori şema değişimleri ve kesinti dayanıklılığı hakkında sorular.
@@ -91,8 +100,8 @@ Ana ürün kataloğunu kanal eşleştirme katmanından ayırıyoruz; böylece an
 
 ### Hangi satış kanallarını entegre edebiliyorsunuz?
 
-Trendyol, Hepsiburada gibi büyük yerel ve global pazaryerleri, özel B2B bayi portalları, ürün beslemeleri (Google/Meta feed) ve kendi doğrudan mağazanız tek entegrasyon katmanında birleştirilebilir.
+Trendyol, Hepsiburada, doğrudan mağazalar, B2B portalları ve Google veya Meta ürün beslemeleri örnek hedeflerdir. Her entegrasyon yetkili hesap, mevcut uç nokta, kanal koşulları, hız sınırı ve kabul testlerine bağlıdır.
 
 ### Bir pazaryeri API servisi geçici olarak kesildiğinde sipariş veya stok kaybı olur mu?
 
-Hayır. Giden güncellemeler dayanıklı kuyruklarda bekletilir, tekrar-güvenli anahtarlarla kanal döndüğünde otomatik eşitlenir ve uzun kesintilerde operatör uyarısı tetiklenir.
+Dayanıklı kuyruk, desteklendiğinde idempotency ile tekrar, görünür istisna ve mutabakat kullanın. Kesintiden sonra kurtarılan sipariş ve stoğu kaynakla doğrulayın; üçüncü taraf erişilebilirliği veya sıfır veri kaybı garanti edilemez.

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/otonom-sistemler/insan-ve-ajan-isletim-modeli-muhendisligi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/autonomous-systems/human-agent-operating-models/](../../en/services/service-human-agent-operating-models.md)  
-> **MCP `doc_id`:** `service-human-agent-operating-models` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-human-agent-operating-models` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 İnsanlarla yapay zeka sistemleri görevi, yetkiyi, bağlamı, incelemeyi ve kurtarmayı paylaştığında işin kime ait olduğunu açıkça tanımlayın.
 
@@ -65,6 +65,15 @@ Bu çalışma sistem ve işletim modeli mühendisliğidir. İş hukuku danışma
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: select_engagements — Yalnızca seçili çalışmalar; önce uygunluk değerlendirmesi.
+- Teslimat: gdp_backed_available — Uygun kapsamda GDP destekli teslimat mümkün.
+- Hizmet düzeyi: specialization
+- Çalışma aşamaları: build, operate, prove
+- Ürün varlıkları (kapsama bağlı): GDP
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Ekip rolleri, kontrolsüz gölge yapay zeka kullanımını yönetişime alma, onay devri ve inceleme darboğazlarını önleme hakkında sorular.
@@ -79,7 +88,7 @@ Gölge yapay zeka kurumsal veriyi kişisel sohbet hesaplarına dağıtır ve sı
 
 ### Hangi eylemlerin insan onayında kalacağına, hangilerinin otomatikleşeceğine nasıl karar veriyorsunuz?
 
-Her eylemi geri alınabilirlik, mali/itibar etkisi ve mekanik doğrulanabilirlik açısından sınıflandırıyoruz. Geri alınabilir ve doğrulanabilir adımlar sınırlı otonomiyle ilerlerken kritik adımlar açık insan onayında kalır.
+İşlemleri geri alınabilirlik, etki, kanıt ve gerçek politikaya göre sınıflandırın. Devredilen yetkiyi sınırlandırın, gerektiğinde insan karar noktalarını koruyun; her geri alınabilir işlemin önceden onaylı olduğunu varsaymadan etkin kuralları doğrulayın.
 
 ### İnsan onay kuyrukları büyüyüp ekip için darboğaz oluşturursa bunu nasıl çözüyorsunuz?
 

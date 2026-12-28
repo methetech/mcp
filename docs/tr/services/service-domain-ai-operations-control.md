@@ -41,7 +41,7 @@ Evet. Çoğu çalışma, mevcut bir sistemde yükselen API faturaları, sessiz k
 
 ### Bir prompt veya model değişikliğinin sistemi gerçekten iyileştirdiğini nasıl kanıtlıyorsunuz?
 
-Gerçek iş verilerinden oluşturulmuş referans setleri üzerinde doğruluk, şema uyumu, gecikme ve işlem başı maliyeti her yayından önce otomatik kıyaslayan regresyon paketleri kuruyoruz.
+Uygun deterministik kontroller, rubrik değerlendirmesi ve temsili vakaları belirleyin; yayın öncesi başlangıç ve aday davranışını karşılaştırıp gerçek sonuçları inceleyin. Geçen test paketi kendi vakaları için kanıttır, evrensel model iyileşmesi değildir.
 
 ### AI FinOps ve model yönlendirme kaliteyi düşürmeden API maliyetini nasıl azaltır?
 

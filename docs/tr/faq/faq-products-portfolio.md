@@ -14,7 +14,7 @@ Me the Tech yazılım ürünleri, yayın durumları, yerel-öncelikli mimari ve 
 
 ### Hangi Me the Tech ürünleri bugün aktif, hangileri Ar-Ge veya pilot aşamasında?
 
-Git Diff Patcher (GDP), GDP Desktop yerel çalıştırma ortamı ve mcp.methe.tech barındırılan OAuth MCP bağlantısıyla bugün aktiftir. Ekobol çoklu pazaryeri ticaret altyapısı olarak Ar-Ge aşamasında ilerler; Akademik Makale ve Medya Analiz Platformu ise pilot kullanım başvurularına açıktır.
+GDP yayımlanmış yürütme ürünüdür; kamusal MIT lisanslı Me the Tech Feed yayımlanmış artifact kataloğudur, yürütme yetkisi değildir. Ekobol Ar-Ge aşamasındadır; Akademik Makale ve Medya Analiz Platformu pilot başvurusu alır, genel ürün erişimi sunmaz. SRM Engine Kaynak bölümünde ayrı yayımlanmış bir sistem istemidir; her içeriğin lisansını ve gereksinimlerini inceleyin.
 
 ### Me the Tech ürünleri ile özel mühendislik hizmetleri arasındaki fark nedir?
 
@@ -22,7 +22,7 @@ Me the Tech ürünleri yerel yapay zeka yürütme kontrolü, çok kanallı ticar
 
 ### Me the Tech ürünleri beni tek bir yapay zeka model sağlayıcısına kilitler mi?
 
-Hayır. Git Diff Patcher (GDP) gibi Me the Tech ürünleri halihazırda kullandığınız ChatGPT ve Claude gibi desteklenen istemcilerle çalışır; model token erişimini yeniden satmaz ve kapalı sağlayıcı kilidi oluşturmaz.
+GDP desteklenen istemci ve yerel veya sağlayıcı yönetimli model yollarına geçerli sözleşmeleri kapsamında bağlanır. Yapay zeka abonelikleri, model erişimi, çalışma zamanı uyumluluğu ve veri koşulları sağlayıcıya özeldir; GDP Cloud bağlantısı model erişiminden ayrıdır.
 
 ### Me the Tech yerel-öncelikli ürün tasarımı yalnızca bulutta çalışan SaaS araçlarından nasıl ayrılır?
 
@@ -30,15 +30,15 @@ GDP yerel-önceliklidir: uygun depo işlemleri GDP Desktop’ta yerel çalışma
 
 ### Me the Tech ürünleri neden MCP ve XML gibi açık standartlar üzerine kurulur?
 
-Model Context Protocol (MCP) ve yapılandırılmış XML şemaları iş akışlarınızın farklı yapay zeka istemcileri ve modelleri arasında taşınabilir kalmasını sağlar. Tek bir tedarikçiye bağlı kırılgan eklentiler yerine denetlenebilir sözleşmeler elde edersiniz.
+MCP araç sözleşmeleri ve XML yapıları entegrasyonları ve istemleri denetlenebilir ve taşınabilir kılabilir. Gerçek istemci desteği, model davranışı, protokol sürümü, lisans ve yetki ayrıca doğrulanır; taşınabilirlik otomatik uyumluluk değildir.
 
 ### Bir Me the Tech ürünü kurumumuz için özel veya kendi altyapımızda kurulabilir mi?
 
-Evet. Kendi altyapısında barındırma, özel onay politikaları, denetim saklama kuralları veya mevcut sistemlerle özel entegrasyon isteyen ekipler Me the Tech iletişim sayfasından kurumsal kapsam talep edebilir.
+Kurumsal ya da özel dağıtım ve entegrasyon ihtiyacını kapsamlandırmak için Me the Tech ile iletişime geçin. Kullanılabilir bileşenler, lisans, veri akışı sınırı, barındırma sorumluluğu ve kabul ölçütlerini doğrulayın; özel dağıtım tüm ürünler için genel erişim ya da self-hosting garantisi değildir.
 
 ### Taahhüt vermeden önce bir Me the Tech ürününü nasıl deneyebilirim?
 
-Git Diff Patcher (GDP) kullanımına hemen Ücretsiz ($0/ay) katmanla başlayabilir, Akademik Analiz Platformu sayfasından pilot başvurusu gönderebilir veya Ekobol için iletişim sayfasından teknik brifing isteyebilirsiniz.
+GDP Free planını ve gerçek kurulum gereksinimlerini inceleyin, Feed'i hesapsız keşfedin, değerlendirme için akademik pilot başvurusu gönderin veya Ekobol teknik tanıtımı isteyin. Pilot başvurusu ve Ar-Ge açıklaması yayımlanmış ürün erişimi değildir.
 
 ## Ekobol
 
@@ -46,23 +46,23 @@ Ekobol, klasik pazaryeri entegratörlerinden farkı, kanal kapsamı, net marj he
 
 ### Ekobol hangi operasyonel problemi çözmek için geliştiriliyor?
 
-Ekobol, küçük ve orta ölçekli satıcıların büyük bir operasyon ekibi kurmadan birden fazla pazaryerinde düzenli satış yapabilmesi için tasarlanıyor. Çoklu pazaryeri stok senkronu, katalog varyantları, marj odaklı fiyatlandırma ve birleşik sipariş akışını tek çalışma düzeninde toplar.
+Ekobol çok kanallı ticaret koordinasyonu için tasarlanıyor: stok mutabakatı, katalog varyantları, destekli fiyatlandırma ve sipariş akışı. Bunlar Ar-Ge tasarım hedefleridir, yayımlanmış hizmet seviyesi garantisi değildir.
 
 ### Ekobol, Entegra, Dopigo veya Propars gibi klasik pazaryeri entegratörlerinden nasıl ayrılıyor?
 
-Klasik entegratörler ağırlıklı olarak temel ürün aktarımı ve sipariş çekmeye odaklanır; katalog temizliği, kanal bazlı net kârlılık ve istisna yönetimi çoğunlukla manuel kalır. Ekobol stok mutabakatını, yapay zeka destekli katalog yönetimini ve komisyon sonrası gerçek marj takibini tek otomasyon merkezinde birleştirir.
+Hedeflenen tasarım stok, katalog normalizasyonu, kanal bazlı net marj ve mutabakatı birleştirir. Mevcut entegratörlerle üretim kapsamı karşılaştırması ürün tanıtımı değil, doğrulanmış kanal ve özellik testleri gerektirir.
 
 ### Ekobol birden fazla satış kanalında aşırı satışı (overselling) nasıl engelliyor?
 
-Ekobol bağlı tüm pazaryerleri ve mağazalar arasında merkezi stok mutabakatı kurar. Bir kanalda sipariş, iptal veya iade gerçekleştiğinde stok bakiyesi diğer tüm kanallara otomatik kurallarla yansıtılır.
+Ekobol’un tasarım hedefi merkezi stok mutabakatıyla kanal değişikliklerini diğer yetkili kanallara yansıtmaktır. Ar-Ge aşamasında canlı kanal kapsamı, gecikme ve hata davranışı ayrıca doğrulanmalıdır; aşırı satışın kesin önlenmesi garanti edilmez.
 
 ### Ekobol hangi pazaryerleri ve satış kanallarına göre tasarlanıyor?
 
-Ekobol mimarisi Trendyol ve Hepsiburada gibi büyük yerel pazaryerlerinin yanı sıra kendi e-ticaret mağazanız ve birleşik kargo/sipariş akışlarını tek merkezden yönetmeye odaklanır.
+Trendyol, Hepsiburada, doğrudan mağazalar ve sipariş karşılama sistemleri kamusal tasarım hedefleridir. Entegrasyonu aktif kabul etmeden önce yetkili kanal bağlantısı, desteklenen API işlemleri ve test edilmiş sürümü doğrulayın.
 
 ### Ekobol anlık net ürün kârlılığını nasıl hesaplar?
 
-Ekobol her satış kanalının kendi komisyon oranlarını, kargo/lojistik maliyetlerini ve iade oranlarını SKU fiyatıyla birlikte modelleyerek yanıltıcı brüt ciro yerine net birim kârlılığı görünür kılar.
+Tasarım; kanal komisyonları, kargo, lojistik ve iadeleri SKU fiyatıyla modelleyerek net birim kârlılığı görünür kılmayı hedefler. Veri güncelliği ve hesap kapsamı ayrı doğrulanmalıdır.
 
 ### Ekobol şu anda self-servis SaaS olarak herkese açık mı?
 
@@ -82,24 +82,24 @@ Akademik Makale ve Medya Analiz Platformu; akademik makaleleri, öğrenci çalı
 
 ### Bu platform NotebookLM, Elicit veya Turnitin gibi araçlardan nasıl ayrılır?
 
-NotebookLM ve Elicit bulut tabanlı özetleme/literatür taramasına, Turnitin ise metin benzerlik oranına odaklanır. Me the Tech platformu ise yerel gizlilik korumalı bir değerlendirme istasyonu olarak iddia haritalama, tam pasaj izlenebilirliği ve kaynaklar arası çelişki tespitine odaklanır.
+Kamusal Ar-Ge tasarımı iddia haritalama, pasaj izlenebilirliği ve kaynaklar arası kanıt karşılaştırmasına odaklanır. Bu, diğer ürünlere karşı doğrulanmış özellik kıyaslaması veya tüm işlemlerin yerelde kaldığı kanıtı değildir.
 
 ### Platform yayımlanmamış akademik metinleri ve öğrenci çalışmalarını nasıl korur?
 
-Akademik Makale ve Medya Analiz Platformu yerel gizlilik korumalı bir çalışma istasyonu olarak çalışır. Kaynak belgeler, iddia grafikleri ve değerlendirme kayıtları yerel kontrol altında tutulur ve üçüncü taraf eğitim havuzlarına aktarılmaz.
+Platform yerel kişisel veri maskeleme ve yerel değerlendirme hedefiyle tasarlanıyor; tasarım maskelenmiş model çağrıları ve harici atıf kontrollerini de içerir. Pilot erişimden önce gerçek veri akışını ve sağlayıcı koşullarını doğrulayın. Genel üretim veya tüm verinin yerelde kaldığı garantisi verilmez.
 
 ### İddia haritalama standart bir yapay zeka PDF özetleyicisinden neden daha güvenilirdir?
 
-Standart özetleyiciler metni akıcı ama dayanağı belirsiz paragraflara sıkıştırır. İddia haritalama her ifadeyi tam kaynak pasajına bağlar, atıf zincirini görünür kılar ve kanıtların nerede uyuştuğunu, nerede çeliştiğini veya nerede kesildiğini açıkça gösterir.
+Tasarım çıkarılan iddiaları destekleyen pasajlara bağlamayı, atıf bağımlılıklarını ve çelişki veya eksik kanıt işaretlerini hedefler. Gerçek atıf kapsamı ve çıkarım doğruluğu pilot materyallerinde doğrulanmalıdır.
 
 ### Platform hem Türkçe hem İngilizce akademik ve medya kaynaklarını destekler mi?
 
-Evet. Analiz hattı Türkçe ve İngilizce akademik literatür ile medya metinlerinde özgün terminolojiyi ve kaynak alıntılarını bozmadan çalışacak şekilde tasarlanmıştır.
+Türkçe ve İngilizce tasarım ve pilot başvuru hedefleridir. Dil, materyal ve düzen desteğini temsili belgelerle doğrulayın; başvuru formu dil desteği kıyaslama sonucu değildir.
 
 ### Değerlendirme sırasında eğitmen veya araştırmacı kontrolü nasıl korunur?
 
-Platform, insan kararını kapalı puanlarla ikame etmez. Her bulgu satır düzeyinde doğrulanabilir kaynak kanıtıyla sunulur; nihai değerlendirme ve onay her zaman eğitmende veya araştırmacıda kalır.
+İnsan değerlendirmesi tasarım sınırıdır; hedeflenen akış değerlendiren kişinin kararını ikame etmek yerine kanıtları inceleme ve düzeltmeye sunar. Gerçek izlenebilirlik ve kapsam pilot kabul testleriyle belirlenir.
 
 ### Eğitmenler veya araştırma ekipleri pilot kullanıma nasıl başvurabilir?
 
-Bu sayfadaki pilot kullanım başvuru formu üzerinden doğrudan talep iletebilir veya bölümünüzün değerlendirme sürecine uygun teknik tanıtım için Me the Tech ile iletişime geçebilirsiniz.
+Pilot formu üzerinden başvurun. Başvurunun kaydı erişim veya genel yayın değildir; inceleme ve erişim takvimi ayrı bildirilir. https://methe.tech/yardim/gdp/akademik-analiz-pilot-basvurusu/

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/otonom-sistemler/tarayici-ve-eski-sistem-is-akisi-otomasyonu/  
 > **İngilizce Sürüm:** [https://methe.tech/services/autonomous-systems/browser-legacy-automation/](../../en/services/service-browser-legacy-automation.md)  
-> **MCP `doc_id`:** `service-browser-legacy-automation` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-browser-legacy-automation` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Temiz bir API bulunmadığında veya yetersiz kaldığında portal, masaüstü yüzeyi ve eski sistemlerde sıkışmış işleri otomatikleştirin.
 
@@ -61,6 +61,15 @@ Arayüz otomasyonu, kararlı bir API entegrasyonuna göre ekran değişiklikleri
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: gdp_backed_available — Uygun kapsamda GDP destekli teslimat mümkün.
+- Hizmet düzeyi: specialization
+- Çalışma aşamaları: connect, operate, prove
+- Ürün varlıkları (kapsama bağlı): GDP
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 API sunmayan web portalları, Playwright vs klasik RPA farkı, 2FA duraklatma ve güvenlik sınırları hakkında sorular.
@@ -83,7 +92,7 @@ Otomasyonlarımız asla CAPTCHA veya bot engellerini aşmaya çalışmaz. Portal
 
 ### Otomatik tarayıcı oturumlarında kimlik bilgileri ve güvenlik nasıl yönetilir?
 
-Çalıştırmalar izole tarayıcı profillerinde, kapsamlı kimlik bilgileri, izinli alan adı sınırları ve tam işlem günlükleriyle yürütülür; her portal adımı geriye dönük izlenebilir kalır.
+Yetkili tarayıcı profilleri, kapsamlı değil sınırlı kimlik bilgileri, hedef kısıtları ve uygun işlem kanıtı kullanın. Portal koşulları, desteklenen çalışma zamanı ve yerel onayları doğrulayın; her etkileşimin varsayılan olarak güvenli veya kayıtlı olduğunu iddia etmeyin.
 
 ### Tarayıcı otomasyonu 2FA doğrulaması veya son gönderim onayı için duraklayabilir mi?
 

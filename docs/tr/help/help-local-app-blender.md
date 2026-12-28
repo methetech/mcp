@@ -1,4 +1,4 @@
-# local_app ile Blender ve yerel masaüstü uygulamalarını yönetin
+# GDP yerel uygulama araçlarıyla Blender ve masaüstü uygulamalarını yönetin
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/blender-ve-yerel-uygulamalari-otomasyonla-yonetmek/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/automate-blender-and-local-apps/](../../en/help/help-local-app-blender.md)  
@@ -8,7 +8,7 @@ GDP’nin kalıcı yerel uygulama köprüsü sayesinde üçüncü taraf eklenti 
 
 ---
 
-## Evrensel local_app köprüsü nasıl çalışır
+## Yerel uygulama köprüsü nasıl çalışır
 
 GDP, barındırılan uygulama profillerini tek bir kalıcı ve uygulamadan bağımsız yerel yürütme yeteneğinden (`local.app_bridge.v1`) ayırır. Üçüncü taraf MCP eklentileri, `uvx` sarmalayıcıları veya her yeni uygulama için masaüstü güncellemesi kurmak yerine GDP Node beş evrensel yapı taşı sunar:
 
@@ -16,7 +16,7 @@ GDP, barındırılan uygulama profillerini tek bir kalıcı ve uygulamadan bağ�
 - **Yönetilen canlı oturumlar (`launch`, `status`, `list_sessions`, `stop`):** Uygulamaları dosya tabanlı `session.log` kaydıyla (Windows boru kilitlenmelerini önleyerek) başlatır, yavaş açılışları (`starting` → `ready`) izler ve alt süreçleri Windows Job Object (`KILL_ON_JOB_CLOSE`) ya da POSIX süreç gruplarına bağlar.
 - **Çalışan uygulamaya bağlanma ve yerel RPC (`127.0.0.1`):** Canlı oturumlarla yalnızca `127.0.0.1` geri dönüş adresi üzerinden, yönlendirmesiz `http`, `tcp` veya WebSocket protokolleriyle haberleşir; kullanıcının açık bıraktığı bir uygulamadan ayrılırken süreci kapatmaz.
 - **Tek seferlik arka plan çalıştırmaları:** Satır içi `{{...}}` parametre yer tutucuları, yol çitiyle doğrulanmış geçici çalışma alanı dosyaları ve çoklu PNG/JPEG/WebP görsel yakalamasıyla tek seferlik işleri tamamlar.
-- **Güncellemesiz barındırılan genişleme:** `local_app` içindeki ilk canlı profil Blender’dır; Unity, Unreal Engine veya Godot gibi sonraki masaüstü motor profilleri Windows MSIX, macOS ya da Linux güncellemesi gerekmeden doğrudan barındırılan GDP Cloud üzerinden eklenir.
+- **Barındırılan motor profilleri:** güncel şema Blender, Unity, Unreal Engine ve Godot profillerini listeler. Kurulum ve işleme uygunluğu `inspect_local_app` ile doğrulayın; profil desteği her sürüm veya cihazda tüm işlemleri garanti etmez. Eski `local_app` adı ilan edilmeyen uyumluluk takma adıdır.
 
 ## Eklentisiz Blender iş akışlarını çalıştırın
 
@@ -25,7 +25,7 @@ GDP’nin Blender profili, Blender 3.x, 4.x ve 5.x sürümlerini ek hiçbir ekle
 - **Okuma eylemleri:** `discover` (kurulu Blender yolunu ve sürümünü bulur), `status`, `list_sessions`, `inspect_scene` (nesneler, yüzey/köşe sayıları, malzemeler, koleksiyonlar, etkin kamera, çözünürlük ve işleme motoru hakkında yapısal özet döndürür) ve `look` (`256`–`1280` genişlik ve `256`–`1024` yükseklik arasında `solid`, `material`, `rendered` veya `wireframe` gölgelendirme ile `front`, `back`, `left`, `right`, `top`, `isometric` ve `three_quarter` kamera açılarından görüntü alır).
 - **Değişiklik eylemleri:** `launch` (ana iş parçacığı güvenli `bpy.app.timers` kullanan etkileşimli `gui` modu veya `--background` arka plan modu), `import_asset`, `export_asset`, `save_scene`, `exec_code` (canlı veya arka plan oturumunda `48000` karaktere kadar `bpy` Python kodu çalıştırır) ve `stop`.
 
-> Bir `.blend` sahnesini açmadan veya düzenlemeden önce yapay zekâ istemcinizden ilk olarak `app: "blender"` ve `action: "discover"` ile `local_app` çağrısı yapmasını isteyin; böylece makinenizdeki gerçek Blender sürümüne bağlanır.
+> Bir `.blend` sahnesini açmadan veya düzenlemeden önce `inspect_local_app` aracını `app: "blender"` ve `operation: "discover"` ile çağırın. Oturum yönetimi `manage_local_app_session`, varlık/kayıt/derleme işlemleri `manage_local_app_assets`, sınırlı betik çalıştırma `run_local_app_script` ile yapılır.
 
 ## Güvenlik sınırlarını ve CLI izinlerini yönetin
 

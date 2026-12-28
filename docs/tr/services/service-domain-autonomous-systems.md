@@ -41,7 +41,7 @@ Girdiler ve kurallar sabit olduğunda klasik deterministik kod her zaman daha h�
 
 ### Otonom sistemler tamamen insan onayı olmadan mı çalışır?
 
-Kesinlikle kör biçimde değil. Canlı ajan sistemleri kademeli yetki uygular: düşük riskli okuma ve taslak adımları otomatik ilerlerken finansal, müşteriye dönük veya kritik yazma adımları denetim kayıtlı insan onayında durur.
+Yalnızca yetenek var diye varsayılan olarak hayır. Etkin çalışma zamanı politikası yetkili okuma/taslak, önceden onaylı sınırlı işlem ve açık onay gerektiren işlemleri ayırır. Yürütme iddiasından önce kesin hedefi, onayı ve sonucu doğrulayın.
 
 ### API desteği olmayan eski yazılımlar veya tedarikçi portalları otomatize edilebilir mi?
 

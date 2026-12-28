@@ -2,9 +2,9 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/urunler/  
 > **İngilizce Sürüm:** [https://methe.tech/products/](../../en/products/products-catalog.md)  
-> **MCP `doc_id`:** `products-catalog` · **Koleksiyon:** `products` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `products-catalog` · **Koleksiyon:** `products` · **Güncelleme:** 2026-12-28
 
-Tüm Me the Tech yazılım ürünlerinin özeti (GDP, Feed v1.0.0, Ekobol, Akademik Analiz Platformu, SRM Engine) ve ürün portföyü SSS.
+Yayınlanmış ürünler, Ar-Ge girişimleri, açık kaynak varlıkları ve ürün portföyü SSS.
 
 ---
 
@@ -13,10 +13,13 @@ Me the Tech, tek kullanımlık demolar yerine kalıcı, yerel öncelikli yazıl�
 ## Ürün Portföyü
 
 1. **Git Diff Patcher (GDP)** (`product-git-diff-patcher`) — Yapay zekâ istemcilerini Windows, macOS, Linux ve GDP Web üzerinden yerel kod depolarına, Patch Doctor’a, yalıtımlı terminallere, eklentisiz yerel uygulamalara (Blender), yerel modellere ve onaylı bulut bağlantılarına bağlayan canlı kontrol düzlemi. [mcp.methe.tech/tr/gdp](https://mcp.methe.tech/tr/gdp)
-2. **Me the Tech Feed (v1.0.0)** (`product-feed`) — 142 taşınabilir MIT lisanslı yapay zekâ ajan Becerisi, İstemi, Kuralı, Ajanı, İş Akışı, Politikası, Profili, Bağlantısı, Paketi ve Uygunluk Değerlendirmesinden (554 vaka) oluşan açık kaynak katalog. [feed.methe.tech](https://feed.methe.tech/)
-3. **Ekobol** (`product-ekobol`) — Çoklu pazaryeri stok senkronizasyonu, katalog/fiyatlandırma, birleşik sipariş akışı ve anlık net marj görünürlüğü sağlayan Ar-Ge ticaret altyapısı. [methe.tech/urunler/ekobol](https://methe.tech/urunler/ekobol/)
-4. **Akademik Makale ve Medya Analiz Platformu** (`product-academic-article-and-media-analysis-platform`) — Hayalet Modu PII maskeleme, XML değerlendirme profilleri, çok katmanlı düzen analizi ve kaynakça doğrulaması sunan Ar-Ge yerel kanıt istasyonu. [methe.tech/urunler/akademik-makale-ve-medya-analiz-platformu](https://methe.tech/urunler/akademik-makale-ve-medya-analiz-platformu/)
-5. **SRM Engine** (`source-srm-engine`) — Tekrarlanabilir PBR materyal ve optik analizi için açık kaynak XML görsel blueprint sistemi. [methe.tech/kaynak/srm-engine](https://methe.tech/kaynak/srm-engine/)
+2. **Me the Tech Feed (v1.0.0)** (`product-feed`) — 142 yeniden kullanılabilir, MIT lisanslı ajan varlığının yayınlanmış kataloğu; yapısal ve sözleşme testleri canlı model performansı garantisi değildir. [feed.methe.tech](https://feed.methe.tech/)
+3. **Ekobol** (`product-ekobol`) — Çoklu pazaryeri stok senkronizasyonu, katalog/fiyatlandırma, birleşik sipariş akışı ve net marj analizini hedefleyen Ar-Ge ticaret altyapısı. [methe.tech/urunler/ekobol](https://methe.tech/urunler/ekobol/)
+4. **Akademik Makale ve Medya Analiz Platformu** (`product-academic-article-and-media-analysis-platform`) — Özel kanıt analizi için Ar-Ge tasarımı; kamusal pilot başvurusu onaylanmış erişim değildir. [Platform](https://methe.tech/urunler/akademik-makale-ve-medya-analiz-platformu/)
+
+## Yayınlanmış kaynak varlıkları
+- **SRM Engine** (`source-srm-engine`) — Yayınlanmış XML görsel yorumlama istemi; fiziksel ölçüm veya modeller arası tekrarlanabilirlik garantisi değildir. [Kaynak](https://methe.tech/kaynak/srm-engine/)
+- **GDP Antigravity eklentisi** — [Açık depo](https://github.com/methetech/gdp-agy); yayınlanması Google resmî onayı anlamına gelmez.
 
 ## Sıkça Sorulan Sorular
 
@@ -24,7 +27,7 @@ Me the Tech yazılım ürünleri, yayın durumları, yerel-öncelikli mimari ve 
 
 ### Hangi Me the Tech ürünleri bugün aktif, hangileri Ar-Ge veya pilot aşamasında?
 
-Git Diff Patcher (GDP), GDP Desktop yerel çalıştırma ortamı ve mcp.methe.tech barındırılan OAuth MCP bağlantısıyla bugün aktiftir. Ekobol çoklu pazaryeri ticaret altyapısı olarak Ar-Ge aşamasında ilerler; Akademik Makale ve Medya Analiz Platformu ise pilot kullanım başvurularına açıktır.
+GDP yayımlanmış yürütme ürünüdür; kamusal MIT lisanslı Me the Tech Feed yayımlanmış artifact kataloğudur, yürütme yetkisi değildir. Ekobol Ar-Ge aşamasındadır; Akademik Makale ve Medya Analiz Platformu pilot başvurusu alır, genel ürün erişimi sunmaz. SRM Engine Kaynak bölümünde ayrı yayımlanmış bir sistem istemidir; her içeriğin lisansını ve gereksinimlerini inceleyin.
 
 ### Me the Tech ürünleri ile özel mühendislik hizmetleri arasındaki fark nedir?
 
@@ -32,7 +35,7 @@ Me the Tech ürünleri yerel yapay zeka yürütme kontrolü, çok kanallı ticar
 
 ### Me the Tech ürünleri beni tek bir yapay zeka model sağlayıcısına kilitler mi?
 
-Hayır. Git Diff Patcher (GDP) gibi Me the Tech ürünleri halihazırda kullandığınız ChatGPT ve Claude gibi desteklenen istemcilerle çalışır; model token erişimini yeniden satmaz ve kapalı sağlayıcı kilidi oluşturmaz.
+GDP desteklenen istemci ve yerel veya sağlayıcı yönetimli model yollarına geçerli sözleşmeleri kapsamında bağlanır. Yapay zeka abonelikleri, model erişimi, çalışma zamanı uyumluluğu ve veri koşulları sağlayıcıya özeldir; GDP Cloud bağlantısı model erişiminden ayrıdır.
 
 ### Me the Tech yerel-öncelikli ürün tasarımı yalnızca bulutta çalışan SaaS araçlarından nasıl ayrılır?
 
@@ -40,12 +43,12 @@ GDP yerel-önceliklidir: uygun depo işlemleri GDP Desktop’ta yerel çalışma
 
 ### Me the Tech ürünleri neden MCP ve XML gibi açık standartlar üzerine kurulur?
 
-Model Context Protocol (MCP) ve yapılandırılmış XML şemaları iş akışlarınızın farklı yapay zeka istemcileri ve modelleri arasında taşınabilir kalmasını sağlar. Tek bir tedarikçiye bağlı kırılgan eklentiler yerine denetlenebilir sözleşmeler elde edersiniz.
+MCP araç sözleşmeleri ve XML yapıları entegrasyonları ve istemleri denetlenebilir ve taşınabilir kılabilir. Gerçek istemci desteği, model davranışı, protokol sürümü, lisans ve yetki ayrıca doğrulanır; taşınabilirlik otomatik uyumluluk değildir.
 
 ### Bir Me the Tech ürünü kurumumuz için özel veya kendi altyapımızda kurulabilir mi?
 
-Evet. Kendi altyapısında barındırma, özel onay politikaları, denetim saklama kuralları veya mevcut sistemlerle özel entegrasyon isteyen ekipler Me the Tech iletişim sayfasından kurumsal kapsam talep edebilir.
+Kurumsal ya da özel dağıtım ve entegrasyon ihtiyacını kapsamlandırmak için Me the Tech ile iletişime geçin. Kullanılabilir bileşenler, lisans, veri akışı sınırı, barındırma sorumluluğu ve kabul ölçütlerini doğrulayın; özel dağıtım tüm ürünler için genel erişim ya da self-hosting garantisi değildir.
 
 ### Taahhüt vermeden önce bir Me the Tech ürününü nasıl deneyebilirim?
 
-Git Diff Patcher (GDP) kullanımına hemen Ücretsiz ($0/ay) katmanla başlayabilir, Akademik Analiz Platformu sayfasından pilot başvurusu gönderebilir veya Ekobol için iletişim sayfasından teknik brifing isteyebilirsiniz.
+GDP Free planını ve gerçek kurulum gereksinimlerini inceleyin, Feed'i hesapsız keşfedin, değerlendirme için akademik pilot başvurusu gönderin veya Ekobol teknik tanıtımı isteyin. Pilot başvurusu ve Ar-Ge açıklaması yayımlanmış ürün erişimi değildir.

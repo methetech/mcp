@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/cozumler/ticaret/seo-performans/  
 > **İngilizce Sürüm:** [https://methe.tech/solutions/commerce/seo-performance/](../../en/services/service-commerce-seo-performance.md)  
-> **MCP `doc_id`:** `service-commerce-seo-performance` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-commerce-seo-performance` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 E-ticarette crawlability, structured data, feed ve sayfa performansının teknik temelini sıralama garantisi vermeden iyileştirin.
 
@@ -67,6 +67,14 @@ Hiçbir SEO mühendisliği çalışması arama sıralaması, trafik seviyesi vey
 
 Mağaza adresini, platformu, mevcut arama veya veri akışı tanılama verilerini ve gözlemleyebildiğiniz performans problemlerini getirebilirsiniz.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: solution_service
+- Çalışma aşamaları: prove, optimize
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 E-ticaret teknik SEO, kenar önbelleği ile canlı stok/fiyat dengesi, tükenen ürün yönetimi ve yapay zeka araması (GEO) hakkında sorular.
@@ -77,7 +85,7 @@ Tarama bütçesini tüketen kontrolsüz filtre URL kombinasyonları, varyantlard
 
 ### Ürün sayfalarında hızlı kenar önbellekleme ile anlık fiyat ve stok doğruluğunu nasıl dengeliyorsunuz?
 
-Kenar önbellekli ürün HTML yapısı hızlı LCP ve temiz tarama sağlar; hafif canlı stok/fiyat güncellemesi veya stok olayına bağlı önbellek yenilemesi ise sayfa hızını düşürmeden fiyat ve Offer verisini güncel tutar.
+Ürün HTML'si, stok, fiyat ve Offer verisi için uygun önbellek ve yeniden doğrulama kurallarını seçin. Güncellik ve performans hedeflerini gerçek katalog durumuyla test edin; eski stok veya fiyatı anlık tutarlılık varsaymak yerine ele alın.
 
 ### Filtreli kategori sayfalarını ve ürün varyantlarını arama motorları için nasıl düzenliyorsunuz?
 

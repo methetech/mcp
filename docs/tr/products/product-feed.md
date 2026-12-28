@@ -1,7 +1,7 @@
 # Me the Tech Feed (v1.0.0)
 
 > **Canlı Kanonik Sayfa:** https://feed.methe.tech/  
-> **İngilizce Sürüm:** [https://github.com/methetech/feed](../../en/products/product-feed.md)  
+> **İngilizce Sürüm:** [https://feed.methe.tech/](../../en/products/product-feed.md)  
 > **MCP `doc_id`:** `product-feed` · **Koleksiyon:** `products` · **Güncelleme:** 2026-12-26
 
 142 taşınabilir MIT lisanslı yapay zekâ ajan Becerisi, İstemi, Kuralı, Ajanı, İş Akışı, Politikası, Profili, Bağlantısı, Paketi ve Uygunluk Değerlendirmesinden oluşan açık kaynak katalog.
@@ -37,7 +37,14 @@ Yayınlanmış tüm 142 Feed v1.0.0 artefaktı `https://mcp.methe.tech` altında
 - Tek çağrıda arama + okuma: `search_docs({ query: "evidence first repo", collection: "feed", include_top_docs: 2 })`
 - Çoklu artefakt okuma: `read_docs({ items: [{ doc_id: "feed-evidence-first-repo-work" }, { doc_id: "feed-bounded-capability-design" }] })`
 
+## Güvenli Kullanım ve Yayın Sınırları
+
+Artefaktı kurmadan önce host uyumluluğunu ve güvenlik beyanlarını inceleyin; L1/L2 statik kontrollerdir, canlı model performansı kanıtı değildir. Yayın kataloğu, envanter ve doğrulama ayrımı için `help-mtt-feed-usage` rehberine bakın.
+
 ## Kanonik Bağlantılar
 
 - Canlı Katalog: [feed.methe.tech](https://feed.methe.tech/)
 - Kanonik Kaynak Deposu (MIT): [github.com/methetech/feed](https://github.com/methetech/feed)
+- Makine tarafından okunabilir yayın kataloğu: [catalog.json](https://feed.methe.tech/catalog.json)
+- Envanter (yayın garantisi değildir): [inventory.json](https://feed.methe.tech/inventory.json)
+- Keşif: [llms.txt](https://feed.methe.tech/llms.txt) · [llms-full.txt](https://feed.methe.tech/llms-full.txt) · [Atom](https://feed.methe.tech/atom.xml)

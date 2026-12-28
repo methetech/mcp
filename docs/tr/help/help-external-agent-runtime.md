@@ -10,9 +10,9 @@ GDP, yetkili Windows, macOS veya Linux düğümünüz üzerinden desteklenen yer
 
 ## Yerel ajan çalışma zamanını keşfedin
 
-Hesaba bağlı bağlantınız `external_agent` aracını sunuyorsa asistandan seçili deponuz için kullanılabilir yerel ajan çalışma zamanlarını keşfetmesini isteyin. Köprü; makinenizde kurulu, erişilebilir ve istenen işlem için uygun oldukları sürece **Antigravity**, **Codex**, **Claude Code**, **Gemini CLI**, **OpenCode** ve **Ollama** ajan çalışma zamanlarını destekler. Listelenen bir çalışma zamanı veya oturum kendiliğinden yazmaya hazır değildir.
+Hesaba bağlı bağlantınız `external_agent` aracını sunuyorsa asistandan seçili deponuz için çalışma zamanlarını keşfetmesini isteyin. Node'un uygulama kodu Antigravity, Codex, Gemini CLI, Claude Code ve Ollama çalışma zamanlarını tanır; her çalışma zamanı ve eylem için kurulum ve uygunluk keşif sonucu ile doğrulanmalıdır. OpenCode ve `other` şemada yer alsa da bu Node üzerinde çalışan bir adaptör oldukları doğrulanmış değildir.
 
-Çalışma zamanı barındırılan model aboneliğini değil yerel ajan ortamını tanımlar; GDP eksik araçları kurmaz veya yerel sağlayıcı oturumunuzun etkin olduğunu garanti etmez. Çok turlu bir kodlama ajanı yerine yalnızca doğrudan tek turlu yerel model çıkarımı istiyorsanız, bunun yerine yerel Ollama, LM Studio veya OpenAI uyumlu loopback uç noktalarına açık gizlilik denetimleriyle erişen `local_model` (`local.inference.v1`) yeteneğini kullanın.
+Çalışma zamanı barındırılan model aboneliğini değil yerel ajan ortamını tanımlar; GDP eksik araçları kurmaz veya yerel sağlayıcı oturumunuzun etkin olduğunu garanti etmez. Çok turlu bir kodlama ajanı yerine yalnızca doğrudan tek turlu yerel model çıkarımı istiyorsanız, bunun yerine yerel Ollama loopback uç noktasına açık gizlilik denetimleriyle erişen `local_model` (`local.inference.v1`) yeteneğini kullanın.
 
 ## Oturumu ve izin kapsamını seçin
 
@@ -22,7 +22,7 @@ Keşif sonucundaki etkin harici ajan politikasını inceleyin. Her işlem için 
 
 ## Doğru oturumu izleyin ve mesaj gönderin
 
-Keşif veya oluşturma işleminin döndürdüğü tam `session_id` değerini kullanın. `observe` mevcut yeni olayları okur; `await` belirli bir süre içinde yeni olayları veya etkin turun tamamlanmasını bekleyebilir. Tüm oturumu tekrar okumamak için döndürülen olay imlecini kullanın.
+Keşif veya oluşturma işleminin döndürdüğü tam `session_id` değerini kullanın. `observe` mevcut yeni olayları okur; `await` belirli bir süre içinde yeni olayları veya etkin turun tamamlanmasını bekleyebilir. Tüm oturumu tekrar okumamak için döndürülen olay imlecini kullanın. Codex ve Antigravity için V2, yetkili yerel profillerdeki oturum geçmişini salt okunur indeksler; başlık, zaman, mesaj sayısı, yayımlanan özet ve maskelenmiş araç/komut zaman çizelgesini yeni mesaj göndermeden okuyabilir.
 
 Yeni talimat göndermek veya çalışan turu iptal etmek için GDP tam oturum kimliğini ve güncel çalışma zamanı neslini kullanır. Çalışma zamanı yeniden başlatıldıysa yeni talimat göndermeden önce oturumu yeniden keşfedin. Mesaj gönderme isteği bir idempotency anahtarı da taşır. Yanıt zaman aşımına uğradı diye kabul edilmiş olabilecek bir mesajı yeni görev olarak yinelemeyin.
 

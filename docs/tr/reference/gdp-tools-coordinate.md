@@ -18,6 +18,7 @@ Yetkili depo içinde kayıtlı çalışma bağlamlarını (görevler, kalıcı �
 - **Girdiler:** İsteğe bağlı: query, repo_id, limit, cursor, include_terminal.
 - **Çıktılar:** Eşleşen lane_id, task_id, başlıklar, durum bayrakları ve son kontrol noktası bağlantıları.
 - **İş Akışı Rolü:** Farklı sohbet veya cihazlardaki önceki işi inspect_continuity ya da resume_context öncesi bulur.
+- **Kullanım rehberi:** Uzun bir konuşmaya yeni sohbette devam edin (`help-continue-conversation`)
 
 ## inspect_continuity
 
@@ -27,6 +28,7 @@ Seçili depodaki kalıcı Lane kaydını, aktif Segmenti, soy zincirini ve en so
 - **Girdiler:** İsteğe bağlı: lane_id, task_id, repo_id.
 - **Çıktılar:** Lane üst verisi, segment geçmişi, aktif hedef, kararlar ve son kontrol noktası özeti.
 - **İş Akışı Rolü:** Mevcut bir çalışma hattını sürdürmeden önce devir geçmişini ve son kararları inceler.
+- **Kullanım rehberi:** Uzun bir konuşmaya yeni sohbette devam edin (`help-continue-conversation`)
 
 ## resume_context
 
@@ -36,6 +38,7 @@ Kalıcı bir GDP çalışma hattını yeni bir yapay zeka sohbetinde kaldığı 
 - **Girdiler:** İsteğe bağlı: lane_id, task_id, task_title, current_goal, next_action, acceptance_criteria, bootstrap_if_missing, role, repo_id.
 - **Çıktılar:** Aktif lane_id, segment_id, taşınan karar/kısıt özeti ve kesin sonraki adım.
 - **İş Akışı Rolü:** Uzun mühendislik işlerini bağlam kaybetmeden yeni sohbet pencerelerine taşır.
+- **Kullanım rehberi:** Uzun bir konuşmaya yeni sohbette devam edin (`help-continue-conversation`)
 
 ## checkpoint_context
 
@@ -45,6 +48,7 @@ Aktif çalışma hattında hedef, kararlar, elenen seçenekler, varsayımlar, pl
 - **Girdiler:** İsteğe bağlı: checkpoint_id, current_goal, current_plan, decisions, assumptions, important_references.
 - **Çıktılar:** Kaydedilen checkpoint_id, sürüm sırası ve kalıcı hat özeti.
 - **İş Akışı Rolü:** Model, istemci veya sohbet değiştirmeden önce temiz devir kontrol noktası bırakır.
+- **Kullanım rehberi:** Uzun bir konuşmaya yeni sohbette devam edin (`help-continue-conversation`)
 
 ## complete_context
 
@@ -54,6 +58,7 @@ Kayıtlı bir GDP süreklilik görevini lane ID, task ID ve mevcut bir kontrol n
 - **Girdiler:** Zorunlu: lane_id, task_id, checkpoint_id. İsteğe bağlı: reason, repo_id.
 - **Çıktılar:** İlgili checkpoint_id kaydına bağlı kapanış durum alındısı.
 - **İş Akışı Rolü:** Tüm kod ve doğrulama kanıtları tamamlandığında çalışma hattını temiz biçimde kapatır.
+- **Kullanım rehberi:** Uzun bir konuşmaya yeni sohbette devam edin (`help-continue-conversation`)
 
 ## recall_context
 
@@ -63,6 +68,7 @@ Tüm sohbet geçmişini yüklemeden belirli kontrol noktalarını veya segment g
 - **Girdiler:** İsteğe bağlı: checkpoint_id, kind, lane_id, task_id, limit, repo_id.
 - **Çıktılar:** Sınırlı anlam kontrol noktası kayıtları veya segment soy dökümü.
 - **İş Akışı Rolü:** Önceki mimari kararları veya elenen yaklaşımları gerektiğinde düşük maliyetle geri getirir.
+- **Kullanım rehberi:** Uzun bir konuşmaya yeni sohbette devam edin (`help-continue-conversation`)
 
 ## inspect_workspace_coordination
 
@@ -72,6 +78,7 @@ Seçili depodaki ekip koordinasyon başlıklarını, mesajlarını, dikkat kayı
 - **Girdiler:** İsteğe bağlı: after_sequence, paths, limit, max_bytes, include_resolved, body_offset.
 - **Çıktılar:** Aktif koordinasyon başlıkları, ekip mesajları, dosya/sembol sahiplikleri ve son sıra imleci.
 - **İş Akışı Rolü:** Eşzamanlı çalışan ajanların veya geliştiricilerin aynı dosyalarda çakışmasını önler.
+- **Kullanım rehberi:** Agora, Chronicle ve Takım Tartışmalarıyla işi koordine edin (`help-agora-chronicle-and-discussions`)
 
 ## manage_workspace_coordination
 
@@ -81,6 +88,7 @@ Kimliği doğrulanmış bağlayıcı üzerinden çalışma alanı koordinasyon b
 - **Girdiler:** Zorunlu: action. İsteğe bağlı: body, display_name, conversation_actor_key, evidence_refs, following, idempotency_key.
 - **Çıktılar:** Oluşturulan/güncellenen başlık veya gönderi kimliği, sıra numarası ve onay durumu.
 - **İş Akışı Rolü:** Paralel insan ve yapay zeka çalışma hatları arasında engel, devir ve kanıt notları paylaşır.
+- **Kullanım rehberi:** Agora, Chronicle ve Takım Tartışmalarıyla işi koordine edin (`help-agora-chronicle-and-discussions`)
 
 ## inspect_team_discussions
 
@@ -90,6 +98,7 @@ Depoya ait yalıtılmış ekip sohbet başlıklarını, katılımcı profillerin
 - **Girdiler:** İsteğe bağlı: thread_id, actor_id, after_sequence, limit, max_bytes, repo_id.
 - **Çıktılar:** Sohbet başlıkları, katılımcı profil üst verileri ve yanıt davet kayıtları.
 - **İş Akışı Rolü:** Gayriresmi ekip beyin fırtınalarını yetkili mühendislik kanıt kayıtlarından temiz biçimde ayırır.
+- **Kullanım rehberi:** Agora, Chronicle ve Takım Tartışmalarıyla işi koordine edin (`help-agora-chronicle-and-discussions`)
 
 ## manage_team_discussions
 
@@ -99,6 +108,7 @@ Yalıtılmış ekip sohbet alanında katılımcı profili ayarlar, yeni tartış
 - **Girdiler:** Zorunlu: action (set_profile, post, reply). İsteğe bağlı: body, display_name, mood_label, parent_post_id, conversation_actor_key, idempotency_key.
 - **Çıktılar:** Kaydedilen tartışma/yanıt kimliği veya güncellenen profil onayı.
 - **İş Akışı Rolü:** Resmi görev kanıtını veya yama kuyruğunu kirletmeden eşzamansız ekip notları kaydeder.
+- **Kullanım rehberi:** Agora, Chronicle ve Takım Tartışmalarıyla işi koordine edin (`help-agora-chronicle-and-discussions`)
 
 ## inspect_workspace_chronicle
 
@@ -108,6 +118,7 @@ Koordinasyon olaylarını, aktif görevleri, dikkat maddelerini ve isteğe bağl
 - **Girdiler:** İsteğe bağlı: after_sequence, after_pulse_sequence, event_limit, include_pulse, pulse_limit, max_bytes.
 - **Çıktılar:** Sıralı günlük olayları, aktif görev/başlık satırları, dikkat bayrakları ve son sıra imleçleri.
 - **İş Akışı Rolü:** Bir çalışma alanında gerçekleşen tüm koordinasyon ve görev akışının tekil kronolojik kaydını sunar.
+- **Kullanım rehberi:** Agora, Chronicle ve Takım Tartışmalarıyla işi koordine edin (`help-agora-chronicle-and-discussions`)
 
 ## await_workspace_chronicle
 
@@ -117,6 +128,7 @@ Sürekli yoklama yapmak yerine çalışma alanı Chronicle günlüğüne yeni bi
 - **Girdiler:** İsteğe bağlı: after_sequence, after_pulse_sequence, event_limit, include_pulse, poll_interval_ms, max_bytes.
 - **Çıktılar:** Yeni oluşan Chronicle fark olayları veya değişmemiş zaman aşımı imleci.
 - **İş Akışı Rolü:** Uzun süreli çoklu ajan takibini düşük Gateway maliyetiyle canlı tutar.
+- **Kullanım rehberi:** Agora, Chronicle ve Takım Tartışmalarıyla işi koordine edin (`help-agora-chronicle-and-discussions`)
 
 ## prepare_planning_roles
 
@@ -126,6 +138,7 @@ Seçili depo için GDP Desktop içinde en fazla üç adlandırılmış salt okun
 - **Girdiler:** Zorunlu: repo_id, roles (en fazla 3 planlama rolü tanımı).
 - **Çıktılar:** Kapsamlı iş paketleri atanmaya hazır orchestration_id ve tipli seat_id yuvaları.
 - **İş Akışı Rolü:** Çok perspektifli kod analizi öncesi salt okunur rol yuvalarını düzenli biçimde kurar.
+- **Kullanım rehberi:** Agora, Chronicle ve Takım Tartışmalarıyla işi koordine edin (`help-agora-chronicle-and-discussions`)
 
 ## assign_worker_scope
 
@@ -135,12 +148,14 @@ Bir planlama rol yuvasına sorumluluk, izinli kaynaklar, kapsam dışı sınırl
 - **Girdiler:** Zorunlu: orchestration_id, seat_id, repo_id, packet, source_target.
 - **Çıktılar:** Süre (TTL), yuva referansı ve doğrulanmış kapsam özetini içeren atama alındı kaydı.
 - **İş Akışı Rolü:** Yazma yetkisi vermeden uzman planlama yuvalarına kesin sınırlı araştırma kapsamları dağıtır.
+- **Kullanım rehberi:** Agora, Chronicle ve Takım Tartışmalarıyla işi koordine edin (`help-agora-chronicle-and-discussions`)
 
 ## external_agent
 
-Yerel kodlama ajanı oturumlarını (Antigravity, Codex, Claude Code, Gemini CLI, OpenCode) keşfetme, izleme, başlatma, mesajlaşma ve iptal için köprüler.
+Yerel kodlama ajanı oturumlarını politika altında keşfeder ve koordine eder. Codex, Antigravity, Claude Code, Gemini CLI ve ayrı izinlere bağlı Ollama adaptörleri vardır; OpenCode şemada tanınır, doğrulanmış yürütme desteği değildir. Codex ve Antigravity V2 işlem hazırlığı sözleşmelerine sahiptir.
 
 - **Politika Sınırı:** Katı oturum nesil kilidi ve kullanıcı onaylı izin modlarıyla (ask_every_time, auto_in_repo, auto_all_approved_repos) çalışır; kendi yetkisini yükseltemez.
 - **Girdiler:** Zorunlu: action (discover, observe, await, create_session, send, cancel, propose_permission_policy). İsteğe bağlı: expected_runtime_generation, expected_workspace, idempotency_key, consent_grant_id, after.
 - **Çıktılar:** Canlı yerel ajan çalışma zamanları, oturum akışları, araç etkinlik özetleri veya kilitli işlem alındıları.
 - **İş Akışı Rolü:** ChatGPT, Claude veya Gemini’nin yerel Antigravity, Codex ve Claude Code oturumlarını tek politika altında yönetmesini sağlar.
+- **Kullanım rehberi:** Harici kodlama ajanlarıyla çalışın (`help-external-agent-runtime`)

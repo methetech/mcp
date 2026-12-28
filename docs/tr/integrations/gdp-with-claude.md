@@ -1,4 +1,4 @@
-# Claude ile GDP — Uzak MCP Bağlayıcısı ve Yerel Onay
+# GDP ile Claude — Uzak MCP Bağlayıcısı ve Yerel Onay
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/anthropic/claude  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/anthropic/claude](../../en/integrations/gdp-with-claude.md)  

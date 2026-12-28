@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/cozumler/ticaret/platform-muhendisligi/  
 > **İngilizce Sürüm:** [https://methe.tech/solutions/commerce/platform-engineering/](../../en/services/service-commerce-platform-engineering.md)  
-> **MCP `doc_id`:** `service-commerce-platform-engineering` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-commerce-platform-engineering` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Katalog, stok, sipariş, müşteri ve entegrasyon sözleşmeleri açık olan e-ticaret platformları geliştirin.
 
@@ -69,6 +69,15 @@ Ekobol ürün yeteneklerinin uygun olduğu yerde teslimatı destekleyebilir. Her
 
 Bugün kullandığınız platformları, e-ticaret verisinin sahibi olan sistemleri ve kaldırmak istediğiniz operasyonel problemleri getirebilirsiniz.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: solution_service
+- Çalışma aşamaları: build, connect, operate
+- Ürün varlıkları (kapsama bağlı): Ekobol
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Mağaza mimarisi, Shopify/ikas/Ticimax/WooCommerce ile özel headless seçimi, üçüncü parti script yönetimi ve yüksek hız hakkında sorular.
@@ -87,11 +96,11 @@ Ekip ölçeğinize ve operasyon karmaşıklığınıza göre ya kenar altyapı �
 
 ### Üçüncü parti reklam pikselleri ve pazarlama betiklerinin Core Web Vitals hızını bozmasını nasıl önlüyorsunuz?
 
-Gereksiz betikleri ayıklıyor, uygun dönüşüm olaylarını sunucu tarafına taşıyor, kritik olmayan etiketleri doğru erteleme stratejisiyle yüklüyor ve mobil hız bütçesini koruyoruz.
+Üçüncü taraf betikleri inceleyin, uygun yükleme ve sunucu akışları kullanın, değişiklik öncesi ve sonrası temsili sayfa performansını ölçün. Pazarlama değişiklikleri, cihaz ve ağ koşulları performansı etkileyebilir.
 
 ### Ürün, varyant, fiyat ve stok bilgisinin tüm platformda tutarlı kalmasını nasıl sağlıyorsunuz?
 
-Katalog ve stok için tek yetkili veri şeması, sıkı API doğrulaması ve tekrar-güvenli senkronizasyon işleriyle mağaza, yönetim paneli ve dış kanalların birbirinden sapmasını önlüyoruz.
+Yetkili katalog ve stok şemalarını tanımlayın, API'leri doğrulayın ve senkronizasyon işlerini mutabık kılın. Sapma, çakışan güncellemeler ve tekrarları açıkça ele alın; ortak şema dış kanallarda anlık tutarlılığı garanti etmez.
 
 ### Kampanya dönemlerindeki ani trafik artışlarında mobil hızı nasıl koruyorsunuz?
 

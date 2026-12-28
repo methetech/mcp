@@ -1,4 +1,4 @@
-# Claude Code ile GDP — Terminal Koordinasyonu ve Doğrulama
+# GDP ile Claude Code — Terminal Koordinasyonu ve Doğrulama
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/anthropic/claude-code  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/anthropic/claude-code](../../en/integrations/gdp-with-claude-code.md)  

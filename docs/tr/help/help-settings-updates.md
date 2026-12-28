@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/ayarlar-guncellemeler-ve-kanallar/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/settings-updates-and-channels/](../../en/help/help-settings-updates.md)  
-> **MCP `doc_id`:** `help-settings-updates` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-updates` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
 
 GDP’nin uygulama içi imzalı sürüm üst verisi ile işletim sistemi paket sahipliğini Microsoft Store MSIX, macOS DMG/arşiv ve Linux .deb/arşiv kurulumlarında nasıl ayırdığını öğrenin.
 
@@ -26,7 +26,7 @@ Microsoft Store üzerinden dağıtılan Windows kurulumları, paket imzalarını
 
 ## Windows, macOS ve Linux güncelleme kanallarını karşılaştırın
 
-Her platform kendi doğal paketleme standartlarını kullanırken aynı imzalı sürüm indirme sayfasından (`https://methe.tech/gdp/download`) beslenir:
+[GDP İndirme sayfası](https://mcp.methe.tech/gdp/indir) kullanıcı arayüzüdür, imzalı bir üst veri API’si değildir. Windows Store sürüm üst verisi `https://methe.tech/api/gdp/store-release` adresinden; macOS ve Linux paketlerinin SHA-256 değerleri ayrı `https://methe.tech/gdp/downloads/cross-platform.json` manifestinden sunulur. Seçilen paketi ve kanalını ayrı doğrulayın:
 
 - **Windows 10/11 (x64):** Dört haneli imzalı Microsoft Store MSIX paketleri (örneğin `1.0.9.0`) olarak dağıtılır; güncellemeler Microsoft Store üzerinden otomatik gelir.
 - **macOS Apple Silicon (arm64):** `.dmg` ve `.tar.gz` paketleriyle gelir. Kullanıcı düzeyindeki `install.sh` betiği çalışan `GDPTray`, `GDPControl` ve `GDPNode` süreçlerini temiz biçimde durdurur, `~/Applications/GDP Node.app` paketini günceller, `~/Library/LaunchAgents/tech.methe.gdp-node.plist` tanımını yeniler ve depolarınız ile ayarlarınızı korur.

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/cozumler/ticaret/odeme-ve-odeme-tamamlama/  
 > **İngilizce Sürüm:** [https://methe.tech/solutions/commerce/payments-checkout/](../../en/services/service-payments-checkout-infrastructure.md)  
-> **MCP `doc_id`:** `service-payments-checkout-infrastructure` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-payments-checkout-infrastructure` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Sipariş durumu, webhook, idempotency, iade ve reconciliation mantığı açık ödeme ve checkout akışları geliştirin.
 
@@ -68,6 +68,14 @@ Sağlayıcı erişilebilirliği, ödemenin hesaba geçiş biçimi ve ticari koş
 
 Mevcut checkout akışını, ödeme sağlayıcısını, sipariş durumlarını ve çözmek istediğiniz hata veya uç durum örneklerini getirebilirsiniz.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: solution_service
+- Çalışma aşamaları: build, connect, operate, prove
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Ödeme dönüşümü, iyzico/PayTR/Stripe çoklu POS yönlendirmesi, 3D Secure kopma kurtarması ve idempotent webhook işleme hakkında sorular.
@@ -78,15 +86,15 @@ Tekrar denemede çift çekim, geç veya sırasız gelen webhook yüzünden sahip
 
 ### iyzico veya PayTR gibi yerel sağlayıcılarla Stripe gibi global geçitleri aynı çoklu POS yapısında birleştirebilir misiniz?
 
-Evet. Birleşik ödeme adaptör katmanı arkasında yurt içi TRY taksitli ödemeleri iyzico veya PayTR üzerinden, yurt dışı dövizli kartları ise Stripe veya benzeri global geçitlerden ödeme arayüzünü çoğaltmadan yönlendirebiliyoruz.
+Desteklenen üye işyeri hesapları ve mevcut API'ler için çoklu ödeme sağlayıcısı adaptörü kapsamlandırılabilir. iyzico, PayTR ve Stripe olası sağlayıcılardır; para birimi, ülke, taksit, koşul ve etkin uç noktalar doğrulanır.
 
 ### Müşteri bankada 3D Secure onayını verdikten sonra siteye dönmeden mobil tarayıcıyı kapatırsa sipariş kaybolur mu?
 
-Hayır. İmzalı sunucudan sunucuya webhook bildirimleri ve periyodik sanal POS durum mutabakatı tarayıcı dönüşünden bağımsız olarak tahsilatı doğrular, siparişi tamamlar ve bildirim akışını tetikler.
+Tarayıcı dönüşünden bağımsız olarak yetkili sağlayıcının doğrulanmış sunucu olayı veya durum API'siyle ödeme mutabakatını tasarlayın. Kapanan tarayıcı başarı veya kayıp kanıtı değildir; teslimat veya tekrar öncesi ödeme ve sipariş durumunu inceleyin.
 
 ### Ödeme webhook akışını ve sipariş onayını nasıl güvenilir hale getiriyorsunuz?
 
-Her ödeme oturumu ve webhook uç noktası imza doğrulaması, idempotency anahtarları, açık sipariş durum makinesi ve otomatik mutabakat kontrolleriyle korunur; tahsil edilen her işlem tek bir geçerli siparişe bağlanır.
+Desteklenen durumda geçerli imza, idempotency, belirgin sipariş durumu ve mutabakat kullanın. Çift, gecikmiş, sırasız ve hatalı olayları test edin, gerçek ödeme ve teslimat durumunu doğrulayın. Bu kontroller riski azaltır, kusursuz yürütme garantisi değildir.
 
 ### BIN bazlı taksit tabloları ve yedek sanal POS yönlendirmesi eklenebilir mi?
 
@@ -94,4 +102,4 @@ Evet. Sağlayıcıya özel kurallar adaptör modüllerinde izole edildiği için
 
 ### Kart verisi güvenliği nasıl sağlanıyor?
 
-Kart girişi her zaman PCI uyumlu barındırılan alanlar veya tokenizasyon akışlarında kalır; ham kart bilgileri asla uygulama sunucularınıza veya günlük kayıtlarınıza değmez.
+Ham kart verisi ifşasını azaltmak için barındırılan veya tokenlaştırılan ödeme alanlarını tercih edin. Sağlayıcıyı ve gerçek mimariyi doğrulayın, hassas veri kaydetmeyin ve geçerli uyum yükümlülüklerini inceletin; entegrasyon tek başına PCI sertifikası değildir.

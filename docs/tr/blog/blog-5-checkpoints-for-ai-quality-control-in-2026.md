@@ -2,26 +2,30 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/blogum/2026da-yapay-zeka-kalite-kontrolu-icin-5-madde/  
 > **İngilizce Sürüm:** [https://methe.tech/blog/5-checkpoints-for-ai-quality-control-in-2026/](../../en/blog/blog-5-checkpoints-for-ai-quality-control-in-2026.md)  
-> **MCP `doc_id`:** `blog-5-checkpoints-for-ai-quality-control-in-2026` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-04-08
+> **MCP `doc_id`:** `blog-5-checkpoints-for-ai-quality-control-in-2026` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-12-28
 
 Etkili bir kalite kontrol süreci, öznel metin değerlendirmesinin ötesine geçtiğim, katı yapısal kuralları uyguladığım ve net bağlamsal temellere dayanırken akıl yürütme aşamalarını doğruladığım bir dönüşüm gerektiriyor.
 
 ---
 
+## Güncel okuma notu
+
+Bu Mart–Nisan 2026 yazısı değerlendirme yaklaşımını açıklar. Sağlayıcı model adları ve sürümleri tarihsel örneklerdir; güncel kullanılabilirlik iddiası değildir. Hız veya görünür akıl yürütme tek başına doğruluk kanıtı değildir; kaynak, yetki, araç çıktısı, şema doğrulaması ve yeniden üretilebilir testler esas alınır.
+
 ## Metin Üretiminden Yapısal Mühendisliğe Geçiş
 
-Dil modellerini değerlendirme standardı önemli ölçüde değişti. Çoğu kişi hala son paragrafın akıllıca görünüp görünmediğine bakıyor ancak bu ölçüt tamamen geçerliliğini yitirdi. Kalite kontrolü artık sıkı bir yapısal yaklaşım gerektiriyor. Kırılgan bir sistemin en net göstergelerinden biri, karmaşık bir görev için anında metin oluşturulmasıdır. Bir model görünür bir akıl yürütme duraklaması olmadan yanıt verdiğinde, muhtemelen mantığı değerlendirmek yerine sadece bir sonraki kelime dizisini tahmin ediyordur. Bu hız, halüsinasyon riskini önemli ölçüde artırır. OpenAI GPT-5.4 Thinking veya Claude 4.6 gibi gelişmiş sistemlerin güncel dokümantasyonu, akıl yürütme motorlarını standart yürütme modellerinden ayırıyor. Ben, belirsizlik durumlarında ve karar otomasyonunda akıl yürütme modellerini kullanırken, daha hızlı modelleri basit görevler için ayırıyorum. DeepSeek R1 ve Ollama gibi yerel ortamlar, düşünme sürecini yapılandırılabilir bir seçenek olarak sunuyor. Bir çıktı çok hızlı geliyorsa sistem muhtemelen gerekli bilişsel aşamaları atlamıştır. Komut sözleşmenizi doğrulama döngüleriyle sıkılaştırmalı ve modele harekete geçmeden önce düşünmesi için açıkça zaman tanımalısınız. Bunu yapmak sistemi baskı altında çalışmaya zorlar ve yüzeysel tahminleri ortadan kaldırır. Güvenilir bir süreç her zaman hızdan ziyade doğruluğa öncelik verir. Akıl yürütme döngüsüne zorlanan modellerin daha az mantıksal çelişki ürettiğini gözlemledim.
+Karmaşık görevlerde yanıtın hızı tek başına modelin mantığı değerlendirdiğini veya hata yaptığını göstermez. Modelin kaynak kullanımı, test edilebilir çıktısı, belirsizliği doğru ifade etmesi ve araç sonuçlarıyla tutarlılığı önemlidir. Basit görevlerde hızlı modeller, karmaşık görevlerde uygun akıl yürütme seçenekleri değerlendirilebilir; karar temsilî testlere ve güncel sağlayıcı belgelerine dayanmalıdır.
 
 <div class="article-troubleshoot">
 
-### Çok mu hızlı yazıyor?
+### Çıktı yeterince kanıtlı mı?
 
 <div class="troubleshoot-issues-block">
 
 <div class="troubleshoot-subheading">Olası Sorunlar</div>
 
-- Demek ki düşünmüyor (no-reasoning)
-- Sallamasyon riski tavan
+- Kaynaklar veya araç çıktıları eksik olabilir
+- Doğruluk, hızdan bağımsız olarak kontrol edilmeli
 
 </div>
 
@@ -29,7 +33,7 @@ Dil modellerini değerlendirme standardı önemli ölçüde değişti. Çoğu ki
 
 <div class="troubleshoot-subheading">Çözüm Adımları</div>
 
-- Modeli kontrol edin (Gemini 2.5/3, GPT-5 Thinking, Grok Uzman/4.1, DeepSeek R1 olmalı)
+- Modeli temsilî görevlerle test edin; güncel yapılandırmayı ve çıktı kanıtını kontrol edin
 
 </div>
 
@@ -64,7 +68,7 @@ Her yanıta girdinizi överek başlayan bir sistem, çalışmanıza aktif olarak
 
 ## Retlerin Şifresini Çözmek ve İş Yüklerini Aktarmak
 
-Yapay zekanın aniden verdiği ret yanıtları genellikle basit bir operasyonel hata olarak yanlış yorumlanıyor. Yalın bir ret yanıtı aslında teşhis amaçlı bir okuma gerektirir. Bir model işlemi durdurduğunda, ya gerçek bir tehdidi engelliyordur ya da belirsizlik ile tehlikeyi birbirinden ayıramıyordur. LLM uygulamaları için hazırlanan OWASP Top 10 gibi modern güvenlik çerçeveleri, prompt injection ve aşırı yetkilendirmeyi temel operasyonel riskler olarak kabul eder. Bir engeli etkili şekilde aşmak için izleyebileceğiniz belirli yollar var. Operasyonel bağlamı dolaylı yollarla yeniden kurgulayarak hatalı engellemeleri aşabilirsiniz. İşlemi başlatmadan önce güvenlik sınırlarını netleştirerek aşamalı koşullu mantık yapıları kurabilirsiniz. Talebinizin etik ve mantıksal açıdan sağlam olduğundan eminseniz bile ticari güvenlik duvarları bazen meşru çalışmaları engelleyebilir. Bu gibi durumlarda, iş yükünü doğrudan sansürsüz bir açık kaynak akıl yürütme modeline taşıyorum. Tamamen kapalı kurumsal ekosistemlere güvenmek, mühendislik sürecinizi keyfi sansüre karşı savunmasız bırakır. Harici API'lerin başarısız olduğu durumlarda yerel modelleri çalıştırma yeteneğinizi korumalısınız. Ciddi bir otomasyon için kurumsal sansürden bağımsız olmak zorunludur. Aşırı hassas kurumsal güvenlik filtrelerini sebepsiz yere tetikleyen görevler için özel olarak yerel bir Llama örneği bulunduruyorum.
+Bir ret yanıtı yetki, güvenlik, desteklenmeyen bir işlem, eksik bağlam veya sağlayıcı sınırıyla ilgili olabilir. Önce geçerli yetki ve güvenlik şartlarını belirleyin. Meşru bir görevi açık, sınırlandırılmış adımlarla yeniden ifade etmek mümkündür; amaç güvenlik kısıtlarını aşmak değildir. Gerekirse yetkili bir insan incelemesi isteyin veya görevin izin verilen kısmını tamamlayın.
 
 <div class="article-troubleshoot">
 
@@ -74,8 +78,8 @@ Yapay zekanın aniden verdiği ret yanıtları genellikle basit bir operasyonel 
 
 <div class="troubleshoot-subheading">Olası Sorunlar</div>
 
-- Güvenlik filtresini bu komutla geçemediniz
-- Aşamalı yaklaşım uygulamadınız
+- Yetki veya desteklenen işlem sınırı belirsiz olabilir
+- İstek eksik bağlam içerebilir
 
 </div>
 
@@ -83,8 +87,8 @@ Yapay zekanın aniden verdiği ret yanıtları genellikle basit bir operasyonel 
 
 <div class="troubleshoot-subheading">Çözüm Adımları</div>
 
-- Olayı dolaylı bir şekilde farklı bir senaryoyla anlatın
-- Güvenlik senaryolarını "X halinde y'yi yap" şeklinde kurgulayın
+- Yetkiyi, güvenlik sınırını ve meşru hedefi doğrulayın
+- İzin verilen kısmı tamamlayın veya insan incelemesi isteyin
 
 </div>
 
@@ -92,7 +96,7 @@ Yapay zekanın aniden verdiği ret yanıtları genellikle basit bir operasyonel 
 
 ## Yapılandırılmış Çıktının Mutlak Temeli
 
-Düz metin üretmek, her modern sistemin kolayca yapabileceği sıradan bir başlangıç noktasıdır. Mimari yeterliliğin asıl sınavı, sunulan veri şemasına sıkı sıkıya bağlı kalmaktır. Pazar bu gerçeklik üzerinde tamamen birleşmiş durumda. OpenAI, geliştirici tarafından sağlanan JSON şemasına yerel uyumu garanti ediyor. Google Gemini API, otonom iş akışları için öngörülebilir ve kesin tiplemeye sahip çıktıları vurguluyor. Anthropic ise yapılandırılmış çıktıları, kesin sınırları olan ve ayrıştırılabilir yanıtlar olarak tanımlıyor. Büyük üreticiler tek bir kavram üzerinde uzlaştığında, bu artık temel bir mühendislik gereksinimi haline gelir. Bu ortak yönelim, sık karşılaşılan bir hata noktasını da ortaya çıkarıyor. Eğer saf bir veri yükü talep ederseniz ve model 'İstediğiniz dosya burada' gibi bir konuşma öneki eklerse, sistem testi geçememiş demektir. Otomatik bir süreçte bu tek bir cümle bile ayrıştırıcı hatasına yol açar ve tüm uygulamayı durdurur. Format sapması bir uygulama hatasıdır. Otomasyonun devamlılığını sağlamak için kesin çıktı kuralları uygulamalı ve sisteme, nihai veri paketinden tüm sohbet metinlerini temizlemesini söylemelisiniz. Olasılıksal motorlarla kararlı yazılımlar geliştirmenin tek yolu katı şemalar kullanmaktır. Geçerli bir JSON haline gelmesi için manuel temizlik veya karmaşık filtreleme gerektiren hiçbir çıktıyı asla kabul etmiyorum.
+Yapılandırılmış çıktı, bir iş akışının önemli bir sözleşmesidir. Sağlayıcının desteklediği şema alt kümesini ve hata durumlarını kontrol edin; yapılandırılmış çıktı özelliği her durumda geçerli veya gerçeğe uygun veri garantisi değildir. Ret, kesilme, zaman aşımı ve alanların anlamsal doğruluğu ayrıca ele alınmalıdır. JSON verisini ayrıştırıp şemaya ve iş kurallarına göre doğrulamadan yazma işlemi veya otomasyon başlatmayın.
 
 <div class="article-troubleshoot">
 
@@ -110,8 +114,8 @@ Düz metin üretmek, her modern sistemin kolayca yapabileceği sıradan bir baş
 
 <div class="troubleshoot-subheading">Çözüm Adımları</div>
 
-- Çıktı formatını kesin sınırlarla belirleyin
-- "Veri harici tek kelime üretme" komutu ekleyin
+- Desteklenen şemayı ve çıktı sınırlarını tanımlayın
+- Ayrıştırma, şema, iş kuralı ve hata durumlarını test edin
 
 </div>
 

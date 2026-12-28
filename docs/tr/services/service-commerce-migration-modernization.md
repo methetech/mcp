@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/cozumler/ticaret/gecis-ve-modernizasyon/  
 > **İngilizce Sürüm:** [https://methe.tech/solutions/commerce/migration-modernization/](../../en/services/service-commerce-migration-modernization.md)  
-> **MCP `doc_id`:** `service-commerce-migration-modernization` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-commerce-migration-modernization` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 E-ticaret sistemlerini aşamalı veri taşıma, URL planı, dry run, cutover doğrulaması, reconciliation ve rollback hazırlığıyla taşıyın.
 
@@ -71,6 +71,15 @@ Mühendislik hedefi canlı sistemde değişiklik yapmadan önce beklenen kaybı,
 
 Kaynak platformu, hedef platformu, veri hacmini, entegrasyonları ve canlıya geçiş sırasında belirsizliğe toleransı olmayan operasyon parçalarını getirebilirsiniz.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: solution_service
+- Çalışma aşamaları: build, connect, prove
+- Ürün varlıkları (kapsama bağlı): Ekobol
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 WooCommerce, Magento, Ticimax veya eski PHP yapılardan geçiş, müşteri hesabı/sipariş sürekliliği, veri mutabakatı ve kademeli canlıya alma hakkında sorular.
@@ -93,8 +102,8 @@ Dışa aktarılamayan şifre özetleri güvenli tek adımlı yenileme akışıyl
 
 ### Geçiş sırasında eski müşteri, sipariş ve SKU verilerinin doğruluğu nasıl kanıtlanır?
 
-Satır sayısı, özet (checksum), tutar toplamı ve ilişki bütünlüğü doğrulaması yapan tekrarlanabilir geçiş betikleriyle son geçişten önce birebir veri denkliği kanıtlanır.
+Kapsamı belirleyin ve uygun satır sayısı, özet değer, finansal toplam ve ilişkileri mutabık kılın. Temsili istisnaları ve geçiş kriterlerini test edin; başarılı kuru çalışma tek başına eksiksiz veri denkliğini kanıtlamaz.
 
 ### Canlıya geçiş gününün hemen sonrasında neler takip edilir?
 
-Canlı 404/5xx günlükleri, 301 yönlendirme isabetleri, ödeme akışı, webhook sağlığı ve site haritası/IndexNow taraması yakından izlenerek olası uç sapmalar anında kapatılır.
+Geçiş sonrası izleme ve yanıt penceresini kararlaştırın; uygun yönlendirme, hata, ödeme ve senkronizasyonu izleyip geri dönüş veya düzeltme ölçütlerini kullanın. Yanıt süresi kapsamla belirlenir; dakikalar içinde kesin düzeltme garantisi yoktur.

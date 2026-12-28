@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yonetilen-ajan-operasyonlari/  
 > **İngilizce Sürüm:** [https://methe.tech/services/ai-operations-control/managed-agentic-operations/](../../en/services/service-managed-agentic-operations.md)  
-> **MCP `doc_id`:** `service-managed-agentic-operations` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-managed-agentic-operations` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Tanımlanmış ajan iş akışlarını izleme, istisna sahipliği, politika incelemesi, kurtarma ve sürekli iyileştirmeyle devam eden bir hizmet olarak işletin.
 
@@ -63,13 +63,22 @@ Yönetilen Ajan Operasyonları gözetimsiz çalışma veya sınırsız kullanıl
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: select_engagements — Yalnızca seçili çalışmalar; önce uygunluk değerlendirmesi.
+- Teslimat: gdp_backed_available — Uygun kapsamda GDP destekli teslimat mümkün.
+- Hizmet düzeyi: specialization
+- Çalışma aşamaları: operate, prove, optimize
+- Ürün varlıkları (kapsama bağlı): GDP
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Canlı ajan sistemlerinin sürekli bakımı, tam zamanlı istihdam karşılaştırması, model sürüm sonlandırma geçişleri ve sahiplik hakkında sorular.
 
 ### Yönetilen Ajan Operasyonları bir sistem canlıya çıktıktan sonra neleri kapsar?
 
-Çalışma sağlığı ve gecikme takibi, gerçek veriler değiştikçe değerlendirme testlerinin güncellenmesi, yeni model sürümlerinin kontrollü geçişi, maliyet ayarı ve API/şema sapmalarının sessiz bozulma yaratmadan çözülmesini kapsar.
+Seçili çalışmalarda iş akışı sahipliği, izleme, istisna yönetimi, kurtarma ve model veya araç geçişi anlaşılan kapsamda tanımlanır. Kapsam, saatler, eskalasyon ve ölçütler açık sözleşme koşullarıdır; otomatik 7/24 operasyon değildir.
 
 ### Tam zamanlı yapay zeka platform mühendisi işe almak yerine ne zaman Yönetilen Ajan Operasyonları daha mantıklıdır?
 
@@ -77,15 +86,15 @@ Bir ila beş kritik yapay zeka akışı işleten ekipler için yalnızca test ba
 
 ### Sağlayıcı bir modeli kullanımdan kaldırmadan önce canlı sistemi bozmadan geçişi nasıl yönetiyorsunuz?
 
-Sağlayıcı takvimlerini önceden izliyor, aday yeni sürümleri haftalar öncesinden sabit regresyon test setinizde kıyaslıyor, gerekiyorsa şema veya prompt ayarı yapıp yalnızca test denkliği kanıtlandığında trafiği geçiriyoruz.
+İlgili sağlayıcı değişikliklerini izleyin, alternatifleri kararlaştırılmış test vakalarıyla değerlendirin, geçiş ve yedek yolu planlayın. Süre sağlayıcı bildirimi ve erişime bağlıdır; canlı trafiği değiştirmeden önce gerçek kanıtı karşılaştırın.
 
 ### Yönetilen operasyon kapsamında kod depolarımızın ve altyapımızın sahipliği bizde kalır mı?
 
-Evet. Her şey kendi bulut hesaplarınızda ve kod depolarınızda tam şeffaflıkla çalışır; sistemin yaşaması için kapalı bir kutuya bağımlı olmazsınız.
+Sahiplik, barındırma hesapları, depo erişimi, lisanslar ve devir yükümlülükleri yönetilen çalışmada yazılı olarak kararlaştırılır. Tüm bileşenlerin müşteri hesabında çalıştığını veya her lisansın devredilebilir olduğunu varsaymayın.
 
 ### Başka bir ekibin kurduğu mevcut bir yapay zeka akışının bakımını devralabilir misiniz?
 
-Evet. Önce mevcut riskleri, eksik testleri ve yetki sınırlarını çıkaran kısa bir mimari denetimle başlayıp ardından sürekli operasyon sorumluluğunu üstleniyoruz.
+Devir seçili çalışmalar için değerlendirilebilir. Önce mevcut risk, kanıt, izin sınırı, sahiplik ve kurtarma hazırlığını inceleyin; sürekli sorumluluğun kabulü anlaşılan kapsam gerektirir.
 
 ### Kapsam, yanıt beklentileri ve yeni özellik talepleri nasıl ayrılır?
 

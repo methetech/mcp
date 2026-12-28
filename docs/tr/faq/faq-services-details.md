@@ -26,11 +26,11 @@ Evet. Kendi GDP mimarimizde olduğu gibi bulut yönlendirmesini ve kuyruklamayı
 
 ### Uzun süren bir araç veya işçi işlemin ortasında çökerse tamamlanan ilerleme nasıl korunur?
 
-Çalıştırma adımları belirgin kilit süreleriyle kalıcı kontrol noktaları ve nabız kayıtları tutar; kesinti yaşayan görev son doğrulanmış adımdan devam eder ya da güvenli geri alma planını çalıştırır.
+Sistem desteklediğinde kalıcı kontrol noktaları, işlem makbuzları ve sınırlı kilitler kullanın. Hatalı adıma dönmeden önce gerçek etkiyi doğrulayın; geri alma yalnızca tanımlı ve yetkiliyse uygulanır. Zaman aşımı veya kayıp makbuz hata kanıtı değildir.
 
 ### Eşzamanlılık çakışmalarını ve kısmi hataları nasıl yönetiyorsunuz?
 
-Tekrar-güvenli (idempotent) anahtarlar, hedef kilitleri (lease), sınırlı kuyruklar, açık durum geçişleri ve kurtarma planlarıyla tekrarlanan işlerin veriyi bozmasını engelliyoruz.
+İşçi sahipliğini sınırlandırın, idempotency anahtarları ve hedef kilitlerini kullanın, çift işlem, kısmi hata ve eşzamanlı yazma yollarını test edin. Yeniden deneme güvenliği hedef sözleşmesi ve mutabakata bağlıdır; belirsiz değişiklik körlemesine tekrarlanmaz.
 
 ### Çalıştırma katmanında ne tür gözlemlenebilirlik bulunur?
 
@@ -50,11 +50,11 @@ Serbest sohbet döngülerine dayalı ajan grupları gereksiz token yakabilir, ka
 
 ### Orkestre edilen ajanların birbirinin işini bozmasını nasıl önlüyorsunuz?
 
-Açık görev grafikleri, kapsamlı okuma/yazma sahipliği, kalıcı durum kayıtları, tekrar-güvenli araç çağrıları ve net devir şemalarıyla her çalışanın sınırını belirgin tutuyoruz.
+Açık görev grafikleri, sınırlı okuma/yazma sahipliği, kalıcı durum ve devir sözleşmeleri kullanın. Eşzamanlı çakışmaları tespit edin, değişiklik öncesi güncel durumu okuyun; birden fazla ajan kendiliğinden üzerine yazmayı engellemez.
 
 ### Çoklu ajan akışlarının sonsuz tekrar döngüsüne girmesini veya token bütçesini aşmasını nasıl engelliyorsunuz?
 
-Her görev grafiği sert adım limitleri, aşama bazlı tekrar sınırları, süre zaman aşımları, toplam token tavanı ve art arda doğrulama hatasında insan inceleme kuyruğuna otomatik devir kurallarıyla çalışır.
+Çalışma zamanında uygulanabilir adım, tekrar, süre ve harcama sınırları ile eskalasyon ve duraklatma yollarını belirleyip uygulayın. Seçilen uygulamadaki etkin sınırları ve gerçekten uygulandığını doğrulayın.
 
 ### Bir ajanın çıktısını sonraki adıma aktarmadan önce nasıl doğruluyorsunuz?
 
@@ -82,11 +82,11 @@ Evet. Araç çağrılarını ve yetki kurallarını ortak bir geçit ve politika
 
 ### Kontrol düzleminin kendisinde ağ kesintisi veya bağımlılık arızası olursa ajanlar ne yapar?
 
-Politika doğrulaması erişilemez olduğunda kritik yazma eylemleri varsayılan olarak kapalı konumda (fail-closed) durur; önceden onaylı salt okunur yollar ise kontrollü biçimde operatör uyarısıyla ilerler.
+Yetki doğrulanamadığında politika hassasiyetli değişikliklerin kapalı kalmasını tasarlayın. Yetkili salt okunur davranış, uyarı ve kurtarma gerçek dağıtıma bağlıdır; güvenmeden önce hata yollarını test edin.
 
 ### Canlı bir kontrol düzleminde hangi acil müdahale mekanizmaları bulunur?
 
-Araç bazlı anlık kapatma anahtarları, hız ve bütçe devre kesicileri, anında politika sıkılaştırma, sürüm geri alma ve kuyruk/aktif işlem görünürlüğü yer alır.
+Olası kontroller sınırlı kuyruk, politika sıkılaştırma, işlem iptali, bütçe sınırı ve doğrulanmış kurtarmadır. Her kontrolün erişilebilirliği, kapsamı ve etkisi dağıtımda gösterilmelidir; iptal geri alma değildir.
 
 ### Bu hizmet Git Diff Patcher (GDP) ile nasıl ilişkilidir?
 
@@ -106,7 +106,7 @@ Doğrudan POC aşamasına atlamak çoğu zaman kirli verilere ve sınırsız ara
 
 ### Yapay Zeka ve Otonom Sistemlere Hazırlık çalışması genellikle ne kadar sürer?
 
-Odaklı bir hazırlık çalışması çoğunlukla bir ila iki hafta sürer. Aylarca süren soyut sunumlar yerine mevcut sistem incelemesi, iş akışı haritalama ve teknik görüşmelerle doğrudan uygulanabilir bir mühendislik planı teslim edilir.
+Süre; iş akışı sayısına, sistem erişimine, veri kalitesine ve ilgili kişilerin müsaitliğine bağlıdır. İnceleme kapsamı, teslimatlar ve takvim önce kararlaştırılır; garantili bir veya iki haftalık süre yoktur.
 
 ### İnceleme sonucunda aslında yapay zeka ajanına ihtiyacımız olmadığı ortaya çıkarsa ne olur?
 
@@ -126,7 +126,7 @@ Hayır. Teslim edilen yol haritası tek başına kullanılabilir durumdadır. Pl
 
 ### Bu aşamada ekibimizden kimlerin katılımı gerekir?
 
-Genellikle günlük işin nerede tıkandığını bilen bir operasyon sorumlusu ile mevcut sistemleri, veri sahipliğini ve güvenlik kısıtlarını bilen bir teknik sorumlu çalışmayı verimli yürütmek için yeterlidir.
+Operasyon ve teknik sorumluları belirleyin; iş akışına ve veri sınırlarına göre ek veri, güvenlik veya karar sorumluları gerekebilir.
 
 ## Yapay Zeka Ekonomisi, FinOps ve Model Stratejisi
 
@@ -138,7 +138,7 @@ Basit sınıflandırma veya biçimlendirme işlerini bile en pahalı büyük mod
 
 ### Prompt önbellekleme ve bağlam sadeleştirmesi mi yoksa küçük modellere geçiş mi daha çok tasarruf sağlar?
 
-İkisi birbirini katlar: sabit önekleri önbelleğe uyumlu hale getirip gereksiz bağlamı budamak kaliteyi hiç değiştirmeden girdi maliyetini hemen düşürür; rutin sınıflandırma ve çıkarımı küçük modellere yönlendirmek ise ikinci büyük tasarruf katmanını açar.
+İstem önbelleği, bağlam kısaltma ve küçük modele yönlendirme harcamayı azaltabilir; fayda önbellek isabeti, iş yükü, sağlayıcı fiyatı, tekrar ve kaliteye bağlıdır. Değişiklik öncesi temsili başlangıç ölçümünde başarılı görev başına maliyeti kıyaslayın.
 
 ### Model yönlendirme kaliteyi düşürmeden maliyeti nasıl azaltır?
 
@@ -194,7 +194,7 @@ Gerçek bir AI-native web uygulamasında yapay zeka veri akışına, aramaya, ya
 
 ### Yapay zeka web uygulamalarında ağır SPA mimarileri yerine neden sıkça Astro veya kenar işleme öneriyorsunuz?
 
-Statik ve kenar işlenen rotalar herkese açık sayfalarda ağır JavaScript paketleri yüklemeden saniye altı TTFB ve temiz taranabilir HTML sunar; etkileşimli yapay zeka panelleri ise yalnızca akışlı durumun gerektiği ekranlarda yüklenir.
+Statik ve kenar sunumu gereksiz istemci JavaScript'ini azaltıp kamusal HTML'yi taranabilir kılabilir; etkileşimli çalışma alanları gerektiğinde etkinleşir. Temsili rota ve cihazlarda performans ve indekslemeyi doğrulayın; sabit TTFB vaat edilmez.
 
 ### Yapay zeka özellikleri Core Web Vitals veya SEO performansımızı düşürür mü?
 
@@ -206,7 +206,7 @@ Açık uç noktalar istek modele ulaşmadan önce sunucu tarafı oturum veya IP/
 
 ### Kullanıcı arayüzünde yavaş model yanıtlarını nasıl yönetiyorsunuz?
 
-Akışlı (streaming) yanıtlar, gerçek durum göstergeli arka plan görevleri, akıcı durum geçişleri ve açık iptal/tekrar deneme kontrolleriyle kullanıcıyı donuk ekranlarda bekletmiyoruz.
+Akışlı yanıt, belirgin bekleme/hata durumları ve uygun yeniden deneme veya iptal kontrollerini kullanın. Yavaş ve hatalı istekleri test edin; arayüz durumu arka plan işleminin tamamlandığını veya iptal edildiğini kanıtlamaz.
 
 ### Çok dilli veya çok bölgeli web uygulamaları da geliştiriyor musunuz?
 
@@ -230,7 +230,7 @@ Evet. Önbellek katmanlarını düzelterek, kritik yolları kenar işçilerine a
 
 ### Hatalı bir sürüm canlıya sızarsa önbellek temizliği ve kesintisiz geri alma (rollback) nasıl işler?
 
-Statik paketler değişmez sürümlü hash adlarıyla yayınlanır, dinamik önbellekler etiketli temizlenir ve önceki onaylı sürüm pimleri hazır tutulur; böylece trafik saniyeler içinde sorunsuz eski sürüme döner.
+Sürümlü yayın, uygun önbellek kontrolleri, aşamalı doğrulama ve test edilmiş geri dönüş prosedürü kullanın. Veritabanı geçişleri, dış bağımlılıklar ve trafik aktarımı geri dönüşü sınırlayabilir; sıfır kesinti doğrulanacak hedeftir, garanti değildir.
 
 ### Canlı trafiği çevirmeden önce yeni sürümü nasıl doğruluyorsunuz?
 
@@ -258,7 +258,7 @@ Evet. Mevcut API ve veritabanlarınızın etrafında temiz servis sınırları k
 
 ### Canlı ürün isteklerinde model zaman aşımı, hız limiti veya bozuk JSON çıktılarını nasıl yönetiyorsunuz?
 
-Canlı uç noktalar sıkı şema doğrulaması, sınırlı tekrar denemesi, yedek model yönlendirmesi, kontrollü geri dönüş durumları ve devre kesicilerle korunur; sağlayıcı aksaklığı çekirdek uygulamayı çökertmez.
+Şema doğrulama, sınırlı tekrar, yetkili olduğunda yedek model ve belirgin kısıtlı çalışma durumları tasarlayın. Zaman aşımı, bozuk çıktı ve sonraki yan etkileri doğrulayın; yedek yol kesintisiz uygulama akışı garantisi değildir.
 
 ### Ticari modeller ile açık ağırlıklı modeller arasında nasıl seçim yapıyorsunuz?
 
@@ -282,15 +282,15 @@ Sınıflandırıcı filtreler içerik denetiminde faydalıdır ancak olasılıks
 
 ### Farklı risk düzeyleri için kademeli onay politikalarını nasıl kuruyorsunuz?
 
-Salt okunur incelemeler yetkili kapsam içinde serbest ilerler, geri alınabilir taslaklar kayıt altına alınır; ödeme, silme, dış gönderim veya canlı yazma gibi kritik eylemler kesin parametreler üzerinde açık insan onayı ister.
+Yetenek, talep, yetki, yürütme ve kanıtı ayırın. Okuma, taslak ve değişiklik etkin politikaya tabidir; gerektiğinde onay kesin hedef ve parametrelere bağlanır. Bazı sınırlı işlemler önceden yetkili olabilir; katalog kaydı yetki değildir.
 
 ### Acil iş akışlarını kilitlemeden ve onay yorgunluğu yaratmadan insan onayını nasıl yönetiyorsunuz?
 
-Onay kapıları yalnızca geri dönüşsüz veya yüksek etkili işlemlerde devreye girer; karar ekranı tam değişiklik farkını özetler ve zaman aşımı durumları otomatik onaylamak yerine güvenli biçimde beklemede kalır.
+Onay eşiklerini geri alınabilirlik, etki ve politikaya göre belirleyin; süre sonu, reddedilen veya kullanılamayan durumları tanımlayın. İşlem öncesi ilgili hedef ve etkiyi gösterin; süresi biten veya eksik onayı sessizce izne dönüştürmeyin.
 
 ### Güvenilmeyen e-posta, web sayfası veya belgeleri okuyan ajanları nasıl koruyorsunuz?
 
-Tüm dış içerikleri katı biçimde veri olarak ele alıyor, örtük yetki yükseltme yollarını kapatıyor, hedef adresleri izin listeleriyle sınırlıyor ve dış girdilerin tek başına durum değiştirmesini engelliyoruz.
+Dış içeriği talimat veya yetki değil veri olarak ele alın. Sınırlı araç parametrelerini ve dış hedefleri model dışında doğrulayın; enjeksiyon, ifşa ve reddedilen yazma senaryolarını test edin. Kontroller riski azaltır, siber güvenlik sertifikası değildir.
 
 ### Bu kontroller mevcut kimlik sağlayıcımız ve rol (RBAC) yapımızla entegre olur mu?
 
@@ -310,7 +310,7 @@ Bireysel editör lisansları tekil geliştiriciyi hızlandırır ancak mimari sa
 
 ### Yapay zeka destekli kod değişikliklerinin sessiz hata veya güvenlik açığı üretmesini nasıl önlüyorsunuz?
 
-Her değişiklik birleştirme öncesinde deterministik derleme, tip kontrolü, test ve mimari doğrulama kapılarından geçer. Ajanlar yama üretip testleri koşar; birleştirme ve yayın yetkisi belirlediğiniz inceleme kurallarında kalır.
+Derleme, tip kontrolü, regresyon testleri ve inceleme gibi depoya özel kapıları kararlaştırın; her değişiklikte gerçekten çalışan kontrolleri inceleyin. GDP sınırlı yürütmeyi destekleyebilir ancak geçen testler evrensel güvenlik, birleştirme veya yayın izni kanıtı değildir.
 
 ### Test kapsamı düşük veya eski kod depolarında ajan destekli geliştirme güvenle uygulanabilir mi?
 
@@ -346,7 +346,7 @@ Otomasyonlarımız asla CAPTCHA veya bot engellerini aşmaya çalışmaz. Portal
 
 ### Otomatik tarayıcı oturumlarında kimlik bilgileri ve güvenlik nasıl yönetilir?
 
-Çalıştırmalar izole tarayıcı profillerinde, kapsamlı kimlik bilgileri, izinli alan adı sınırları ve tam işlem günlükleriyle yürütülür; her portal adımı geriye dönük izlenebilir kalır.
+Yetkili tarayıcı profilleri, kapsamlı değil sınırlı kimlik bilgileri, hedef kısıtları ve uygun işlem kanıtı kullanın. Portal koşulları, desteklenen çalışma zamanı ve yerel onayları doğrulayın; her etkileşimin varsayılan olarak güvenli veya kayıtlı olduğunu iddia etmeyin.
 
 ### Tarayıcı otomasyonu 2FA doğrulaması veya son gönderim onayı için duraklayabilir mi?
 
@@ -358,11 +358,11 @@ Aşırı satış önleme, Logo/Mikro/Paraşüt ERP entegrasyonu, paket/set ürü
 
 ### Mağaza, depo ve pazaryerleri arasında stok hareket ederken aşırı satışı nasıl engelliyorsunuz?
 
-Ödeme anında atomik stok rezervasyonu, bağlı kanallara hızlı olay aktarımı, güvenlik tamponları ve düzenli mutabakat taramalarıyla tek yetkili stok kaynağı kuruyoruz.
+Bağlı kanallar arasında stok sahipliği, rezervasyon ve mutabakat kurallarını belirleyin. Eşzamanlı alım, iptal, geç güncelleme ve kesintileri temsili veride test edin; aşırı satışın önlenmesi gerçek kanal sözleşmelerine bağlıdır ve garanti edilmez.
 
 ### Stok ve sipariş otomasyonunu Logo, Mikro veya Paraşüt gibi ERP ve ön muhasebe yazılımlarıyla bağlayabilir misiniz?
 
-Evet. Ana veri sahipliği netleştirilmiş, çakışma kuyruklu ve otomatik mutabakatlı API veya toplu senkronizasyon köprüleriyle stok, e-fatura ve sipariş durumlarını Logo, Mikro veya Paraşüt ile uyumlu tutuyoruz.
+Logo, Mikro, Paraşüt ve diğer ERP/muhasebe sistemleri güncel API, hesap, izin ve anlaşılan veri sahipliğine bağlı olası entegrasyon hedefleridir. Canlıya geçmeden önce gerçek kayıtlarla senkronizasyon ve mutabakatı doğrulayın.
 
 ### Paket (bundle), set ve ortak bileşenli ürünlerde stok sayım hatasını nasıl önlüyorsunuz?
 
@@ -402,11 +402,11 @@ Dışa aktarılamayan şifre özetleri güvenli tek adımlı yenileme akışıyl
 
 ### Geçiş sırasında eski müşteri, sipariş ve SKU verilerinin doğruluğu nasıl kanıtlanır?
 
-Satır sayısı, özet (checksum), tutar toplamı ve ilişki bütünlüğü doğrulaması yapan tekrarlanabilir geçiş betikleriyle son geçişten önce birebir veri denkliği kanıtlanır.
+Kapsamı belirleyin ve uygun satır sayısı, özet değer, finansal toplam ve ilişkileri mutabık kılın. Temsili istisnaları ve geçiş kriterlerini test edin; başarılı kuru çalışma tek başına eksiksiz veri denkliğini kanıtlamaz.
 
 ### Canlıya geçiş gününün hemen sonrasında neler takip edilir?
 
-Canlı 404/5xx günlükleri, 301 yönlendirme isabetleri, ödeme akışı, webhook sağlığı ve site haritası/IndexNow taraması yakından izlenerek olası uç sapmalar anında kapatılır.
+Geçiş sonrası izleme ve yanıt penceresini kararlaştırın; uygun yönlendirme, hata, ödeme ve senkronizasyonu izleyip geri dönüş veya düzeltme ölçütlerini kullanın. Yanıt süresi kapsamla belirlenir; dakikalar içinde kesin düzeltme garantisi yoktur.
 
 ## E-Ticaret Platform Mühendisliği
 
@@ -426,11 +426,11 @@ Ekip ölçeğinize ve operasyon karmaşıklığınıza göre ya kenar altyapı �
 
 ### Üçüncü parti reklam pikselleri ve pazarlama betiklerinin Core Web Vitals hızını bozmasını nasıl önlüyorsunuz?
 
-Gereksiz betikleri ayıklıyor, uygun dönüşüm olaylarını sunucu tarafına taşıyor, kritik olmayan etiketleri doğru erteleme stratejisiyle yüklüyor ve mobil hız bütçesini koruyoruz.
+Üçüncü taraf betikleri inceleyin, uygun yükleme ve sunucu akışları kullanın, değişiklik öncesi ve sonrası temsili sayfa performansını ölçün. Pazarlama değişiklikleri, cihaz ve ağ koşulları performansı etkileyebilir.
 
 ### Ürün, varyant, fiyat ve stok bilgisinin tüm platformda tutarlı kalmasını nasıl sağlıyorsunuz?
 
-Katalog ve stok için tek yetkili veri şeması, sıkı API doğrulaması ve tekrar-güvenli senkronizasyon işleriyle mağaza, yönetim paneli ve dış kanalların birbirinden sapmasını önlüyoruz.
+Yetkili katalog ve stok şemalarını tanımlayın, API'leri doğrulayın ve senkronizasyon işlerini mutabık kılın. Sapma, çakışan güncellemeler ve tekrarları açıkça ele alın; ortak şema dış kanallarda anlık tutarlılığı garanti etmez.
 
 ### Kampanya dönemlerindeki ani trafik artışlarında mobil hızı nasıl koruyorsunuz?
 
@@ -446,7 +446,7 @@ Tarama bütçesini tüketen kontrolsüz filtre URL kombinasyonları, varyantlard
 
 ### Ürün sayfalarında hızlı kenar önbellekleme ile anlık fiyat ve stok doğruluğunu nasıl dengeliyorsunuz?
 
-Kenar önbellekli ürün HTML yapısı hızlı LCP ve temiz tarama sağlar; hafif canlı stok/fiyat güncellemesi veya stok olayına bağlı önbellek yenilemesi ise sayfa hızını düşürmeden fiyat ve Offer verisini güncel tutar.
+Ürün HTML'si, stok, fiyat ve Offer verisi için uygun önbellek ve yeniden doğrulama kurallarını seçin. Güncellik ve performans hedeflerini gerçek katalog durumuyla test edin; eski stok veya fiyatı anlık tutarlılık varsaymak yerine ele alın.
 
 ### Filtreli kategori sayfalarını ve ürün varyantlarını arama motorları için nasıl düzenliyorsunuz?
 
@@ -478,7 +478,7 @@ Fine-tuning dar bir yazım biçimini veya üslubu sabitlemekte yararlıdır anca
 
 ### Daha iyi bağlam mimarisi hem hataları hem token maliyetini aynı anda düşürebilir mi?
 
-Evet. Alakasız gürültüyü temizlemek, önbelleklenebilir önekleri sabitlemek ve yalnızca yetkili özet kayıtları modele vermek hem model odağını artırır hem girdi token hacmi ile gecikmeyi doğrudan düşürür.
+Bağlam kısaltma, yetkili kaynak erişimi ve önbelleğe uygun önekler kalite ve maliyete katkı sağlayabilir; sonuç iş yükü ve güncelliğe bağlıdır. Değişiklik öncesi yanıt kalitesi, kaynak kapsamı, token tüketimi ve gecikmeyi ölçün.
 
 ### Geniş operasyon bağlamlarında modelin ortadaki kritik detayları kaçırmasını nasıl önlüyorsunuz?
 
@@ -510,7 +510,7 @@ Evet. Farklı SaaS, ticaret ve veritabanı kaynaklarını sorgulanabilir, mutab�
 
 ### Doğal dilden SQL üreten yapay zeka özelliklerinin hatalı tablo birleştirmesini veya yetkisiz veriyi okumasını nasıl engelliyorsunuz?
 
-Yapay zeka sorguları asla canlı operasyon veritabanı üzerinde serbest ham SQL çalıştırmaz. Yalnızca salt okunur, rol bazlı yetkili analitik görünümler ve önceden onaylı metrik tanımları üzerinde satır limitli çalışır.
+Onaylı, rol kapsamlı analitik arayüzler kullanın; sorgu yapısını, satır limitini ve hedef izinlerini model dışında doğrulayın. Analizde salt okunur görünümü tercih edin; gerçek şemada kısıtlı tabloları, birleştirmeleri ve reddedilen işlemleri test edin.
 
 ### Yapay zeka sayı uydurmadan Karar Zekâsı içinde nerede devreye girer?
 
@@ -554,11 +554,11 @@ Otomatik değerlendirme testleri, LangSmith/Langfuse uyumu vs Git tabanlı CI te
 
 ### Deterministik olmayan yapay zeka sistemlerini güvenilir biçimde nasıl test ediyorsunuz?
 
-Deterministik kontrolleri (şema geçerliliği, araç parametreleri, yasaklı eylemler, gecikme ve token sınırları) kürasyonlu referans veri setleri üzerindeki ölçüt değerlendirmeleriyle birleştirip her değişiklikte otomatik koşuyoruz.
+Deterministik kontrolleri temsili vakalardaki rubrik temelli değerlendirmeyle birleştirin. Uygun değişiklik kapılarını ve regresyon ölçütlerini seçip gerçek sonuçları saklayın; geçen testler yalnızca değerlendirilen vakaları kapsar.
 
 ### LangSmith, Langfuse veya Braintrust gibi araçlarla mı çalışıyorsunuz yoksa kurum içi test çatısı mı kuruyorsunuz?
 
-Her ikisini de destekliyoruz. Halihazırda Langfuse, LangSmith veya OpenTelemetry kullanan ekipler mevcut panellerini korur; dışa veri çıkarmak istemeyen ekiplere Git tabanlı CI değerlendirme koşucuları ve kendi barındırdıkları izleme kayıtları kuruyoruz.
+Çalışma mevcut gözlem altyapısına entegre olabilir veya self-hosted bir değerlendirme düzeneği kapsamlandırabilir. Gerçek uygulamada uyumluluk, iz kaydı, model çağrıları ve veri çıkışını doğrulayın; yerelde barındırma üçüncü tarafa sıfır veri aktarımını kanıtlamaz.
 
 ### CI/CD hattında yanlış alarm üreten tutarsız LLM-as-a-judge puanlarını nasıl önlüyorsunuz?
 
@@ -590,7 +590,7 @@ Gölge yapay zeka kurumsal veriyi kişisel sohbet hesaplarına dağıtır ve sı
 
 ### Hangi eylemlerin insan onayında kalacağına, hangilerinin otomatikleşeceğine nasıl karar veriyorsunuz?
 
-Her eylemi geri alınabilirlik, mali/itibar etkisi ve mekanik doğrulanabilirlik açısından sınıflandırıyoruz. Geri alınabilir ve doğrulanabilir adımlar sınırlı otonomiyle ilerlerken kritik adımlar açık insan onayında kalır.
+İşlemleri geri alınabilirlik, etki, kanıt ve gerçek politikaya göre sınıflandırın. Devredilen yetkiyi sınırlandırın, gerektiğinde insan karar noktalarını koruyun; her geri alınabilir işlemin önceden onaylı olduğunu varsaymadan etkin kuralları doğrulayın.
 
 ### İnsan onay kuyrukları büyüyüp ekip için darboğaz oluşturursa bunu nasıl çözüyorsunuz?
 
@@ -618,7 +618,7 @@ Kodsuz araçlar düşük hacimli basit bağlantılarda pratiktir. Karmaşık dal
 
 ### Harici bir API akış ortasında zaman aşımına uğradığında çift fatura, e-posta veya CRM kaydı oluşmasını nasıl önlüyorsunuz?
 
-Veri değiştiren her adım deterministik idempotency anahtarları, kalıcı durum işaretleri ve güvenli tekrar kuyruklarıyla çalışır; ağ kesintisi sonrası yeniden deneme mükerrer tahsilat veya mesaj üretmez.
+Hedef desteklediğinde idempotency anahtarları, kalıcı durum, mutabakat ve belirgin hata kuyrukları kullanın. Zaman aşımı tamamlanmış etkiyi gizleyebilir; ödeme, fatura, mesaj veya başka bir değişikliğin tekrarından önce dış durumu doğrulayın.
 
 ### Otomasyon belirsiz veya istisnai bir kayıtla karşılaştığında ne olur?
 
@@ -630,7 +630,7 @@ Sipariş ve fatura mutabakatı, belge alımı, katalog normalizasyonu, destek ta
 
 ### Canlıya alındıktan sonra otomasyonların sağlığını nasıl takip ederiz?
 
-Her iş akışı hata kuyruğu, yapılandırılmış çalışma günlükleri, şema sapması uyarıları ve net teknik dokümantasyonla teslim edilir.
+Uygun günlük, istisna kuyruğu, uyarı, dokümantasyon ve bakım sahipliğini teslim kapsamında kararlaştırın. Canlı sonrası izleme ve yanıt saatleri açık işletim anlaşması gerektirir.
 
 ## Bilgi ve Erişim Sistemleri
 
@@ -654,7 +654,7 @@ Arama hattında minimum ilgililik eşikleri ve açık çekimser kalma kuralları
 
 ### Üretilen yanıtlar her zaman tam kaynak belgeye ve bölüme bağlanabilir mi?
 
-Evet. Her bilgi parçası belge kimliği, bölüm başlığı ve sürüm bilgisiyle saklanır; böylece dayanaksız metin yerine doğrulanabilir kaynak atıflı yanıtlar üretilir.
+Bulunduğunda kaynak kimliği, sürüm ve ilgili bölüm veya pasaj bilgisini koruyun. Atıf çözümleme, güncellik ve erişim kontrolünü test edin; kanıt yok veya eksikse yanıt atıf uydurmak yerine belirsizliği belirtmelidir.
 
 ### Departman veya müşteri bazlı belge yetkileri arama sırasında nasıl korunur?
 
@@ -666,7 +666,7 @@ Canlı ajan sistemlerinin sürekli bakımı, tam zamanlı istihdam karşılaşt�
 
 ### Yönetilen Ajan Operasyonları bir sistem canlıya çıktıktan sonra neleri kapsar?
 
-Çalışma sağlığı ve gecikme takibi, gerçek veriler değiştikçe değerlendirme testlerinin güncellenmesi, yeni model sürümlerinin kontrollü geçişi, maliyet ayarı ve API/şema sapmalarının sessiz bozulma yaratmadan çözülmesini kapsar.
+Seçili çalışmalarda iş akışı sahipliği, izleme, istisna yönetimi, kurtarma ve model veya araç geçişi anlaşılan kapsamda tanımlanır. Kapsam, saatler, eskalasyon ve ölçütler açık sözleşme koşullarıdır; otomatik 7/24 operasyon değildir.
 
 ### Tam zamanlı yapay zeka platform mühendisi işe almak yerine ne zaman Yönetilen Ajan Operasyonları daha mantıklıdır?
 
@@ -674,15 +674,15 @@ Bir ila beş kritik yapay zeka akışı işleten ekipler için yalnızca test ba
 
 ### Sağlayıcı bir modeli kullanımdan kaldırmadan önce canlı sistemi bozmadan geçişi nasıl yönetiyorsunuz?
 
-Sağlayıcı takvimlerini önceden izliyor, aday yeni sürümleri haftalar öncesinden sabit regresyon test setinizde kıyaslıyor, gerekiyorsa şema veya prompt ayarı yapıp yalnızca test denkliği kanıtlandığında trafiği geçiriyoruz.
+İlgili sağlayıcı değişikliklerini izleyin, alternatifleri kararlaştırılmış test vakalarıyla değerlendirin, geçiş ve yedek yolu planlayın. Süre sağlayıcı bildirimi ve erişime bağlıdır; canlı trafiği değiştirmeden önce gerçek kanıtı karşılaştırın.
 
 ### Yönetilen operasyon kapsamında kod depolarımızın ve altyapımızın sahipliği bizde kalır mı?
 
-Evet. Her şey kendi bulut hesaplarınızda ve kod depolarınızda tam şeffaflıkla çalışır; sistemin yaşaması için kapalı bir kutuya bağımlı olmazsınız.
+Sahiplik, barındırma hesapları, depo erişimi, lisanslar ve devir yükümlülükleri yönetilen çalışmada yazılı olarak kararlaştırılır. Tüm bileşenlerin müşteri hesabında çalıştığını veya her lisansın devredilebilir olduğunu varsaymayın.
 
 ### Başka bir ekibin kurduğu mevcut bir yapay zeka akışının bakımını devralabilir misiniz?
 
-Evet. Önce mevcut riskleri, eksik testleri ve yetki sınırlarını çıkaran kısa bir mimari denetimle başlayıp ardından sürekli operasyon sorumluluğunu üstleniyoruz.
+Devir seçili çalışmalar için değerlendirilebilir. Önce mevcut risk, kanıt, izin sınırı, sahiplik ve kurtarma hazırlığını inceleyin; sürekli sorumluluğun kabulü anlaşılan kapsam gerektirir.
 
 ### Kapsam, yanıt beklentileri ve yeni özellik talepleri nasıl ayrılır?
 
@@ -710,11 +710,11 @@ Ana ürün kataloğunu kanal eşleştirme katmanından ayırıyoruz; böylece an
 
 ### Hangi satış kanallarını entegre edebiliyorsunuz?
 
-Trendyol, Hepsiburada gibi büyük yerel ve global pazaryerleri, özel B2B bayi portalları, ürün beslemeleri (Google/Meta feed) ve kendi doğrudan mağazanız tek entegrasyon katmanında birleştirilebilir.
+Trendyol, Hepsiburada, doğrudan mağazalar, B2B portalları ve Google veya Meta ürün beslemeleri örnek hedeflerdir. Her entegrasyon yetkili hesap, mevcut uç nokta, kanal koşulları, hız sınırı ve kabul testlerine bağlıdır.
 
 ### Bir pazaryeri API servisi geçici olarak kesildiğinde sipariş veya stok kaybı olur mu?
 
-Hayır. Giden güncellemeler dayanıklı kuyruklarda bekletilir, tekrar-güvenli anahtarlarla kanal döndüğünde otomatik eşitlenir ve uzun kesintilerde operatör uyarısı tetiklenir.
+Dayanıklı kuyruk, desteklendiğinde idempotency ile tekrar, görünür istisna ve mutabakat kullanın. Kesintiden sonra kurtarılan sipariş ve stoğu kaynakla doğrulayın; üçüncü taraf erişilebilirliği veya sıfır veri kaybı garanti edilemez.
 
 ## MCP, Araç ve API Entegrasyonu
 
@@ -754,15 +754,15 @@ Tekrar denemede çift çekim, geç veya sırasız gelen webhook yüzünden sahip
 
 ### iyzico veya PayTR gibi yerel sağlayıcılarla Stripe gibi global geçitleri aynı çoklu POS yapısında birleştirebilir misiniz?
 
-Evet. Birleşik ödeme adaptör katmanı arkasında yurt içi TRY taksitli ödemeleri iyzico veya PayTR üzerinden, yurt dışı dövizli kartları ise Stripe veya benzeri global geçitlerden ödeme arayüzünü çoğaltmadan yönlendirebiliyoruz.
+Desteklenen üye işyeri hesapları ve mevcut API'ler için çoklu ödeme sağlayıcısı adaptörü kapsamlandırılabilir. iyzico, PayTR ve Stripe olası sağlayıcılardır; para birimi, ülke, taksit, koşul ve etkin uç noktalar doğrulanır.
 
 ### Müşteri bankada 3D Secure onayını verdikten sonra siteye dönmeden mobil tarayıcıyı kapatırsa sipariş kaybolur mu?
 
-Hayır. İmzalı sunucudan sunucuya webhook bildirimleri ve periyodik sanal POS durum mutabakatı tarayıcı dönüşünden bağımsız olarak tahsilatı doğrular, siparişi tamamlar ve bildirim akışını tetikler.
+Tarayıcı dönüşünden bağımsız olarak yetkili sağlayıcının doğrulanmış sunucu olayı veya durum API'siyle ödeme mutabakatını tasarlayın. Kapanan tarayıcı başarı veya kayıp kanıtı değildir; teslimat veya tekrar öncesi ödeme ve sipariş durumunu inceleyin.
 
 ### Ödeme webhook akışını ve sipariş onayını nasıl güvenilir hale getiriyorsunuz?
 
-Her ödeme oturumu ve webhook uç noktası imza doğrulaması, idempotency anahtarları, açık sipariş durum makinesi ve otomatik mutabakat kontrolleriyle korunur; tahsil edilen her işlem tek bir geçerli siparişe bağlanır.
+Desteklenen durumda geçerli imza, idempotency, belirgin sipariş durumu ve mutabakat kullanın. Çift, gecikmiş, sırasız ve hatalı olayları test edin, gerçek ödeme ve teslimat durumunu doğrulayın. Bu kontroller riski azaltır, kusursuz yürütme garantisi değildir.
 
 ### BIN bazlı taksit tabloları ve yedek sanal POS yönlendirmesi eklenebilir mi?
 
@@ -770,7 +770,7 @@ Evet. Sağlayıcıya özel kurallar adaptör modüllerinde izole edildiği için
 
 ### Kart verisi güvenliği nasıl sağlanıyor?
 
-Kart girişi her zaman PCI uyumlu barındırılan alanlar veya tokenizasyon akışlarında kalır; ham kart bilgileri asla uygulama sunucularınıza veya günlük kayıtlarınıza değmez.
+Ham kart verisi ifşasını azaltmak için barındırılan veya tokenlaştırılan ödeme alanlarını tercih edin. Sağlayıcıyı ve gerçek mimariyi doğrulayın, hassas veri kaydetmeyin ve geçerli uyum yükümlülüklerini inceletin; entegrasyon tek başına PCI sertifikası değildir.
 
 ## Özel, Hibrit ve Egemen Yapay Zeka Altyapısı
 
@@ -782,11 +782,11 @@ Düzenlemeye tabi müşteri verileri, gizli kaynak kodlar, fikri mülkiyet veya 
 
 ### vLLM veya Ollama ile açık ağırlıklı model barındırmak Vertex AI veya Azure OpenAI gibi kurumsal bulut uç noktalarına göre ne zaman avantajlıdır?
 
-Düşük veya dalgalı trafikte sıfır GPU bakım yüküyle bölgesel kurumsal bulut API servisleri genelde daha ekonomiktir. Sürekli yüksek hacim, kapalı ağ (air-gap) zorunluluğu veya özel eğitilmiş modellerde kendi GPU barındırmanız öne çıkar.
+Yönetilen API, yerel çıkarım veya hibrit dağıtımı gerekli veri sınırındaki temsili kalite, gecikme, kapasite ve toplam işletim maliyetini ölçerek seçin. Hiçbiri evrensel olarak ucuz veya otomatik özel değildir; bu hizmet seçili çalışmalar içindir.
 
 ### Hibrit yapay zeka topolojisi pratikte nasıl çalışır?
 
-Hassas sınıflandırma, maskeleme, vektörleme veya gizli belge işleri kendi özel ağınızda açık ağırlıklı modellerde çalışır; yalnızca hassas olmayan veya anonimleştirilmiş iş yükleri gerektiğinde bölgesel kurumsal bulut uç noktalarına yönlendirilir.
+Hangi görev ve alanların seçilen ortamda kalacağını, hangilerinin dış modele çağrı yapabileceğini ve sınır veya yedek yol sağlanamazsa ne olacağını tanımlayın. Yerel öncelikli etiketine güvenmek yerine veri çıkışını ve gerçek sağlayıcı koşullarını doğrulayın.
 
 ### Hibrit yapıda buluta yedek yönlendirme yapılırken kişisel verilerin (KVKK/PII) sızmasını nasıl önlüyorsunuz?
 

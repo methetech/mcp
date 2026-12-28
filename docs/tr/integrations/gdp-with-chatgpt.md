@@ -1,4 +1,4 @@
-# ChatGPT ile GDP — Resmî Eklenti ve Yerel Depo Kontrolü
+# GDP ile ChatGPT — Resmî Eklenti ve Yerel Depo Kontrolü
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/openai/chatgpt  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/openai/chatgpt](../../en/integrations/gdp-with-chatgpt.md)  

@@ -41,7 +41,7 @@ Hiçbir erişim mimarisi tek başına sıfır olasılıksal hata garantisi verme
 
 ### Erişim sistemleri mevcut kullanıcı, departman veya müşteri yetki sınırlarımızı korur mu?
 
-Evet. Rol ve kiracı yetkileri belge meta verisiyle birlikte dizinlenir ve parçalar modele ulaşmadan önce doğrudan sorgu katmanında uygulanır; asla sadece prompt ricasına bırakılmaz.
+Erişim sistemi kısıtlı parçaları döndürmeden önce geçerli kullanıcı ve kiracı izinlerini model dışında uygulamalıdır. Yetki, önbellek ve reddedilen durumları gerçek korpus ve indekslerde doğrulayın; istem erişim kontrolü değildir.
 
 ### Doküman ve erişim hatları Türkçe ve İngilizce iş belgelerini sorunsuz işler mi?
 

@@ -1,10 +1,10 @@
-# GDP planlarını ve hesap haklarını anlayın
+# GDP Free: üyelik olmadan ücretsiz yerel kod yaması ve hesap hakları
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-planlari-ve-entitlementi-anlamak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/understand-gdp-plans-and-entitlements/](../../en/help/help-plans-and-entitlements.md)  
-> **MCP `doc_id`:** `help-plans-and-entitlements` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-06
+> **MCP `doc_id`:** `help-plans-and-entitlements` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
 
-Planları karşılaştırmak için fiyatlandırma sayfasına, hesabınıza uygulanan abonelik ve kullanım sınırları için Me the Tech hesabınıza bakın.
+GDP Free, hesap açmadan yerel depodaki kod yamalarını ücretsiz inceleme ve uygulamayı destekler. Barındırılan MCP için bağlı hesap ve uygun izinler gerekir.
 
 ---
 
@@ -14,7 +14,9 @@ Paylaşılan aylık Gateway Token miktarını, kayıtlı ve eşzamanlı bağlı 
 
 GDP ürün sayfasında Fiyatlandırma bölümünü açın. Planların ödeme dönemini, yönetilen Gateway kullanımını, bağlantı kapasitesini ve limitlerini karşılaştırın. Etkin aboneliğinizi ve kullanımınızı görmek için Me the Tech profilinde oturum açın.
 
-## Yerel izni GDP Desktop’ta kontrol edin
+## Üyelik olmadan bilgisayarımdaki koda ücretsiz yama uygulayabilir miyim?
+
+Evet. GDP Free, GDP Desktop’ta hesap açmadan yerel depodaki kod yamasını inceleyip uygulamayı destekler. Barındırılan MCP erişimi ve yapay zekâ istemcisi bağlantısı yerel yamadan ayrıdır; model sağlayıcısının kendi erişim koşulları olabilir.
 
 Plan, barındırılan hizmet kullanımını ve kapasitesini etkileyebilir; GDP Free ise hesap açmadan yerel çalışmayı da destekler. Daha yüksek plan onaylanmamış depoya erişim vermez, kapalı aracı açmaz veya yerel otomasyon ve komut kurallarını geçersiz kılmaz. GDP Desktop’ta seçili çalışma alanını, araç görünürlüğünü ve yerel otomasyon ayarlarını kontrol edin.
 

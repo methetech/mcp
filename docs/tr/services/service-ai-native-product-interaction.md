@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/urun-yazilim-muhendisligi/yapay-zeka-yerlesik-urun-ve-etkilesim-muhendisligi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/product-software/ai-native-product-interaction/](../../en/services/service-ai-native-product-interaction.md)  
-> **MCP `doc_id`:** `service-ai-native-product-interaction` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-ai-native-product-interaction` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 İnsanların işi yazılıma devrettiği, sonuçları incelediği ve önemli kararlarda kontrolü koruduğu ürünler için etkileşim mühendisliği.
 
@@ -60,6 +60,14 @@ Bu hizmet duygu çıkarımı, biyometrik tahmin veya görünmez arayüzlerin her
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: specialization
+- Çalışma aşamaları: build, operate, prove
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
 
 ## Sıkça Sorulan Sorular
 

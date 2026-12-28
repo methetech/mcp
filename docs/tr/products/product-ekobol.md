@@ -4,15 +4,15 @@
 > **İngilizce Sürüm:** [https://methe.tech/products/ekobol/](../../en/products/product-ekobol.md)  
 > **MCP `doc_id`:** `product-ekobol` · **Koleksiyon:** `products` · **Güncelleme:** 2026-12-26
 
-Bir işletmenin birden fazla pazaryerinde satış yapabilmesi için büyük bir operasyon ekibi kurması gerekmemeli. Ekobol stok, katalog, fiyat, sipariş ve pazaryeri işlemlerini aynı çalışma düzeninde toplar.
+Ekobol, küçük işletmelerin stok, katalog, fiyat, sipariş ve pazaryeri işlemlerini koordine etmesini hedefleyen bir AR-GE ticaret altyapısıdır. Bunlar geliştirme hedefleridir; genel kullanım veya hazır bağlantı taahhüdü değildir.
 
 ---
 
 **Çoklu Pazaryeri Ticaret Altyapısı** (AR-GE · OTONOM TİCARET)
 
-Bir işletmenin birden fazla pazaryerinde satış yapabilmesi için büyük bir operasyon ekibi kurması gerekmemeli. Ekobol stok, katalog, fiyat, sipariş ve pazaryeri işlemlerini aynı çalışma düzeninde toplar.
+Ekobol, küçük işletmelerin stok, katalog, fiyat, sipariş ve pazaryeri işlemlerini koordine etmesini hedefleyen bir AR-GE ticaret altyapısıdır. Bunlar geliştirme hedefleridir; genel kullanım veya hazır bağlantı taahhüdü değildir.
 
-Ekobol, genellikle daha büyük ticaret ekipleriyle ilişkilendirilen operasyon kapasitesinin bir bölümünü küçük işletmeler için de erişilebilir hale getiriyor.
+Ekobol, küçük işletmelerin daha büyük ticaret ekipleriyle ilişkilendirilen operasyon kapasitesine nasıl erişebileceğini araştırır.
 
 ## Öne Çıkanlar
 
@@ -24,20 +24,20 @@ Ekobol, genellikle daha büyük ticaret ekipleriyle ilişkilendirilen operasyon 
 ## Ticaret Operasyon Mimarisi
 
 ### Çoklu Pazaryeri Stok Senkronizasyonu
-Tüm satış kanallarında stok hareketlerini anlık takip eder; aşırı satış (overselling) ve stok tükenmesi risklerini otomatik mutabakat kurallarıyla engeller.
+Ar-Ge tasarımı yetkili kanallarda stok mutabakatını hedefler. Gerçek kanal kapsamı, gecikme ve aşırı satış riski doğrulanmalıdır.
 
 ### Akıllı Katalog ve Fiyatlandırma
-Kategori eşleştirmeleri, ürün varyantları ve kanal bazlı komisyon oranlarına göre dinamik marj hesaplamalarını tek noktadan yönetir.
+Kategori eşleştirme, varyant ve kanal bazlı ücretlere göre marj hesabı tasarım hedefleridir.
 
 ### Birleşik Sipariş Akışı
-Farklı pazaryerlerinden gelen siparişleri tek formatta toplar, kargo ve lojistik aşamalarını standart bir iş akışında yürütür.
+Standart sipariş kuyruğu ile kargo, lojistik ve durum güncellemelerinin merkezi koordinasyonu hedeflenir.
 
 ### Anlık Marj ve Kârlılık Görünürlüğü
-Komisyonlar, kargo maliyetleri ve iade oranları düşüldükten sonra net ürün bazlı kârlılığı anlık hesaplar.
+Komisyon, teslimat, kargo ve iade sonrası net birim kârlılığı hesaplamak hedeflenir. Canlı erişim ve doğruluk ayrıca doğrulanmalıdır.
 
 ## Ar-Ge Durumu ve Bağlantılar
 
-Ekobol, çoklu pazaryeri operasyonlarını tek çatı altında toplamayı hedefleyen aktif bir Ar-Ge girişimidir.
+Ekobol aktif bir Ar-Ge girişimidir; herkese açık self-servis SaaS değildir. Mevcut ticaret entegrasyonu ihtiyaçları için Me the Tech ile iletişime geçin.
 - Web Sitesi: [ekobol.com](https://ekobol.com/)
 - İlgili Çözümler: [Ticaret Çözümleri](https://methe.tech/cozumler/ticaret/) (`service-solution-commerce`)
 - İletişim: [methe.tech/iletisim](https://methe.tech/iletisim/)
@@ -48,23 +48,23 @@ Ekobol, klasik pazaryeri entegratörlerinden farkı, kanal kapsamı, net marj he
 
 ### Ekobol hangi operasyonel problemi çözmek için geliştiriliyor?
 
-Ekobol, küçük ve orta ölçekli satıcıların büyük bir operasyon ekibi kurmadan birden fazla pazaryerinde düzenli satış yapabilmesi için tasarlanıyor. Çoklu pazaryeri stok senkronu, katalog varyantları, marj odaklı fiyatlandırma ve birleşik sipariş akışını tek çalışma düzeninde toplar.
+Ekobol çok kanallı ticaret koordinasyonu için tasarlanıyor: stok mutabakatı, katalog varyantları, destekli fiyatlandırma ve sipariş akışı. Bunlar Ar-Ge tasarım hedefleridir, yayımlanmış hizmet seviyesi garantisi değildir.
 
 ### Ekobol, Entegra, Dopigo veya Propars gibi klasik pazaryeri entegratörlerinden nasıl ayrılıyor?
 
-Klasik entegratörler ağırlıklı olarak temel ürün aktarımı ve sipariş çekmeye odaklanır; katalog temizliği, kanal bazlı net kârlılık ve istisna yönetimi çoğunlukla manuel kalır. Ekobol stok mutabakatını, yapay zeka destekli katalog yönetimini ve komisyon sonrası gerçek marj takibini tek otomasyon merkezinde birleştirir.
+Hedeflenen tasarım stok, katalog normalizasyonu, kanal bazlı net marj ve mutabakatı birleştirir. Mevcut entegratörlerle üretim kapsamı karşılaştırması ürün tanıtımı değil, doğrulanmış kanal ve özellik testleri gerektirir.
 
 ### Ekobol birden fazla satış kanalında aşırı satışı (overselling) nasıl engelliyor?
 
-Ekobol bağlı tüm pazaryerleri ve mağazalar arasında merkezi stok mutabakatı kurar. Bir kanalda sipariş, iptal veya iade gerçekleştiğinde stok bakiyesi diğer tüm kanallara otomatik kurallarla yansıtılır.
+Ekobol’un tasarım hedefi merkezi stok mutabakatıyla kanal değişikliklerini diğer yetkili kanallara yansıtmaktır. Ar-Ge aşamasında canlı kanal kapsamı, gecikme ve hata davranışı ayrıca doğrulanmalıdır; aşırı satışın kesin önlenmesi garanti edilmez.
 
 ### Ekobol hangi pazaryerleri ve satış kanallarına göre tasarlanıyor?
 
-Ekobol mimarisi Trendyol ve Hepsiburada gibi büyük yerel pazaryerlerinin yanı sıra kendi e-ticaret mağazanız ve birleşik kargo/sipariş akışlarını tek merkezden yönetmeye odaklanır.
+Trendyol, Hepsiburada, doğrudan mağazalar ve sipariş karşılama sistemleri kamusal tasarım hedefleridir. Entegrasyonu aktif kabul etmeden önce yetkili kanal bağlantısı, desteklenen API işlemleri ve test edilmiş sürümü doğrulayın.
 
 ### Ekobol anlık net ürün kârlılığını nasıl hesaplar?
 
-Ekobol her satış kanalının kendi komisyon oranlarını, kargo/lojistik maliyetlerini ve iade oranlarını SKU fiyatıyla birlikte modelleyerek yanıltıcı brüt ciro yerine net birim kârlılığı görünür kılar.
+Tasarım; kanal komisyonları, kargo, lojistik ve iadeleri SKU fiyatıyla modelleyerek net birim kârlılığı görünür kılmayı hedefler. Veri güncelliği ve hesap kapsamı ayrı doğrulanmalıdır.
 
 ### Ekobol şu anda self-servis SaaS olarak herkese açık mı?
 

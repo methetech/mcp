@@ -24,6 +24,12 @@ Run yazdığınız komutu, Run All ise seçili depodaki bekleyen önerilen kontr
 
 Bağlı bir MCP istemcisi `submit_suggested_checks` gönderdiğinde ilgili kontrolleri tek grupta toplayın (bağımlı adımlar için sıralı fail-fast, bağımsız ve izinli adımlar için paralel lane). Dönen tam kontrol kimliklerini saklayın, `await_gdp_cycle` ile sonuçların netleşmesini bekleyin, kayıtlı stdout/stderr ve yürütme verilerini `read_check_run_output` ile okuyun ve takılan bir komutu veya tüm lane’i temiz biçimde durdurmak için `cancel_operation` (veya Inspect/GDP Web iptal düğmesi) kullanın. Bir grubun tamamlanması ya da başka bir kontrolün geçmesi; engellenen, atlanan veya iptal edilen bir kontrolün geçtiğini kanıtlamaz.
 
+## Onaylı salt okunur kaynak depoları kullanın
+
+Bir derleme tek seçili depoda çalışırken açıkça belirlenmiş kaynak depoları okuyabilir. `supports_read_only_repos` bildiriliyor ve canlı `submit_suggested_checks` şeması `checks[].read_only_repos` alanını sunuyorsa en fazla dört onaylı kaynak `repo_id` değerini ekleyin; her kaynak kökünü `@gdp-ro:shared-library` gibi ayrı argv parametresiyle iletin. Yalnızca hedef depo yazılabilir; çıktı yollarını hedef depoya göre belirtin. Kayıtlı kardeş depo kendiliğinden okunabilir olmaz; bu seçenek yama/Git yetkisi devretmez veya PSEC’i devre dışı bırakmaz. Gerçek komut kaydını ve çıkış kodunu doğrulayın.
+
+Örneğin `command: ["node", "scripts/build.mjs", "--source", "@gdp-ro:shared-library", "--out", ".tmp/preview"]` ve `read_only_repos: ["<onaylı kaynak repo_id>"]` kullanan bir kontrol hâlâ tek hedef depoda tek kontroldür. Derleme betiği kaynak kökü parametresini desteklemelidir.
+
 ## Kontrollerin otomatik çalışıp çalışmayacağını seçin
 
 Tek seferlik komutlar için **Run** kullanın. **Always Run** mevcut komutu veya seçili kontrolü hemen çalıştırır ve yalnızca başarılı yürütme ile politika doğrulamasından sonra çıkarılan komut başlangıcını **Global Allowed Commands** listesine ekler. Bu liste cihaza özeldir ve tek başına bir depoya Auto-Run izni vermez. Gözetimsiz çalıştırmayı açmadan önce komut başlangıcını ve deponun **Auto-Run** düğmesini inceleyin.

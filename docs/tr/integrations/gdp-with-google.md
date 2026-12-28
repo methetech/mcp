@@ -1,36 +1,36 @@
-# Google ile GDP — Gemini ve Antigravity için Yerel Kontrol
+# GDP ile Google — Yapay Zekâ, Bulut, Web ve Ticaret
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/google  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/google](../../en/integrations/gdp-with-google.md)  
 > **MCP `doc_id`:** `gdp-with-google` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
 
-Gemini’nin geniş bağlam analizini ve Antigravity’nin ajan destekli IDE/CLI oturumlarını GDP Desktop yerel yetkisi, Patch Doctor ve sağlayıcılar arası devirle birleştirin.
+Gemini ve Antigravity’yi GDP’ye bağlayın. Google Cloud sanal makinelerini, Search Console, Google Analytics ve Merchant Center iş akışlarını inceleyin.
 
 ---
 
-Gemini iş akışlarını ve Antigravity IDE/CLI oturumlarını yerel depolarınıza bağlayın; doğrulanmış kanıt, çoklu düğüm yönlendirmesi ve OpenAI/Anthropic’e açık devirle çalışın.
+Gemini ve Antigravity’yi depolarınıza bağlayın. GDP ile Google Cloud kaynaklarını inceleyin, Search Console’da sitenizi denetleyin ve Merchant Center’daki ürün sorunlarını takip edin.
 
-Gemini MCP / CLI ve Antigravity IDE / CLI Köprüsü
+Gemini MCP / CLI ve GitHub’daki GDP Antigravity eklentisi
 
 ## Bağlantı Modları
 
-- Antigravity Doğal MCP
+- Antigravity GitHub eklentisi
 - Gemini MCP / CLI Akışları
 - Çoklu Ajan Sürekliliği
 
-## Neden GDP ile Kullanılır?
+## İşinize uygun Google aracını seçin
 
-### Gemini ile Depo Ölçeğinde Analiz
+### Bir depoda çalışın
 
-GDP’den gelen doğrulanmış dosya paketlerini, farkları ve kontrol çıktılarını manuel kopyala-yapıştır kayması olmadan Gemini’a aktarın.
+İlgili dosyaları Gemini ile inceleyin. Değişiklikleri Antigravity ile onaylı depoda uygulayıp test edin.
 
-### Denetimli Antigravity Oturumları
+### Altyapıyı veya bir siteyi inceleyin
 
-Antigravity oturumlarını GDP görev bağlamı, Patch Doctor güvenliği ve seçici Git yayınıyla koordine edin.
+Sanal makine durumuna Google Cloud’da, dizin durumuna Search Console’da, sayfa performansına PageSpeed Insights’ta bakın.
 
-### Her Ekosisteme Açık Köprü
+### Ürünleri veya işletme konumlarını inceleyin
 
-Derin incelemeyi Gemini veya Antigravity’de başlatın; doğrulanmış checkpoint’i doğrudan Codex, ChatGPT veya Claude’a devredin.
+Merchant Center’da reddedilen ürünleri, İşletme Profili’nde yanıt bekleyen yorumları bulun.
 
 ## Gemini ↔ Antigravity Köprüsü
 
@@ -40,11 +40,35 @@ Geniş kod tabanındaki çok dosyalı etkileşimleri Gemini ile izleyin, planı 
 - **GDP Desktop ve Süreklilik:** `suggest_file_pack`, `checkpoint_context`, `external_agent`
 - **Antigravity:** IDE/CLI uygulama ve doğrulama (`gdp-with-antigravity`)
 
+## Ürün ve Araç Sayfaları
+
+- **Google Cloud** (`gdp-with-google-cloud`): Compute Engine sanal makinelerini ve proje ayarlarını inceleyin. VM değişikliğini onaylı GDP Node üzerinden uygulamadan önce tam olarak neyin değişeceğini görün. — https://mcp.methe.tech/gdp/ile/google/cloud
+- **Search Console** (`gdp-with-google-search-console`): Google’ın bir URL hakkında ne bildirdiğini ve hangi standart adresi seçtiğini görün. Mülkünüzün tıklamalarını, gösterimlerini ve arama sorgularını karşılaştırın. — https://mcp.methe.tech/gdp/ile/google/search-console
+- **Google Analytics** (`gdp-with-google-analytics`): Seçtiğiniz mülk ve dönem için GA4 raporlarını okuyun. Yayın veya ölçüm kontrolü sırasında son etkinliği gerçek zamanlı verilerle inceleyin. — https://mcp.methe.tech/gdp/ile/google/analytics
+- **PageSpeed Insights** (`gdp-with-google-pagespeed-insights`): Herkese açık bir URL’yi Lighthouse ile ölçün ve mevcut gerçek kullanıcı verilerini CrUX üzerinden görün. Neyi düzelteceğinize karar vermeden önce veri kapsamını ve cihazı kontrol edin. — https://mcp.methe.tech/gdp/ile/google/pagespeed-insights
+- **Tag Manager** (`gdp-with-google-tag-manager`): Tag Manager kapsayıcılarını, çalışma alanlarını, etiketleri, tetikleyicileri ve değişkenleri inceleyin. Kapsayıcı sürümünü yayımlamadan önce değişikliği tam olarak görün. — https://mcp.methe.tech/gdp/ile/google/tag-manager
+- **Merchant Center** (`gdp-with-google-merchant-center`): Ürünlerin neden reddedildiğini inceleyin, uygun ürünleri veya raporları karşılaştırın ve katalog değişikliğini uygulamadan önce önizleyin. — https://mcp.methe.tech/gdp/ile/google/merchant-center
+- **Business Profile** (`gdp-with-google-business-profile`): Doğru Google İşletme Profili konumunu seçin, yorumları ve yerel performansı inceleyin. Yorum yanıtlarını veya çalışma saatlerini güncellemeden önce gözden geçirin. — https://mcp.methe.tech/gdp/ile/google/business-profile
+- **Gemini** (`gdp-with-gemini`): Gemini ve Gemini CLI’ı GDP dosya paketleri, kanıt kontrolleri, düğüm yönlendirmesi ve Antigravity/Codex devirleriyle eşleştirin. — https://mcp.methe.tech/gdp/ile/google/gemini
+- **Antigravity** (`gdp-with-antigravity`): GDP eklentisini GitHub’dan kurun. Antigravity IDE/CLI oturumlarını koordine edin, görev bağlamını paylaşın ve yetkili cihazlarda çalışmayı doğrulayın. — https://mcp.methe.tech/gdp/ile/google/antigravity
+
 > GDP, Me the Tech tarafından geliştirilen bağımsız bir üründür; Google ile bağlantılı değildir ve Google tarafından desteklenmez. Google, Gemini ve Antigravity ilgili sahiplerinin ticari markalarıdır.
 
 ## Sıkça Sorulan Sorular
 
-Gemini, Gemini CLI ve Antigravity’yi GDP Desktop ile eşleştirme, çoklu düğüm yönlendirmesi, süreklilik checkpoint’leri ve sağlayıcılar arası devir hakkında sık sorulan sorular.
+GDP ile Gemini, Antigravity, Google Cloud, web ölçümü ve ticaret ürünlerini kullanma hakkında sık sorulan sorular.
+
+### GDP üzerinden hangi Google ürünlerini kullanabilirim?
+
+Google rehberleri Gemini, Antigravity, Google Cloud, Search Console, Google Analytics, PageSpeed Insights, Tag Manager, Merchant Center ve İşletme Profili’ni kapsar. Kaynak erişimi ilgili bağlantıya ve ürün izinlerine bağlıdır.
+
+### Tek bir URL’nin arama, analiz ve performans verilerine birlikte bakabilir miyim?
+
+Evet. PageSpeed ve CrUX için audit_url_full kullanın. Aynı incelemeye mevcut arama ve trafik verilerini eklemek için bağlı Search Console mülkünü ve GA4 mülk kimliğini verin.
+
+### Google Cloud için hangi bağlantıyı kullanmalıyım?
+
+Hedef proje için çevrimiçi GDP Node üzerindeki onaylı Google Cloud bağlantısını kullanın. Search Console, Analytics ve ticaret işlemlerinde ilgili Google ürünü için verilen yetki kullanılır.
 
 ### Gemini ve Antigravity bir GDP iş akışında birbirini nasıl tamamlar?
 
@@ -52,7 +76,7 @@ Gemini geniş bağlamlı depo analizi, çok dosyalı bağımlılık takibi ve g�
 
 ### Antigravity IDE veya CLI’ı GDP’ye nasıl bağlarım?
 
-Antigravity’de barındırılan GDP MCP uç noktasını (https://mcp.methe.tech/gdp/mcp) ekleyin veya GDP eklentisini kurun, tarayıcı OAuth yetkilendirmesini tamamlayın ve onaylı depolarınızla GDP Desktop’ı açık tutun.
+Halka açık GDP eklentisini agy plugin install https://github.com/methetech/gdp-agy ile kurup tarayıcıda OAuth (PKCE) yetkilendirmesini tamamlayın. Elle MCP kurulumu için https://mcp.methe.tech/gdp/mcp kullanılır. Hesaba bağlı süreklilik çevrimiçi cihaz olmadan çalışabilir; yerel depo işlemleri için yetkili çevrimiçi GDP Desktop veya GDP Node ve yerel politika izni gerekir.
 
 ### GDP, Antigravity’nin doğal dosya ve terminal araçlarının yerini mi alır?
 
@@ -72,7 +96,7 @@ Evet. Doğrulanmış ilerlemeyi ve kesin dosya kapsamını checkpoint_context il
 
 ### Antigravity, GDP üzerinden başka bir Windows bilgisayarı yönetebilir mi?
 
-Evet. Çoklu düğüm yönlendirmesiyle (list_gdp_nodes, select_gdp_node, get_selected_gdp_node) özel IP tanımlamadan veya SSH portu açmadan hesabınıza bağlı başka bir yetkili Windows GDP Desktop cihazını hedefleyebilirsiniz.
+Evet. Çoklu düğüm yönlendirmesiyle (list_gdp_nodes, select_gdp_node, get_selected_gdp_node) özel IP tanımlamadan veya SSH portu açmadan hesabınıza bağlı Windows, macOS ya da Linux üzerindeki başka bir çevrimiçi yetkili GDP Desktop veya GDP Node’u hedefleyebilirsiniz. Sunulan işlemler hedef yeteneğe ve yerel politikaya bağlıdır.
 
 ### GDP, Google AI veya Gemini kotalarımı yeniden satar mı?
 
@@ -82,6 +106,6 @@ Hayır. Google, Gemini ve Antigravity planlarınız sıfır token komisyonuyla G
 
 GDP’nin çalışma alanı koordinasyonu, Agora kroniği ve Patch Doctor ön-görüntü kontrolleri aktif kapsamları görünür kılar ve paralel yerel emeğin sessizce ezilmesini engeller.
 
-### Antigravity’yi macOS veya Linux’ta çalıştırıyorsam GDP’yi kullanabilir miyim?
+### macOS veya Linux’taki Antigravity’den GDP’ye bağlanabilir miyim?
 
-GDP Desktop yerel politika yürütmesi şu anda Windows üzerindedir. Ancak macOS veya Linux’taki Antigravity ya da Gemini istemcisi https://mcp.methe.tech/gdp/mcp üzerinden hesabınıza bağlı çevrimiçi bir Windows GDP Desktop düğümüne uzaktan bağlanabilir.
+Evet. Halka açık eklentiyi kurun veya https://mcp.methe.tech/gdp/mcp üzerinden bağlanın. Yetkili çevrimiçi hedefler Windows GDP Desktop (Windows 10 build 19041+ veya Windows 11), macOS GDP Node (Apple Silicon, macOS 13+) ve Linux GDP Node (x86_64) olabilir. macOS ve Linux’ta GDP Node ve gdp CLI görsel inceleme için GDP Web ile birlikte çalışır. İşlem öncesi çalışma zamanı yeteneğini ve yerel politikayı doğrulayın.

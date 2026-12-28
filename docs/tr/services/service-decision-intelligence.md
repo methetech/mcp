@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/bilgi-veri-sistemleri/karar-zekasi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/knowledge-data/decision-intelligence/](../../en/services/service-decision-intelligence.md)  
-> **MCP `doc_id`:** `service-decision-intelligence` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-decision-intelligence` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Operasyon verisini, metrikleri, analizi ve yapay zeka destekli yorumu bir araya getirerek kararların daha açık kanıtla alınmasını sağlayın.
 
@@ -63,6 +63,14 @@ Karar zekâsı muhakemeyi destekler. İş sorumluluğunu modele devretmez ve bir
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: specialization
+- Çalışma aşamaları: build, connect, prove, optimize
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Operasyonel analitik, Power BI/Looker/Metabase uyumu, güvenli doğal dil SQL sınırları ve yalın veri altyapısı hakkında sorular.
@@ -81,7 +89,7 @@ Evet. Farklı SaaS, ticaret ve veritabanı kaynaklarını sorgulanabilir, mutab�
 
 ### Doğal dilden SQL üreten yapay zeka özelliklerinin hatalı tablo birleştirmesini veya yetkisiz veriyi okumasını nasıl engelliyorsunuz?
 
-Yapay zeka sorguları asla canlı operasyon veritabanı üzerinde serbest ham SQL çalıştırmaz. Yalnızca salt okunur, rol bazlı yetkili analitik görünümler ve önceden onaylı metrik tanımları üzerinde satır limitli çalışır.
+Onaylı, rol kapsamlı analitik arayüzler kullanın; sorgu yapısını, satır limitini ve hedef izinlerini model dışında doğrulayın. Analizde salt okunur görünümü tercih edin; gerçek şemada kısıtlı tabloları, birleştirmeleri ve reddedilen işlemleri test edin.
 
 ### Yapay zeka sayı uydurmadan Karar Zekâsı içinde nerede devreye girer?
 

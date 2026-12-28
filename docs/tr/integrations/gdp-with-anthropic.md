@@ -1,4 +1,4 @@
-# Anthropic ile GDP — Claude ve Claude Code Kontrol Düzlemi
+# GDP ile Anthropic — Claude ve Claude Code Kontrol Düzlemi
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/anthropic  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/anthropic](../../en/integrations/gdp-with-anthropic.md)  
@@ -18,19 +18,19 @@ Uzak Claude MCP Bağlayıcısı ve Yerel Claude Code Çalışma Zamanı
 - Claude Desktop ve Web
 - Yerel Claude Code Köprüsü
 
-## Neden GDP ile Kullanılır?
+## Bir değişikliği Claude ile doğrulayın
 
-### Claude’da Kanıt Odaklı İnceleme
+### Değişiklikleri Claude’da inceleyin
 
-Yerel Git yetkisini devretmeden Claude’un gerçek depo durumunu okumasını, farkları incelemesini ve kanıt yükümlülüklerini denetlemesini sağlayın.
+Depo farkını ve mevcut GDP test sonuçlarını inceleyip hangi noktaların hâlâ kontrol gerektirdiğini belirleyin.
 
-### Politika Sınırlı Claude Code
+### Kontrolü Claude Code’da çalıştırın
 
-Yerel Claude Code oturumlarını external_agent ile idempotent iletim, çalışma zamanı doğrulaması ve acil durdurma sınırlarıyla yönetin.
+Tam dosya yolunu ve kontrolü Claude Code’a aktarın. Testi onaylı depoda, yerel izinler kapsamında çalıştırın.
 
-### Diğer Modellere Kesintisiz Geçiş
+### Sonucu göreve kaydedin
 
-Oturum sınırına ulaştığınızda veya ikinci bir göz istediğinizde aynı GDP şeridine Codex, ChatGPT, Gemini veya Antigravity’de devam edin.
+Test sonucunu ve açık kalan soruları GDP görevine ekleyin. Sonraki inceleme aynı kapsamdan devam edebilir.
 
 ## Claude ↔ Claude Code Köprüsü
 
@@ -39,6 +39,11 @@ Mimari kararları ve değişmezleri Claude’da belirleyip GDP’ye checkpoint o
 - **Claude:** Tasarım, denetim ve diff inceleme (`gdp-with-claude`)
 - **GDP Desktop ve Süreklilik:** `inspect_continuity`, `external_agent`, `verify_operation`
 - **Claude Code:** Terminal düzenlemeleri ve testler (`gdp-with-claude-code`)
+
+## Ürün ve Araç Sayfaları
+
+- **Claude** (`gdp-with-claude`): Claude web, Cowork veya Claude Desktop’ı uzak MCP ile bağlayıp yerel kodu inceleyin, yamaları gözden geçirin ve kanıtları doğrulayın. — https://mcp.methe.tech/gdp/ile/anthropic/claude
+- **Claude Code** (`gdp-with-claude-code`): Terminaldeki Claude Code oturumlarını GDP sürekliliği, çalışma alanı koruması, kanıt kayıtları ve yerel external_agent kontrolüne bağlayın. — https://mcp.methe.tech/gdp/ile/anthropic/claude-code
 
 > GDP, Me the Tech tarafından geliştirilen bağımsız bir üründür; Anthropic ile bağlantılı değildir ve Anthropic tarafından desteklenmez. Anthropic, Claude ve Claude Code ilgili sahiplerinin ticari markalarıdır.
 

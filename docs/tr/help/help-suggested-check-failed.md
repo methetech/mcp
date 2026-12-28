@@ -20,6 +20,7 @@ GDP Desktop veya GDP Web’de doğru depoyu açın; gerçek nedeni bulmak için 
    - **Windows WSL2 / Docker (`windows_psec_v1` içinde `wsl.exe` hatası):** Windows çekirdek AppContainer izolasyonu (`windows_psec_v1`) iç içe WSL2 / Docker sanallaştırma köprülerini bilinçli olarak engeller. Sandbox güvenliğini gevşetmek yerine, o onaylı depo için yerelde `gdp wsl-broker` ile depo bazlı WSL aracı yetkisi (`host_wsl_broker_v1`) tanımlayın.
    - **PowerShell `ExecutionPolicy` engelleri:** Yerel bir `.ps1` betiği PowerShell yürütme politikası nedeniyle engelleniyorsa tam hatayı inceleyip yerel politikanızın izin verdiği açık yorumlayıcıyı veya imzalı betiği kullanın.
    - **Windows 10 `GDPSandbox.exe` yardımcı hataları:** Windows 10 sürümünüzün `19041+` olduğunu doğrulayın ve çekirdek izolasyonu sağlığını görmek için `gdp doctor` çalıştırın.
+   - **PSEC içinde kardeş depo veya sanal sürücü yolunda `ENOENT`:** Dosyayı kendi onaylı deposunda kontrol edin. Canlı kontrol şeması `read_only_repos` desteği sunuyorsa yalnızca gereken kaynak repo kimliklerini isteyin ve açık `@gdp-ro:<name|id>` kaynak kökü parametreleri kullanın. İzolasyon içinde `../sibling` yolunun çalıştığını varsaymayın veya korumayı devre dışı bırakmayın. Doğrulama kontrollerini çalıştırma rehberine bakın.
 3. MCP kontrol gruplarında her komutun kabul durumunu, sonucunu ve çıkış kodunu ayrı ayrı okuyun; sıralı fail-fast hata sonrası kalan komutları durdurur, paralel lane’ler ise bağımsız tamamlanır.
 
 ## Çalışmadıysa yerel politikayı ve onayları kontrol edin

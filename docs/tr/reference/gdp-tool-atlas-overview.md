@@ -1,21 +1,23 @@
-# GDP Tool Atlas — 88 Araç ve İş Akışı Reçeteleri
+# GDP Tool Atlas — 106 Araç ve İş Akışı Reçeteleri
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/tr/gdp#tools  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp#tools](../../en/reference/gdp-tool-atlas-overview.md)  
 > **MCP `doc_id`:** `gdp-tool-atlas-overview` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-26
 
-88 GDP MCP aracının tam grup dizini ve 6 çekirdek mühendislik iş akışı reçetesi.
+106 GDP MCP aracının tam grup dizini ve 6 çekirdek mühendislik iş akışı reçetesi.
 
 ---
 
-Git Diff Patcher (GDP) barındırılan MCP kontrol düzleminde tanımlı **88 yapısal aracın** (8 grup) tam kataloğu ve çok adımlı iş akışı reçeteleri.
+Git Diff Patcher (GDP) barındırılan MCP kontrol düzleminde tanımlı **106 yapısal aracın** (12 grup) tam kataloğu ve çok adımlı iş akışı reçeteleri.
 
 ## Katalog Kapsamı
 
-- **Ürün Kataloğu:** 88 tools
-- **Yerel Çalışma Zamanı Dispatcher:** 88 tools
-- **Barındırılan Gateway Aktif:** 88 tools
+- **Belgelenen araçlar:** 106
+- **Geçmiş yerel dispatcher referans sayısı:** 88
+- **Gözlemlenen hesaba özel Gateway kataloğu (28 Aralık 2026):** 106
 - **Canlı MCP Uç Noktası:** `https://mcp.methe.tech/gdp/mcp`
+
+Bu sayılar ürün kataloğu ve yayınlanmış kaynak metaverisini gösterir; her hesaba veya çalışma alanına sunulan araçlar değildir. OAuth sonrası canlı tools/list sonucunu ve yerel politikayı kontrol edin.
 
 ## İş Akışı Reçeteleri
 
@@ -45,7 +47,7 @@ Git Diff Patcher (GDP) barındırılan MCP kontrol düzleminde tanımlı **88 ya
 
 ## Araç Grupları (Detaylı Referans Dokümanları)
 
-### DÜĞÜM, KİMLİK VE POLİTİKA (14) — `gdp-tools-target`
+### DÜĞÜM, KİMLİK VE POLİTİKA (13) — `gdp-tools-target`
 
 - `list_gdp_nodes` — Oturumdaki hesaba bağlı en fazla 100 aktif GDP Desktop cihazını, çalışma alanı kimliklerini ve çevrimiçi durumlarını listeler.
 - `select_gdp_node` — Aktif MCP sohbetini hesabınıza ait kesin bir GDP Desktop cihazı ve çalışma alanına bağlar; gerektiğinde imzalı yürütme bağlamı üretir.
@@ -57,7 +59,6 @@ Git Diff Patcher (GDP) barındırılan MCP kontrol düzleminde tanımlı **88 ya
 - `inspect_authority` — Tek bir araç için kurulum, görünürlük, statik politika, açık depo hazırlığı ve kullanıcı onay katmanlarını ayrı ayrı gösterir.
 - `inspect_limits` — Sunucunun gizli olmayan veri boyutu sınırlarını, tarama üst limitlerini ve isteğe bağlı tek bir aracın çalışma sınıfı limitlerini döner.
 - `explain_policy_decision` — Belirli bir araç isteğinin statik görünürlük, yerel düğüm politikası ve hedef depo ön koşullarını karşılayıp karşılamadığını açıklar.
-- `explain_error` — GDP veya MCP hata kodunu ya da hata metnini yeniden deneme güvenliği, durum uzlaştırma ve etki belirsizliği rehberine dönüştürür.
 - `validate_tool_call` — Önerilen bir MCP araç çağrısını JSON şemasına, katalog özetine, statik politikaya ve açık depo hedefine karşı önceden doğrular.
 - `preview_tool_call` — Önerilen bir araç çağrısının etkileyeceği kapsam ve beklenen yan etkiler için deterministik statik önizleme üretir.
 - `compile_invocation_plan` — En fazla 12 önerilen araç çağrısını birlikte kuru çalıştırarak adım bazlı doğrulama, önizleme, engel ve durma koşullarını döner.
@@ -96,7 +97,7 @@ Git Diff Patcher (GDP) barındırılan MCP kontrol düzleminde tanımlı **88 ya
 - `submit_patch` — Eksiksiz bir birleşik diff yamasını ve yamaya özgü doğrulama komutlarını Patch Doctor ön kontrolünden geçirerek yerel inceleme kuyruğuna alır.
 - `doctor_patch` — Birleşik diff yamasını kuyruğa almadan veya uygulamadan Patch Doctor ile sınayarak satır kayması veya bağlam uyuşmazlığını teşhis eder.
 - `submit_reviewer_reply` — Context Export paketine gelen inceleme yanıtını ayrıştırır ve içindeki birleşik diff yamasını yerel Patch Intake kuyruğuna aktarır.
-- `submit_suggested_checks` — Bağımsız terminal doğrulama komutlarını (argv dizileri halinde) sıralı veya paralel yürütme tercihiyle yerel öneri kuyruğuna ekler.
+- `submit_suggested_checks` — Bağımsız terminal doğrulama komutlarını (argv dizileri halinde) sıralı veya paralel yürütme tercihiyle ve isteğe bağlı onaylı salt okunur kaynak depolarıyla yerel öneri kuyruğuna ekler.
 - `list_incoming_patches` — GDP Desktop yerel inceleme kuyruğunda bekleyen yamaları ham yama metni taşımadan listeler.
 - `list_suggested_checks` — Seçili depo için kuyruğa alınmış Auto-Terminal doğrulama önerilerini ayrıntılı listeler.
 - `list_check_runs` — Çalıştırılan Auto-Terminal koşularını gizlilik maskeli çıktı önizlemeleri, aktif dal, HEAD ve kuyruk sayılarıyla listeler.
@@ -136,7 +137,7 @@ Git Diff Patcher (GDP) barındırılan MCP kontrol düzleminde tanımlı **88 ya
 - `await_workspace_chronicle` — Sürekli yoklama yapmak yerine çalışma alanı Chronicle günlüğüne yeni bir olay düşmesini kısa süreli bekler.
 - `prepare_planning_roles` — Seçili depo için GDP Desktop içinde en fazla üç adlandırılmış salt okunur planlama rol yuvası oluşturur veya yeniden kullanır.
 - `assign_worker_scope` — Bir planlama rol yuvasına sorumluluk, izinli kaynaklar, kapsam dışı sınırlar, kanıt ölçütleri ve süre içeren salt okunur iş paketi atar.
-- `external_agent` — Yerel kodlama ajanı oturumlarını (Antigravity, Codex, Claude Code, Gemini CLI, OpenCode) keşfetme, izleme, başlatma, mesajlaşma ve iptal için köprüler.
+- `external_agent` — Yerel kodlama ajanı oturumlarını politika altında keşfeder ve koordine eder. Codex, Antigravity, Claude Code, Gemini CLI ve ayrı izinlere bağlı Ollama adaptörleri vardır; OpenCode şemada tanınır, doğrulanmış yürütme desteği değildir. Codex ve Antigravity V2 işlem hazırlığı sözleşmelerine sahiptir.
 
 ### GİT YAYINI VE YAYIN AKIŞI (9) — `gdp-tools-publish`
 
@@ -156,3 +157,34 @@ Git Diff Patcher (GDP) barındırılan MCP kontrol düzleminde tanımlı **88 ya
 - `change_cloud` — Yerel onaylı bulut OAuth bağlantılarını başlatır/kapatır veya SHA-256 onaylı Google Cloud VM ve proje değişikliklerini iletir.
 - `inspect_provider_inventory` — Belirtilen çevrimiçi GDP düğümündeki onaylı Google Cloud bağlantılarını ve en fazla 100 Compute Engine VM örneğinin durumunu okur.
 - `manage_azure_vms` — İzin listeli Azure VM envanteri, R0-R5 risk planlaması, onay talebi, Managed Run Command çalıştırma ve uzlaştırma için birleşik Azure köprüsü.
+
+### HESAP VE GERİ BİLDİRİM (2) — `gdp-tools-identity`
+
+- `get_profile` — Bağlı Me the Tech hesap profilini okur.
+- `feedback` — Desktop çevrimdışıyken bile son geri bildirimleri listeler veya kullanıcının onayladığı hata, özellik, UX ya da genel geri bildirimi iletir.
+
+### YEREL MODELLER VE UYGULAMALAR (5) — `gdp-tools-local-ai`
+
+- `local_model` — Kurulu Ollama modellerini keşfeder, özetlerini inceler, tekli veya kalıcı toplu çıkarım yürütür; işleri gözler, sürdürür veya iptal eder.
+- `inspect_local_app` — Kurulu Blender, Unity, Unreal Engine veya Godot profillerini, oturumları, sahne üst verisini ve görünüm görüntülerini keşfeder ve inceler.
+- `manage_local_app_session` — GUI/headless oturum başlatır, yetkili yerel loopback oturumuna bağlanır veya yönetilen oturumu durdurur.
+- `manage_local_app_assets` — Kaynak doğrulama seçenekleriyle çalışma alanı varlıklarını içe/dışa aktarır, sahne kaydeder, motor derlemelerini veya testlerini başlatır ya da izler.
+- `run_local_app_script` — Desteklenen Blender, Unity, Unreal veya Godot oturumlarında sınırlı uygulamaya özgü betik yürütür; isteğe bağlı görünüm yakalar.
+
+### BARINDIRILAN WEB VE TİCARET BAĞLANTILARI (6) — `gdp-tools-hosted-integrations`
+
+- `inspect_wix` — Yetkili Wix siteleri, uygulamaları, ürünler, siparişler, CMS, sayfalar, SEO, randevular ve ilgili kaynakları inceler; tipli değişiklikleri önizler.
+- `manage_wix` — Wix OAuth bağlantısını kurar/keser veya önizlenmiş içerik güncellemeleri, medya içe aktarımı ve site yaşam döngüsü değişiklikleri uygular.
+- `inspect_google_web` — PageSpeed/CrUX, Search Console, GA4 ve Tag Manager okur; URL ve GTM sağlığını denetler; değişiklikleri önizler.
+- `manage_google_web` — Artımlı Google yetenek paketlerini yetkilendirir veya önizlenmiş Search Console site haritası ve GTM taslak/yayın değişikliklerini uygular.
+- `inspect_google_commerce` — Merchant API v1 ürünleri, retleri, raporları ve promosyonları; Business Profile konumları, değerlendirmeleri, performansı, yerel gönderileri ve soru-cevapları inceler.
+- `manage_google_commerce` — Önizlenmiş Merchant ürün/promosyon güncellemeleri veya Business Profile değerlendirme yanıtı, gönderi ve çalışma saati değişikliklerini uygular.
+
+### CLOUDFLARE PLATFORMU (6) — `gdp-tools-cloudflare`
+
+- `inspect_cloudflare_d1_pages` — D1 şema, migration ve Time Travel bookmark; Pages proje, alan adı ve binding bilgilerini inceler; değişiklikleri önizler ve alındıları okur.
+- `manage_cloudflare_d1_pages` — Onaylı D1 veritabanı oluşturma, depo sınırlı migration, bookmark geri yükleme, Pages proje/binding/dağıtım/alan adı işlemlerini uygular.
+- `inspect_cloudflare_workers_storage` — Workers, route, KV namespace/key ve R2 bucket/object bilgilerini inceler; çalışma zamanını denetler, değişiklikleri önizler ve alındıları okur.
+- `manage_cloudflare_workers_storage` — Önizlenmiş Worker sürüm yükleme/etkinleştirme, route güncelleme, KV namespace/key değişiklikleri ve R2 bucket oluşturma işlemlerini uygular.
+- `inspect_cloudflare_edge` — Zone, DNS, önbellek, SSL, WAF, yönlendirme, Turnstile sitekey, analitik ve denetim kayıtlarını inceler; edge değişikliklerini önizler.
+- `manage_cloudflare_edge` — İncelenmiş DNS, önbellek, zone, WAF, yönlendirme ve Turnstile değişikliklerini uygular.

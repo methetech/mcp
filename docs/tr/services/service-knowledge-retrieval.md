@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/bilgi-veri-sistemleri/bilgi-ve-erisim-sistemleri/  
 > **İngilizce Sürüm:** [https://methe.tech/services/knowledge-data/knowledge-retrieval/](../../en/services/service-knowledge-retrieval.md)  
-> **MCP `doc_id`:** `service-knowledge-retrieval` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-knowledge-retrieval` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Uygulamaları ve yapay zeka iş akışlarını, kaynağı ve güncelliği izlenebilen onaylı bilgiyle buluşturan erişim sistemleri.
 
@@ -63,6 +63,14 @@ RAG doğru çıktıyı garanti etmez. Kaynak kapsamı, erişim kalitesi, izinler
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: flagship
+- Çalışma aşamaları: build, connect, prove, optimize
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Hibrit BM25 + vektör RAG mimarisi, yalnızca vektör veritabanı sınırları, kaynak yoksa yanıt vermeme kuralı ve erişim yetkileri hakkında sorular.
@@ -85,7 +93,7 @@ Arama hattında minimum ilgililik eşikleri ve açık çekimser kalma kuralları
 
 ### Üretilen yanıtlar her zaman tam kaynak belgeye ve bölüme bağlanabilir mi?
 
-Evet. Her bilgi parçası belge kimliği, bölüm başlığı ve sürüm bilgisiyle saklanır; böylece dayanaksız metin yerine doğrulanabilir kaynak atıflı yanıtlar üretilir.
+Bulunduğunda kaynak kimliği, sürüm ve ilgili bölüm veya pasaj bilgisini koruyun. Atıf çözümleme, güncellik ve erişim kontrolünü test edin; kanıt yok veya eksikse yanıt atıf uydurmak yerine belirsizliği belirtmelidir.
 
 ### Departman veya müşteri bazlı belge yetkileri arama sırasında nasıl korunur?
 

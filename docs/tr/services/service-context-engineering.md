@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/bilgi-veri-sistemleri/baglam-muhendisligi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/knowledge-data/context-engineering/](../../en/services/service-context-engineering.md)  
-> **MCP `doc_id`:** `service-context-engineering` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-context-engineering` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Bir modelin üretimde işe yarar davranması için gereken bilgi, talimat, bellek, erişim ve araç bağlamını mühendislik disipliniyle tasarlayın.
 
@@ -63,6 +63,14 @@ Bağlam mühendisliği değişkenliği ve dayanaksız çıktıyı azaltabilir, a
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: flagship
+- Çalışma aşamaları: build, connect, prove, optimize
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Bağlam montaj hatları, Bağlam Mühendisliği ile model ince ayarı (fine-tuning) farkı ve büyük bağlam kalitesi hakkında sorular.
@@ -77,7 +85,7 @@ Fine-tuning dar bir yazım biçimini veya üslubu sabitlemekte yararlıdır anca
 
 ### Daha iyi bağlam mimarisi hem hataları hem token maliyetini aynı anda düşürebilir mi?
 
-Evet. Alakasız gürültüyü temizlemek, önbelleklenebilir önekleri sabitlemek ve yalnızca yetkili özet kayıtları modele vermek hem model odağını artırır hem girdi token hacmi ile gecikmeyi doğrudan düşürür.
+Bağlam kısaltma, yetkili kaynak erişimi ve önbelleğe uygun önekler kalite ve maliyete katkı sağlayabilir; sonuç iş yükü ve güncelliğe bağlıdır. Değişiklik öncesi yanıt kalitesi, kaynak kapsamı, token tüketimi ve gecikmeyi ölçün.
 
 ### Geniş operasyon bağlamlarında modelin ortadaki kritik detayları kaçırmasını nasıl önlüyorsunuz?
 

@@ -18,6 +18,7 @@ GDP Desktop sekmelerinde açık olan yetkili kod depolarını ve kalıcı repo_i
 - **Girdiler:** Zorunlu parametre gerektirmez.
 - **Çıktılar:** Kalıcı repo_id, depo adı, aktif sekme durumu ve konum bilgilerini içeren depo listesi.
 - **İş Akışı Rolü:** Sonraki tüm araç çağrılarında doğru depoyu hedeflemek için kalıcı repo_id değerini verir.
+- **Kullanım rehberi:** Depo bağlamı toplayın ve salt okunur gruplar çalıştırın (`help-repository-context-batches`)
 
 ## repo_summary
 
@@ -27,6 +28,7 @@ Seçili kod deposunun aktif dalını, HEAD commit özetini ve çalışma ağacı
 - **Girdiler:** İsteğe bağlı: repo_id (verilmezse aktif GDP Desktop sekmesi kullanılır).
 - **Çıktılar:** Dal adı, HEAD SHA özeti, değişen/izlenmeyen dosya özeti ve depo üst verisi.
 - **İş Akışı Rolü:** Okuma veya düzenleme planına geçmeden önce deponun güncel başlangıç durumunu çıkarır.
+- **Kullanım rehberi:** Depo bağlamı toplayın ve salt okunur gruplar çalıştırın (`help-repository-context-batches`)
 
 ## inspect_task_context
 
@@ -36,6 +38,7 @@ Belirli bir yazılım görevi için depo üst verisi, akıllı dosya paketi içe
 - **Girdiler:** Zorunlu: task_text. İsteğe bağlı: paths, max_paths (1-12), include_files, include_checks, include_queues, repo_id.
 - **Çıktılar:** Depo durumu, SHA-256 parmak izli dosya içerikleri, son kontrol özetleri ve gelen kuyruk sayıları.
 - **İş Akışı Rolü:** Yapay zeka istemcisini tek turda canlı kod, dosya parmak izi ve kontrol durumuna oturtan ana giriş aracı.
+- **Kullanım rehberi:** Depo bağlamı toplayın ve salt okunur gruplar çalıştırın (`help-repository-context-batches`)
 
 ## suggest_file_pack
 
@@ -45,6 +48,7 @@ Bir görev için en yüksek sinyali veren minimal depo dosya yollarını dosya i
 - **Girdiler:** İsteğe bağlı: task_text, max_paths.
 - **Çıktılar:** Alaka sinyalleriyle sıralanmış depo-göreli dosya yolları listesi.
 - **İş Akışı Rolü:** read_files ile kesin dosyaları seçmeden önce hafif aday dosya listesi çıkarmak için kullanılır.
+- **Kullanım rehberi:** Depo bağlamı toplayın ve salt okunur gruplar çalıştırın (`help-repository-context-batches`)
 
 ## list_files
 
@@ -54,6 +58,7 @@ Yetkili depodaki dosya yollarını alt klasör, desen, derinlik ve girdi sınır
 - **Girdiler:** İsteğe bağlı: path, pattern, recursive, max_depth, max_entries, repo_id.
 - **Çıktılar:** Sıralı depo-göreli dosya yolları ve sınır aşıldıysa kısmi sonuç göstergesi.
 - **İş Akışı Rolü:** Proje dizin yapısını haritalar ve hedef modül veya yapılandırma dosyalarını bulur.
+- **Kullanım rehberi:** Depo bağlamı toplayın ve salt okunur gruplar çalıştırın (`help-repository-context-batches`)
 
 ## read_file
 
@@ -63,6 +68,7 @@ Tek bir depo dosyasını isteğe bağlı satır aralığı ve bayt üst sınır�
 - **Girdiler:** Zorunlu: path. İsteğe bağlı: start_line, end_line, max_bytes, repo_id.
 - **Çıktılar:** Dosya metin dilimi, satır aralığı, bayt boyutu ve içerik SHA-256 parmak izi.
 - **İş Akışı Rolü:** Büyük kaynak dosyaların ilgili satırlarını okuyarak kusursuz yama blokları hazırlamayı sağlar.
+- **Kullanım rehberi:** Depo bağlamı toplayın ve salt okunur gruplar çalıştırın (`help-repository-context-batches`)
 
 ## read_files
 
@@ -72,6 +78,7 @@ Bilinen birden fazla depo dosyasını tek çağrıda, belirlenen bayt sınırlar
 - **Girdiler:** Zorunlu: paths (dosya yolları dizisi). İsteğe bağlı: max_bytes, repo_id.
 - **Çıktılar:** Dosya içerikleri, submit_patch ön kontrolünde kullanılan SHA-256 parmak izleri ve atlama gerekçeleri.
 - **İş Akışı Rolü:** İlişkili arayüz, çağırıcı ve test dosyalarını tek seferde okuyup güvenli yama parmak izi üretir.
+- **Kullanım rehberi:** Depo bağlamı toplayın ve salt okunur gruplar çalıştırın (`help-repository-context-batches`)
 
 ## read_folder
 
@@ -81,6 +88,7 @@ Belirli bir klasördeki izinli dosyaları ve alt dizin yapısını sınırlı ba
 - **Girdiler:** Zorunlu: path. İsteğe bağlı: recursive, max_depth, repo_id.
 - **Çıktılar:** Klasör ağacı, dahil edilen dosya içerikleri ve atlanan dosya nedenleri.
 - **İş Akışı Rolü:** Bir özellik klasörünü veya bileşen modülünü tek adımda bütüncül olarak incelemeyi sağlar.
+- **Kullanım rehberi:** Depo bağlamı toplayın ve salt okunur gruplar çalıştırın (`help-repository-context-batches`)
 
 ## read_context
 
@@ -90,6 +98,7 @@ Depo veya özellik alanı için ağaç yapısı, okunabilir dosyalar ve atlanan 
 - **Girdiler:** İsteğe bağlı: path, tree_only, include_files, max_depth, repo_id.
 - **Çıktılar:** Yapısal dosya ağacı, seçili dosya içerikleri ve açık atlanan dosya dökümü.
 - **İş Akışı Rolü:** Yabancı bir alt sistemi düzenleme öncesi mimari açıdan hızla kavramak için kullanılır.
+- **Kullanım rehberi:** Depo bağlamı toplayın ve salt okunur gruplar çalıştırın (`help-repository-context-batches`)
 
 ## search_repo
 
@@ -99,6 +108,7 @@ Yetkili depo dosyalarında en fazla beş düz metin veya düzenli ifade sorgusun
 - **Girdiler:** Zorunlu: query. İsteğe bağlı: additional_queries (4 adede kadar), regex, case_sensitive, path, file_pattern, max_results, repo_id.
 - **Çıktılar:** Eşleşen dosya yolları, satır numaraları, kod önizlemeleri ve sınır aşıldıysa kısmi tarama bayrağı.
 - **İş Akışı Rolü:** Refaktör öncesinde sembol tanımlarını, import zincirlerini ve tüm kullanım noktalarını izler.
+- **Kullanım rehberi:** Depo bağlamı toplayın ve salt okunur gruplar çalıştırın (`help-repository-context-batches`)
 
 ## git_status
 
@@ -108,6 +118,7 @@ Seçili deponun aktif dalını, HEAD commitini ve staged, unstaged ile izlenmeye
 - **Girdiler:** İsteğe bağlı: repo_id.
 - **Çıktılar:** Dal adı, HEAD SHA, upstream takip bilgisi ve kategorilenmiş değişen dosya listeleri.
 - **İş Akışı Rolü:** Yama veya Git yayını öncesinde paralel IDE değişikliklerini ve kirli çalışma ağacını tespit eder.
+- **Kullanım rehberi:** Depo bağlamı toplayın ve salt okunur gruplar çalıştırın (`help-repository-context-batches`)
 
 ## git_diff
 
@@ -117,6 +128,7 @@ Seçili depodaki staged veya unstaged değişikliklerin birleşik Git diff çık
 - **Girdiler:** İsteğe bağlı: path, staged (boolean), stat_only (boolean), repo_id.
 - **Çıktılar:** Birleşik diff blokları veya dosya bazlı ekleme/silme istatistik özeti.
 - **İş Akışı Rolü:** Kontrol çalıştırmadan veya Git yayını istemeden önce satır satır yerel değişiklikleri inceler.
+- **Kullanım rehberi:** Depo bağlamı toplayın ve salt okunur gruplar çalıştırın (`help-repository-context-batches`)
 
 ## scout_read_batch
 
@@ -126,6 +138,7 @@ Seçili depodaki staged veya unstaged değişikliklerin birleşik Git diff çık
 - **Girdiler:** Zorunlu: steps (1-8 salt okunur adım). İsteğe bağlı: discovered_catalog_sha256.
 - **Çıktılar:** Uygunluk kararı, önerilen yürütme rotası, gereken yetenekler ve native_catalog_sha256 özeti.
 - **İş Akışı Rolü:** Yüksek verimli execute_plan çağrısı kurmadan önce toplu okuma uyumluluğunu doğrular.
+- **Kullanım rehberi:** Depo bağlamı toplayın ve salt okunur gruplar çalıştırın (`help-repository-context-batches`)
 
 ## execute_plan
 
@@ -135,3 +148,4 @@ Bağımsız sunulan 1 ila 8 salt okunur GDP aracını sınırlı bir grupta yür
 - **Girdiler:** Zorunlu: calls (1-8 tipli okuma adımı). İsteğe bağlı: promote_steps, join, mode, max_promoted_bytes, catalog_sha256, goal.
 - **Çıktılar:** Adım bazlı filtrelenmiş çıktılar, all_ok ve tamlık bayraklarını içeren tekil kanıt nesnesi.
 - **İş Akışı Rolü:** 8 ayrı yapay zeka turu gerektiren kod keşfini tek bir hızlı ve deterministik tura indirir.
+- **Kullanım rehberi:** Depo bağlamı toplayın ve salt okunur gruplar çalıştırın (`help-repository-context-batches`)

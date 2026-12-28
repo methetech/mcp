@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/altyapi-entegrasyon/ozel-hibrit-ve-egemen-yapay-zeka-altyapisi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/infrastructure-integration/private-hybrid-sovereign-ai/](../../en/services/service-private-hybrid-ai.md)  
-> **MCP `doc_id`:** `service-private-hybrid-ai` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-private-hybrid-ai` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Modeli, veriyi ve çalıştırmayı gizlilik, gecikme, maliyet ve operasyonel sahipliğe en uygun ortamlara yerleştiren yapay zeka dağıtımları.
 
@@ -63,6 +63,14 @@ Bazı iş yükleri yönetilen model API'lerine uygundur. Bazıları yerel infere
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: select_engagements — Yalnızca seçili çalışmalar; önce uygunluk değerlendirmesi.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: flagship
+- Çalışma aşamaları: build, connect, operate, optimize
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Egemen kurulumlar, vLLM/Ollama vs kurumsal bulut uç noktaları, kişisel veri maskeleme ve bölgesel veri yerleşimi hakkında sorular.
@@ -73,11 +81,11 @@ Düzenlemeye tabi müşteri verileri, gizli kaynak kodlar, fikri mülkiyet veya 
 
 ### vLLM veya Ollama ile açık ağırlıklı model barındırmak Vertex AI veya Azure OpenAI gibi kurumsal bulut uç noktalarına göre ne zaman avantajlıdır?
 
-Düşük veya dalgalı trafikte sıfır GPU bakım yüküyle bölgesel kurumsal bulut API servisleri genelde daha ekonomiktir. Sürekli yüksek hacim, kapalı ağ (air-gap) zorunluluğu veya özel eğitilmiş modellerde kendi GPU barındırmanız öne çıkar.
+Yönetilen API, yerel çıkarım veya hibrit dağıtımı gerekli veri sınırındaki temsili kalite, gecikme, kapasite ve toplam işletim maliyetini ölçerek seçin. Hiçbiri evrensel olarak ucuz veya otomatik özel değildir; bu hizmet seçili çalışmalar içindir.
 
 ### Hibrit yapay zeka topolojisi pratikte nasıl çalışır?
 
-Hassas sınıflandırma, maskeleme, vektörleme veya gizli belge işleri kendi özel ağınızda açık ağırlıklı modellerde çalışır; yalnızca hassas olmayan veya anonimleştirilmiş iş yükleri gerektiğinde bölgesel kurumsal bulut uç noktalarına yönlendirilir.
+Hangi görev ve alanların seçilen ortamda kalacağını, hangilerinin dış modele çağrı yapabileceğini ve sınır veya yedek yol sağlanamazsa ne olacağını tanımlayın. Yerel öncelikli etiketine güvenmek yerine veri çıkışını ve gerçek sağlayıcı koşullarını doğrulayın.
 
 ### Hibrit yapıda buluta yedek yönlendirme yapılırken kişisel verilerin (KVKK/PII) sızmasını nasıl önlüyorsunuz?
 

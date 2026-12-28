@@ -1,4 +1,4 @@
-# OpenAI Codex ile GDP — Yerel Ajan Koordinasyonu ve Kanıt
+# GDP ile OpenAI Codex — Yerel Ajan Koordinasyonu ve Kanıt
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/openai/codex  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/openai/codex](../../en/integrations/gdp-with-codex.md)  

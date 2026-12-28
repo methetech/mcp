@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/altyapi-entegrasyon/uygulama-ve-web-altyapisi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/infrastructure-integration/application-web-infrastructure/](../../en/services/service-application-web-infrastructure.md)  
-> **MCP `doc_id`:** `service-application-web-infrastructure` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-application-web-infrastructure` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Modern uygulamaları yayından sonra işletilebilir tutan çalışma zamanı, dağıtım, API, edge, depolama ve teslimat temellerini geliştirin.
 
@@ -63,6 +63,14 @@ Bu hizmet mühendislik ve uygulama hizmetidir; genel bir yönetilen hosting veya
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: specialization
+- Çalışma aşamaları: build, connect, operate, optimize
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Cloudflare Workers/Pages vs VPS tercihi, önbellekleme, anlık geri alma, veritabanı mimarisi ve güvenlik sıkılaştırma hakkında sorular.
@@ -81,7 +89,7 @@ Evet. Önbellek katmanlarını düzelterek, kritik yolları kenar işçilerine a
 
 ### Hatalı bir sürüm canlıya sızarsa önbellek temizliği ve kesintisiz geri alma (rollback) nasıl işler?
 
-Statik paketler değişmez sürümlü hash adlarıyla yayınlanır, dinamik önbellekler etiketli temizlenir ve önceki onaylı sürüm pimleri hazır tutulur; böylece trafik saniyeler içinde sorunsuz eski sürüme döner.
+Sürümlü yayın, uygun önbellek kontrolleri, aşamalı doğrulama ve test edilmiş geri dönüş prosedürü kullanın. Veritabanı geçişleri, dış bağımlılıklar ve trafik aktarımı geri dönüşü sınırlayabilir; sıfır kesinti doğrulanacak hedeftir, garanti değildir.
 
 ### Canlı trafiği çevirmeden önce yeni sürümü nasıl doğruluyorsunuz?
 

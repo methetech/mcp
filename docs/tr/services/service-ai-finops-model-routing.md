@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yapay-zeka-ekonomisi-finops-ve-model-stratejisi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/ai-operations-control/ai-economics-finops-model-strategy/](../../en/services/service-ai-finops-model-routing.md)  
-> **MCP `doc_id`:** `service-ai-finops-model-routing` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-ai-finops-model-routing` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Yapay zeka işletim maliyetini görev gereksinimi, model yeteneği, gecikme, bağlam boyutu, cache davranışı ve ölçülebilir sonuca göre yönlendirin.
 
@@ -65,6 +65,14 @@ Görev kalitesi düşüyorsa daha düşük model maliyeti tek başına değer de
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: specialization
+- Çalışma aşamaları: operate, prove, optimize
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 LLM maliyetini düşürme, prompt önbellekleme vs küçük model yönlendirme, uç durum kalitesini koruma ve birim maliyet takibi hakkında sorular.
@@ -75,7 +83,7 @@ Basit sınıflandırma veya biçimlendirme işlerini bile en pahalı büyük mod
 
 ### Prompt önbellekleme ve bağlam sadeleştirmesi mi yoksa küçük modellere geçiş mi daha çok tasarruf sağlar?
 
-İkisi birbirini katlar: sabit önekleri önbelleğe uyumlu hale getirip gereksiz bağlamı budamak kaliteyi hiç değiştirmeden girdi maliyetini hemen düşürür; rutin sınıflandırma ve çıkarımı küçük modellere yönlendirmek ise ikinci büyük tasarruf katmanını açar.
+İstem önbelleği, bağlam kısaltma ve küçük modele yönlendirme harcamayı azaltabilir; fayda önbellek isabeti, iş yükü, sağlayıcı fiyatı, tekrar ve kaliteye bağlıdır. Değişiklik öncesi temsili başlangıç ölçümünde başarılı görev başına maliyeti kıyaslayın.
 
 ### Model yönlendirme kaliteyi düşürmeden maliyeti nasıl azaltır?
 

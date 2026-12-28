@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/urun-yazilim-muhendisligi/yapay-zeka-yerlesik-web-ve-uygulama-muhendisligi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/product-software/ai-native-web-applications/](../../en/services/service-ai-native-web-applications.md)  
-> **MCP `doc_id`:** `service-ai-native-web-applications` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-ai-native-web-applications` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Yapay zeka yeteneklerinin arayüze sonradan eklenmediği, ürün mimarisinin doğal bir parçası olduğu web ve uygulama sistemleri.
 
@@ -61,6 +61,14 @@ AI-native, her etkileşimin konuşmaya veya otonomiye dönüşmesi anlamına gel
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: specialization
+- Çalışma aşamaları: build, connect, optimize
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Hızlı, sürdürülebilir, SEO uyumlu yapay zeka web uygulamaları, kenar mimarisi ve açık uç nokta güvenliği hakkında sorular.
@@ -71,7 +79,7 @@ Gerçek bir AI-native web uygulamasında yapay zeka veri akışına, aramaya, ya
 
 ### Yapay zeka web uygulamalarında ağır SPA mimarileri yerine neden sıkça Astro veya kenar işleme öneriyorsunuz?
 
-Statik ve kenar işlenen rotalar herkese açık sayfalarda ağır JavaScript paketleri yüklemeden saniye altı TTFB ve temiz taranabilir HTML sunar; etkileşimli yapay zeka panelleri ise yalnızca akışlı durumun gerektiği ekranlarda yüklenir.
+Statik ve kenar sunumu gereksiz istemci JavaScript'ini azaltıp kamusal HTML'yi taranabilir kılabilir; etkileşimli çalışma alanları gerektiğinde etkinleşir. Temsili rota ve cihazlarda performans ve indekslemeyi doğrulayın; sabit TTFB vaat edilmez.
 
 ### Yapay zeka özellikleri Core Web Vitals veya SEO performansımızı düşürür mü?
 
@@ -83,7 +91,7 @@ Açık uç noktalar istek modele ulaşmadan önce sunucu tarafı oturum veya IP/
 
 ### Kullanıcı arayüzünde yavaş model yanıtlarını nasıl yönetiyorsunuz?
 
-Akışlı (streaming) yanıtlar, gerçek durum göstergeli arka plan görevleri, akıcı durum geçişleri ve açık iptal/tekrar deneme kontrolleriyle kullanıcıyı donuk ekranlarda bekletmiyoruz.
+Akışlı yanıt, belirgin bekleme/hata durumları ve uygun yeniden deneme veya iptal kontrollerini kullanın. Yavaş ve hatalı istekleri test edin; arayüz durumu arka plan işleminin tamamlandığını veya iptal edildiğini kanıtlamaz.
 
 ### Çok dilli veya çok bölgeli web uygulamaları da geliştiriyor musunuz?
 

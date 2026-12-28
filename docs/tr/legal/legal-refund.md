@@ -80,6 +80,7 @@ Kullanıcıdan yana olmak, iade sürecinin dolandırıcılık veya manipülasyon
 <li>support@methe.tech adresinden veya İletişim sayfasından ulaşın; hesap e-postasını, varsa ilgili sipariş veya aboneliği ve talebin nedenini belirtin.</li>
 <li>İade talebiyle tam kart numarası, parola, erişim token'ı, repo sırrı veya ilgisiz özel veri göndermeyin.</li>
 <li>Lemon Squeezy tarafından işlenen bir ödeme için iade onaylanırsa Me the Tech iadeyi sağlayıcı akışı üzerinden başlatır veya onaylar. Tutarın ilk ödeme yönteminde ne zaman görüneceğini sağlayıcı ve ödeme ağı belirler.</li>
+<li>Creem gibi diğer desteklenen sağlayıcıların işlediği ödemelerde onaylanmış iade için ilgili sağlayıcı akışı kullanılır; sağlayıcının işlem onayı ve ödeme ağı süreleri ayrıca doğrulanır.</li>
 <li>İadeler olayın koşullarına, hizmet türüne, zorunlu hukuka ve uygulanabilir sözleşmeye göre tam veya kısmi olabilir.</li>
 <li>İade kararı için GDP MCP araç çağrısı içeriklerinin veya repo içeriklerinin faturalandırma kanıtı olarak saklanması gerekmez.</li>
 </ul>

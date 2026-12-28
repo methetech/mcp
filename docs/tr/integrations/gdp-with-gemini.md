@@ -1,4 +1,4 @@
-# Gemini ile GDP — MCP ve Gemini CLI Yerel Kontrolü
+# GDP ile Gemini — MCP ve Gemini CLI Yerel Kontrolü
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/google/gemini  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/google/gemini](../../en/integrations/gdp-with-gemini.md)  

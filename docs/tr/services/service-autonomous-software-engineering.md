@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/urun-yazilim-muhendisligi/otonom-yazilim-muhendisligi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/product-software/autonomous-software-engineering/](../../en/services/service-autonomous-software-engineering.md)  
-> **MCP `doc_id`:** `service-autonomous-software-engineering` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-autonomous-software-engineering` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Yazılım işini uygulama, doğrulama ve kurtarma adımlarından geçirirken sorumluluğu açık tutan otonom geliştirme sistemleri.
 
@@ -61,6 +61,15 @@ Otonom yazılım mühendisliği insan sahipliğini ortadan kaldırmaz. Yayınlam
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: gdp_backed_available — Uygun kapsamda GDP destekli teslimat mümkün.
+- Hizmet düzeyi: flagship
+- Çalışma aşamaları: build, operate, prove, optimize
+- Ürün varlıkları (kapsama bağlı): GDP
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Yapay zeka destekli yazılım geliştirme akışları, doğrulama kapıları, bireysel IDE lisanslarının ötesine geçme ve depo yönetişimi hakkında sorular.
@@ -75,7 +84,7 @@ Bireysel editör lisansları tekil geliştiriciyi hızlandırır ancak mimari sa
 
 ### Yapay zeka destekli kod değişikliklerinin sessiz hata veya güvenlik açığı üretmesini nasıl önlüyorsunuz?
 
-Her değişiklik birleştirme öncesinde deterministik derleme, tip kontrolü, test ve mimari doğrulama kapılarından geçer. Ajanlar yama üretip testleri koşar; birleştirme ve yayın yetkisi belirlediğiniz inceleme kurallarında kalır.
+Derleme, tip kontrolü, regresyon testleri ve inceleme gibi depoya özel kapıları kararlaştırın; her değişiklikte gerçekten çalışan kontrolleri inceleyin. GDP sınırlı yürütmeyi destekleyebilir ancak geçen testler evrensel güvenlik, birleştirme veya yayın izni kanıtı değildir.
 
 ### Test kapsamı düşük veya eski kod depolarında ajan destekli geliştirme güvenle uygulanabilir mi?
 

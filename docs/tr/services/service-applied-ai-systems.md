@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/urun-yazilim-muhendisligi/uygulamali-yapay-zeka-sistemleri/  
 > **İngilizce Sürüm:** [https://methe.tech/services/product-software/applied-ai-systems/](../../en/services/service-applied-ai-systems.md)  
-> **MCP `doc_id`:** `service-applied-ai-systems` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-applied-ai-systems` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Genel bir model entegrasyonunun yetmediği ürün ve iş akışları için amaca özel yapay zeka sistemleri.
 
@@ -60,6 +60,14 @@ Yapay zeka bir ürünü otomatik olarak iyileştirmez. Doğruluk, gizlilik, perf
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: flagship
+- Çalışma aşamaları: build, prove, optimize
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Pratik yapay zeka yeteneklerini canlı yazılım ürünlerine entegre etme, özel geliştirme vs SaaS tercihi ve güvenilirlik hakkında sorular.
@@ -78,7 +86,7 @@ Evet. Mevcut API ve veritabanlarınızın etrafında temiz servis sınırları k
 
 ### Canlı ürün isteklerinde model zaman aşımı, hız limiti veya bozuk JSON çıktılarını nasıl yönetiyorsunuz?
 
-Canlı uç noktalar sıkı şema doğrulaması, sınırlı tekrar denemesi, yedek model yönlendirmesi, kontrollü geri dönüş durumları ve devre kesicilerle korunur; sağlayıcı aksaklığı çekirdek uygulamayı çökertmez.
+Şema doğrulama, sınırlı tekrar, yetkili olduğunda yedek model ve belirgin kısıtlı çalışma durumları tasarlayın. Zaman aşımı, bozuk çıktı ve sonraki yan etkileri doğrulayın; yedek yol kesintisiz uygulama akışı garantisi değildir.
 
 ### Ticari modeller ile açık ağırlıklı modeller arasında nasıl seçim yapıyorsunuz?
 

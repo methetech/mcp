@@ -2,11 +2,15 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/blogum/google-antigravity-kullanim-kilavuzu-2026/  
 > **İngilizce Sürüm:** [https://methe.tech/blog/google-antigravity-user-manual-2026/](../../en/blog/blog-google-antigravity-user-manual-2026.md)  
-> **MCP `doc_id`:** `blog-google-antigravity-user-manual-2026` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-04-13
+> **MCP `doc_id`:** `blog-google-antigravity-user-manual-2026` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-12-28
 
 Google Antigravity, otonom ajanların planlama adımları üzerinden editörden terminale kadar tüm geliştirme döngüsünü bizzat yürüttüğü, yazılım projelerimi bir mimari katmandan yönetmemi sağlayan merkezi bir görev kontrol merkezidir.
 
 ---
+
+## Bu yazının tarihi ve güncel GDP bağlantısı
+
+Bu, Nisan 2026 döneminden bir saha yazısıdır; 28 Aralık 2026 incelemesinde Google'ın güncel model adları, kotaları, fiyatları, menüleri veya IDE davranışları doğrulanmadı. Aşağıdaki sürüme bağlı ayrıntıları güncel talimat veya kapasite garantisi olarak kullanmayın. Sağlayıcı izinlerini, kota ve güvenlik sınırlarını koruyun. GDP'nin bağımsız MIT lisanslı Antigravity eklentisi [GitHub](https://github.com/methetech/gdp-agy) üzerinden yayımlanır; yönetilen OAuth MCP uç noktası `https://mcp.methe.tech/gdp/mcp` kullanır. Barındırılan GDP hizmeti ayrı ve Google onayı ima edilmez. Güncel ürün yönergeleri için [Yardım](https://methe.tech/yardim/) bölümüne bakın.
 
 ## Antigravity'nin Ajan Odaklı Paradigmasını Anlamak
 

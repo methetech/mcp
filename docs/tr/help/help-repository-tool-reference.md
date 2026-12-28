@@ -14,15 +14,15 @@ Kullanılabilir araçlar bağlantınıza, yerel GDP düğümünüzün yetenekler
 
 ## İhtiyacınız olan en küçük okumayla başlayın
 
-Önce odaklı salt okunur araçları kullanın: çalışma ağacı durumu için `git_status` (salt okunur `git symbolic-ref` dal denetimleri dahil), değişiklikler için `git_diff`, dosya ve dizin listesi için `list_files` / `read_folder` (`fs.list.v1` artık dosyaların yanında sınırlı `empty_directories` listesini de döndürür), kesin dosya içeriği için `read_file` / `read_files` ve gelen/hazır yama yüklerini incelemek için `read_patch`. Daha geniş bağlam istemeden önce hedefi doğrulayın.
+Önce odaklı salt okunur araçları kullanın: çalışma ağacı durumu için `git_status` (salt okunur `git symbolic-ref` dal denetimleri dahil), değişiklikler için `git_diff`, dosya ve dizin listesi için `list_files` / `read_folder` (`fs.list.v1` dosyaların yanında sınırlı `empty_directories` listesi de döndürür) ve kesin dosya içeriği için `read_file` / `read_files`. Sunuluyorsa gelen yamaları `list_incoming_patches`, kesin işlem sonuçlarını `inspect_operation` ile inceleyin. Kapsamı genişletmeden önce hedefi doğrulayın.
 
 ## Yama teslimini, doğrulamayı ve yerel yetenekleri ayrı tutun
 
 `submit_patch` ve `submit_suggested_checks` yerel politika altında değişiklik veya doğrulama komutu kuyruklar; gerçek sonuçları GDP Desktop **Inspect** veya **[GDP Web](https://gdp.methe.tech)** içinde ayrı inceleyin.
 
 Güncel `gdp-capability/1` düğümleri ilan edilip etkinleştirildiğinde isteğe bağlı yerel araçlar da sunabilir:
-- **`local_model` (`local.inference.v1`):** tek turlu çıkarımı açık gizlilik modlarıyla (`metadata_only`, `local_artifact`, `remote_response`) doğrudan yerel Ollama, LM Studio veya loopback OpenAI uyumlu sunuculara yönlendirir.
-- **`local_app` (`local.app_bridge.v1`):** güvenli yürütülebilir dosya keşfi, PathFence dosya hazırlığı, sınırlı headless/GUI çalıştırma ve yalnızca `127.0.0.1` loopback RPC üzerinden Blender gibi eklentisiz yerel masaüstü uygulamalarına köprü kurar.
+- **`local_model` (`local.inference.v1`):** uygulanmış adaptör yerel Ollama modellerini keşfeder ve politika denetimli tek turlu çıkarım sağlar (`metadata_only`, `local_artifact`, `remote_response`); diğer motorlar doğrulanmış adaptörler değildir.
+- **Güncel yerel uygulama araçları (`local.app_bridge.v1`):** `inspect_local_app`, `manage_local_app_session`, `manage_local_app_assets`, `run_local_app_script`. Önce inceleyin; oturum, varlık/kayıt/derleme ve betik işlemleri ayrı politika denetimli sözleşmelere sahiptir. Eski `local_app` adı ilan edilmeyen uyumluluk takma adıdır.
 - **`feedback`:** kullanıcının açık isteğiyle gizli verileri maskelenmiş hata raporu veya özellik talebi göndermesini sağlar (kullanıcı talebi olmadan kendiliğinden çağrılmaz).
 
 ## Seçili çalışma alanının etkin politikasını kontrol edin

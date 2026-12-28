@@ -2,11 +2,15 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/blogum/web-yayinini-dogrulama/  
 > **İngilizce Sürüm:** [https://methe.tech/blog/verify-a-public-web-release/](../../en/blog/blog-verify-a-public-web-release.md)  
-> **MCP `doc_id`:** `blog-verify-a-public-web-release` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-12-06
+> **MCP `doc_id`:** `blog-verify-a-public-web-release` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-12-28
 
 Web yayını sonrasında ziyaretçilerin ne gördüğünü kaynak revizyonu, dağıtım kimliği ve canlı URL üzerinden doğrulayın.
 
 ---
+
+## Yerel kanıt ve canlı yayın
+
+Yerel Git revizyonu, başarılı test veya GDP checkpoint'i tek başına canlı yayını kanıtlamaz. Yayımlama yetkisi ayrı bir adımdır. Dağıtım kimliği ile herkese açık URL'nin bağımsız geri okumasını eşleştirin; canlı sonuç yoksa yalnızca yerel doğrulamayı raporlayın.
 
 ## Kaynağı, dağıtımı ve canlı sonucu kayda alın
 

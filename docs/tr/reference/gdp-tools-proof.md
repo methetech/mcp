@@ -18,6 +18,7 @@ Kesin bir GDP işlem kimliği için kabul ölçütlerini değiştirilemez schema
 - **Girdiler:** Zorunlu: operation_id, criteria. İsteğe bağlı: repo_id.
 - **Çıktılar:** verify_operation ile denetlenmek üzere işlem kimliğine bağlanmış dondurulmuş proof_contract nesnesi.
 - **İş Akışı Rolü:** Görevi kapatmadan önce sözlü beklentileri makinece denetlenebilir kanıt yükümlülüklerine çevirir.
+- **Kullanım rehberi:** İşlemleri, yama kanıtlarını ve yapılandırılmış iddiaları doğrulayın (`help-operation-proof-contracts`)
 
 ## verify_operation
 
@@ -27,6 +28,7 @@ Dondurulmuş bir kanıt sözleşmesini yalnızca GDP’nin kendi yerel günlük 
 - **Girdiler:** Zorunlu: proof_contract. İsteğe bağlı: repo_id.
 - **Çıktılar:** Kriter bazlı günlük kanıt referanslarıyla birlikte geçti/kaldı/belirsiz doğrulama kararı.
 - **İş Akışı Rolü:** Gönderilen işlemin gerçekten tamamlandığını ve kabul sözleşmesini sağladığını kanıtlar.
+- **Kullanım rehberi:** İşlemleri, yama kanıtlarını ve yapılandırılmış iddiaları doğrulayın (`help-operation-proof-contracts`)
 
 ## verify_claim
 
@@ -36,6 +38,7 @@ Yapılandırılmış bir durum iddiasının kanıtını doğrudan GDP’nin kend
 - **Girdiler:** Zorunlu: claim (yapılandırılmış iddia nesnesi). İsteğe bağlı: repo_id.
 - **Çıktılar:** Kesin GDP kanıt kayıtlarına bağlı doğrulanmış, çelişkili veya doğrulanmamış iddia sonucu.
 - **İş Akışı Rolü:** "Testler geçti" veya "yama uygulandı" gibi kritik iddiaları raporlamadan önce makine gerçeğiyle sınar.
+- **Kullanım rehberi:** İşlemleri, yama kanıtlarını ve yapılandırılmış iddiaları doğrulayın (`help-operation-proof-contracts`)
 
 ## prove_patch
 
@@ -45,6 +48,7 @@ Belirli bir yamayı kalıcı GDP tam uygulama alındıları ve özet-bağlı do�
 - **Girdiler:** Zorunlu: incoming_id, content_hash. İsteğe bağlı: repo_id.
 - **Çıktılar:** content_hash ile bağlı yama kanıt sınıfı (uygulandı/doğrulandı/bekliyor/reddedildi).
 - **İş Akışı Rolü:** Belirli bir yama özetinin diske temiz uygulandığını ve sonrası kontrolleri geçtiğini kanıtlar.
+- **Kullanım rehberi:** İşlemleri, yama kanıtlarını ve yapılandırılmış iddiaları doğrulayın (`help-operation-proof-contracts`)
 
 ## audit_evidence_gaps
 
@@ -54,6 +58,7 @@ Yapılandırılmış bir iddia için hangi GDP kanıtlarının hâlâ eksik, bay
 - **Girdiler:** Zorunlu: claim. İsteğe bağlı: repo_id.
 - **Çıktılar:** Eksik, bayat veya çelişen kanıt maddeleri listesi ve her boşluğu kapatacak doğrulama önerileri.
 - **İş Akışı Rolü:** Kapanış veya Git yayını öncesinde gözden kaçan kanıt eksiklerini açığa çıkarır.
+- **Kullanım rehberi:** İşlemleri, yama kanıtlarını ve yapılandırılmış iddiaları doğrulayın (`help-operation-proof-contracts`)
 
 ## evidence_diff
 
@@ -63,6 +68,7 @@ Kaydedilmiş kanonik bir kanıt tabanını aynı sözleşme için yeniden türet
 - **Girdiler:** Zorunlu: baseline, proof_contract. İsteğe bağlı: repo_id.
 - **Çıktılar:** Taban durumdan bu yana değişen kontroller, yeni kapanan kriterler ve regresyon fark dökümü.
 - **İş Akışı Rolü:** Çok turlu hata ayıklama döngülerinde doğrulama ilerlemesini ve regresyonları ölçer.
+- **Kullanım rehberi:** İşlemleri, yama kanıtlarını ve yapılandırılmış iddiaları doğrulayın (`help-operation-proof-contracts`)
 
 ## semantic_idempotency_check
 
@@ -72,6 +78,7 @@ Kaydedilmiş kanonik bir kanıt tabanını aynı sözleşme için yeniden türet
 - **Girdiler:** Zorunlu: prior_call, proposed_call, catalog_sha256.
 - **Çıktılar:** İdempotentlik sınıflandırması, parametre farkları ve çift yan etki risk notları.
 - **İş Akışı Rolü:** Ağ kopması veya zaman aşımı sonrası kurtarma yaparken çift gönderim riskini engeller.
+- **Kullanım rehberi:** Kesilen veya belirsiz GDP işlemlerini körlemesine tekrarlamadan kurtarın (`help-recover-uncertain-operations`)
 
 ## inspect_uncertainty
 
@@ -81,6 +88,7 @@ GDP işlem ve kanıt kayıtlarından sınırlı bir belirsizlik sicili çıkarar
 - **Girdiler:** Zorunlu: operation_id. İsteğe bağlı: proof_contract, repo_id.
 - **Çıktılar:** Çözülmemiş durum soruları, bayat kontroller ve teyit edilmemiş etkiler sicili.
 - **İş Akışı Rolü:** Eşzamansız işlemler belirsiz durumdayken erken "tamamlandı" beyanını önler.
+- **Kullanım rehberi:** İşlemleri, yama kanıtlarını ve yapılandırılmış iddiaları doğrulayın (`help-operation-proof-contracts`)
 
 ## build_recovery_plan
 
@@ -90,6 +98,7 @@ Kesin GDP işlem kanıtlarına ve isteğe bağlı çağrı karşılaştırmasın
 - **Girdiler:** Zorunlu: operation_id. İsteğe bağlı: proof_contract, prior_call, proposed_call, catalog_sha256, repo_id.
 - **Çıktılar:** Sıralı güvenli kurtarma adımları, gereken ön kontroller ve durma koşulları.
 - **İş Akışı Rolü:** Takılan, yarım kalan veya hata veren yama döngülerinden temiz çıkış yolunu planlar.
+- **Kullanım rehberi:** Kesilen veya belirsiz GDP işlemlerini körlemesine tekrarlamadan kurtarın (`help-recover-uncertain-operations`)
 
 ## rehearse_failure
 
@@ -99,3 +108,4 @@ Mevcut bir işlem için GDP güvenlik kapılarının ve kurtarma kurallarının 
 - **Girdiler:** Zorunlu: operation_id. İsteğe bağlı: proof_contract, prior_call, proposed_call, catalog_sha256, repo_id.
 - **Çıktılar:** Hata senaryosu bazında öngörülen güvenlik kapısı tepkileri, kurtarma sınıfları ve ön koşul sonuçları.
 - **İş Akışı Rolü:** Kritik yayınlar veya riskli refaktörler öncesinde kurtarma varsayımlarını sınar.
+- **Kullanım rehberi:** Kesilen veya belirsiz GDP işlemlerini körlemesine tekrarlamadan kurtarın (`help-recover-uncertain-operations`)

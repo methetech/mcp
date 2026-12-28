@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/altyapi-entegrasyon/ajan-entegrasyonu-ve-calistirma-altyapisi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/infrastructure-integration/agent-execution-fabric/](../../en/services/service-agent-execution-fabric.md)  
-> **MCP `doc_id`:** `service-agent-execution-fabric` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-agent-execution-fabric` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Modellerin, ajanların, araçların, çalışma alanlarının ve sağlayıcıların kimlik, yönlendirme ve yetkiyi tek katmanda eritmeden birlikte çalışmasını sağlayan çalışma altyapısı.
 
@@ -63,6 +63,15 @@ Ajan sistemleri yürütme birden fazla sağlayıcıya, araca, repoya, cihaza vey
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: gdp_backed_available — Uygun kapsamda GDP destekli teslimat mümkün.
+- Hizmet düzeyi: specialization
+- Çalışma aşamaları: connect, operate, prove
+- Ürün varlıkları (kapsama bağlı): GDP
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Çalıştırma düzlemleri, klasik kuyruklarla farkı, yarım kalan iş kurtarma, kilitleme ve hibrit bulut-yerel yürütme hakkında sorular.
@@ -81,11 +90,11 @@ Evet. Kendi GDP mimarimizde olduğu gibi bulut yönlendirmesini ve kuyruklamayı
 
 ### Uzun süren bir araç veya işçi işlemin ortasında çökerse tamamlanan ilerleme nasıl korunur?
 
-Çalıştırma adımları belirgin kilit süreleriyle kalıcı kontrol noktaları ve nabız kayıtları tutar; kesinti yaşayan görev son doğrulanmış adımdan devam eder ya da güvenli geri alma planını çalıştırır.
+Sistem desteklediğinde kalıcı kontrol noktaları, işlem makbuzları ve sınırlı kilitler kullanın. Hatalı adıma dönmeden önce gerçek etkiyi doğrulayın; geri alma yalnızca tanımlı ve yetkiliyse uygulanır. Zaman aşımı veya kayıp makbuz hata kanıtı değildir.
 
 ### Eşzamanlılık çakışmalarını ve kısmi hataları nasıl yönetiyorsunuz?
 
-Tekrar-güvenli (idempotent) anahtarlar, hedef kilitleri (lease), sınırlı kuyruklar, açık durum geçişleri ve kurtarma planlarıyla tekrarlanan işlerin veriyi bozmasını engelliyoruz.
+İşçi sahipliğini sınırlandırın, idempotency anahtarları ve hedef kilitlerini kullanın, çift işlem, kısmi hata ve eşzamanlı yazma yollarını test edin. Yeniden deneme güvenliği hedef sözleşmesi ve mutabakata bağlıdır; belirsiz değişiklik körlemesine tekrarlanmaz.
 
 ### Çalıştırma katmanında ne tür gözlemlenebilirlik bulunur?
 

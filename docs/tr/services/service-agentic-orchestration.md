@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/otonom-sistemler/orkestrasyon/  
 > **İngilizce Sürüm:** [https://methe.tech/services/autonomous-systems/orchestration/](../../en/services/service-agentic-orchestration.md)  
-> **MCP `doc_id`:** `service-agentic-orchestration` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-agentic-orchestration` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Plan yapabilen, izinli araçları kullanabilen, uzman işi koordine edebilen, ilerlemeyi doğrulayabilen ve sahipliği kaybetmeden kurtarılabilen sınırlandırılmış ajan sistemleri.
 
@@ -63,6 +63,15 @@ Bir aracın çağrılabilmesi, ajanın onu her görevde kullanmaya yetkili oldu�
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: gdp_backed_available — Uygun kapsamda GDP destekli teslimat mümkün.
+- Hizmet düzeyi: flagship
+- Çalışma aşamaları: build, connect, operate, prove
+- Ürün varlıkları (kapsama bağlı): GDP
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Çoklu ajan mimarileri, açık durum makineleri ile serbest ajan döngüleri farkı, araç sözleşmeleri ve sınırlı otonomi hakkında sorular.
@@ -77,11 +86,11 @@ Serbest sohbet döngülerine dayalı ajan grupları gereksiz token yakabilir, ka
 
 ### Orkestre edilen ajanların birbirinin işini bozmasını nasıl önlüyorsunuz?
 
-Açık görev grafikleri, kapsamlı okuma/yazma sahipliği, kalıcı durum kayıtları, tekrar-güvenli araç çağrıları ve net devir şemalarıyla her çalışanın sınırını belirgin tutuyoruz.
+Açık görev grafikleri, sınırlı okuma/yazma sahipliği, kalıcı durum ve devir sözleşmeleri kullanın. Eşzamanlı çakışmaları tespit edin, değişiklik öncesi güncel durumu okuyun; birden fazla ajan kendiliğinden üzerine yazmayı engellemez.
 
 ### Çoklu ajan akışlarının sonsuz tekrar döngüsüne girmesini veya token bütçesini aşmasını nasıl engelliyorsunuz?
 
-Her görev grafiği sert adım limitleri, aşama bazlı tekrar sınırları, süre zaman aşımları, toplam token tavanı ve art arda doğrulama hatasında insan inceleme kuyruğuna otomatik devir kurallarıyla çalışır.
+Çalışma zamanında uygulanabilir adım, tekrar, süre ve harcama sınırları ile eskalasyon ve duraklatma yollarını belirleyip uygulayın. Seçilen uygulamadaki etkin sınırları ve gerçekten uygulandığını doğrulayın.
 
 ### Bir ajanın çıktısını sonraki adıma aktarmadan önce nasıl doğruluyorsunuz?
 

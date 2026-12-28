@@ -1,10 +1,10 @@
-# GDP ile seçili Git değişikliklerini yayımlayın
+# GDP ile seçili Git değişikliklerini yayımlayın ve push işlemini doğrulayın
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/secili-git-degisikliklerini-yayinlamak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/publish-selected-git-changes/](../../en/help/help-desktop-selective-git-publication.md)  
-> **MCP `doc_id`:** `help-desktop-selective-git-publication` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop-selective-git-publication` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
 
-Commit’e yalnızca belirli dosya yolları girecekse bağlı ve desteklenen bir MCP istemcisinden seçili Git yayını kullanın. Commit’in yerelde kalacağını, mevcut uzak dala gönderileceğini veya yeni özel uzak depo başlatılacağını açıkça seçin.
+Yama uygulama push değildir. Bağlı istemciden Git yayını ancak etkin yerel politika ve depo izinleri kapsamında yapılabilir; uzak push sonucu yayın kaydıyla doğrulanır.
 
 ---
 
@@ -13,7 +13,9 @@ Commit’e yalnızca belirli dosya yolları girecekse bağlı ve desteklenen bir
 1. GDP Desktop veya [GDP Web](https://gdp.methe.tech) üzerinde hedef depo sekmesini seçin. Dahil edeceğiniz her dosya yolu için çalışma ağacındaki diff’i inceleyin. Seçilen bir yoldaki diğer düzenlemeler de o dosyanın güncel değişikliklerine dahildir.
 2. İş akışınız bunu gerektiriyorsa önerilen yamayı yerelde uygulayın ve oluşan diff’i inceleyin. Yama uygulamak çalışma ağacını değiştirir. Yayınlama, kendi kapsamı, hassas dosya taraması ve politikası olan ayrı bir işlemdir.
 
-## Kapsamı ve işleme uygunluğu kontrol edin
+## Yapay zekâ repo push işlemini hangi onayla yapabilir?
+
+Yapay zekâ istemcisinin art arda araç çağırabilmesi yerel onay veya yetkiyi aşabileceği anlamına gelmez. Etkin politika otomasyonlu yayına izin veriyorsa ayrıca her işlem için manuel tıklama gerekmeyebilir; işlem kapsamı, politika ve uzak depo izni ayrı koşullardır.
 
 1. Bağlı MCP istemcisinde aynı cihazı ve çalışma alanını seçin. Gelen yamayı yayımlarken bağlantı `probe_git_publication_admission` aracını sunuyorsa tam gelen yama kimliğini ve seçili yolları kullanın. Bu salt okunur Lane ve sahiplik kontrolüdür; eksiksiz Git ön kontrolü ya da yayın yetkisi değildir. Elle yapılan değişiklikler için yapay bir gelen yama kimliği oluşturmayın.
 2. Push için güncel dalı, HEAD değerini, yapılandırılmış upstream’i ve staged değişiklikleri inceleyin. GDP kendi güvenilir yayın anlık görüntüsünü alır ve Git yazma işleminden önce yeniden doğrular. Dal, dosya veya politika değişikliği sonraki isteği etkileyebilir.

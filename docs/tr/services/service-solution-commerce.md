@@ -4,6 +4,8 @@
 > **İngilizce Sürüm:** [https://methe.tech/solutions/commerce/](../../en/services/service-solution-commerce.md)  
 > **MCP `doc_id`:** `service-solution-commerce` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
 
+Katalog, stok, sipariş, ödeme, pazaryeri, arama performansı ve geçiş süreçleri için ticaret sistemleri mühendisliği; uygun olduğunda Ekobol teslimatı destekleyebilir.
+
 ---
 
 Commerce altıncı yatay hizmet alanı değil, ürün varlığıyla desteklenen bir solution practice'tir.
@@ -27,7 +29,7 @@ Me the Tech Ticaret Çözümleri, Shopify/ikas/WooCommerce karşılaştırması,
 
 ### Me the Tech Ticaret Çözümleri klasik bir hazır şablon e-ticaret ajansından nasıl ayrılır?
 
-Hazır şablon ajansları mağaza temasının üzerine birbiriyle çakışan eklentiler yığar. Me the Tech katalog verisi, stok mutabakatı, ödeme güvenilirliği, pazaryeri API bağlantıları, teknik SEO ve geçiş süreçlerini tek veri sözleşmesiyle mühendislik düzeyinde kurar.
+Ticaret Çözümleri platform, ödeme, katalog ve stok, kanal entegrasyonu, SEO ve geçiş için ayrı kapsamlandırılabilen altı mühendislik hizmetini birleştirir; sabit bir mağaza paketi değildir.
 
 ### Özel Ticaret Mühendisliği; Shopify, ikas, Ticimax veya WooCommerce altyapılarıyla nasıl kıyaslanır?
 
@@ -39,20 +41,20 @@ Evet. Altı ticaret hizmetinin her biri en yüksek sürtünme yaratan tek katman
 
 ### Hangi pazaryerleri, ERP sistemleri ve ödeme geçitleriyle entegrasyon kuruyorsunuz?
 
-Trendyol, Hepsiburada, Google/Meta ürün beslemeleri, ERP/muhasebe sistemleri (Logo, Paraşüt veya özel SQL/API uçları) ile iyzico, PayTR ve Stripe gibi ödeme geçitlerine tekrar-güvenli (idempotent) webhook ve kuyruk mimarisiyle entegrasyon kuruyoruz.
+Trendyol, Hepsiburada, ürün beslemeleri, ERP/muhasebe platformları ve iyzico, PayTR veya Stripe gibi ödeme sağlayıcıları olası entegrasyon hedefleridir. Taahhütten önce güncel API, üye işyeri hesabı, izin, bölge ve ticari sözleşme doğrulanır; evrensel hazır bağlantı listesi vaat edilmez.
 
 ### E-ticaret platform geçişinde organik SEO trafiğini ve canlı siparişleri nasıl koruyorsunuz?
 
-Canlıya dokunmadan önce tüm eski URL envanterini donduruyor, birebir kalıcı 301 yönlendirme haritasını otomatik test ediyor, hazırlık ortamında Product/Offer yapısal verisi ile Core Web Vitals ölçümlerini doğrulayıp geri alınabilir aşamalarla geçiş yapıyoruz.
+Erişilebilir eski URL envanterini çıkarın, yönlendirme ve yapısal veriyi test edin, sipariş ve müşteri durumunu mutabık kılın; aşamalı geçiş ve geri dönüş ölçütlerini kararlaştırın. SEO sıralaması, satış ve kesintisiz çalışma garanti edilmez.
 
 ### İndirim ve kampanya dönemlerindeki ani trafik artışlarında mağaza hızını nasıl koruyorsunuz?
 
-Kenar önbellekli katalog ve ürün sayfalarını izole ödeme ve atomik stok rezervasyon API katmanından ayırarak kampanya yoğunluğunun mağazayı yavaşlatmasını veya aşırı satış yaratmasını önlüyoruz.
+Uygun olduğunda önbelleklenebilir gezinmeyi işlemsel ödeme ve stok operasyonlarından ayırın; temsili yük altında kapasiteyi, stok mutabakatını ve hata davranışını doğrulayın. Bu riskleri azaltır ancak kesintisiz çalışma veya aşırı satışın kesin önlenmesi garantisi değildir.
 
 ### Ekobol ile Me the Tech Ticaret Çözümleri arasında nasıl bir ilişki vardır?
 
-Ekobol, otonom çoklu pazaryeri operasyonları için geliştirdiğimiz kendi Ar-Ge ürünümüzdür. Ekobol tarafında kanıtlanan stok mutabakatı, net marj ve katalog otomasyonu desenleri bugün özel Ticaret Çözümleri projelerimize doğrudan yansır.
+Ekobol otonom çoklu pazaryeri operasyonları için gelişimi süren bir Ar-Ge ürünüdür. Kamusal hizmet kataloğunda bazı ticaret hizmetleri için isteğe bağlı ürün varlığıdır; önkoşul veya üretim entegrasyonlarının yayımlandığına kanıt değildir.
 
 ### E-ticaret kataloglarını Google yanında yapay zeka arama motorları (GEO) için de optimize ediyor musunuz?
 
-Evet. Temiz sunucu/statik HTML, doğru Product/Offer/Breadcrumb/FAQ yapısal verisi, varyantlarda disiplinli kanonik kuralları ve düşük TTFB ile kataloğunuz hem Google hem yapay zeka alışveriş asistanları tarafından net okunur.
+Yapılandırılmış ürün verisi, doğru kanonikler, sunucu taraflı HTML ve performans kontrolleri makine keşfini iyileştirebilir. Arama indeksleme, öneri, sıralama ve yapay zeka yanıtlarında görünürlük dış sistemlere bağlıdır ve garanti edilmez.

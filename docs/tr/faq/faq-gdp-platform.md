@@ -4,7 +4,7 @@
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp](../../en/faq/faq-gdp-platform.md)  
 > **MCP `doc_id`:** `faq-gdp-platform` · **Koleksiyon:** `faq` · **Güncelleme:** 2026-12-26
 
-47 adet sayfa bazlı yanıtlanmış soru (6 kaynak bölüm).
+57 adet sayfa bazlı yanıtlanmış soru (6 kaynak bölüm).
 
 ---
 
@@ -22,11 +22,11 @@ Sohbetten kod kopyalamak dosya bağlamını kaçırır, büyük farklarda satır
 
 ### GDP kaynak kodumu uzak sunuculara yükler mi veya terminal komutlarını bulutta mı çalıştırır?
 
-Hayır. GDP Desktop depo düzenlemelerini, yama kontrollerini ve terminal komutlarını kendi Windows makinenizde seçtiğiniz onay politikası altında yürütür. Barındırılan mcp.methe.tech Gateway yalnızca OAuth kimliği ve sınırlandırılmış yönlendirmeyi üstlenir.
+Depo düzenlemeleri, yama doğrulaması ve terminal kontrolleri Windows, macOS veya Linux üzerindeki seçili yetkili GDP Desktop ya da Node’da yerel politika altında yürütülür. https://mcp.methe.tech/gdp/mcp adresindeki GDP yürütme MCP’si kimliği ve sınırlandırılmış yönlendirmeyi koordine eder. Onaylı depo okumaları ve araç sonuçları bu hat üzerinden bağlı yapay zekâ istemcisine iletilebilir; tüm içeriğin cihazda kaldığını varsaymayın. Ayrı kamusal dokümantasyon MCP’sinin yerel yürütme yetkisi yoktur.
 
 ### GDP içindeki Patch Doctor nedir ve neden önemlidir?
 
-Patch Doctor, dosyalar değiştirilmeden önce bozuk diff parçalarını teşhis eder, reddedilen blokları onarır ve kurtarma planı oluşturur. Otomatik yerel doğrulama adımlarıyla birlikte çalışma ağacına yarım veya bozuk kod yazılmasını engeller.
+Patch Doctor, bozuk diff parçalarını uygulama öncesinde teşhis eder ve uygun hunk’lar için sınırlı onarım veya kurtarma önerir. Yerel uygulama ve doğrulama kayıtları ile gerçek çalışma ağacını ayrıca kontrol edin; ön kontrol başarı garantisi değildir.
 
 ### GDP, OpenAI veya Anthropic aboneliğimi içerir mi veya token komisyonu alır mı?
 
@@ -36,13 +36,17 @@ Hayır. GDP model erişimini yeniden satmaz ve token komisyonu eklemez. Yerel GD
 
 Bu sayfa GDP ürününün Me the Tech portföyündeki özetidir. Teknik çalışma alanı olan mcp.methe.tech/gdp adresinde ise etkileşimli Tool Atlas, kurulum belgeleri, fiyatlandırma detayları ve canlı MCP uç noktası bulunur.
 
+### GDP yalnızca kod yaması mı yapar?
+
+Hayır. Yetkili rotalarda depo ve toplu bağlam okumaları, yerel kontroller, kanıt doğrulama, görsel inceleme, yerel araç köprüleri ve kapsamlandırılmış bulut işlemleri de vardır. Her yetenek için yerel politika, bağlantı ve onay geçerlidir. Güncel rehberler: https://methe.tech/yardim/.
+
 ## GDP Teknik Platform
 
 GDP Desktop, Cursor/Claude Code farkı, Windows çalışma zamanı, politika modları, Patch Doctor ve fiyatlandırma.
 
 ### Git Diff Patcher (GDP) kullanmaya başlamak için ne kurmam gerekir?
 
-Yerel depo, yama ve terminal işlerini kendi politikanız altında yürütmek için Windows’a GDP Desktop kurun. Hesapsız yerel kullanım için GDP Free ile başlayın. Uyumlu uzak yapay zeka istemcilerini mcp.methe.tech üzerinden bağlamak için sunulan Desktop yetkilendirme veya hesaba bağlı bağlantı akışını izleyin.
+Windows’ta GDP Desktop veya desteklenen macOS ve Linux’ta yerel GDP Node kurun; macOS/Linux üzerinde görsel inceleme için GDP Web kullanın. GDP Free hesapsız yerel kullanımı destekler. Uzak yapay zekâ istemcileri yetkili GDP yürütme uç noktası https://mcp.methe.tech/gdp/mcp üzerinden bağlanır.
 
 ### GDP; Cursor, Windsurf veya Claude Code gibi araçlardan nasıl ayrılır?
 
@@ -50,7 +54,7 @@ Cursor, Windsurf ve Claude Code kodlamayı tek bir editöre veya CLI ajanına ba
 
 ### GDP Desktop ve bağlı yapay zeka istemcileri hangi işletim sistemlerini destekler?
 
-GDP Desktop yerel depo yürütme ve politika uygulaması için şu anda Windows ortamını hedefler. Hedef çalışma alanı için bağlı bir Windows GDP Desktop düğümü çevrimiçi olduğu sürece ChatGPT veya Claude gibi uzak istemcilerden herhangi bir işletim sisteminden yetkili istek gönderebilirsiniz.
+GDP; Windows 10 (derleme 19041+) ve Windows 11 için yerel GDP Desktop, macOS Apple Silicon (macOS 13+) için GDP Node ve Menü Çubuğu, Linux x86_64 için GDP Node ve sistem tepsisi sunar. macOS ve Linux’ta görsel çalışma alanı için yerel düğüm ve gdp CLI ile GDP Web kullanılır. Uzak istemciler yetkili çevrimiçi düğümleri hedefleyebilir; yetenekler platforma, çalışma zamanına ve yerel politikaya bağlıdır.
 
 ### GDP Desktop bir yapay zeka istemcisinin neleri çalıştırabileceğini nasıl sınırlar?
 
@@ -76,9 +80,41 @@ GDP Desktop çevrimdışıyken uzak geçit yerel dosya değişikliği yapamaz. �
 
 GDP; OpenAI (canlı eklenti veya özel MCP ile ChatGPT ve Codex), Anthropic (Claude ve Claude Code) ve Google (Gemini ve Antigravity) ekosistemleriyle çift yönlü çalışır. Bir sağlayıcıda başlattığınız görevi yapısal Task ve Lane checkpoint’leriyle koruyup yerel GDP Desktop politikanız altında başka bir ortamda sürdürebilirsiniz.
 
+### GDP bağlı bulut hizmetlerini ve yerel yaratıcı motorları inceleyip yönetebilir mi?
+
+Etkin katalog ve kapsamlı sağlayıcı yetkisi izin verdiğinde GDP, türlendirilmiş Cloudflare D1/Pages, Workers/KV/R2 ve DNS/Edge araçları, Google web ölçüm ve ticaret araçları, Wix, yetkili Google Cloud Compute Engine/guest işlemleri, Azure VM yürütmesi ve Blender/Unity/Unreal/Godot araçları sunar. Salt okunur keşif ve https://methe.tech/yardim/ adresindeki kaynakları incelenmiş rehberlerle başlayın. Bağlantı veya önizleme harici etki uygulama yetkisi değildir; eşleşen kayıt ve gerçek durumu doğrulayın.
+
+### GDP’yi Antigravity’ye nasıl kurabilirim?
+
+Bağımsız dağıtılan eklentiyi agy plugin install https://github.com/methetech/gdp-agy komutuyla kurun ve tarayıcı OAuth akışını tamamlayın. https://methe.tech/yardim/gdp/antigravity-gdp-baglantisi/ rehberine bakın. GitHub dağıtımı Google onayı anlamına gelmez.
+
 ### GDP Cloud fiyatlandırması mevcut yapay zeka aboneliğimle birlikte nasıl çalışır?
 
 Kendi yapay zeka aboneliğiniz sizde kalır ve token komisyonu yoktur. Free ($0/ay) yerel GDP Desktop kullanımını sunar. Hesaba bağlı kullanımda planlar paylaşılan aylık Gateway Token bütçesi, kayıtlı ve bağlı bilgisayarlar, aktif iş kapasitesi ve kuyruk önceliği bakımından farklılaşır. Güncel değerler için Fiyatlandırma sayfasına bakın.
+
+### GDP’de araç görünürlüğü o aracın çalışacağını garanti eder mi?
+
+Hayır. Etkin hesap, düğüm, rota, derleyici, politika, sağlayıcı ve onay önkoşullarını inspect_server, inspect_tool ve inspect_authority ile inceleyin. https://methe.tech/yardim/gdp/mcp-kimlik-ve-yetki-teshisi/
+
+### GDP birden çok depodan toplu bağlam okuyabilir mi?
+
+Evet, yetkili depo kimliklerine bağlı read_files, read_context ve sınırlı salt okunur execute_plan/scout_read_batch iş akışlarıyla. Kısmi çıktıyı tam kanıt saymayın. https://methe.tech/yardim/gdp/sinirli-depo-baglami-toplama/
+
+### Bir yama veya komut gerçekten tamamlandı mı, sonucu belirsizse ne yapmalıyım?
+
+Kesin işlem ve kontrol kayıtlarını inspect_operation, verify_operation ve prove_patch ile değerlendirin. Zaman aşımı otomatik yeniden deneme gerekçesi değildir; build_recovery_plan ve semantic_idempotency_check ile kanıtı inceleyin. https://methe.tech/yardim/gdp/belirsiz-gdp-islemlerini-kurtarma/
+
+### GDP Google Cloud VM’lerini inceleyip yönetebilir mi?
+
+Uygun yetkili düğüm ve açıkça kapsamlanmış bağlantıda Google Cloud Compute Engine envanteri, VM durum değişiklikleri ve desteklenen guest işleri için inspect_cloud ve change_cloud sözleşmelerini inceleyin. Yerel onay ve sonuç doğrulaması gerekir. https://methe.tech/yardim/gdp/google-cloud-compute-inceleme-ve-yonetim/
+
+### GDP görselleri ve ekran görüntülerini karşılaştırabilir mi?
+
+Desteklenen rotada read_image_region, compare_images ve capture_page_image gibi görsel okuma araçları vardır. Görsel dönüşümü veya uygulama kuyruğu ayrı yetkidir; katalog görünürlüğü yürütme garantisi değildir. https://methe.tech/yardim/gdp/gorselleri-ve-yerel-onizleme-sayfalarini-inceleme/
+
+### GDP ekip koordinasyonu ve kanıta dayalı yayın taslağı hazırlayabilir mi?
+
+Desteklenen rotada Agora görev koordinasyonu, tartışmalar, Chronicle ve Newsroom/Wire taslakları kullanılabilir. Taslak veya kayıt harici yayın değildir; ayrı yayın onayı gerekir. https://methe.tech/yardim/gdp/kanita-dayali-yayin-taslaklari-hazirlama/
 
 ## MCP Geçidi
 
@@ -86,7 +122,7 @@ mcp.methe.tech barındırılan MCP Geçidi, yerel stdio MCP farkı, OAuth güven
 
 ### mcp.methe.tech Me the Tech ekosisteminde tam olarak ne görev üstlenir?
 
-mcp.methe.tech, Me the Tech ürünlerinin barındırılan Model Context Protocol (MCP) Geçidi ve koordinasyon yüzeyidir. Desteklenen yapay zeka istemcilerini OAuth ile doğrular, yetkili çalışma alanlarını çözümler ve yerel makine işini kendisi yürütmeden araç çağrılarını doğru hedefe yönlendirir.
+Kök https://mcp.methe.tech kimlik doğrulaması gerektirmeyen salt okunur kamusal dokümantasyon MCP'sidir. Ayrı https://mcp.methe.tech/gdp/mcp uç noktası OAuth ile doğrulanan GDP yürütme geçididir. Yalnızca yetkili GDP yürütme istekleri onaylı cihaz ve çalışma alanlarına yerel politika altında yönlendirilir.
 
 ### mcp.methe.tech gibi barındırılan bir MCP Geçidi yerel stdio MCP sunucusundan nasıl ayrılır?
 
@@ -102,7 +138,7 @@ GDP sağlayıcıdan bağımsızdır: uyumlu uzak MCP istemcileri OAuth ile aynı
 
 ### mcp.methe.tech üzerinde OAuth oturumları ve erişim anahtarları nasıl korunur?
 
-Yetkilendirme tarayıcı tabanlı OAuth ile sunulan Desktop veya hesaba bağlı bağlantı akışından tamamlanır. Erişim anahtarlarını URL’ye ya da sohbete yazmayın. Her oturum izinli araçlarla sınırlıdır; hesaba bağlı oturumları hesap ayarlarından yönetebilirsiniz.
+GDP yürütme uç noktası /gdp/mcp, Desktop veya hesaba bağlı yetki için tarayıcı tabanlı OAuth kullanır. Erişim anahtarlarını URL’ye veya sohbete yazmayın. Kök kamusal dokümantasyon uç noktası OAuth veya hesap gerektirmez; hesap, cihaz veya yerel yürütme erişimi vermez.
 
 ### mcp.methe.tech birden fazla bilgisayar veya çalışma alanı arasında yönlendirme yapabilir mi?
 
@@ -114,7 +150,11 @@ Uygun yerel GDP düğümü müsait kapasiteye sahipken hızlı hedefli iletim, d
 
 ### mcp.methe.tech üzerinde bugün canlı olan nedir, planlanan nedir?
 
-Git Diff Patcher (GDP) ve canlı üretim MCP uç noktası (/gdp/mcp) bugün aktiftir. Ekosistemdeki diğer bağlayıcılar canlı doğrulama ile yayınlanana kadar açıkça planlanan olarak işaretlenir.
+Halka açık Docs MCP ve kimlik doğrulamalı GDP Execution MCP ayrı yayın yüzeyleridir. Kök adres yalnızca kamusal dokümantasyon, /gdp/mcp ise yetkili GDP yürütme araçlarını sunar. Diğer entegrasyonlar bağımsız doğrulanmış yayın durumlarıyla belirtilmelidir.
+
+### GDP düğümü çevrimdışıysa veya araç bu rotada yürütülemiyorsa ne olur?
+
+Hesaba bağlı kataloğun görülebilmesi düğüm erişimi veya yürütme yetkisi anlamına gelmez. Sıraya alınma da tamamlanma değildir. inspect_server, inspect_authority ve inspect_tool ile kesin rota ve önkoşulları inceleyin; sonuç belirsizse aynı işlemi yeniden göndermeyin.
 
 ## MCP Uç Noktası (/gdp/mcp)
 

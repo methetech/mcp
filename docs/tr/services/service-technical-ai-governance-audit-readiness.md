@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yapay-zeka-izlenebilirligi-ve-teknik-yonetisim/  
 > **İngilizce Sürüm:** [https://methe.tech/services/ai-operations-control/ai-traceability-technical-governance/](../../en/services/service-technical-ai-governance-audit-readiness.md)  
-> **MCP `doc_id`:** `service-technical-ai-governance-audit-readiness` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-technical-ai-governance-audit-readiness` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Yapay zeka sistemlerini envanter, sahiplik, veri akışı, kontrol, karar, model değişikliği ve teknik kanıtı dokümante ederek daha incelenebilir hale getirin.
 
@@ -64,6 +64,14 @@ Bu teknik yönetişim mühendisliğidir. Hukuki danışmanlık, sertifikasyon, y
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: select_engagements — Yalnızca seçili çalışmalar; önce uygunluk değerlendirmesi.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: specialization
+- Çalışma aşamaları: operate, prove, optimize
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
 
 ## Sıkça Sorulan Sorular
 

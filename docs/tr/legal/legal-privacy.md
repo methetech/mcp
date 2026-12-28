@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/gizlilik-politikasi/  
 > **İngilizce Sürüm:** [https://methe.tech/privacy-policy/](../../en/legal/legal-privacy.md)  
-> **MCP `doc_id`:** `legal-privacy` · **Koleksiyon:** `legal` · **Güncelleme:** 2026-07-16
+> **MCP `doc_id`:** `legal-privacy` · **Koleksiyon:** `legal` · **Güncelleme:** 2026-12-28
 
 Veriniz bir meta değil. Ciddiye aldığım bir sorumluluktur.
 
@@ -56,6 +56,7 @@ Gizlilik uygulamaları ve güvenilirlikleri nedeniyle seçilmiş sınırlı say�
 - Google OAuth: İsteğe bağlı Google ile Giriş için kullanılır. Yalnızca adınızı, e-postanızı ve profil fotoğrafınızı alırım. Girişiniz aracılığıyla Google kişilerinize, takviminize veya diğer Google hizmet verilerinize erişmiyorum.
 - Cloudflare Email Sending: Şifre sıfırlama ve e-posta doğrulama gibi işlemsel e-postaları gönderir; teslimat için gerekli alıcı adreslerini ve ileti verilerini işler. Google Workspace kurumsal posta yazışmalarını ve ilgili e-posta verilerini işler. Önceki Brevo hizmeti yeni methe.tech uygulama e-postaları için artık kullanılmamaktadır; geçmiş kayıtlar ilgili saklama yükümlülüklerine tabi olabilir.
 - Lemon Squeezy: GDP Cloud ödeme adımını, yinelenen abonelik ödemelerini, faturaları, ödeme yöntemi yönetimini ve iptali kendi barındırılan ödeme ekranı ve müşteri portalı üzerinden işler. Bu hizmetleri sunmak için gereken faturalandırma ve işlem bilgilerini kendi koşulları ve gizlilik politikası kapsamında alır.
+- Creem: Etkinleştirilmiş ve yapılandırılmış GDP Cloud ödeme kanallarında barındırılan ödeme ve abonelik işlemleri için kullanılabilir. Bu işlemler için gerekli faturalandırma ve işlem bilgileri sağlayıcı tarafından kendi koşulları ve gizlilik politikası kapsamında işlenir.
 - Cloudflare Turnstile: Formları otomatik kötüye kullanımdan korumak için kullanılan gizlilik koruyucu bir CAPTCHA alternatifi. Geleneksel CAPTCHA'ların aksine kullanıcıları izlemez.
 
 ## Google API Hizmetleri Kullanıcı Verisi Politikası
@@ -70,12 +71,12 @@ Me the Tech'in Google API'lerinden alınan bilgileri kullanımı ve başka herha
 
 ## GDP / MCP Gateway Veri Akışı
 
-[GDP](https://mcp.methe.tech/gdp) / [MCP Gateway](https://mcp.methe.tech/), ChatGPT veya benzeri bir yapay zekâ hizmeti ile bilgisayarınızda çalışan GDP Desktop oturumu arasında geçici bir aktarım katmanı olarak çalışır. Bu geçidi kaynak kodu barındırma servisi, kalıcı kayıt arşivi veya analiz veri tabanı olarak tasarlamadım.
+[GDP yürütme MCP uç noktası](https://mcp.methe.tech/gdp/mcp), yetkili yapay zekâ hizmeti ile bağlı GDP Desktop veya Node çalışma zamanı arasında aktarımı ve hesap kapsamlı süreklilik işlevlerini destekler. [Kamusal bilgi MCP'si](https://mcp.methe.tech/) ayrı bir salt okunur dokümantasyon yüzeyidir; cihazda işlem yapma yetkisi vermez. GDP kaynak kodu barındırma hizmeti değildir.
 
 - Siz bir GDP aracını kullandığınızda, çağrının çalışması için gerekli olan veriler bu geçit üzerinden geçebilir. Bu veriler; GDP içinde açık olan proje sekmelerine ait özet bilgiler, seçtiğiniz dosya içerikleri, değişiklik karşılaştırmaları, bağlam çıktıları, Patch Doctor raporları, yama metinleri ve inceleme kuyruğu durum bilgilerini içerebilir.
-- GDP / MCP Gateway üzerinden geçen araç çağrısı verilerini kalıcı ürün verisi olarak saklamam. Araç çağrısında kullanılan bilgiler yalnızca isteğin bağlı GDP Desktop oturumuna iletilmesi için kullanılır; iletim tamamlandıktan hemen sonra otomatik olarak arındırılır ve silinir. Tamamlanmış araç çağrısı kayıtları, sonuç yapay zekâ hizmetine teslim edildikten sonra otomatik olarak silinir.
-- Süresi dolan bağlantı onay kodları, erişim anahtarları, yarım kalmış çağrılar ve eski bağlantı oturumları kendi yaşam döngülerine göre otomatik temizlik süreçleriyle kaldırılır. Bu geçidin amacı veriyi tutmak değil, isteği kısa ömürlü bir aktarım akışı içinde iletmektir.
-- GDP Desktop bilgisayarınızda çalışır. Yama uygulama, geri alma, kayıt oluşturma, uzak depoya gönderme, sıfırlama ve temizleme gibi projeyi değiştiren işlemler bu geçit tarafından yapılmaz. Bu işlemler yalnızca GDP Desktop içinde, sizin yerel onayınızla gerçekleşir.
+- Geçici araç çağrısı argümanları ve sonuçları iletim ve teslim yaşam döngüsünde arındırılır; tamamlanmış veya süresi dolan çağrı kayıtları otomatik temizlik kapsamındadır. Teslim veya süre dolumu, her fiziksel kaydın o anda silindiği anlamına gelmez.
+- Hesap kapsamında açıkça kaydedilen Lane, Task, checkpoint, Agora, Chronicle ve Wire süreklilik kayıtları geçici aktarım yüklerinden ayrıdır. İsteğe bağlı eşitleme, teşhis, güvenlik ve faturalama kayıtlarının kendi saklama kapsamları vardır. Bu kayıtlara gizli anahtar ya da gereksiz kişisel veri eklemeyin.
+- Depoyu değiştiren işlemlerde bağlı yetkili çalışma zamanının yerel politikası ve gerektiğinde kullanıcı onayı geçerlidir. Kamusal bilgi MCP'si bu işlemleri gerçekleştirmez.
 - GDP önce yerel çalışan bir sistemdir; ancak barındırılan geçit, bir istek işlenirken veriyi hiç göremeyen bir yapı değildir. Bir yapay zekâ hizmeti GDP araçlarını çağırdığında, seçtiğiniz proje bağlamı hem yapay zekâ hizmeti hem de geçit üzerinden geçebilir. Bu akıştan geçmesini istemediğiniz projeleri bağlamamalı veya bu akıştan geçmesini istemediğiniz dosya bağlamını talep etmemelisiniz.
 - GDP / MCP Gateway'i hukuka aykırı, zararlı, kötüye kullanım amaçlı veya üçüncü kişilerin haklarını ihlal eden içerik ya da işlemler geliştirmek, iletmek veya kolaylaştırmak için kullanmamalısınız. MCP araçları aracılığıyla seçtiğiniz veri, verdiğiniz talimatlar, oluşturduğunuz yamalar ve GDP Desktop içinde yerel olarak aldığınız aksiyonlardan siz sorumlusunuz. Ben geçit üzerindeki geçici işleme ve otomatik silme sorumluluğunu yerine getiririm; ancak araçların kullanımından ve bu kullanımın sonuçlarından siz sorumlu kalırsınız.
 
@@ -111,7 +112,7 @@ Verilerinizi yalnızca bu politikada açıklanan amaçlar için gerekli olduğu 
 - İletişim formu gönderimleri 1 yıl süreyle saklanır.
 - GDP Cloud abonelik, kullanım hakkı, fatura referansı ve kullanım kayıtları; aboneliği sunmak, ödemeleri uzlaştırmak, uyuşmazlıkları çözmek, kötüye kullanımı önlemek ve yasal ya da muhasebesel yükümlülükleri karşılamak için gerekli olduğu sürece saklanır.
 - Sunucu günlükleri otomatik olarak döndürülür ve 30 gün sonra silinir.
-- GDP / MCP Gateway araç çağrısında kullanılan bilgiler, iletim tamamlandıktan hemen sonra otomatik olarak arındırılır ve silinir; tamamlanmış araç çağrısı kayıtları, sonuç yapay zekâ hizmetine teslim edildikten sonra otomatik olarak silinir.
+- Geçici GDP araç çağrısı yükleri yaşam döngüsüne göre arındırılır ve çağrı kayıtları otomatik temizlik kapsamındadır. Açıkça kaydedilen hesap sürekliliği, güvenlik ve faturalama kayıtları ayrı saklama kapsamlarına tabidir.
 - Kimlik doğrulama oturumları 7 gün sonra sona erer ve süresi dolmuş oturum kayıtları periyodik olarak temizlenir.
 
 ## Haklarınız

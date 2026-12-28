@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/linux-kurulum-systemd-ve-bubblewrap/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/linux-setup-systemd-and-bubblewrap/](../../en/help/help-linux-install-and-systemd.md)  
-> **MCP `doc_id`:** `help-linux-install-and-systemd` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-linux-install-and-systemd` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
 
 ~/.local/opt/gdp kurulumu, sıkılaştırılmış kullanıcı systemd servisi, bubblewrap/Landlock koruması, kullanıcıya özel AF_UNIX soketi ve GDP Web kullanımı için eksiksiz Linux rehberi.
 
@@ -10,9 +10,9 @@
 
 ## GDP Node kurulumunu yapın ve kullanıcı systemd servisini etkinleştirin
 
-GDP, Linux `x86_64` paketlerini `https://methe.tech/gdp/download` adresinde hem `.deb` paketi hem de root yetkisi gerektirmeyen `install.sh` betikli `.tar.gz` arşivi olarak sunar:
+GDP, Linux `x86_64` paketlerini `https://mcp.methe.tech/gdp/indir` adresinde hem `.deb` paketi hem de root yetkisi gerektirmeyen `install.sh` betikli `.tar.gz` arşivi olarak sunar:
 
-1. `.tar.gz` arşivini açın ve `./install.sh` betiğini çalıştırın (veya Debian/Ubuntu sistemlerde `.deb` paketini kurun).
+1. `.tar.gz` arşivini açın ve `./install.sh` betiğini çalıştırın (veya Debian/Ubuntu sistemlerde `.deb` paketini kurun). `.deb` kurulumu paket yöneticisinin gerektirdiği yönetici yetkilerini isteyebilir; root gerektirmeyen yol arşiv yükleyicisidir.
 2. `install.sh`, ikili dosyaları `~/.local/opt/gdp` altına kurar (`GDP_INSTALL_DIR` ile değiştirilebilir), `gdp`, `gdp-node`, `gdp-control` ve `gdp-tray` bağlantılarını `~/.local/bin` içine oluşturur ve `~/.config/systemd/user/gdp-node.service` konumuna `0600` izinli kullanıcı düzeyi bir `systemd` servisi kaydeder.
 3. Servis asla root olarak çalışmaz; `NoNewPrivileges=yes`, `PrivateTmp=yes`, `ProtectSystem=full` (`/usr`, `/boot` ve `/etc` salt okunur kalırken `$HOME` altındaki onaylı depolarınıza yama uygulanmasına izin verir) ve `UMask=0077` sınırlarını zorunlu kılar, `Environment=` veya `ExecStart=` içinde hiçbir sır tutmaz.
 

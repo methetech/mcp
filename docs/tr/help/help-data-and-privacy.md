@@ -20,7 +20,7 @@ Geçici araç çağrısı yükleri ile bilinçli saklanan kayıtlar ayrıdır. G
 
 **Görsel araçları, yerel modeller, yerel uygulamalar ve geri bildirim.**
 
-- **`local_model` (`local.inference.v1`):** Çıkarımı doğrudan yerel bilgisayarınızda Ollama, LM Studio veya yerel OpenAI uyumlu sunucularda yürütür. Uzak istemciye ne döneceğini açık gizlilik modları belirler: `metadata_only` metin olmadan yalnızca çalışma istatistiklerini döndürür, `local_artifact` çıktıyı onaylı depo içine yazar, `remote_response` ise sınırlı model çıktısını çağırana iletir.
+- **`local_model` (`local.inference.v1`):** Çıkarımı doğrudan yerel bilgisayarınızda Ollama üzerinde yürütür. Uzak istemciye ne döneceğini açık gizlilik modları belirler: `metadata_only` metin olmadan yalnızca çalışma istatistiklerini döndürür, `local_artifact` çıktıyı onaylı depo içine yazar, `remote_response` ise sınırlı model çıktısını çağırana iletir.
 - **`local_app` (`local.app_bridge.v1`):** Yerel masaüstü uygulamalarını (örneğin Blender) **gizli değişkenleri temizlenmiş alt ortamla** başlatır (API anahtarları ve kimlik bilgisi ortam değişkenleri aktarılmaz), betiklerin onaylı depo dışına taşmaması için **`PathFence`** dosya hazırlığını zorunlu kılar ve canlı oturum RPC iletişimini dış ağ köprüsü olmadan yalnızca **`127.0.0.1` loopback** ile sınırlar.
 - **`feedback`:** Yalnızca kullanıcının açık talebiyle hata veya özellik bildirimi gönderir ve gönderim öncesinde otomatik gizli veri ile yerel dosya yolu maskelemesi uygular.
 - **Görsel araçları (`submit_image_asset` / `transform_image_asset`):** Yalnızca paylaşmayı kabul ettiğiniz görselleri uygun bir rotadan gönderin; inceleme kaydı oluşturmak, yerelde açıkça uygulanmadıkça diskteki depo dosyasını değiştirmez veya silmez.

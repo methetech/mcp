@@ -2,11 +2,15 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/kaynak/srm-engine/  
 > **İngilizce Sürüm:** [https://methe.tech/source/srm-engine/](../../en/source/source-srm-engine.md)  
-> **MCP `doc_id`:** `source-srm-engine` · **Koleksiyon:** `source` · **Güncelleme:** 2026-02-28
+> **MCP `doc_id`:** `source-srm-engine` · **Koleksiyon:** `source` · **Güncelleme:** 2026-12-28
 
-Mevcut bir görseli parçalayıp, PBR materyallerinden kamera ayarlarına kadar her detayını makine tarafından okunabilir bir XML şablonuna dökerek DALL-E, Flux ve Gemini gibi modellerde üretim sağlayan, açık kaynak kod depoları için geliştirilmiş yapay zeka sistem komutu.
+Uyumlu görsel girdi destekleyen bir modelden PBR materyalleri, kamera ve sahne düzenini XML biçiminde yorumlamasını isteyen yayınlanmış sistem istemi.
 
 ---
+
+## Kapsam, ölçüm ve lisans
+
+SRM Engine yayımlanmış ve kopyalanabilir XML odaklı bir görsel yorumlama istemidir. Yayımlanması genel bir açık kaynak lisansı izni anlamına gelmez. Kesin fiziksel ölçüm veya deterministik görsel üretim garantisi vermez. Yayının kullanım koşullarını inceleyin ve model tahminlerini bağımsız doğrulayın.
 
 ## Neden JSON Yerine XML?
 
@@ -14,15 +18,15 @@ Görsel üretici modeller genellikle ince detaylarda zorlanırlar. Sahneleri dü
 
 ## Fiziksel Tabanlı Render (PBR) Detayları
 
-Belirsiz talimatların her zaman beklenmedik sonuçlar doğurduğunu siz de fark etmişsinizdir. Sadece 'güzel bir gün batımı' demek yerine; 5500K renk sıcaklığı, 15 derece güneş açısı ve atmosferik sisin içinden geçen volumetrik ışınlar gibi kesin matematiksel değerler sunuyorum. SRM sadece manzarayı tarif etmiyor, onu teknik olarak tanımlıyor. Her bir yüzeye 3D malzeme özellikleri atıyorum. Işık kaynaklarının fiziğini, nesnelerin tam uzamsal koordinatlarını belirliyorum. Bu yaklaşım, ürettiğiniz çıktının platformdan bağımsız olarak her zaman tekrarlanabilir olmasını sağlıyor.
+5500K renk sıcaklığı veya güneş açısı gibi sayısal örnekler, sahneyi yapılandırılmış biçimde tarif etmeye yarar. SRM bu özellikleri istem şablonuna aktarır; tek bir görselden kesin ışık fiziği, lens veya koordinat ölçümü yapmaz. Modelin tahminlerini doğrulayın; sonuçlar model ve ayara göre değişebilir.
 
 ## Kalıcı Asistan veya Tersine Mühendislik
 
-Bu motoru iki ana şekilde kullanabilirsiniz. İsterseniz bir Custom GPT veya Gemini içine kalıcı sistem asistanı olarak entegre edip, her sohbetinizde varsayılan bir analizör olarak hazır tutabilirsiniz. İsterseniz de elinizdeki beğendiğiniz bir görseli sisteme vererek tersine mühendislik yapabilirsiniz. SRM Engine, verdiğiniz görselin optik lens tipinden yüzey aşınmalarına kadar görsel DNA'sını çıkaracak ve size DALL-E, Flux, Gemini ile anında kullanabileceğiniz platforma özel üretim komutlarını sunacaktır.
+İstemi uyumlu bir görsel girdi destekleyen asistana ekleyebilir veya bir görsele dayalı XML yorumu isteyebilirsiniz. Bu yorum lens ve malzeme gibi özelliklere ilişkin çıkarımları ve üretim komutu önerilerini içerebilir. Gerçek değerleri veya belirli bir modelde uyumluluğu garanti etmez.
 
 ## Tam Sistem Komutu
 
-Aşağıdaki prompt'u herhangi bir büyük dil modeline (ChatGPT, Gemini, Claude vb.) sistem komutu olarak yapıştırarak SRM Engine'i hemen kullanmaya başlayabilirsiniz.
+Aşağıdaki istemin kullanımını hedef modelin görsel girdi ve sistem talimatı desteğine göre değerlendirin. Aşağıdaki yayımlanmış istem değiştirilmemiştir.
 
 ```xml
 # System Prompt: Scene Reconstruction Manifest (SRM) Engine v1.0

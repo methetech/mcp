@@ -2,7 +2,7 @@
 
 > **Türkçe** · [English version → `README.md`](./README.md) · [`llms.txt`](./llms.txt) · [MIT Lisansı](./LICENSE)
 
-Bu depo, **[methe.tech](https://methe.tech/tr)** web sitesinin ve kimlik doğrulamasız **[Me the Tech Public Docs MCP Sunucusu](https://mcp.methe.tech/tr)**’nun (`https://mcp.methe.tech`) arkasındaki eksiksiz, kısaltılmamış ve sürümlenmiş iki dilli bilgi tabanıdır. Windows/macOS/Linux platform notlarıyla tüm Yardım Merkezi rehberleri, **88 GDP MCP aracının tam sözleşmesi**, **10 AI istemci entegrasyon rehberi**, detaylı fiyatlandırma ve sürüm geçmişi, tüm hizmet alanları ve **sitenin tamamındaki sayfa bazlı SSS’lerin %100’ü** canlıyı besleyen aynı kaynaktan deterministik olarak derlenir.
+Bu depo **[methe.tech](https://methe.tech/tr)** ve kimlik doğrulamasız **[Me the Tech Public Docs MCP Sunucusu](https://mcp.methe.tech)** ile ilişkili sürümlenmiş iki dilli kamusal bilgi tabanıdır. Yardım Merkezi, GDP araç sözleşmeleri, yapay zekâ entegrasyonları, fiyatlandırma, sürümler, hizmetler ve SSS'leri derler. Kapsam ve güncellik mevcut kamusal kaynak ve dağıtılan corpus ile karşılaştırılmalıdır.
 
 ---
 
@@ -10,8 +10,8 @@ Bu depo, **[methe.tech](https://methe.tech/tr)** web sitesinin ve kimlik doğrul
 
 | MCP Sunucusu | Uç Nokta (URL) | Kimlik Doğrulama | Amaç |
 | --- | --- | --- | --- |
-| **Me the Tech Public Docs MCP** *(bu depo)* | `https://mcp.methe.tech` | **Yok** (sıfır giriş, salt okunur) | 157 TR + 157 EN dokümanın tamamını ve yayınlanmış 142 MIT Feed v1.0.0 artefaktını herhangi bir yapay zekâ istemcisinden hesap açmadan sorgulamak. |
-| **Git Diff Patcher (GDP) Çalıştırma MCP’si** | `https://mcp.methe.tech/gdp/mcp` | **OAuth 2.1 / Hesap + Yerel GDP Node** | Yapay zekâ istemcilerini kendi bilgisayarınızdaki yetkili kod depolarına, Patch Doctor’a, çekirdek yalıtımlı terminale, eklentisiz yerel uygulamalara (Blender), yerel modellere ve onaylı Cloudflare/GCP/Azure bağlantılarına bağlamak. |
+| **Me the Tech Public Docs MCP** *(bu depo)* | `https://mcp.methe.tech` | **Yok** (sıfır giriş, salt okunur) | Bu depo anlık görüntüsü 227 TR + 227 EN belge ve 142 MIT Feed artefaktını indeksler; canlı eşleşmeyi dağıtım parmak iziyle doğrulayın. |
+| **Git Diff Patcher (GDP) Çalıştırma MCP’si** | `https://mcp.methe.tech/gdp/mcp` | **OAuth 2.1 / Hesap + Yerel GDP Node** | Yapay zekâ istemcilerini kendi bilgisayarınızdaki yetkili kod depolarına, Patch Doctor’a, çekirdek yalıtımlı terminale, tipli yerel uygulama araçlarına (Blender, Unity, Unreal, Godot), Ollama çıkarımına ve yetkili web/ticaret/bulut entegrasyonlarına bağlamak; hedef hazırlığı ve politika geçerlidir. |
 
 ---
 
@@ -51,23 +51,25 @@ curl -sS -X POST https://mcp.methe.tech \
 
 1. **`inspect_methetech`** — Kimlik, felsefe, ürünler (Feed v1.0.0 dahil), çift MCP mimarisi, hizmetler, ekip, kanonik EN/TR site haritası ve `topic: "catalog"` ile tüm koleksiyonlar + 142 Feed artefaktını listeleme.
 2. **`search_docs`** — Hızlı TR/EN + Feed çoklu sorgu araması (tek çağrıda `query` + 4 adede kadar `additional_queries` = 5 sorgu) ve tek turda arama + okuma için `include_top_docs` (0–3).
-3. **`read_docs`** — Tek çağrıda 1–6 dokümanı, belirli `#section_id` bölümlerini veya Feed v1.0.0 MIT artefaktlarını sınırlı karakter bütçesi ve kısmi hata toleransıyla toplu okur.
+3. **`read_docs`** — Tek çağrıda 1–6 dokümanı, belirli `section_id` bölümlerini veya Feed v1.0.0 MIT artefaktlarını sınırlı karakter bütçesi ve kısmi hata toleransıyla toplu okur.
+
+Arama, model tarafından üretilmiş yanıt değil sıralanmış kaynak adayları döndürür. Soru dilini seçin, ilgili kanıtı okuyun, doküman adresini ve tarihini belirtin; kamusal kaynak yetersizse açıkça söyleyin. Bölüm kimliği bir MCP erişim işaretçisidir; üretilen web sayfası başlığına karşılık gelmeyebilir.
 
 ---
 
-## Bu Depoda Neler Var? (157 TR + 157 EN + 142 Canlı Feed Artefaktı)
+## Bu Depoda Neler Var? (227 TR + 227 EN + 142 İndekslenmiş Feed Artefaktı)
 
 | Koleksiyon | Doküman (TR / EN) | Kapsam | Giriş Noktası |
 | --- | ---: | --- | --- |
-| **Yardım Merkezi** | 65 / 65 | Görev odaklı giriş dizini + Windows, macOS ve Linux platform notlu 64 rehber | [`docs/tr/help/help-getting-started-index.md`](./docs/tr/help/help-getting-started-index.md) |
-| **GDP Teknik Referans** | 13 / 13 | **88 araçlık tam GDP Tool Atlas**, iş akışı reçeteleri, 5 planlı fiyatlandırma matrisi, çapraz platform indirme, OAuth MCP sözleşmesi, 9 sürümlük tam değişiklik geçmişi | [`docs/tr/reference/gdp-tool-atlas-overview.md`](./docs/tr/reference/gdp-tool-atlas-overview.md) |
-| **GDP ile AI Ekosistemi** | 10 / 10 | OpenAI (ChatGPT, Codex), Anthropic (Claude, Claude Code), Google (Gemini, Antigravity) kurulum, köprü ve devir rehberleri | [`docs/tr/integrations/gdp-with-ecosystem.md`](./docs/tr/integrations/gdp-with-ecosystem.md) |
+| **Yardım Merkezi** | 99 / 99 | Görev odaklı giriş dizini + Windows, macOS ve Linux platform notlu 98 rehber | [`docs/tr/help/help-getting-started-index.md`](./docs/tr/help/help-getting-started-index.md) |
+| **GDP Teknik Referans** | 17 / 17 | **106 araçlık GDP Tool Atlas anlık görüntüsü**, iş akışı reçeteleri, 5 planlı fiyatlandırma matrisi, çapraz platform indirme, OAuth MCP sözleşmesi, belgelenmiş 9 sürüm kaydı | [`docs/tr/reference/gdp-tool-atlas-overview.md`](./docs/tr/reference/gdp-tool-atlas-overview.md) |
+| **GDP ile AI Ekosistemi** | 37 / 37 | AI istemcileri, bulut/web ve ticaret hizmetleri, yerel modeller, oyun motorları ve 3B araçlar; gerçek kapsam canlı bağlantıya bağlıdır | [`docs/tr/integrations/gdp-with-ecosystem.md`](./docs/tr/integrations/gdp-with-ecosystem.md) |
 | **Ürünler ve MCP Geçidi** | 6 / 6 | GDP, Feed v1.0.0, Ekobol, Akademik Analiz Platformu ve MCP Geçidi derin mimari + SSS’leri | [`docs/tr/products/products-catalog.md`](./docs/tr/products/products-catalog.md) |
-| **Hizmetler ve Ticaret** | 36 / 36 | Genel Bakış + 5 Alan Merkezi + Ticaret Merkezi + 29 uzman hizmet (her biri kendi sayfa SSS’si ile) | [`docs/tr/services/services-overview.md`](./docs/tr/services/services-overview.md) |
-| **Tüm Site Geneli SSS’ler** | 12 / 12 | 6 genel SSS kategorisi + **tüm 47 sayfa bazlı SSS paketi** + **tüm 10 AI entegrasyon SSS paketi** | [`docs/tr/faq/faq-gdp-platform.md`](./docs/tr/faq/faq-gdp-platform.md) |
+| **Hizmetler ve Ticaret** | 36 / 36 | Genel Bakış + 5 Alan Merkezi + Ticaret Merkezi + hizmet sayfaları ve mevcut sayfa SSS’leri | [`docs/tr/services/services-overview.md`](./docs/tr/services/services-overview.md) |
+| **Site Geneli SSS’ler** | 12 / 12 | 6 genel SSS kategorisi + **47 sayfa bazlı SSS paketi** + **37 ekosistem entegrasyon SSS paketi** | [`docs/tr/faq/faq-gdp-platform.md`](./docs/tr/faq/faq-gdp-platform.md) |
 | **Kimlik, Felsefe ve Ekip** | 3 / 3 | Me the Tech Hakkında, "Ben" Sizsiniz manifestosu, çekirdek ekip ve ekip SSS | [`docs/tr/overview/about-me-the-tech.md`](./docs/tr/overview/about-me-the-tech.md) |
-| **Blog, Kaynak, Vitrin ve Yasal** | 12 / 12 | Mühendislik yazıları, SRM Engine, Kaktüs Doktoru ve Minimalisfy vaka çalışmaları, Gizlilik/Koşullar/İade/Çerez | [`docs/tr/INDEX.md`](./docs/tr/INDEX.md) |
-| **Me the Tech Feed (v1.0.0)** | **142 MIT** *(MCP’de canlı)* | [`methetech/feed`](https://github.com/methetech/feed) ve [feed.methe.tech](https://feed.methe.tech/) üzerinde kanonik; `https://mcp.methe.tech` içinde `collection: "feed"` altında canlı sorgulanır | [`docs/tr/products/product-feed.md`](./docs/tr/products/product-feed.md) |
+| **Blog, Kaynak, Vitrin ve Yasal** | 17 / 17 | Mühendislik yazıları, SRM Engine, Kaktüs Doktoru ve Minimalisfy vaka çalışmaları, Gizlilik/Koşullar/İade/Çerez | [`docs/tr/INDEX.md`](./docs/tr/INDEX.md) |
+| **Me the Tech Feed (v1.0.0)** | **142 MIT** *(bu anlık görüntüde indekslenmiş)* | [`methetech/feed`](https://github.com/methetech/feed) ve [feed.methe.tech](https://feed.methe.tech/) üzerinde kanonik; burada `collection: "feed"` altında indekslenir; dağıtılan korpusu ayrıca doğrulayın | [`docs/tr/products/product-feed.md`](./docs/tr/products/product-feed.md) |
 
 ---
 
@@ -78,4 +80,5 @@ curl -sS -X POST https://mcp.methe.tech \
 - **GDP Teknik Platformu:** [mcp.methe.tech/tr/gdp](https://mcp.methe.tech/tr/gdp) · [İndir](https://mcp.methe.tech/gdp/indir) · [Fiyatlandırma](https://mcp.methe.tech/gdp/fiyatlandirma) · [Sürüm Notları](https://mcp.methe.tech/gdp/surum-notlari) · [AI Ekosistemi](https://mcp.methe.tech/gdp/ile)
 - **GDP Web Çalışma Alanı:** [gdp.methe.tech](https://gdp.methe.tech/)
 - **Me the Tech Feed:** [feed.methe.tech](https://feed.methe.tech/) · [github.com/methetech/feed](https://github.com/methetech/feed)
-- **Korpus Parmak İzi:** [`MANIFEST.json`](./MANIFEST.json) (`cc99c226575ffeeb...`) · **İletişim:** [methe.tech/iletisim](https://methe.tech/iletisim/) · [@me_the_tech](https://x.com/me_the_tech)
+- **Halka açık Antigravity eklentisi (MIT):** [github.com/methetech/gdp-agy](https://github.com/methetech/gdp-agy) · Kurulum: `agy plugin install https://github.com/methetech/gdp-agy`. Bağımsız entegrasyondur; Google onayı ima edilmez.
+- **Korpus Parmak İzi:** [`MANIFEST.json`](./MANIFEST.json) (`9b9745daefa6b6b1...`) · **İletişim:** [methe.tech/iletisim](https://methe.tech/iletisim/) · [@me_the_tech](https://x.com/me_the_tech)

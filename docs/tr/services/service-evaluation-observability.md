@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yapay-zeka-guvenilirligi-ve-degerlendirme/  
 > **İngilizce Sürüm:** [https://methe.tech/services/ai-operations-control/ai-reliability-evaluation/](../../en/services/service-evaluation-observability.md)  
-> **MCP `doc_id`:** `service-evaluation-observability` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-evaluation-observability` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Yapay zeka ve ajan sistemlerinin gerçekte ne yaptığını görev düzeyinde değerlendirme, trace, regresyon kontrolü, hata tekrarı ve üretim kanıtıyla ölçün.
 
@@ -63,17 +63,26 @@ Değerlendirme belirsizliği azaltır; evrensel doğruluk kanıtlamaz. Metrikler
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: gdp_backed_available — Uygun kapsamda GDP destekli teslimat mümkün.
+- Hizmet düzeyi: flagship
+- Çalışma aşamaları: operate, prove, optimize
+- Ürün varlıkları (kapsama bağlı): GDP
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Otomatik değerlendirme testleri, LangSmith/Langfuse uyumu vs Git tabanlı CI testleri ve kararsız yargıç skorlarını önleme hakkında sorular.
 
 ### Deterministik olmayan yapay zeka sistemlerini güvenilir biçimde nasıl test ediyorsunuz?
 
-Deterministik kontrolleri (şema geçerliliği, araç parametreleri, yasaklı eylemler, gecikme ve token sınırları) kürasyonlu referans veri setleri üzerindeki ölçüt değerlendirmeleriyle birleştirip her değişiklikte otomatik koşuyoruz.
+Deterministik kontrolleri temsili vakalardaki rubrik temelli değerlendirmeyle birleştirin. Uygun değişiklik kapılarını ve regresyon ölçütlerini seçip gerçek sonuçları saklayın; geçen testler yalnızca değerlendirilen vakaları kapsar.
 
 ### LangSmith, Langfuse veya Braintrust gibi araçlarla mı çalışıyorsunuz yoksa kurum içi test çatısı mı kuruyorsunuz?
 
-Her ikisini de destekliyoruz. Halihazırda Langfuse, LangSmith veya OpenTelemetry kullanan ekipler mevcut panellerini korur; dışa veri çıkarmak istemeyen ekiplere Git tabanlı CI değerlendirme koşucuları ve kendi barındırdıkları izleme kayıtları kuruyoruz.
+Çalışma mevcut gözlem altyapısına entegre olabilir veya self-hosted bir değerlendirme düzeneği kapsamlandırabilir. Gerçek uygulamada uyumluluk, iz kaydı, model çağrıları ve veri çıkışını doğrulayın; yerelde barındırma üçüncü tarafa sıfır veri aktarımını kanıtlamaz.
 
 ### CI/CD hattında yanlış alarm üreten tutarsız LLM-as-a-judge puanlarını nasıl önlüyorsunuz?
 

@@ -1,22 +1,23 @@
-# Antigravity ile GDP — Ajan Destekli IDE ve CLI Kontrol Düzlemi
+# GDP ile Antigravity — Ajan Destekli IDE ve CLI Kontrol Düzlemi
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/google/antigravity  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/google/antigravity](../../en/integrations/gdp-with-antigravity.md)  
 > **MCP `doc_id`:** `gdp-with-antigravity` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
 
-Antigravity IDE ve CLI iş akışlarını çoklu düğüm yönlendirmesi, süreklilik checkpoint’leri, Patch Doctor kanıtı ve sağlayıcılar arası devir için GDP MCP kontrol düzlemiyle birleştirin.
+GDP Antigravity eklentisini GitHub’dan kurun. OAuth ile bağlanın; görev sürekliliği, Agora koordinasyonu, çoklu düğüm yönlendirmesi ve doğrulanabilir Git yayınıyla çalışın.
 
 ---
 
-**Doğal IDE/CLI · Yönetilen MCP** — Antigravity IDE ve CLI’ı ortak süreklilik, çoklu düğüm yönlendirmesi, Agora çalışma alanı koordinasyonu ve doğrulanabilir Git yayınıyla güçlendirin.
+**GitHub eklentisi · Yönetilen MCP** — Antigravity IDE ve CLI’ı görev sürekliliği, Agora çalışma alanı koordinasyonu ve doğrulanabilir Git yayınıyla birleştirmek için Me the Tech’in bağımsız GDP eklentisini GitHub’dan kurun.
 
 ## Teknik Bağlantı Özeti
 
 - **Yön:** Çift Yönlü · Doğal MCP Eklentisi + external_agent Çalışma Zamanı
 - **Kanal:** `https://mcp.methe.tech/gdp/mcp ↔ GDP Desktop`
-- **Kimlik Doğrulama:** OAuth 2.1 + GDP Kontrol Düzlemi
+- **Kimlik Doğrulama:** OAuth 2.0 (PKCE) + GDP hesabı
 - **Yerel Yetki:** Yerel Git yetkisi, Agora kapsam kayıtları ve kanıt fişleri
 - **Anahtar GDP Araçları:** `inspect_task_context`, `checkpoint_context`, `inspect_workspace_chronicle`, `prove_patch`, `request_git_publication`
+- **GitHub’da eklentiyi açın:** https://github.com/methetech/gdp-agy (Me the Tech tarafından GitHub’da herkese açık olarak yayımlanır. Bağımsız bir entegrasyondur; Google tarafından onaylanmış veya desteklenmiş değildir.)
 
 ## Nasıl Çalışır?
 
@@ -38,21 +39,25 @@ Uzun Antigravity oturumlarını GDP’ye kaydedin; ChatGPT, Codex, Claude veya y
 
 ## Adım Adım Kurulum
 
-### 1. Makinenizde GDP Desktop’ı çalıştırın
+### 1. GitHub’dan kurun
 
-Hem yerel hem uzak düğümlerin keşfedilebilmesi için hedef depolarınız Inspect’te onaylı biçimde GDP Desktop’ı çevrimiçi tutun.
+Antigravity CLI (agy) kuruluysa aşağıdaki komutla Git Diff Patcher eklentisini doğrudan herkese açık depodan kurun.
 
-### 2. Antigravity’de GDP MCP’yi bağlayın
+```text
+agy plugin install https://github.com/methetech/gdp-agy
+```
 
-Antigravity MCP sunucularına https://mcp.methe.tech/gdp/mcp adresini ekleyin (veya GDP eklentisini kurun) ve tarayıcı OAuth adımını tamamlayın.
+### 2. GDP hesabınıza giriş yapın
+
+İstendiğinde ya da /plugin veya /mcp üzerinden Sign in / Authenticate seçeneğini açın ve tarayıcınızda OAuth 2.0 (PKCE) işlemini tamamlayın. Eklenti, yönetilen GDP MCP uç noktasına bağlanır.
 
 ```text
 https://mcp.methe.tech/gdp/mcp
 ```
 
-### 3. Her devir öncesinde checkpoint alın
+### 3. Oturum açın ve erişimi doğrulayın
 
-Bağlam sıkıştırma veya Codex/Claude geçişlerinde doğrulanmış kanıtı kaybetmemek için önemli aşamalarda checkpoint_context kullanın.
+Antigravity CLI, App, IDE veya Remote Agents’ta bir sohbet başlatın. Demoyu keşfedin ya da yetkili cihaz ve çalışma alanlarınızı bulun. Gerçek depo işlemleri için bağlı GDP Desktop veya GDP Node ve yerel izin gerekir.
 
 ## Örnek Başlangıç İstemleri
 
@@ -71,7 +76,7 @@ Bağlam sıkıştırma veya Codex/Claude geçişlerinde doğrulanmış kanıtı 
 
 ## Yerel Güvenlik ve Yetki Sınırları
 
-- GDP, Antigravity’nin doğal editör hızının yerini almadan süreklilik, kanıt ve çoklu düğüm koordinasyonu sağlar.
+- Antigravity kendi editör ve terminal araçlarını kullanmaya devam eder. GDP ortak görev sürekliliği, kanıt ve çoklu düğüm yönlendirmesi ekler.
 - İlgisiz yerel değişiklikler korunur; Git yayını açık onayla yapılır.
 - GDP üzerinden yönlendirilen harici Antigravity oturumları yerel politikaya ve Acil Durdurma’ya uyar.
 
@@ -87,7 +92,7 @@ Antigravity hızlı yerel ajan düzenlemesi ve terminal yürütmesi sunarken; GD
 
 ### Antigravity’yi GDP’ye nasıl bağlarım?
 
-Antigravity MCP sunucularına https://mcp.methe.tech/gdp/mcp adresini ekleyin (veya GDP eklentisini etkinleştirin), tarayıcı OAuth oturumunu tamamlayın ve onaylı depolarınızla GDP Desktop’ı açık tutun.
+Halka açık GDP eklentisini agy plugin install https://github.com/methetech/gdp-agy ile kurup tarayıcıda OAuth (PKCE) yetkilendirmesini tamamlayın. Elle MCP kurulumu için https://mcp.methe.tech/gdp/mcp kullanılır. Hesaba bağlı süreklilik çevrimiçi cihaz olmadan çalışabilir; yerel depo işlemleri için yetkili çevrimiçi GDP Desktop veya GDP Node ve yerel politika izni gerekir.
 
 ### Antigravity kapsamlı işlere başlamadan önce neden inspect_task_context çağırmalıdır?
 

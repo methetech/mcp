@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/buradan-baslayin/  
 > **İngilizce Sürüm:** [https://methe.tech/services/start-here/](../../en/services/service-ai-autonomous-systems-readiness.md)  
-> **MCP `doc_id`:** `service-ai-autonomous-systems-readiness` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-ai-autonomous-systems-readiness` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Yapay zeka veya otonom sistem kararı vermeden önce iş akışlarını, veriyi, yetkiyi, değerlendirmeyi ve mimariyi haritalayın.
 
@@ -65,6 +65,14 @@ Hukuki danışmanlık, düzenleyici sertifikasyon, yasal denetim, siber güvenli
 
 İyileştirmeye çalıştığınız iş akışını, sistemi veya sonucu getirebilirsiniz. Eksik bir başlangıç resminden somut bir mühendislik yolu çıkarabilirim.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: entry
+- Çalışma aşamaları: build, connect, operate, prove, optimize
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Hazırlık çalışmasında nelerin incelendiği, doğrudan pilota atlamaktan farkı ve sonunda hangi somut çıktıları aldığınız.
@@ -79,7 +87,7 @@ Doğrudan POC aşamasına atlamak çoğu zaman kirli verilere ve sınırsız ara
 
 ### Yapay Zeka ve Otonom Sistemlere Hazırlık çalışması genellikle ne kadar sürer?
 
-Odaklı bir hazırlık çalışması çoğunlukla bir ila iki hafta sürer. Aylarca süren soyut sunumlar yerine mevcut sistem incelemesi, iş akışı haritalama ve teknik görüşmelerle doğrudan uygulanabilir bir mühendislik planı teslim edilir.
+Süre; iş akışı sayısına, sistem erişimine, veri kalitesine ve ilgili kişilerin müsaitliğine bağlıdır. İnceleme kapsamı, teslimatlar ve takvim önce kararlaştırılır; garantili bir veya iki haftalık süre yoktur.
 
 ### İnceleme sonucunda aslında yapay zeka ajanına ihtiyacımız olmadığı ortaya çıkarsa ne olur?
 
@@ -99,4 +107,4 @@ Hayır. Teslim edilen yol haritası tek başına kullanılabilir durumdadır. Pl
 
 ### Bu aşamada ekibimizden kimlerin katılımı gerekir?
 
-Genellikle günlük işin nerede tıkandığını bilen bir operasyon sorumlusu ile mevcut sistemleri, veri sahipliğini ve güvenlik kısıtlarını bilen bir teknik sorumlu çalışmayı verimli yürütmek için yeterlidir.
+Operasyon ve teknik sorumluları belirleyin; iş akışına ve veri sınırlarına göre ek veri, güvenlik veya karar sorumluları gerekebilir.

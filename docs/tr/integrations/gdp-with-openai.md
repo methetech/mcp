@@ -1,4 +1,4 @@
-# OpenAI ile GDP — ChatGPT ve Codex için Yerel Kontrol
+# GDP ile OpenAI — ChatGPT ve Codex için Yerel Kontrol
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/openai  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/openai](../../en/integrations/gdp-with-openai.md)  
@@ -18,19 +18,19 @@ Resmî ChatGPT Eklentisi, Yönetilen MCP ve Yerel Codex Çalışma Zamanı
 - Yönetilen OAuth MCP
 - Yerel Codex Köprüsü
 
-## Neden GDP ile Kullanılır?
+## Bir yamayı yayına hazırlayın
 
-### ChatGPT’de Doğrudan Erişim
+### Kapsamı ChatGPT’de belirleyin
 
-Yerel dosya sisteminizi internete açmadan canlı ChatGPT eklentisi veya özel MCP sunucusu üzerinden bağlanın.
+Onaylı depoyu inceleyin. Etkilenen dosyaları ve doğrulama için gereken testleri GDP’ye kaydedin.
 
-### Disiplinli Codex Döngüleri
+### Yamayı Codex’te test edin
 
-Codex’i onaylı depolar içinde tutun; Patch Doctor onarımı, sınırlı testler ve ayrı Git yayın kapılarıyla ilerleyin.
+Göreve Codex’te devam edin, GDP’de değişiklikleri inceleyin ve etkilenen dosyalar için testleri çalıştırın.
 
-### Tek Sağlayıcıya Kilitlenmeme
+### Yayımlanacak dosyaları seçin
 
-ChatGPT veya Codex’te görevin ortasında GDP checkpoint’i kaydedin; Claude, Claude Code, Gemini veya Antigravity’de kaldığınız yerden devam edin.
+Test sonuçlarını inceleyin. Git yayını istemeden önce dosyaları ve hedef dalı seçin.
 
 ## ChatGPT ↔ Codex Köprüsü
 
@@ -39,6 +39,11 @@ ChatGPT veya Codex’te görevin ortasında GDP checkpoint’i kaydedin; Claude,
 - **ChatGPT:** Planlama, analiz ve uzak inceleme (`gdp-with-chatgpt`)
 - **GDP Desktop ve Süreklilik:** `checkpoint_context`, `doctor_patch`, `prove_patch`
 - **Codex:** Yerel dal düzenleme ve test koşumu (`gdp-with-codex`)
+
+## Ürün ve Araç Sayfaları
+
+- **ChatGPT** (`gdp-with-chatgpt`): Canlı ChatGPT eklentisi veya özel MCP ile bağlanıp depoları inceleyin, doğrulanmış yamalar hazırlayın ve görev devredin. — https://mcp.methe.tech/gdp/ile/openai/chatgpt
+- **Codex** (`gdp-with-codex`): Codex’i GDP MCP’ye bağlayın veya yerel Codex oturumlarını Patch Doctor ve kanıt akışıyla GDP Desktop’tan koordine edin. — https://mcp.methe.tech/gdp/ile/openai/codex
 
 > GDP, Me the Tech tarafından geliştirilen bağımsız bir üründür; OpenAI ile bağlantılı değildir ve OpenAI tarafından desteklenmez. OpenAI, ChatGPT ve Codex ilgili sahiplerinin ticari markalarıdır.
 

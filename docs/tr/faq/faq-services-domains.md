@@ -4,7 +4,7 @@
 > **İngilizce Sürüm:** [https://methe.tech/services/](../../en/faq/faq-services-domains.md)  
 > **MCP `doc_id`:** `faq-services-domains` · **Koleksiyon:** `faq` · **Güncelleme:** 2026-12-26
 
-46 adet sayfa bazlı yanıtlanmış soru (7 kaynak bölüm).
+47 adet sayfa bazlı yanıtlanmış soru (7 kaynak bölüm).
 
 ---
 
@@ -26,23 +26,27 @@ Kuralların, hesaplamaların veya API akışlarının öngörülebilir olduğu h
 
 ### Mevcut ERP, CRM, veritabanı ve bulut altyapımızla entegre çalışabilir misiniz?
 
-Evet. Çoğu çalışmada mevcut sistemlerinize tip-güvenli API, webhook, MCP sunucusu veya kontrollü işçi sınırlarıyla bağlanıyoruz; Google Cloud, Cloudflare, AWS, Azure veya kurum içi sunucularla uyumlu mimariler kuruyoruz.
+Evet. Mevcut sistemlere desteklenen API, webhook, MCP veya kontrollü işçilerle entegrasyon kapsamlandırılabilir. Sağlayıcı, arayüz, izinler ve ortam çalışma bazında doğrulanır; katalog hazır kurulu bağlantıların listesi değildir.
 
 ### Keşiften canlıya geçişe kadar tipik bir proje süresi nasıldır?
 
-Hazırlık değerlendirmesi genellikle 1 ila 2 hafta, odaklı bir pilot veya entegrasyon 2 ila 6 hafta sürer; çok katmanlı platform modernizasyonları ise her aşamada doğrulanabilir çıktı veren 2 haftalık teslim dilimleriyle ilerler.
+Hazırlık, odaklı pilot ve aşamalı platform değişiklikleri ayrı kapsamlardır. İnceleme işini, erişim bağımlılıklarını, teslim adımlarını, kabul kanıtını ve takvimi yazılı olarak belirleyin; katalog genelinde sabit süre taahhüdü yoktur.
 
 ### Proje bittiğinde kaynak kodu ve altyapı sahipliği tamamen bize mi geçer?
 
-Evet. Projeniz için geliştirilen özel yazılım, promptlar, değerlendirme testleri, MCP sunucuları ve yayın betikleri tedarikçi kilidi olmadan tamamen kendi kod depolarınızda teslim edilir.
+Depo erişimi, kaynak kodu teslimi, altyapı mülkiyeti, yeniden kullanılabilir varlıklar, üçüncü taraf lisansları ve devir proje kapsamında kararlaştırılır. Her bileşenin otomatik devrini veya sınırsız kullanım hakkını varsaymayın.
 
 ### Danışmanlık ve geliştirme projelerinde fiyatlandırma nasıl yapılır?
 
-Teknik fizibiliteyi netleştiren ilk 60 dakikalık keşif görüşmesi ücretsizdir. Danışmanlık saatlik, geliştirme projeleri ise teslim kriterleri önceden yazılı olarak belirlenen aşamalı kapsamlar üzerinden fiyatlandırılır.
+Başlamadan önce üzerinde anlaşılan kapsam ve özel teklif isteyin. Danışmanlık ve aşamalı geliştirme ayrı ayrı fiyatlandırılabilir. Eski randevu akışı kaldırıldı; web sitesi veya eski sepet tutarı ücretsiz görüşme ya da proje teklifi oluşturmaz.
+
+### Online randevu veya genel proje ödemesi yapabilir miyim?
+
+Online danışmanlık randevusu kaldırıldı. Görüşme ve teklif için İletişim sayfasından ulaşın; genel proje ödeme yolu manuel teklif içindir. https://methe.tech/yardim/gdp/proje-baslatma-ve-destek-iletisimi/
 
 ### Canlıya geçiş sonrasında bakım ve güvenilirlik desteği veriyor musunuz?
 
-Evet. Her proje canlıya geçiş sonrası hata düzeltme ve devir desteği içerir; canlı yapay zeka sistemleri çalıştıran ekipler değerlendirme testleri ve model güncellemeleri için Yönetilen Ajan Operasyonları ile devam edebilir.
+Stabilizasyon, devir, sürekli bakım, yanıt saatleri ve sorumluluklar yazılı kapsamda tanımlanır. Yönetilen Ajan Operasyonları seçili çalışmalar için ayrı bir hizmettir; otomatik destek veya sınırsız çalışma süresi taahhüdü değildir.
 
 ## Ürün ve Yazılım Mühendisliği
 
@@ -58,7 +62,7 @@ Mevcut ürününüze canlı yapay zeka özellikleri bağlamak için Uygulamalı 
 
 ### Me the Tech neden ağır SPA mimarileri yerine sıkça statik-öncelikli Astro ve kenar mimarisini tercih eder?
 
-Ağır istemci JavaScript uygulamaları mobil hızı ve SEO taramasını zorlaştırır. Statik-öncelikli Astro ile Cloudflare Workers API katmanını birleştirmek anında HTML yanıtı, yüksek Core Web Vitals skorları ve yalnızca gereken yerlerde çalışan hafif etkileşim sağlar.
+Uygun olduğunda statik öncelikli ve kenar sunumu istemci yükünü azaltıp taranabilir HTML sunabilir. Gerçek rotaları ve etkileşim performansını belirlenen hedefe göre ölçün; hiçbir çatı tek başına anında sunum, sıralama veya Core Web Vitals garantisi değildir.
 
 ### Ürün içi yapay zeka özelliklerinin hızlı, kararlı ve düşük maliyetli kalmasını nasıl sağlıyorsunuz?
 
@@ -90,7 +94,7 @@ Girdiler ve kurallar sabit olduğunda klasik deterministik kod her zaman daha h�
 
 ### Otonom sistemler tamamen insan onayı olmadan mı çalışır?
 
-Kesinlikle kör biçimde değil. Canlı ajan sistemleri kademeli yetki uygular: düşük riskli okuma ve taslak adımları otomatik ilerlerken finansal, müşteriye dönük veya kritik yazma adımları denetim kayıtlı insan onayında durur.
+Yalnızca yetenek var diye varsayılan olarak hayır. Etkin çalışma zamanı politikası yetkili okuma/taslak, önceden onaylı sınırlı işlem ve açık onay gerektiren işlemleri ayırır. Yürütme iddiasından önce kesin hedefi, onayı ve sonucu doğrulayın.
 
 ### API desteği olmayan eski yazılımlar veya tedarikçi portalları otomatize edilebilir mi?
 
@@ -122,7 +126,7 @@ Hiçbir erişim mimarisi tek başına sıfır olasılıksal hata garantisi verme
 
 ### Erişim sistemleri mevcut kullanıcı, departman veya müşteri yetki sınırlarımızı korur mu?
 
-Evet. Rol ve kiracı yetkileri belge meta verisiyle birlikte dizinlenir ve parçalar modele ulaşmadan önce doğrudan sorgu katmanında uygulanır; asla sadece prompt ricasına bırakılmaz.
+Erişim sistemi kısıtlı parçaları döndürmeden önce geçerli kullanıcı ve kiracı izinlerini model dışında uygulamalıdır. Yetki, önbellek ve reddedilen durumları gerçek korpus ve indekslerde doğrulayın; istem erişim kontrolü değildir.
 
 ### Doküman ve erişim hatları Türkçe ve İngilizce iş belgelerini sorunsuz işler mi?
 
@@ -150,7 +154,7 @@ Ajanlar gerçek araçları çağırırken kuyruklama, kilit (lease), korumalı a
 
 ### Yapay zeka içermeyen standart web ve kenar altyapı projeleri de üstleniyor musunuz?
 
-Evet. Uygulama ve Web Altyapısı kapsamında Cloudflare Workers/Pages, API geçitleri, PostgreSQL/D1 mimarisi, önbellekleme, güvenlik başlıkları ve tekrarlanabilir yayın hatları kuruyoruz.
+Evet, Uygulama ve Web Altyapısı yapay zeka olmadan kapsamlandırılabilir. Uygun olduğunda kenar işlem, veritabanı, önbellek ve tekrarlanabilir dağıtım kullanılabilir. Barındırma uyumluluğu, işletim gereksinimleri ve geri dönüş açıkça doğrulanır.
 
 ### Bağlı entegrasyonlarda API anahtarları ve yetki bilgileri nasıl korunur?
 
@@ -174,7 +178,7 @@ Evet. Çoğu çalışma, mevcut bir sistemde yükselen API faturaları, sessiz k
 
 ### Bir prompt veya model değişikliğinin sistemi gerçekten iyileştirdiğini nasıl kanıtlıyorsunuz?
 
-Gerçek iş verilerinden oluşturulmuş referans setleri üzerinde doğruluk, şema uyumu, gecikme ve işlem başı maliyeti her yayından önce otomatik kıyaslayan regresyon paketleri kuruyoruz.
+Uygun deterministik kontroller, rubrik değerlendirmesi ve temsili vakaları belirleyin; yayın öncesi başlangıç ve aday davranışını karşılaştırıp gerçek sonuçları inceleyin. Geçen test paketi kendi vakaları için kanıttır, evrensel model iyileşmesi değildir.
 
 ### AI FinOps ve model yönlendirme kaliteyi düşürmeden API maliyetini nasıl azaltır?
 
@@ -190,7 +194,7 @@ Me the Tech Ticaret Çözümleri, Shopify/ikas/WooCommerce karşılaştırması,
 
 ### Me the Tech Ticaret Çözümleri klasik bir hazır şablon e-ticaret ajansından nasıl ayrılır?
 
-Hazır şablon ajansları mağaza temasının üzerine birbiriyle çakışan eklentiler yığar. Me the Tech katalog verisi, stok mutabakatı, ödeme güvenilirliği, pazaryeri API bağlantıları, teknik SEO ve geçiş süreçlerini tek veri sözleşmesiyle mühendislik düzeyinde kurar.
+Ticaret Çözümleri platform, ödeme, katalog ve stok, kanal entegrasyonu, SEO ve geçiş için ayrı kapsamlandırılabilen altı mühendislik hizmetini birleştirir; sabit bir mağaza paketi değildir.
 
 ### Özel Ticaret Mühendisliği; Shopify, ikas, Ticimax veya WooCommerce altyapılarıyla nasıl kıyaslanır?
 
@@ -202,20 +206,20 @@ Evet. Altı ticaret hizmetinin her biri en yüksek sürtünme yaratan tek katman
 
 ### Hangi pazaryerleri, ERP sistemleri ve ödeme geçitleriyle entegrasyon kuruyorsunuz?
 
-Trendyol, Hepsiburada, Google/Meta ürün beslemeleri, ERP/muhasebe sistemleri (Logo, Paraşüt veya özel SQL/API uçları) ile iyzico, PayTR ve Stripe gibi ödeme geçitlerine tekrar-güvenli (idempotent) webhook ve kuyruk mimarisiyle entegrasyon kuruyoruz.
+Trendyol, Hepsiburada, ürün beslemeleri, ERP/muhasebe platformları ve iyzico, PayTR veya Stripe gibi ödeme sağlayıcıları olası entegrasyon hedefleridir. Taahhütten önce güncel API, üye işyeri hesabı, izin, bölge ve ticari sözleşme doğrulanır; evrensel hazır bağlantı listesi vaat edilmez.
 
 ### E-ticaret platform geçişinde organik SEO trafiğini ve canlı siparişleri nasıl koruyorsunuz?
 
-Canlıya dokunmadan önce tüm eski URL envanterini donduruyor, birebir kalıcı 301 yönlendirme haritasını otomatik test ediyor, hazırlık ortamında Product/Offer yapısal verisi ile Core Web Vitals ölçümlerini doğrulayıp geri alınabilir aşamalarla geçiş yapıyoruz.
+Erişilebilir eski URL envanterini çıkarın, yönlendirme ve yapısal veriyi test edin, sipariş ve müşteri durumunu mutabık kılın; aşamalı geçiş ve geri dönüş ölçütlerini kararlaştırın. SEO sıralaması, satış ve kesintisiz çalışma garanti edilmez.
 
 ### İndirim ve kampanya dönemlerindeki ani trafik artışlarında mağaza hızını nasıl koruyorsunuz?
 
-Kenar önbellekli katalog ve ürün sayfalarını izole ödeme ve atomik stok rezervasyon API katmanından ayırarak kampanya yoğunluğunun mağazayı yavaşlatmasını veya aşırı satış yaratmasını önlüyoruz.
+Uygun olduğunda önbelleklenebilir gezinmeyi işlemsel ödeme ve stok operasyonlarından ayırın; temsili yük altında kapasiteyi, stok mutabakatını ve hata davranışını doğrulayın. Bu riskleri azaltır ancak kesintisiz çalışma veya aşırı satışın kesin önlenmesi garantisi değildir.
 
 ### Ekobol ile Me the Tech Ticaret Çözümleri arasında nasıl bir ilişki vardır?
 
-Ekobol, otonom çoklu pazaryeri operasyonları için geliştirdiğimiz kendi Ar-Ge ürünümüzdür. Ekobol tarafında kanıtlanan stok mutabakatı, net marj ve katalog otomasyonu desenleri bugün özel Ticaret Çözümleri projelerimize doğrudan yansır.
+Ekobol otonom çoklu pazaryeri operasyonları için gelişimi süren bir Ar-Ge ürünüdür. Kamusal hizmet kataloğunda bazı ticaret hizmetleri için isteğe bağlı ürün varlığıdır; önkoşul veya üretim entegrasyonlarının yayımlandığına kanıt değildir.
 
 ### E-ticaret kataloglarını Google yanında yapay zeka arama motorları (GEO) için de optimize ediyor musunuz?
 
-Evet. Temiz sunucu/statik HTML, doğru Product/Offer/Breadcrumb/FAQ yapısal verisi, varyantlarda disiplinli kanonik kuralları ve düşük TTFB ile kataloğunuz hem Google hem yapay zeka alışveriş asistanları tarafından net okunur.
+Yapılandırılmış ürün verisi, doğru kanonikler, sunucu taraflı HTML ve performans kontrolleri makine keşfini iyileştirebilir. Arama indeksleme, öneri, sıralama ve yapay zeka yanıtlarında görünürlük dış sistemlere bağlıdır ve garanti edilmez.

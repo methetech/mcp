@@ -24,8 +24,8 @@ Erişim ön ayarları ve araç bazlı anahtarlarla ChatGPT, Claude, Gemini ve ye
 İki ana kontrolün altında **Ayarlar → MCP Araçları**, canlı katalogdaki her yeteneği kategori etiketi (`core`, `repo`, `patch`, `checks`, `git`, `agents`, `apps`, `ai`) ve salt okunur işaretiyle listeler:
 
 - **Temel yönelim araçları açık kalır:** `inspect_server`, `inspect_authority` ve `list_repos` gibi temel inceleme araçları, yapay zekâ istemcilerinin tahmin yürütmek yerine gerçek sınırları okuyabilmesi için etkin tutulur.
-- **Bir aracı açmak yerel politikayı atlatmaz:** `request_git_publication`, `local_app`, `local_model` veya `submit_suggested_checks` araçlarını açmak yalnızca şemayı görünür kılar; gerçek yürütme yine çalışma alanı onayını, yol çitini, Acil Duraklatmayı, Engellenen Komutları ve depo bazlı otomasyon izinlerini zorunlu kılar.
-- **Güncellemesiz barındırılan genişleme:** `local.app_bridge.v1` tabanlı `local_app` gibi yetenekler barındırılan MCP kataloğunda yaşadığı için yeni desteklenen yerel uygulama profilleri Windows MSIX, macOS veya Linux paketini yeniden kurmadan bu katalogda görünür.
+- **Bir aracı açmak yerel politikayı atlatmaz:** `request_git_publication`, `local_model`, `run_local_app_script` veya `submit_suggested_checks` araçlarını açmak şemayı görünür kılar; yürütme yine çalışma alanı onayını, yol çitini, Acil Duraklatmayı, Engellenen Komutları ve geçerli depo bazlı otomasyon izinlerini zorunlu kılar.
+- **Barındırılan katalog genişlemesi:** Güncel yerel uygulama ailesi `inspect_local_app`, `manage_local_app_session`, `manage_local_app_assets`, `run_local_app_script` (`local.app_bridge.v1`); `local_app` ilan edilmeyen eski uyumluluk adıdır. Katalog değişikliği masaüstü güncellemesi gerektirmeyebilir; gerçek yürütme kurulu düğümün yeteneğine, uygulamaya ve yerel politikaya bağlıdır.
 
 > Bir ön ayarı veya tekil araç anahtarını değiştirdikten sonra **Apply Changes** düğmesine bastığınızda filtre anında güncellenir; bazı yapay zekâ istemcileri araç listesini önbellekte tuttuğundan yeni bir sohbet başlatmanız veya bağlayıcıyı yenilemeniz gerekebilir.
 

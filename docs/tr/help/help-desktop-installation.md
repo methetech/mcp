@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-desktopu-windowsta-kurmak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/install-gdp-desktop-on-windows/](../../en/help/help-desktop-installation.md)  
-> **MCP `doc_id`:** `help-desktop-installation` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop-installation` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
 
 GDP; Windows (Microsoft Store MSIX), macOS Apple Silicon (.dmg, .tar.gz, install.sh) ve Linux x86_64 (.deb, .tar.gz, install.sh) için yerel paketler sunar. Cihazınızda gerçekten kurulu olan sürümü her zaman doğrulayın.
 
@@ -31,7 +31,10 @@ Küçük web yükleyicisi resmî Store MSIX paketinin kurulumunu başlatır; pak
 **macOS (Apple Silicon) ve Linux (x86_64):** İndirme sayfasındaki SHA-256 doğrulamalı tek satırlık yükleyiciyi çalıştırın:
 
 ~~~bash
-curl -fsSL https://methe.tech/gdp/downloads/install.sh | sh
+# macOS (Apple Silicon)
+curl -fsSL https://methe.tech/gdp/downloads/macos/install.sh | bash
+# Linux (x86_64)
+curl -fsSL https://methe.tech/gdp/downloads/linux/install.sh | bash
 ~~~
 
 Alternatif olarak doğrudan İndirme sayfasından resmî `.dmg` (macOS), `.deb` (Debian/Ubuntu) veya `.tar.gz` arşivini indirebilirsiniz. Doğrudan `.dmg` paketi App Store noter onaylı değil ad-hoc imzalı olduğundan elle sürüklemede macOS Gatekeeper ilk açılışta onay isteyebilir; doğrulamalı `install.sh` betiği kurulum ve doğrulamayı sorunsuz tamamlar. Doğrulanmamış kaynaklardan paket kurmayın ve beklenmedik bir uyarıyı atlamak için sistem güvenlik kontrollerini kapatmayın.

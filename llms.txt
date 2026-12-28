@@ -1,6 +1,6 @@
 # Me the Tech — Open Knowledge Base & Public Docs MCP
 
-> Official, versioned bilingual (EN + TR) documentation mirror behind https://methe.tech, https://mcp.methe.tech, and https://feed.methe.tech.
+> Versioned bilingual (EN + TR) public knowledge corpus associated with https://methe.tech, https://mcp.methe.tech, and https://feed.methe.tech.
 
 ## Live MCP Endpoints
 - Public Docs & Knowledge MCP (zero-auth, read-only): https://mcp.methe.tech
@@ -8,15 +8,15 @@
 
 ## Public Docs MCP Tools (3 read-only tools)
 - inspect_methetech: Identity, philosophy, products, dual-MCP architecture, services, team, site map, and catalog browsing (topic="catalog").
-- search_docs: Bilingual EN/TR + Feed multi-query search (up to 5 queries/call) with optional 1-roundtrip inline reading (include_top_docs=0..3).
+- search_docs: Bilingual EN/TR + Feed relevance-ranked natural-question/keyword search (up to 5 queries/call), with optional inline reading (include_top_docs=0..3). Search scores are ranking signals, not confidence or generated answers; use read_docs to verify evidence, cite the document URL and acknowledge insufficient sources.
 - read_docs: Batch-read 1–6 documents, exact #section_id slices, or Feed v1.0.0 MIT artifacts with partial-failure resilience.
 
 ## Corpus Totals
-- English documentation: 157 documents (docs/en/INDEX.md)
-- Turkish documentation: 157 documents (docs/tr/INDEX.md)
-- GDP Tool Atlas: 88 structured tools across 8 families
-- Page & Ecosystem FAQs: 47 page FAQ suites + 10 AI integration FAQ suites + 6 general FAQ categories
-- Me the Tech Feed (canonical at https://github.com/methetech/feed): 142 released MIT v1.0.0 artifacts indexed live at https://mcp.methe.tech
+- English documentation: 227 documents (docs/en/INDEX.md)
+- Turkish documentation: 227 documents (docs/tr/INDEX.md)
+- GDP Tool Atlas: 106 structured tools across 12 families
+- Page & Ecosystem FAQs: 47 page FAQ suites + 37 ecosystem integration FAQ suites + 6 general FAQ categories
+- Me the Tech Feed (canonical at https://github.com/methetech/feed): 142 released MIT v1.0.0 artifacts included in the public MCP corpus for https://mcp.methe.tech
 
 ## Key Entry Points
 - English README: README.md
@@ -26,7 +26,7 @@
 - GDP Tool Atlas: docs/en/reference/gdp-tool-atlas-overview.md
 - GDP Pricing & Plans: docs/en/reference/gdp-pricing.md
 - GDP Download (Win/macOS/Linux): docs/en/reference/gdp-download.md
-- GDP × AI Ecosystem (OpenAI, Anthropic, Google): docs/en/integrations/gdp-with-ecosystem.md
+- GDP ecosystem integrations (AI, cloud, web, commerce, local applications): docs/en/integrations/gdp-with-ecosystem.md
 - Complete Platform FAQs: docs/en/faq/faq-gdp-platform.md
 - Complete Integration FAQs: docs/en/faq/faq-gdp-integrations.md
-- Corpus Manifest: MANIFEST.json (sha256: cc99c226575ffeeb52063e7f194df2f1f37679c3fd035047eefff24cd0facc7b)
+- Corpus Manifest: MANIFEST.json (sha256: 9b9745daefa6b6b175e8a7fb0237a624226161a6b6a286c1c65b814dc73b4fed)

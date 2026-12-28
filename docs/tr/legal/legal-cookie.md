@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/cerez-politikasi/  
 > **İngilizce Sürüm:** [https://methe.tech/cookie-policy/](../../en/legal/legal-cookie.md)  
-> **MCP `doc_id`:** `legal-cookie` · **Koleksiyon:** `legal` · **Güncelleme:** 2026-02-19
+> **MCP `doc_id`:** `legal-cookie` · **Koleksiyon:** `legal` · **Güncelleme:** 2026-12-28
 
 Çerez ve tarayıcı depolama tercihleri sizin kontrolünüzde.
 
@@ -10,7 +10,7 @@
 
 ## Kısa Versiyon
 
-Bu site çerezlerin yanında localStorage, sessionStorage, güvenlik mekanizmaları ve isteğe bağlı çerezsiz analitik kullanabilir. Zorunlu olmayan tercihler ve analitik ilk ziyarette kapalıdır; Kabul Et, Reddet veya Tercihler seçenekleriyle karar verebilir ve kararınızı daha sonra Gizlilik Tercihleri düğmesinden değiştirebilirsiniz. Ayrıntılar için [Gizlilik Politikası](https://methe.tech/gizlilik-politikasi)'na bakabilirsiniz.
+Bu site çerezlerin yanında localStorage, sessionStorage, güvenlik mekanizmaları ve isteğe bağlı çerezsiz analitik kullanabilir. İsteğe bağlı tercihler ve analitik yalnızca izin verdiğinizde etkinleşir. **Anladım ve kabul ediyorum** her iki kategoriyi de açar. **Seçenekler** panelinde yalnızca zorunlu çerezlerle devam edebilir veya hangi isteğe bağlı kategorilere izin vereceğinizi belirleyebilirsiniz. Ayrıntılar [Gizlilik Politikası](https://methe.tech/gizlilik-politikasi) sayfasındadır.
 
 ## Çerez Nedir?
 
@@ -53,10 +53,10 @@ Bu felsefe çerezlerin ötesine geçer. Tüm platform, korunacak en iyi verinin 
 
 ## Çerezlerinizi Yönetmek
 
-Kontrol sizdedir. İlk ziyarette Kabul Et, Reddet veya Tercihler seçeneklerini kullanabilir; daha sonra Gizlilik Tercihleri kontrolünden seçiminizi değiştirebilirsiniz. Tarayıcı ayarlarınızdan depolamayı ayrıca silebilirsiniz.
+**Seçenekler** panelinde tüm kategorileri kabul edebilir, yalnızca zorunlu çerezlere izin verebilir veya kendi tercihlerinizi kaydedebilirsiniz. Seçiminizi daha sonra sitenin alt menüsündeki **Gizlilik tercihleri** düğmesinden değiştirebilirsiniz. Tarayıcı ayarlarınızdan depolamayı ayrıca silebilirsiniz.
 
 - Çoğu tarayıcı, Ayarlar > Gizlilik veya Ayarlar > Çerezler bölümünden çerezleri görüntülemenize, yönetmenize ve silmenize olanak tanır.
-- Çerezleri temizlemek sizi oturumdan çıkarır ve dil tercihinizi sıfırlar, ancak hepsi bu. Sunucu tarafında hiçbir veri kaybolmaz.
+- Tarayıcı çerezlerini veya site depolamasını temizlemek oturumu kapatabilir ve cihazda saklanan tercihleri, taslakları veya misafir sepetini kaldırabilir. Bu işlem sunucudaki hesap verilerinin silinmesi değildir. İsteğe bağlı kategorileri sitenin altındaki Gizlilik tercihleri bölümünden de yönetebilirsiniz.
 - Tercih ederseniz belirli çerezleri engellemek için tarayıcı uzantıları veya gizlilik araçları da kullanabilirsiniz.
 
 ## Bu Politikadaki Değişiklikler

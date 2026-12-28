@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/bilgi-veri-sistemleri/dokuman-ve-dil-zekasi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/knowledge-data/document-language-intelligence/](../../en/services/service-document-language-intelligence.md)  
-> **MCP `doc_id`:** `service-document-language-intelligence` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-document-language-intelligence` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Metin, doküman ve dil yoğun iş akışlarını aranabilir, yapılandırılmış ve incelenebilir bilgi sistemlerine dönüştürün.
 
@@ -62,6 +62,14 @@ Dil modelleri yorumlamaya yardımcı olabilir, ancak sözleşme, sağlık kaydı
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: specialization
+- Çalışma aşamaları: build, connect, prove
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
 
 ## Sıkça Sorulan Sorular
 

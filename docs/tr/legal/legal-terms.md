@@ -67,7 +67,7 @@ Hizmeti zarar verebilecek, devre dışı bırakabilecek, aşırı yükleyebilece
 Ücretli hizmetler ve ürünler için aşağıdaki koşullar geçerlidir.
 
 - Tüm fiyatlar ürün veya hizmet sayfasında belirtilen para biriminde listelenir. Uygulanabilir vergiler gösterilen fiyata dahil olabilir veya konum ve uygulanabilir hukuka göre ödeme sağlayıcısı tarafından hesaplanabilir; ödeme onayından önce gösterilen toplam tutar esas alınır.
-- GDP Cloud ödeme adımı ve yinelenen abonelik ödemeleri Lemon Squeezy'nin barındırılan ödeme altyapısı üzerinden işlenir. Tam kredi kartı bilgilerinizi Me the Tech sunucularında saklamıyorum.
+- GDP Cloud ödeme adımı ve yinelenen abonelik ödemeleri, etkin yapılandırma ve abonelik kanalına göre Lemon Squeezy veya Creem gibi desteklenen sağlayıcıların barındırılan ödeme altyapısı üzerinden işlenir. Tam kredi kartı bilgilerinizi Me the Tech sunucularında saklamıyorum.
 - Abonelik veya yinelenen hizmetler için, siz iptal edene kadar kararlaştırılan aralıklarla faturalandırılırsınız.
 - Uygun bir GDP Cloud aboneliğinin ödeme yöntemini yönetebilir, mevcut faturalandırma belgelerini görüntüleyebilir ve aboneliği profilinizdeki faturalandırma yönetimi işlemi üzerinden açılan sağlayıcı müşteri portalından iptal edebilirsiniz.
 - İptal, gelecekteki yenilemeleri durdurur. Ödeme sağlayıcısı, satın alma koşulları veya zorunlu hukuk aksini gerektirmedikçe erişim ödenmiş faturalandırma dönemi sonuna kadar devam eder ve kullanılmayan süre otomatik olarak iade edilmez.

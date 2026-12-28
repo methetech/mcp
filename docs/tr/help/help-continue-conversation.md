@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/uzun-konusmaya-yeni-sohbette-devam-etme/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/continue-a-long-conversation/](../../en/help/help-continue-conversation.md)  
-> **MCP `doc_id`:** `help-continue-conversation` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-07
+> **MCP `doc_id`:** `help-continue-conversation` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
 
 Devir notu yeni sohbetin kaldığınız yerden başlamasına yardımcı olur. Hâlâ geçerli olan bilgileri güncel depodan ve sonuçlardan kontrol edin.
 
@@ -38,4 +38,6 @@ Kaydedilmiş bağlam bilgi taşır, yürütme yetkisi taşımaz. Kimlik bilgiler
 
 Kayıtlı görevi ancak istenen sonucun doğrulanmasından sonra tamamlandı olarak işaretleyin. Sohbetin bitmesi veya tamamlanma kaydı tek başına işin başarıyla sonuçlandığının kanıtı değildir.
 
-> **Yüzey:** `cross-surface` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07
+`complete_context` aracını yalnızca istenen sonuç doğrulandıktan sonra, kesin Lane ve Task kimliği ile mevcut, eşleşen checkpoint kimliği kullanarak çağırın. Kaydedilmiş durumun değişmesi yürütme veya tamamlanma kanıtı değildir.
+
+> **Yüzey:** `cross-surface` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-28

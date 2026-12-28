@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/otonom-sistemler/akilli-is-akisi-otomasyonu/  
 > **İngilizce Sürüm:** [https://methe.tech/services/autonomous-systems/intelligent-workflow-automation/](../../en/services/service-intelligent-workflow-automation.md)  
-> **MCP `doc_id`:** `service-intelligent-workflow-automation` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-intelligent-workflow-automation` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Tekrarlayan operasyonel işleri, akışın gerçekten ihtiyaç duyduğu karmaşıklığa göre API, olay, betik, kural, tarayıcı eylemi veya ajanlarla otomatikleştirin.
 
@@ -63,6 +63,14 @@ Otomasyonun sonucu iş yükü hacmine, kaynak sistemlerin davranışına, istisn
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: standard — Standart proje kapsamı; GDP zorunlu değildir.
+- Hizmet düzeyi: specialization
+- Çalışma aşamaları: build, connect, operate, optimize
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Deterministik entegrasyon ve hedefli yapay zeka otomasyonu, Zapier/Make/n8n geçiş eşiği ve mükerrer işlem koruması hakkında sorular.
@@ -77,7 +85,7 @@ Kodsuz araçlar düşük hacimli basit bağlantılarda pratiktir. Karmaşık dal
 
 ### Harici bir API akış ortasında zaman aşımına uğradığında çift fatura, e-posta veya CRM kaydı oluşmasını nasıl önlüyorsunuz?
 
-Veri değiştiren her adım deterministik idempotency anahtarları, kalıcı durum işaretleri ve güvenli tekrar kuyruklarıyla çalışır; ağ kesintisi sonrası yeniden deneme mükerrer tahsilat veya mesaj üretmez.
+Hedef desteklediğinde idempotency anahtarları, kalıcı durum, mutabakat ve belirgin hata kuyrukları kullanın. Zaman aşımı tamamlanmış etkiyi gizleyebilir; ödeme, fatura, mesaj veya başka bir değişikliğin tekrarından önce dış durumu doğrulayın.
 
 ### Otomasyon belirsiz veya istisnai bir kayıtla karşılaştığında ne olur?
 
@@ -89,4 +97,4 @@ Sipariş ve fatura mutabakatı, belge alımı, katalog normalizasyonu, destek ta
 
 ### Canlıya alındıktan sonra otomasyonların sağlığını nasıl takip ederiz?
 
-Her iş akışı hata kuyruğu, yapılandırılmış çalışma günlükleri, şema sapması uyarıları ve net teknik dokümantasyonla teslim edilir.
+Uygun günlük, istisna kuyruğu, uyarı, dokümantasyon ve bakım sahipliğini teslim kapsamında kararlaştırın. Canlı sonrası izleme ve yanıt saatleri açık işletim anlaşması gerektirir.

@@ -2,9 +2,9 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/sss/#services  
 > **İngilizce Sürüm:** [https://methe.tech/faq/#services](../../en/faq/faq-services.md)  
-> **MCP `doc_id`:** `faq-services` · **Koleksiyon:** `faq` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `faq-services` · **Koleksiyon:** `faq` · **Güncelleme:** 2026-12-28
 
-4 yanıtlanmış soru: Hizmetler ve Süreç.
+7 yanıtlanmış soru: Hizmetler ve Süreç.
 
 ---
 
@@ -22,4 +22,16 @@ Teknoloji seçimi marka ezberine değil iş yüküne göre yapılır. Sık kulla
 
 ## Mevcut sistemlerimle entegrasyon mümkün mü?
 
-Evet, entegrasyon odaklı bir yaklaşım benimsiyorum. CRM, ERP, e-ticaret platformları, pazaryerleri ve özel kurumsal yazılımlarla REST API, GraphQL, webhook ve MCP tabanlı mimariler üzerinden entegrasyon kuruyor; çalışan iş akışlarınızı bozmadan otomasyon ve yapay zeka yetenekleri ekliyorum.
+CRM, ERP, ticaret platformları, pazaryerleri ve kurumsal yazılımlar etrafında uygun API, webhook veya MCP ile entegrasyon kapsamlandırılabilir. Hizmet, desteklenen arayüzler, izinler, sağlayıcı sınırları ve operasyonel kabul doğrulanmalıdır; belirli bir hazır bağlantı veya kesintisiz sonuç garanti edilmez.
+
+## Online danışmanlık randevusu alabilir miyim?
+
+Online danışmanlık randevusu kaldırıldı. İletişim veya Hazırlık hizmetinden başlayıp kapsamı ve görüşmeyi doğrudan kararlaştırın. Eski randevu yolları ve sepet kayıtları saat ayırmaz. [Rehberi okuyun](https://methe.tech/yardim/gdp/proje-baslatma-ve-destek-iletisimi/).
+
+## Güncel hizmet portföyü nasıl düzenleniyor?
+
+Beş alan 22 yatay hizmeti kapsar: Ürün ve Yazılım, Otonom Sistemler, Bilgi ve Veri, Altyapı ve Entegrasyon, YZ Operasyonları ve Kontrol. Ticaret altı çözüm hizmeti ekler; YZ ve Otonom Sistemler Hazırlığı tek başlangıç çalışmasıdır. Uygunluk, kapsamı belirlenen veya seçili çalışmalar içindir. https://methe.tech/hizmetler/ adresinden başlayıp yazılı kapsamı doğrulayın.
+
+## Listelenen ticaret yetenekleri hazır entegrasyonlar mı?
+
+Hayır. Ticaret platformu mühendisliği, ödeme ve ödeme adımı, katalog/stok/sipariş otomasyonu, pazaryeri kanalları, SEO/performans ve geçiş/modernizasyon altı kapsamlı hizmettir; hazır kurulu bağlantı listesi değildir. Her çalışma sağlayıcı API'lerini, erişimi, muhasebeyi, hata yönetimini ve kabulü doğrular; Ekobol bazı kapsamlarda isteğe bağlı AR-GE ürün varlığıdır.

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/altyapi-entegrasyon/mcp-arac-ve-api-entegrasyonu/  
 > **İngilizce Sürüm:** [https://methe.tech/services/infrastructure-integration/mcp-tool-api-integration/](../../en/services/service-mcp-tool-api-integration.md)  
-> **MCP `doc_id`:** `service-mcp-tool-api-integration` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-mcp-tool-api-integration` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Yapay zeka sistemlerini açık araç şemaları, API'ler, MCP yüzeyleri, kimlik doğrulama ve kontrollü eylem sınırlarıyla gerçek yeteneklere bağlayın.
 
@@ -62,6 +62,15 @@ Bir aracın bağlanması her çağıranın tüm yetenekleri kullanabileceği anl
 ## Başlangıç
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
+
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: gdp_backed_available — Uygun kapsamda GDP destekli teslimat mümkün.
+- Hizmet düzeyi: flagship
+- Çalışma aşamaları: connect, operate, prove
+- Ürün varlıkları (kapsama bağlı): GDP
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
 
 ## Sıkça Sorulan Sorular
 

@@ -41,7 +41,7 @@ Ajanlar gerçek araçları çağırırken kuyruklama, kilit (lease), korumalı a
 
 ### Yapay zeka içermeyen standart web ve kenar altyapı projeleri de üstleniyor musunuz?
 
-Evet. Uygulama ve Web Altyapısı kapsamında Cloudflare Workers/Pages, API geçitleri, PostgreSQL/D1 mimarisi, önbellekleme, güvenlik başlıkları ve tekrarlanabilir yayın hatları kuruyoruz.
+Evet, Uygulama ve Web Altyapısı yapay zeka olmadan kapsamlandırılabilir. Uygun olduğunda kenar işlem, veritabanı, önbellek ve tekrarlanabilir dağıtım kullanılabilir. Barındırma uyumluluğu, işletim gereksinimleri ve geri dönüş açıkça doğrulanır.
 
 ### Bağlı entegrasyonlarda API anahtarları ve yetki bilgileri nasıl korunur?
 

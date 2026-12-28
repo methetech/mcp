@@ -2,11 +2,15 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/blogum/antigravity-ipuclari/  
 > **İngilizce Sürüm:** [https://methe.tech/blog/antigravity-tips/](../../en/blog/blog-antigravity-tips.md)  
-> **MCP `doc_id`:** `blog-antigravity-tips` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-03-06
+> **MCP `doc_id`:** `blog-antigravity-tips` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-12-28
 
 GPU başlatma argümanlarından settings.json optimizasyonuna, yapay zeka etkileşim sanatından çoklu model kota yönetimine kadar Antigravity'den maksimum verim almanın yolları.
 
 ---
+
+## Bu yazının tarihi ve güncel GDP bağlantısı
+
+Bu, Şubat–Mart 2026 döneminden bir saha yazısıdır; 28 Aralık 2026 incelemesinde Google'ın güncel model adları, kotaları, fiyatları, menüleri veya IDE davranışları doğrulanmadı. Aşağıdaki sürüme bağlı ayrıntıları güncel talimat veya kapasite garantisi olarak kullanmayın. Sağlayıcı izinlerini, kota ve güvenlik sınırlarını koruyun. GDP'nin bağımsız MIT lisanslı Antigravity eklentisi [GitHub](https://github.com/methetech/gdp-agy) üzerinden yayımlanır; yönetilen OAuth MCP uç noktası `https://mcp.methe.tech/gdp/mcp` kullanır. Barındırılan GDP hizmeti ayrı ve Google onayı ima edilmez. Güncel ürün yönergeleri için [Yardım](https://methe.tech/yardim/) bölümüne bakın.
 
 ## Giriş: Yapay Zeka Çağında Hız Sınırlarını Aşmak
 
@@ -14,23 +18,13 @@ Yapay zeka modelleriyle kodlama ve tasarım yaparken karşılaşılan en büyük
 
 ## GPU Optimizasyonu ile Takılmalara Son
 
-Google Antigravity gibi ağır electron/chromium tabanlı arayüzler, varsayılan ayarlarında genellikle sistemi yormamak adına muhafazakar davranır. Arayüzün yavaşlamasını engellemek ve işlemci (CPU) üzerindeki yükü hafifletmek için grafik birimini (GPU) tam kapasiteyle devreye sokmamız gerekir.
-
-Uygulamanın başlatma argümanlarına şu komutları ekleyerek donanım ivmelendirmesini zorlayabilirsiniz:
-`--disable-gpu-driver-bug-workarounds --ignore-gpu-blacklist --enable-gpu-rasterization`
-
-Bu kodları sisteminize şu şekilde entegre edebilirsiniz:
-
-- **Windows Kullanıcıları:** Antigravity kısayolunuza sağ tıklayıp "Özellikler" e girin. "Hedef" (Target) satırının en sonuna bir boşluk bırakarak bu argümanları yapıştırın.
-- **Mac/Linux Kullanıcıları:** Terminal üzerinden uygulamayı başlatırken veya `.desktop` dosyalarındaki `Exec=` satırında bu parametreleri çalıştırılabilir dosyanın ardına ekleyin.
-
-Bu üç parametre sırasıyla; ekran kartı sürücünüzün gereksiz 'güvenli mod' frenlerini iptal eder, ekran kartınız kara listede olsa bile donanım hızlandırmayı zorlar ve arayüz çizim yükünü (pixel painting) tamamen ekran kartına aktarır. Windows sistemlerde arayüz akıcılığını inanılmaz derecede artırdığı yaşanmış bir gerçektir.
+Grafik performansı sürücüye, donanıma ve IDE sürümüne bağlıdır. Önce güncel desteklenen ayarları ve sürücüleri kontrol edin; arayüz gecikmesi ile model/bağlantı gecikmesini ayrı ölçün. Eski yazıda önerilen zorlayıcı Chromium başlatma bayrakları desteklenen varsayılanları, sürücü korumalarını ve cihaz uyumluluğunu aşabileceğinden güncel bir kurulum talimatı olarak verilmez.
 
 ## Arayüz Kontrolü ve Optimizasyon Ayarları
 
 Sistemin RAM tüketimi arttığında veya ekran yırtılmaları yaşamaya başladığınızda uygulamayı tamamen kapatıp açmak yerine, geliştirici komut paletini kullanarak sistemi saniyeler içinde tazeleyebilirsiniz. `CTRL(⌘) + Shift + P` kısayolu ile paleti açıp `Developer: Reload Window` komutunu çalıştırmak, sadece RAM'i boşaltmakla kalmaz, takılı kalan donuk işlemleri de zorla sonlandırarak ekranı ilk anki akıcılığına kavuşturur.
 
-Bunun yanında, Antigravity'nin beyni olan `settings.json` dosyası (`.gemini/` klasörü içinde bulunur) projenizin kaderini belirler. Yapay zekanın `node_modules` gibi devasa paket klasörlerini okuyup indekslemesini engellemek veya ekran kartını yoracak gereksiz görsel eklentileri kapatmak zorundasınız. Bu dosyadaki gereksiz tarama işlemlerini `false` olarak işaretlemek, token israfını ve bekleme sürelerini yarı yarıya indirecektir.
+IDE'nin desteklediği ayarları kullanarak gereksiz indekslemeyi sınırlandırmayı değerlendirin. Ayar dosyasının konumu ve seçenekleri sürüme bağlıdır; değişiklikleri yedekleyip ölçün ve doğrulanmamış performans oranlarını garanti saymayın.
 
 ## Yapay Zeka ile Etkileşim Sanatı
 

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/agentops-ve-yapay-zeka-kontrol-duzlemi/  
 > **İngilizce Sürüm:** [https://methe.tech/services/ai-operations-control/agentops-control-plane/](../../en/services/service-agentops-control-plane.md)  
-> **MCP `doc_id`:** `service-agentops-control-plane` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `service-agentops-control-plane` · **Koleksiyon:** `services` · **Güncelleme:** 2026-12-28
 
 Dağınık otomasyon yerine açık registry, yönlendirme, politika, kuyruk, kurtarma, kanıt ve durum kontrolleriyle ajan sistemlerini işletin.
 
@@ -63,6 +63,15 @@ Kontrol düzlemi çalıştırmayı koordine eder ve gözlemler. Karşı sistem i
 
 İlk adım iş akışını, mevcut sistemi, kısıtları ve kabul kriterlerini netleştirmektir. Doğru hizmet sınırı henüz belli değilse [Yapay Zeka ve Otonom Sistemlere Hazırlık](https://methe.tech/hizmetler/buradan-baslayin/) çalışmasıyla başlanabilir.
 
+## Çalışma ve teslimat kapsamı
+
+- Uygunluk: available_now — Kapsamı belirlenen çalışmalar için açık; talep, kabul değildir.
+- Teslimat: gdp_backed_available — Uygun kapsamda GDP destekli teslimat mümkün.
+- Hizmet düzeyi: flagship
+- Çalışma aşamaları: connect, operate, prove, optimize
+- Ürün varlıkları (kapsama bağlı): GDP
+Bu etiketler kurulu yazılım veya kesin ticari taahhüt değildir. Kabul, izinler ve teslimatlar yazılı kapsamla belirlenir.
+
 ## Sıkça Sorulan Sorular
 
 Canlı ajan kontrol düzlemi, hazır LLM geçit araçlarından farkı, güvenli kapanma (fail-closed) davranışı ve acil müdahale hakkında sorular.
@@ -81,11 +90,11 @@ Evet. Araç çağrılarını ve yetki kurallarını ortak bir geçit ve politika
 
 ### Kontrol düzleminin kendisinde ağ kesintisi veya bağımlılık arızası olursa ajanlar ne yapar?
 
-Politika doğrulaması erişilemez olduğunda kritik yazma eylemleri varsayılan olarak kapalı konumda (fail-closed) durur; önceden onaylı salt okunur yollar ise kontrollü biçimde operatör uyarısıyla ilerler.
+Yetki doğrulanamadığında politika hassasiyetli değişikliklerin kapalı kalmasını tasarlayın. Yetkili salt okunur davranış, uyarı ve kurtarma gerçek dağıtıma bağlıdır; güvenmeden önce hata yollarını test edin.
 
 ### Canlı bir kontrol düzleminde hangi acil müdahale mekanizmaları bulunur?
 
-Araç bazlı anlık kapatma anahtarları, hız ve bütçe devre kesicileri, anında politika sıkılaştırma, sürüm geri alma ve kuyruk/aktif işlem görünürlüğü yer alır.
+Olası kontroller sınırlı kuyruk, politika sıkılaştırma, işlem iptali, bütçe sınırı ve doğrulanmış kurtarmadır. Her kontrolün erişilebilirliği, kapsamı ve etkisi dağıtımda gösterilmelidir; iptal geri alma değildir.
 
 ### Bu hizmet Git Diff Patcher (GDP) ile nasıl ilişkilidir?
 
