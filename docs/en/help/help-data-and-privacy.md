@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/gdp-data-flow-and-privacy/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-veri-akisi-ve-gizlilik/](../../tr/help/help-data-and-privacy.md)  
-> **MCP `doc_id`:** `help-data-and-privacy` · **Collection:** `help` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-data-and-privacy` · **Collection:** `help` · **Updated:** 2026-12-28
 
 GDP executes repository, local-model, and local-app work on your computer. Account-linked MCP and GDP Web sessions transmit selected workspace data under explicit privacy and redaction rules.
 
@@ -21,7 +21,7 @@ Transient tool-call payloads and intentionally saved records are distinct. Once 
 **Image tools, local models, local apps, and feedback.**
 
 - **`local_model` (`local.inference.v1`):** Runs inference directly on your local machine against Ollama. Explicit privacy modes control what returns to the remote client: `metadata_only` returns run stats without prompt/response text, `local_artifact` writes the output inside the approved repository, and `remote_response` returns the bounded model output to the caller.
-- **`local_app` (`local.app_bridge.v1`):** Launches local desktop tools (such as Blender) with a **secret-stripped child environment** (API keys and credential environment variables are withheld), enforces **`PathFence`** workspace staging so scripts cannot escape the approved repository, and restricts live session RPC strictly to **`127.0.0.1` loopback** with no external network bridge.
+- **Local app tools (`inspect_local_app`, `manage_local_app_session`, `manage_local_app_assets`, `run_local_app_script` over `local.app_bridge.v1`):** Launch local desktop tools (such as Blender, Unity, Unreal Engine, or Godot) with a **secret-stripped child environment** (API keys and credential environment variables are withheld), enforce **`PathFence`** workspace staging so scripts cannot escape the approved repository, and restrict live session RPC strictly to **`127.0.0.1` loopback** with no external network bridge.
 - **`feedback`:** Only sends user-initiated diagnostic or feature reports, and automatically runs secret and local-path redaction before submission.
 - **Image tools (`submit_image_asset` / `transform_image_asset`):** Only share images you intend to transmit over an eligible route; staging a review item never modifies or deletes the repository file on disk until explicitly applied locally.
 
@@ -36,4 +36,4 @@ Transient tool-call payloads and intentionally saved records are distinct. Once 
 - Before sharing screenshots, redact account emails, local usernames/paths, terminal output, and private source code where appropriate.
 - Keep credentials, `.env` secrets, and private keys out of prompts, checkpoints, and exports.
 
-> **Surface:** `cross-surface` · **Category:** `reference` · **Source Reviewed:** 2026-12-07
+> **Surface:** `cross-surface` · **Category:** `reference` · **Source Reviewed:** 2026-12-28

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-repository-arac-referansi/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/gdp-repository-tool-reference/](../../en/help/help-repository-tool-reference.md)  
-> **MCP `doc_id`:** `help-repository-tool-reference` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-repository-tool-reference` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
 
 Kullanılabilir araçlar bağlantınıza, yerel GDP düğümünüzün yeteneklerine ve seçili çalışma alanına göre değişir. Her zaman o oturumda keşfedilen canlı araç listesini esas alın.
 
@@ -22,7 +22,7 @@ Kullanılabilir araçlar bağlantınıza, yerel GDP düğümünüzün yetenekler
 
 Güncel `gdp-capability/1` düğümleri ilan edilip etkinleştirildiğinde isteğe bağlı yerel araçlar da sunabilir:
 - **`local_model` (`local.inference.v1`):** uygulanmış adaptör yerel Ollama modellerini keşfeder ve politika denetimli tek turlu çıkarım sağlar (`metadata_only`, `local_artifact`, `remote_response`); diğer motorlar doğrulanmış adaptörler değildir.
-- **Güncel yerel uygulama araçları (`local.app_bridge.v1`):** `inspect_local_app`, `manage_local_app_session`, `manage_local_app_assets`, `run_local_app_script`. Önce inceleyin; oturum, varlık/kayıt/derleme ve betik işlemleri ayrı politika denetimli sözleşmelere sahiptir. Eski `local_app` adı ilan edilmeyen uyumluluk takma adıdır.
+- **Yerel uygulama araçları (`local.app_bridge.v1`):** `inspect_local_app`, `manage_local_app_session`, `manage_local_app_assets` ve `run_local_app_script`; güvenli yürütülebilir keşfi, PathFence dosya hazırlığı, sınırlı headless/GUI yürütme ve yalnızca `127.0.0.1` loopback RPC üzerinden eklentisiz masaüstü/motor uygulamalarına (Blender, Unity, Unreal Engine, Godot) bağlanır. Önce inceleyin; oturum, varlık/kayıt/derleme ve betik işlemleri ayrı politika denetimli sözleşmelere sahiptir.
 - **`feedback`:** kullanıcının açık isteğiyle gizli verileri maskelenmiş hata raporu veya özellik talebi göndermesini sağlar (kullanıcı talebi olmadan kendiliğinden çağrılmaz).
 
 ## Seçili çalışma alanının etkin politikasını kontrol edin
@@ -43,4 +43,4 @@ Hazır olma kontrolü için `probe_git_publication_admission`, açık `commit`, 
 
 Yerel bir istek göndermeden önce güncel seçimi `get_selected_gdp_node` ile doğrulayın; cihaz, depo veya istemci oturumu değiştiğinde tekrar kontrol edin. `compile_invocation_plan` araçları çağırmadan en fazla 12 önerilen çağrının statik ön denetimini yapar; `execute_plan` ise bağımsız olarak sunulan bir ila sekiz salt okunur işlemi sınırlı bir grupta yürütür. Toplu bir çıktıya güvenmeden önce `all_ok`, `requested_output_complete` ve kısmi kaynak işaretlerini inceleyin—statik doğrulama yerel onayın veya yürütme sonrası kanıtın yerini tutmaz.
 
-> **Yüzey:** `cross-surface` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-07
+> **Yüzey:** `cross-surface` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-28

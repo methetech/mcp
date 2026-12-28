@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/auto-terminal-guveni-ve-run-all-anlamak/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/understand-auto-terminal-trust-and-run-all/](../../en/help/help-auto-terminal-trust.md)  
-> **MCP `doc_id`:** `help-auto-terminal-trust` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-auto-terminal-trust` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
 
 Manual, Assisted, Scoped Autopilot ve Hold My Beer; Windows, macOS, Linux ve GDP Web genelinde açık otomasyon kapsamları tanımlar. Auto-Run ve Auto-Apply ayrı depo izinleridir.
 
@@ -23,7 +23,7 @@ Inspect veya GDP Web’de hedef depoyu seçin. Gözetimsiz yürütülmesini iste
 ## Run Everything ve Hold My Beer’in kapsamını anlayın
 
 - **Run Everything**, açık Run Everything ve Auto-Run izinleri verilmiş depolarda etkinleşen bir ayardır. Sınırlandırılmış doğrulama komutlarını tek tek onay almadan çalıştırır ve Auto-Apply’den bağımsızdır. Bilgisayar başından ayrılmadan önce Auto-Apply ayarını ayrıca kontrol edin.
-- **Hold My Beer (Fully Autonomous)**, açık onayınızdan sonra onaylı depolar genelinde varsayılan otomasyonu genişletir: uygun gelen yamalar otomatik uygulanır, sınırlandırılmış kontroller gözetimsiz çalışır, **Greenfield Package Bootstrap** sayesinde henüz lockfile bulunmayan yeni depolarda bile `npm`, `pnpm`, `yarn` veya `bun` paket kurulumlarına izin verilir ve politikaya tabi yerel işlemler (yetkili `local_app` köprüleri veya açıkça izin verilmiş depo bazlı WSL2 aracı yetkileri gibi) tekrarlı onay pencereleri olmadan yürütülebilir.
+- **Hold My Beer (Fully Autonomous)**, açık onayınızdan sonra onaylı depolar genelinde varsayılan otomasyonu genişletir: uygun gelen yamalar otomatik uygulanır, sınırlandırılmış kontroller gözetimsiz çalışır, **Greenfield Package Bootstrap** sayesinde henüz lockfile bulunmayan yeni depolarda bile `npm`, `pnpm`, `yarn` veya `bun` paket kurulumlarına izin verilir ve politikaya tabi yerel işlemler (yetkili `local.app_bridge.v1` yerel uygulama araçları veya açıkça izin verilmiş depo bazlı WSL2 aracı yetkileri gibi) tekrarlı onay pencereleri olmadan yürütülebilir.
 - Hold My Beer açıkken bir depoya tanımladığınız istisna yalnızca o depoyu etkiler; başka profile geçtiğinizde kayıtlı depo ayarlarınız geri gelir.
 
 > Hold My Beer’i açmadan önce onaylı depo listenizi gözden geçirin. Otomatik yamalar dosyaları değiştirir ve doğrulama komutlarının da yerel yan etkileri olabilir.
@@ -58,4 +58,4 @@ Hold My Beer belirli yürütme sınırlarını artırır—örneğin 64 yerine 3
 
 - Otomasyon profillerini ve güvenlik frenlerini Sistem Tepsisi / `gdp` CLI veya GDP Web **Ayarlar** üzerinden yönetin; yerel Engelli Komutlar ve `bubblewrap` izolasyonu uzaktan gevşetilemez.
 
-> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-28

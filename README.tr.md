@@ -81,4 +81,4 @@ Arama, model tarafından üretilmiş yanıt değil sıralanmış kaynak adaylar�
 - **GDP Web Çalışma Alanı:** [gdp.methe.tech](https://gdp.methe.tech/)
 - **Me the Tech Feed:** [feed.methe.tech](https://feed.methe.tech/) · [github.com/methetech/feed](https://github.com/methetech/feed)
 - **Halka açık Antigravity eklentisi (MIT):** [github.com/methetech/gdp-agy](https://github.com/methetech/gdp-agy) · Kurulum: `agy plugin install https://github.com/methetech/gdp-agy`. Bağımsız entegrasyondur; Google onayı ima edilmez.
-- **Korpus Parmak İzi:** [`MANIFEST.json`](./MANIFEST.json) (`9b9745daefa6b6b1...`) · **İletişim:** [methe.tech/iletisim](https://methe.tech/iletisim/) · [@me_the_tech](https://x.com/me_the_tech)
+- **Korpus Parmak İzi:** [`MANIFEST.json`](./MANIFEST.json) (`319aa20ca730058a...`) · **İletişim:** [methe.tech/iletisim](https://methe.tech/iletisim/) · [@me_the_tech](https://x.com/me_the_tech)

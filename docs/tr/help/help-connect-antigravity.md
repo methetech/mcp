@@ -26,4 +26,21 @@ OAuth ile yetkili demo okuma/inceleme alıştırma alanıdır. Barındırılan A
 
 Olağan yerel düzenleme, arama ve terminal yürütmesini Antigravity’nin kendi akışında tutun. Checkpoint’leri kurtarmak, etkin dosya iddialarını incelemek, bağımsız işleri koordine etmek, yetkili uzak işlemleri yönlendirmek ve kanıt kaydetmek için GDP kullanın. GDP üzerinden yama, kontrol veya yayın gerektiğinde yerel izinlere uyun ve işlem kaydıyla gerçek durumu inceleyin. Eklenti girişi tek başına Git push, terminal yürütmesi, bulut değişikliği veya diğer cihazlara erişim yetkisi vermez.
 
+## Platforma Özgü Notlar (Windows, macOS ve Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Windows’ta Antigravity geçerli çalışma alanında yerel araçları kullanır; çoklu düğüm yönlendirmesi, incelenebilir yama kuyrukları ve yerel onaylar için GDP Desktop ile eşleşir.
+- Araç erişimini **Ayarlar → MCP Araçları** altından veya canlı katalog durumunu **GDP Web** üzerinden doğrulayın.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- macOS Apple Silicon üzerinde Antigravity barındırılan GDP MCP uç noktasına bağlanırken Menü Çubuğundaki GDP Node yerel depo, terminal ve Git yetkisini tutar.
+- Yönlendirilen araç çağrılarını, kuyrukları ve onay durumunu **GDP Web** (`gdp.methe.tech`) üzerinden görsel olarak izleyin.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Linux `x86_64` üzerinde `systemd --user` GDP Node, ham yerel TCP denetim portu açmadan yetkili çalışma alanlarını Antigravity’ye sunar.
+- Canlı katalog erişimini ve kontrol çıktılarını `gdp tools list` veya **GDP Web** üzerinden inceleyin.
+
 > **Yüzey:** `cross-surface` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-28

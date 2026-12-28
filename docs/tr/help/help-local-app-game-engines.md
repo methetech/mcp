@@ -22,4 +22,21 @@ Blender’dan motora akışlarda eşleşen profille (unity_mobile_ar, unity_huma
 
 Kesin sahneyi onaylı yola kaydedin; varlık aracındaki `build` işlemini yalnızca desteklenen motor/hedef ve kurulu gerekli export şablonları veya SDK’lar ile kullanın. Unity asenkron build’de durum, günlük ve çıktı hash’i sorgulamak için build_id döndürebilir; EditMode ve PlayMode test seçimi de sunar. Build kimliği başarı kanıtı değildir. Gerçek çıktı yolunu, SHA-256 değerini, derleyici/test sonuçlarını ve ilgili görüntü durumunu inceleyin. Depo PathFence’i, yerel uygulama izinleri ve Emergency Pause geçerlidir.
 
+## Platforma Özgü Notlar (Windows, macOS ve Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Windows’ta `local.app_bridge.v1`, kurulu Unity, Unreal Engine ve Godot sürümlerini doğrudan keşfeder ve yönetilen editör süreçlerini Windows Job Object’lere (`KILL_ON_JOB_CLOSE`) bağlar.
+- Motor izinlerini **Ayarlar → Otomasyon ve Yerel Yapay Zekâ** altından veya `gdp app-bridge grant <app_id> --repo <repo_id>` komutuyla yönetin.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- macOS Apple Silicon üzerinde GDP, üçüncü taraf eklenti olmadan `/Applications` `.app` paketlerini tarar ve hazırlanan tüm varlıkları onaylı depo `PathFence` sınırında tutar.
+- Uzak araç izinlerini ve yürütme günlüklerini **GDP Web** üzerinden izleyin.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Linux `x86_64` üzerinde GDP, Godot ve arka plan motor görevlerini sırları temizlenmiş alt ortamlar ve yalnızca `127.0.0.1` loopback RPC ile süreç grubu gözetiminde çalıştırır.
+- İzinleri `gdp app-bridge list` ile inceleyin ve etkinliği **GDP Web**’den takip edin.
+
 > **Yüzey:** `cross-surface` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-28

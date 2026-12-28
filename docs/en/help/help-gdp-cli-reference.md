@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/gdp-cli-command-reference/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-cli-komut-referansi/](../../tr/help/help-gdp-cli-reference.md)  
-> **MCP `doc_id`:** `help-gdp-cli-reference` · **Collection:** `help` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-gdp-cli-reference` · **Collection:** `help` · **Updated:** 2026-12-28
 
 Every supported gdp subcommand, global flag (--json, --quiet, --no-color), and local zero-TCP IPC transport boundary across Windows, macOS, and Linux.
 
@@ -79,10 +79,16 @@ gdp checks output <check_id> [--full]
 gdp checks cancel [<check_id>|--all|--lane <n>]
 gdp checks run-all
 
-# Settings, MCP tools, surfaces, updates, and bridges
+# Settings, MCP tools, surfaces, updates, cloud approvals, and bridges
 gdp settings | settings get <key> | settings set <key> <value>
 gdp tools list
 gdp mcp | mcp tokens [--rotate local|gateway]
+gdp cloud pending [--all]
+gdp cloud review [--no-browser]
+gdp cloud approve <request_id> --sha256 <hash>
+gdp cloud reject <request_id>
+gdp cloud d1-list
+gdp cloud d1-grant <connection_id> <database_id>
 gdp open web | open docs | open settings | open <path> [--line <n>]
 gdp update --check | changelog
 gdp wsl-broker list | status | grant | revoke
@@ -90,4 +96,21 @@ gdp app-bridge list | grant <app_id> [--repo <id>] [--no-code-exec] | revoke <ap
 gdp completion powershell | bash | zsh
 ```
 
-> **Surface:** `cross-surface` · **Category:** `reference` · **Source Reviewed:** 2026-12-26
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Windows ships native C++ `gdp.exe` communicating over a per-user SID Named Pipe (`\\.\pipe\MeTheTech.GDP.<SID>.v1`)—including `gdp cloud review`, `d1-list`, and `d1-grant`.
+- Append `--json` or `--quiet` on any subcommand for PowerShell scripting.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- macOS uses a user-private `0600` `AF_UNIX` socket under `~/Library/Application Support/GDP/Node/core.sock` with zero open TCP control ports.
+- Generate Zsh completions with `gdp completion zsh`.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Linux uses `$XDG_RUNTIME_DIR/gdp/core.sock` (fallback `~/.local/state/gdp/core.sock`) backed by the `gdp-node.service` user unit.
+- Generate shell completions with `gdp completion bash` or `gdp completion zsh`.
+
+> **Surface:** `cross-surface` · **Category:** `reference` · **Source Reviewed:** 2026-12-28

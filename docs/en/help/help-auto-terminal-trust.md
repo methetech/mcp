@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/understand-auto-terminal-trust-and-run-all/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/auto-terminal-guveni-ve-run-all-anlamak/](../../tr/help/help-auto-terminal-trust.md)  
-> **MCP `doc_id`:** `help-auto-terminal-trust` · **Collection:** `help` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-auto-terminal-trust` · **Collection:** `help` · **Updated:** 2026-12-28
 
 Manual, Assisted, Scoped Autopilot, and Hold My Beer define clear automation scopes across Windows, macOS, Linux, and GDP Web. Auto-Run and Auto-Apply stay separate per-repository grants.
 
@@ -23,7 +23,7 @@ Select the intended repository in Inspect or GDP Web. Enable **Auto-Apply** or *
 ## Understand Run Everything and Hold My Beer
 
 - **Run Everything** is a toggle that takes effect for repositories with explicit Run Everything and Auto-Run grants. It permits bounded verification commands without individual confirmation while remaining independent of Auto-Apply. Review Auto-Apply separately before stepping away.
-- **Hold My Beer (Fully Autonomous)** expands automation defaults across approved repositories after explicit confirmation: eligible incoming patches apply automatically, bounded checks run unattended, **Greenfield Package Bootstrap** allows `npm`, `pnpm`, `yarn`, or `bun` dependency installation even in fresh repositories without an existing lockfile, and policy-governed local actions (such as authorized `local_app` bridges or explicit repository-scoped WSL2 broker grants) can execute without repeated modal prompts.
+- **Hold My Beer (Fully Autonomous)** expands automation defaults across approved repositories after explicit confirmation: eligible incoming patches apply automatically, bounded checks run unattended, **Greenfield Package Bootstrap** allows `npm`, `pnpm`, `yarn`, or `bun` dependency installation even in fresh repositories without an existing lockfile, and policy-governed local actions (such as authorized `local.app_bridge.v1` local app tools or explicit repository-scoped WSL2 broker grants) can execute without repeated modal prompts.
 - A per-repository override inside Hold My Beer affects only that repository; switching back to another profile restores your saved per-repository settings.
 
 > Review your approved repository list before enabling Hold My Beer. Automatic patches write files, and verification commands can still produce local side effects.
@@ -58,4 +58,4 @@ The **isolation profile** is separate from the automation profile. Raw shell or 
 
 - Manage automation profiles and safety brakes via System Tray / `gdp` CLI or GDP Web **Settings**; local fail-closed Blocked Commands and `bubblewrap` isolation cannot be weakened remotely.
 
-> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-28

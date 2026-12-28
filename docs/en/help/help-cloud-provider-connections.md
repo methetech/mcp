@@ -18,6 +18,23 @@ Where connection_operations permits, `change_cloud` can start or reconnect provi
 
 ## Verify consent, target and effective scope
 
-After the user completes browser authorization, use get_provider_connection_status and, for Cloudflare enrollment, get_cloudflare_enrollment_status through `inspect_cloud`. Reuse request_id only for the same exact intent; confirm connection ID, target project/account, allowed operations and local policy. If authorization is incomplete or expired, stop and reconcile. For a cloud mutation, inspect the typed preview and exact approval SHA-256, obtain local approval and apply only the matching intent; then read the corresponding receipt. This is separate from Google Web/Commerce hosted authorization and from Azure VM execution.
+After the user completes browser authorization, use get_provider_connection_status and, for Cloudflare enrollment, get_cloudflare_enrollment_status through `inspect_cloud`. Reuse request_id only for the same exact intent; confirm connection ID, target project/account, `effective_status`, `ready_for_api_calls`, allowed operations, and local D1 grants (`gdp cloud d1-list` / `gdp cloud d1-grant <connection_id> <database_id>`). If authorization is incomplete or `token_expired` is reported, reconnect that exact connection with `change_cloud(operation="reconnect_provider")` instead of guessing. For a cloud mutation, inspect the typed preview and exact approval SHA-256, complete local approval via `gdp cloud review` or `gdp cloud approve`, and apply only the matching intent; then read the corresponding receipt. This is separate from Google Web/Commerce hosted authorization and from Azure VM execution.
+
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- On Windows, Cloudflare and Google Cloud credentials stay DPAPI-protected on your machine; review pending production hashes via `gdp cloud review` or `gdp cloud pending`.
+- Verify online node status and connected surfaces from GDP Desktop **Home** or **GDP Web**.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- On macOS Apple Silicon, browser OAuth enrollment and local `gdp cloud review` approvals run against your local Keychain-backed GDP Node without pasting tokens into chat.
+- Inspect connected device status and activity receipts in **GDP Web**.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- On Linux `x86_64`, use `gdp cloud pending`, `gdp cloud review --no-browser`, and `gdp cloud d1-grant` over SSH or local terminals while keeping provider tokens on the node.
+- Verify fleet reachability and change receipts in **GDP Web**.
 
 > **Surface:** `cloud` · **Category:** `how-to` · **Source Reviewed:** 2026-12-28

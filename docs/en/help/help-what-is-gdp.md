@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/what-is-gdp/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-nedir/](../../tr/help/help-what-is-gdp.md)  
-> **MCP `doc_id`:** `help-what-is-gdp` · **Collection:** `help` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-what-is-gdp` · **Collection:** `help` · **Updated:** 2026-12-28
 
 Git Diff Patcher (GDP) is a local-first verification and control plane for Git repositories on Windows, macOS, and Linux. You keep repository, terminal, and policy authority on your machine.
 
@@ -14,7 +14,7 @@ Git Diff Patcher (GDP) runs natively on **Windows** (GDP Desktop workbench + loc
 
 ## Connect an AI client when you need one
 
-To work from ChatGPT, Claude, or another compatible remote MCP client, follow the [general MCP connection guide](https://mcp.methe.tech/gdp/mcp) and complete browser OAuth or the local Desktop handoff. The managed Gateway routes requests and results between your AI client and your authorized GDP node, while every file write, sandboxed check, selective Git publication, local model call (`local_model`), or zero-plugin local app action (`local_app`, such as Blender) remains governed by local policy on your machine.
+To work from ChatGPT, Claude, or another compatible remote MCP client, follow the [general MCP connection guide](https://mcp.methe.tech/gdp/mcp) and complete browser OAuth or the local Desktop handoff. The managed Gateway routes requests and results between your AI client and your authorized GDP node, while every file write, sandboxed check, selective Git publication, local model call (`local_model`), or zero-plugin local app action (`inspect_local_app` / `manage_local_app_*` / `run_local_app_script`, such as Blender or Unity) remains governed by local policy on your machine.
 
 ## Follow the change from proposal to verification
 
@@ -41,4 +41,4 @@ A queued proposal, a patch written to disk, a passing sandboxed check, and a con
 - Linux (`x86_64`) pairs a native **System Tray / `systemd --user` runtime + `gdp` CLI** with **GDP Web** for full visual diff review, terminal streaming, and remote supervision.
 - Enforces `bubblewrap` process isolation locally without exposing unrestricted shell access to remote AI clients.
 
-> **Surface:** `cross-surface` · **Category:** `concept` · **Source Reviewed:** 2026-12-07
+> **Surface:** `cross-surface` · **Category:** `concept` · **Source Reviewed:** 2026-12-28

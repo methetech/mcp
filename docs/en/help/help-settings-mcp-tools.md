@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/settings-mcp-tools-catalog/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/ayarlar-mcp-arac-katalogu/](../../tr/help/help-settings-mcp-tools.md)  
-> **MCP `doc_id`:** `help-settings-mcp-tools` · **Collection:** `help` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-mcp-tools` · **Collection:** `help` · **Updated:** 2026-12-28
 
 Control which hosted and local GDP MCP capabilities are exposed to ChatGPT, Claude, Gemini, and local IDE clients through exposure presets and per-tool switches.
 
@@ -15,7 +15,7 @@ The **Settings → MCP Tools** panel manages tool availability across every conn
 - **`tools.exposure_preset`** — *MCP Tool Catalog Exposure Preset* (`Cloud Sync v1`, default: `Recommended`). Options:
   - `Recommended (Read + Inspect Queue)`: Exposes repository reading, diff inspection, patch staging, verification checks, and safe diagnostics while keeping high-impact mutations bounded.
   - `Read-Only Safe`: Restricts connected AI clients to non-mutating inspection, search, status, and proof-reading capabilities.
-  - `Full Developer Catalog`: Exposes the complete hosted and local capability surface, including `local_app`, `local_model`, `external_agent`, image transforms, and selective Git publication.
+  - `Full Developer Catalog`: Exposes the complete hosted and local capability surface, including the typed local app tools (`inspect_local_app`, `manage_local_app_session`, `manage_local_app_assets`, `run_local_app_script`), `local_model`, `external_agent`, image transforms, and selective Git publication.
   - `Custom Selection`: Automatically selected whenever you toggle individual tools on or off in the catalog list below.
 - **`tools.auto_enable_new`** — *Automatically enable newly added hosted MCP tools* (`Local Policy · Persistent`, default: `On`). When enabled, newly deployed GDP Cloud MCP capabilities become immediately discoverable without waiting for a Desktop package update; disable this if your workflow requires manually auditing every new tool before exposing it.
 
@@ -40,4 +40,4 @@ gdp tools list --json
 
 From inside an AI conversation, ask the assistant to call `search_tools` or `inspect_authority` to verify the exact live capability roster and active profile (`manual`, `assisted`, `autopilot_scoped`, or `hold_my_beer`).
 
-> **Surface:** `desktop` · **Category:** `reference` · **Source Reviewed:** 2026-12-26
+> **Surface:** `desktop` · **Category:** `reference` · **Source Reviewed:** 2026-12-28

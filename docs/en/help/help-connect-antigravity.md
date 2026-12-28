@@ -26,4 +26,21 @@ An OAuth-authorized demo is a read/review practice workspace. Hosted Account Mod
 
 Keep ordinary local editing, search and terminal execution native in Antigravity. Use GDP to recover checkpoints, inspect active claims, coordinate independent tasks, route authorized remote actions and record evidence. If a GDP-managed patch, check or publication is needed, follow local permission and inspect the resulting operation receipt and actual state. Plugin sign-in alone does not authorize Git push, shell execution, cloud changes or access to other devices.
 
+## Platform-Specific Notes (Windows, macOS & Linux)
+
+### Windows (GDP Desktop + Node)
+
+- On Windows, Antigravity uses native local tools for the current workspace and pairs with GDP Desktop for cross-node routing, reviewable patch queues, and local approvals.
+- Verify tool exposure under **Settings → MCP Tools** or confirm live catalog status in **GDP Web**.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- On macOS Apple Silicon, Antigravity connects to the hosted GDP MCP endpoint while your Menu Bar GDP Node holds local workspace, terminal, and Git authority.
+- Monitor routed tool calls, queues, and approval state visually in **GDP Web** (`gdp.methe.tech`).
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- On Linux `x86_64`, the `systemd --user` GDP Node serves authorized workspaces to Antigravity without exposing raw local TCP control ports.
+- Inspect live catalog exposure and check outputs via `gdp tools list` or **GDP Web**.
+
 > **Surface:** `cross-surface` · **Category:** `how-to` · **Source Reviewed:** 2026-12-28

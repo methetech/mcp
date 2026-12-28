@@ -29,4 +29,4 @@
 - GDP ecosystem integrations (AI, cloud, web, commerce, local applications): docs/en/integrations/gdp-with-ecosystem.md
 - Complete Platform FAQs: docs/en/faq/faq-gdp-platform.md
 - Complete Integration FAQs: docs/en/faq/faq-gdp-integrations.md
-- Corpus Manifest: MANIFEST.json (sha256: 9b9745daefa6b6b175e8a7fb0237a624226161a6b6a286c1c65b814dc73b4fed)
+- Corpus Manifest: MANIFEST.json (sha256: 319aa20ca730058aff1a5a5ddc1553c4bb1be997d10a3523a612b84bc2af8d90)

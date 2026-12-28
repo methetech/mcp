@@ -93,4 +93,4 @@ Search returns ranked source candidates (not model-generated answers). Use the q
 - **GDP Web Workbench:** [gdp.methe.tech](https://gdp.methe.tech/)
 - **Me the Tech Feed:** [feed.methe.tech](https://feed.methe.tech/) · [github.com/methetech/feed](https://github.com/methetech/feed)
 - **Public Antigravity plugin (MIT):** [github.com/methetech/gdp-agy](https://github.com/methetech/gdp-agy) · Install with `agy plugin install https://github.com/methetech/gdp-agy`. Independent integration; no Google endorsement.
-- **Corpus Fingerprint:** [`MANIFEST.json`](./MANIFEST.json) (`9b9745daefa6b6b1...`) · **Contact:** [methe.tech/contact](https://methe.tech/contact/) · [@me_the_tech](https://x.com/me_the_tech)
+- **Corpus Fingerprint:** [`MANIFEST.json`](./MANIFEST.json) (`319aa20ca730058a...`) · **Contact:** [methe.tech/contact](https://methe.tech/contact/) · [@me_the_tech](https://x.com/me_the_tech)

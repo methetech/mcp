@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/gdp-repository-tool-reference/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-repository-arac-referansi/](../../tr/help/help-repository-tool-reference.md)  
-> **MCP `doc_id`:** `help-repository-tool-reference` · **Collection:** `help` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-repository-tool-reference` · **Collection:** `help` · **Updated:** 2026-12-28
 
 Tool availability depends on your connection, local GDP node capabilities, and selected workspace. Rely on the live tools discovered for your current session.
 
@@ -22,8 +22,7 @@ Use focused read-only tools first: `git_status` for working-tree state (includin
 
 Modern `gdp-capability/1` nodes can also expose optional local tools when advertised and enabled:
 - **`local_model` (`local.inference.v1`):** the implemented adapter discovers installed Ollama models for policy-gated single-turn inference (`metadata_only`, `local_artifact`, `remote_response`); other engines are not verified adapters.
-- **Current local app MCP tools:** `inspect_local_app`, `manage_local_app_session`, `manage_local_app_assets`, `run_local_app_script`. Inspect first; session lifecycle, asset/save/build, and script execution each have separate policy-gated contracts. The legacy alias below is not advertised.
-- **`local_app` (`local.app_bridge.v1`):** bridges zero-plugin local desktop applications (such as Blender) via safe executable discovery, PathFenced file staging, bounded headless/GUI execution, and `127.0.0.1`-only loopback RPC.
+- **Local app MCP tools (`local.app_bridge.v1`):** `inspect_local_app`, `manage_local_app_session`, `manage_local_app_assets`, and `run_local_app_script` bridge zero-plugin local desktop apps and engines (Blender, Unity, Unreal Engine, Godot) via safe executable discovery, PathFenced file staging, bounded headless/GUI execution, and `127.0.0.1`-only loopback RPC. Inspect first; session lifecycle, asset/save/build, and script execution each have separate policy-gated contracts.
 - **`feedback`:** lets users explicitly submit redacted bug reports or feature requests to the GDP team (never invoked silently without user intent).
 
 ## Check the selected workspace’s effective policy
@@ -44,4 +43,4 @@ On a hosted connection using `gdp-capability/1`, use `select_gdp_node` to choose
 
 Before sending a local request, verify the active selection with `get_selected_gdp_node`. Re-verify after switching devices, repositories, or client sessions. `compile_invocation_plan` runs a static dry run of up to 12 proposed calls without invoking tools; `execute_plan` runs one to eight independently exposed read-only calls in a bounded batch. Always check `all_ok`, `requested_output_complete`, and partial-source flags before trusting a batch output—static validation never replaces local approval or post-execution evidence.
 
-> **Surface:** `cross-surface` · **Category:** `reference` · **Source Reviewed:** 2026-12-07
+> **Surface:** `cross-surface` · **Category:** `reference` · **Source Reviewed:** 2026-12-28

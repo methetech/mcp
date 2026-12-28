@@ -18,6 +18,6 @@ Describe the expected result, observed result, relevant version, environment and
 
 ## Track the recorded feedback
 
-Check the displayed receipt. Signed-in feedback history is tied to the authenticated account; guest feedback does not have the same account history. A recorded report is not a promise of a response date, fix, or feature release. Help helpfulness votes and content likes are separate engagement actions, not support tickets.
+Check the displayed receipt. Signed-in feedback history is tied to the authenticated account and shows current lifecycle states—such as `new`, `resolved` (fixed in code and verified, pending the next desktop/package release when client-side), and `shipped` (published to production or Store users); guest feedback does not have the same account history. A recorded report is not a promise of a response date, fix, or feature release. Help helpfulness votes and content likes are separate engagement actions, not support tickets.
 
 > **Surface:** `website` · **Category:** `how-to` · **Source Reviewed:** 2026-12-28

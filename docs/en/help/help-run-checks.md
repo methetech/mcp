@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/run-tests-and-checks/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/testleri-ve-kontrolleri-calistirma/](../../tr/help/help-run-checks.md)  
-> **MCP `doc_id`:** `help-run-checks` · **Collection:** `help` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-run-checks` · **Collection:** `help` · **Updated:** 2026-12-28
 
 Run executes the typed command; Run All executes pending suggested checks for the selected repository. Both Desktop Inspect and GDP Web stream live check output and never replace diff review.
 
@@ -22,7 +22,7 @@ Run executes the typed command; Run All executes pending suggested checks for th
 2. Check the exact repository, command, exit status, and sandbox backend in the result. An exit status of `0` indicates the command passed according to its own checks (even with empty stdout). Read any nonzero exit code or policy block before retrying.
 3. For local preview servers launched under bounded checks, wait for the reported loopback `service_ready` signal rather than assuming a port is open immediately. Always verify code changes in **Diff Preview** separately—a passing check proves only what that command tested.
 
-When a connected MCP client submits `submit_suggested_checks`, group related checks in one bundle (sequential fail-fast for dependent steps, or parallel lanes when independent and permitted). Keep the exact check IDs, wait with `await_gdp_cycle`, read full recorded stdout/stderr and metadata via `read_check_run_output`, and use `cancel_operation` (or the Inspect / GDP Web cancel control) to stop a stuck command or cancel an entire lane cleanly. A completed batch or a passing sibling check never proves a blocked, skipped, or cancelled check passed.
+When a connected MCP client submits `submit_suggested_checks`, group related checks in one `checks` array—using sequential fail-fast for dependent steps, or optional `execution_mode: "parallel_lanes"` for independent checks across separate local verification lanes within your node's configured concurrency, directory, and service policy. Keep the exact check IDs, wait with `await_gdp_cycle`, read full recorded stdout/stderr and metadata via `read_check_run_output`, and use `cancel_operation` (or the Inspect / GDP Web cancel control) to stop a stuck command or cancel an entire lane cleanly. A completed batch or a passing sibling check never proves a blocked, skipped, or cancelled check passed.
 
 ## Use approved read-only companion repositories
 
@@ -50,4 +50,4 @@ Use **Run** for one-off commands. **Always Run** executes the current command or
 
 - Open GDP Web **Terminal** to stream live `bubblewrap`-sandboxed test runs on your Linux machine, approve pending suggested checks, and capture structured verification receipts.
 
-> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-07
+> **Surface:** `desktop` · **Category:** `how-to` · **Source Reviewed:** 2026-12-28

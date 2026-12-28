@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-veri-akisi-ve-gizlilik/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/gdp-data-flow-and-privacy/](../../en/help/help-data-and-privacy.md)  
-> **MCP `doc_id`:** `help-data-and-privacy` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-data-and-privacy` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
 
 GDP; depo, yerel model ve yerel uygulama işlerini bilgisayarınızda yürütür. Hesaba bağlı MCP ve GDP Web oturumları seçili çalışma alanı verilerini açık gizlilik ve maskeleme kurallarıyla aktarır.
 
@@ -21,7 +21,7 @@ Geçici araç çağrısı yükleri ile bilinçli saklanan kayıtlar ayrıdır. G
 **Görsel araçları, yerel modeller, yerel uygulamalar ve geri bildirim.**
 
 - **`local_model` (`local.inference.v1`):** Çıkarımı doğrudan yerel bilgisayarınızda Ollama üzerinde yürütür. Uzak istemciye ne döneceğini açık gizlilik modları belirler: `metadata_only` metin olmadan yalnızca çalışma istatistiklerini döndürür, `local_artifact` çıktıyı onaylı depo içine yazar, `remote_response` ise sınırlı model çıktısını çağırana iletir.
-- **`local_app` (`local.app_bridge.v1`):** Yerel masaüstü uygulamalarını (örneğin Blender) **gizli değişkenleri temizlenmiş alt ortamla** başlatır (API anahtarları ve kimlik bilgisi ortam değişkenleri aktarılmaz), betiklerin onaylı depo dışına taşmaması için **`PathFence`** dosya hazırlığını zorunlu kılar ve canlı oturum RPC iletişimini dış ağ köprüsü olmadan yalnızca **`127.0.0.1` loopback** ile sınırlar.
+- **Yerel uygulama araçları (`inspect_local_app`, `manage_local_app_session`, `manage_local_app_assets`, `run_local_app_script` — `local.app_bridge.v1`):** Yerel masaüstü uygulamalarını (örneğin Blender, Unity, Unreal Engine veya Godot) **gizli değişkenleri temizlenmiş alt ortamla** başlatır (API anahtarları ve kimlik bilgisi ortam değişkenleri aktarılmaz), betiklerin onaylı depo dışına taşmaması için **`PathFence`** dosya hazırlığını zorunlu kılar ve canlı oturum RPC iletişimini dış ağ köprüsü olmadan yalnızca **`127.0.0.1` loopback** ile sınırlar.
 - **`feedback`:** Yalnızca kullanıcının açık talebiyle hata veya özellik bildirimi gönderir ve gönderim öncesinde otomatik gizli veri ile yerel dosya yolu maskelemesi uygular.
 - **Görsel araçları (`submit_image_asset` / `transform_image_asset`):** Yalnızca paylaşmayı kabul ettiğiniz görselleri uygun bir rotadan gönderin; inceleme kaydı oluşturmak, yerelde açıkça uygulanmadıkça diskteki depo dosyasını değiştirmez veya silmez.
 
@@ -36,4 +36,4 @@ Geçici araç çağrısı yükleri ile bilinçli saklanan kayıtlar ayrıdır. G
 - Ekran görüntüsü paylaşmadan önce gerektiğinde hesap e-postasını, yerel kullanıcı adlarını/yollarını, terminal çıktısını ve özel kaynak kodunu gizleyin.
 - Kimlik bilgilerini, `.env` sırlarını ve özel anahtarları istemlerden, checkpoint’lerden ve dışa aktarımlardan uzak tutun.
 
-> **Yüzey:** `cross-surface` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-07
+> **Yüzey:** `cross-surface` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-28

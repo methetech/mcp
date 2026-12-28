@@ -18,6 +18,6 @@ Beklenen sonucu, görülen sonucu, ilgili sürümü, ortamı ve yeniden üretme 
 
 ## Kaydedilen geri bildirimi izleyin
 
-Gösterilen geri bildirim makbuzunu (gönderim kaydını) kontrol edin. Giriş yapılmış geri bildirim geçmişi yetkili hesaba bağlıdır; misafir gönderiminde aynı hesap geçmişi bulunmaz. Kayıtlı bildirim cevap tarihi, düzeltme veya özellik yayını garantisi değildir. Yardım yazısı faydalılık oyu ve içerik beğenisi ayrı etkileşimlerdir, destek talebi değildir.
+Gösterilen geri bildirim makbuzunu (gönderim kaydını) kontrol edin. Giriş yapılmış geri bildirim geçmişi yetkili hesaba bağlıdır ve güncel yaşam döngüsü durumlarını gösterir—örneğin `new` (Yeni), `resolved` (Çözüldü: kodda düzeltilip doğrulandı, masaüstü paketinde sonraki sürümü bekliyor) ve `shipped` (Yayınlandı: üretimde veya Store sürümünde aktif); misafir gönderiminde aynı hesap geçmişi bulunmaz. Kayıtlı bildirim cevap tarihi, düzeltme veya özellik yayını garantisi değildir. Yardım yazısı faydalılık oyu ve içerik beğenisi ayrı etkileşimlerdir, destek talebi değildir.
 
 > **Yüzey:** `website` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-28

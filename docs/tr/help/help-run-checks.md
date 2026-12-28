@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/testleri-ve-kontrolleri-calistirma/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/run-tests-and-checks/](../../en/help/help-run-checks.md)  
-> **MCP `doc_id`:** `help-run-checks` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-run-checks` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
 
 Run yazdığınız komutu, Run All ise seçili depodaki bekleyen önerilen kontrolleri çalıştırır. Hem Desktop Inspect hem GDP Web canlı kontrol çıktısı akıtır ve diff incelemesinin yerini tutmaz.
 
@@ -22,7 +22,7 @@ Run yazdığınız komutu, Run All ise seçili depodaki bekleyen önerilen kontr
 2. Sonuçta tam depoyu, komutu, çıkış kodunu ve sandbox arka ucunu kontrol edin. `0` çıkış kodu komutun kendi denetimlerinden geçtiğini gösterir (boş stdout bile başarı olabilir). Sıfırdan farklı bir çıkış kodu veya politika engeli varsa yeniden denemeden önce nedeni okuyun.
 3. Sınırlı kontroller içinde başlatılan yerel önizleme sunucularında portun anında açıldığını varsaymak yerine bildirilen loopback `service_ready` sinyalini bekleyin. Kod değişikliklerini her zaman **Diff Preview** içinde ayrıca doğrulayın; geçen bir kontrol yalnızca kendi test ettiği kapsamı kanıtlar.
 
-Bağlı bir MCP istemcisi `submit_suggested_checks` gönderdiğinde ilgili kontrolleri tek grupta toplayın (bağımlı adımlar için sıralı fail-fast, bağımsız ve izinli adımlar için paralel lane). Dönen tam kontrol kimliklerini saklayın, `await_gdp_cycle` ile sonuçların netleşmesini bekleyin, kayıtlı stdout/stderr ve yürütme verilerini `read_check_run_output` ile okuyun ve takılan bir komutu veya tüm lane’i temiz biçimde durdurmak için `cancel_operation` (veya Inspect/GDP Web iptal düğmesi) kullanın. Bir grubun tamamlanması ya da başka bir kontrolün geçmesi; engellenen, atlanan veya iptal edilen bir kontrolün geçtiğini kanıtlamaz.
+Bağlı bir MCP istemcisi `submit_suggested_checks` gönderdiğinde ilgili kontrolleri tek `checks` dizisinde toplayın—bağımlı adımlar için sıralı fail-fast, bağımsız ve izinli adımlar için düğümün eşzamanlılık, dizin ve servis politikası içinde isteğe bağlı `execution_mode: "parallel_lanes"` kullanın. Dönen tam kontrol kimliklerini saklayın, `await_gdp_cycle` ile sonuçların netleşmesini bekleyin, kayıtlı stdout/stderr ve yürütme verilerini `read_check_run_output` ile okuyun ve takılan bir komutu veya tüm lane’i temiz biçimde durdurmak için `cancel_operation` (veya Inspect/GDP Web iptal düğmesi) kullanın. Bir grubun tamamlanması ya da başka bir kontrolün geçmesi; engellenen, atlanan veya iptal edilen bir kontrolün geçtiğini kanıtlamaz.
 
 ## Onaylı salt okunur kaynak depoları kullanın
 
@@ -50,4 +50,4 @@ Tek seferlik komutlar için **Run** kullanın. **Always Run** mevcut komutu veya
 
 - Linux makinenizdeki `bubblewrap` korumalı test koşularını canlı izlemek, bekleyen önerilen denetimleri onaylamak ve doğrulama kanıtlarını görmek için GDP Web **Terminal**’i açın.
 
-> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-28

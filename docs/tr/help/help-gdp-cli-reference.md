@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-cli-komut-referansi/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/gdp-cli-command-reference/](../../en/help/help-gdp-cli-reference.md)  
-> **MCP `doc_id`:** `help-gdp-cli-reference` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-gdp-cli-reference` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
 
 Windows, macOS ve Linux’ta desteklenen tüm gdp alt komutları, genel bayraklar (--json, --quiet, --no-color) ve sıfır TCP’li yerel IPC aktarım sınırları.
 
@@ -79,10 +79,16 @@ gdp checks output <check_id> [--full]
 gdp checks cancel [<check_id>|--all|--lane <n>]
 gdp checks run-all
 
-# Ayarlar, MCP araçları, yüzeyler, güncellemeler ve köprüler
+# Ayarlar, MCP araçları, yüzeyler, güncellemeler, bulut onayları ve köprüler
 gdp settings | settings get <anahtar> | settings set <anahtar> <deger>
 gdp tools list
 gdp mcp | mcp tokens [--rotate local|gateway]
+gdp cloud pending [--all]
+gdp cloud review [--no-browser]
+gdp cloud approve <request_id> --sha256 <hash>
+gdp cloud reject <request_id>
+gdp cloud d1-list
+gdp cloud d1-grant <connection_id> <database_id>
 gdp open web | open docs | open settings | open <yol> [--line <n>]
 gdp update --check | changelog
 gdp wsl-broker list | status | grant | revoke
@@ -90,4 +96,21 @@ gdp app-bridge list | grant <app_id> [--repo <id>] [--no-code-exec] | revoke <ap
 gdp completion powershell | bash | zsh
 ```
 
-> **Yüzey:** `cross-surface` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-26
+## Platforma Özgü Notlar (Windows, macOS ve Linux)
+
+### Windows (GDP Desktop + Node)
+
+- Windows, kullanıcı SID’sine bağlı adlandırılmış boru (`\\.\pipe\MeTheTech.GDP.<SID>.v1`) üzerinden haberleşen yerel C++ `gdp.exe` ile gelir (`gdp cloud review`, `d1-list` ve `d1-grant` dahil).
+- PowerShell betikleri için herhangi bir alt komuta `--json` veya `--quiet` ekleyin.
+
+### macOS (Apple Silicon · Menu Bar + CLI + GDP Web)
+
+- macOS, hiçbir TCP denetim portu açmadan `~/Library/Application Support/GDP/Node/core.sock` altında kullanıcıya özel `0600` `AF_UNIX` soketi kullanır.
+- `gdp completion zsh` ile Zsh otomatik tamamlamasını üretin.
+
+### Linux (x86_64 · Tray / systemd + CLI + GDP Web)
+
+- Linux, `gdp-node.service` kullanıcı servisinin arkasında `$XDG_RUNTIME_DIR/gdp/core.sock` (yedek `~/.local/state/gdp/core.sock`) soketini kullanır.
+- `gdp completion bash` veya `gdp completion zsh` ile kabuk tamamlamasını etkinleştirin.
+
+> **Yüzey:** `cross-surface` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-28

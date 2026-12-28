@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/ayarlar-mcp-arac-katalogu/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/settings-mcp-tools-catalog/](../../en/help/help-settings-mcp-tools.md)  
-> **MCP `doc_id`:** `help-settings-mcp-tools` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-mcp-tools` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
 
 Erişim ön ayarları ve araç bazlı anahtarlarla ChatGPT, Claude, Gemini ve yerel IDE istemcilerine hangi barındırılan ve yerel GDP MCP yeteneklerinin açılacağını yönetin.
 
@@ -15,7 +15,7 @@ Erişim ön ayarları ve araç bazlı anahtarlarla ChatGPT, Claude, Gemini ve ye
 - **`tools.exposure_preset`** — *MCP Araç Kataloğu Erişim Ön Ayarı* (`Cloud Sync v1`, varsayılan: `Recommended`). Seçenekler:
   - `Recommended (Read + Inspect Queue)`: Depo okuma, fark inceleme, yama kuyruğuna ekleme, doğrulama kontrolleri ve güvenli tanılamayı açarken yüksek etkili değişiklikleri sınırlandırır.
   - `Read-Only Safe`: Bağlı yapay zekâ istemcilerini yalnızca değişiklik yapmayan inceleme, arama, durum ve kanıt okuma araçlarıyla sınırlar.
-  - `Full Developer Catalog`: `local_app`, `local_model`, `external_agent`, görsel dönüşüm ve seçici Git yayınlama dahil tüm barındırılan ve yerel yetenek yüzeyini açar.
+  - `Full Developer Catalog`: Tipli yerel uygulama araçları (`inspect_local_app`, `manage_local_app_session`, `manage_local_app_assets`, `run_local_app_script`), `local_model`, `external_agent`, görsel dönüşüm ve seçici Git yayınlama dahil tüm barındırılan ve yerel yetenek yüzeyini açar.
   - `Custom Selection`: Aşağıdaki katalog listesinde herhangi bir aracı tekil olarak açıp kapattığınızda otomatik seçilir.
 - **`tools.auto_enable_new`** — *Yeni eklenen barındırılan MCP araçlarını otomatik etkinleştir* (`Local Policy · Persistent`, varsayılan: `On`). Açık olduğunda yeni yayınlanan GDP Cloud MCP yetenekleri Masaüstü paket güncellemesi beklemeden kullanılabilir hale gelir; her yeni aracı açmadan önce elle incelemek istiyorsanız kapatın.
 
@@ -40,4 +40,4 @@ gdp tools list --json
 
 Bir yapay zekâ sohbeti içinden de `search_tools` veya `inspect_authority` çağrısı isteyerek canlı yetenek listesini ve etkin otomasyon profilini (`manual`, `assisted`, `autopilot_scoped` veya `hold_my_beer`) doğrulayabilirsiniz.
 
-> **Yüzey:** `desktop` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-26
+> **Yüzey:** `desktop` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-28

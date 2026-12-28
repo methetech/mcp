@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-nedir/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/what-is-gdp/](../../en/help/help-what-is-gdp.md)  
-> **MCP `doc_id`:** `help-what-is-gdp` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-25
+> **MCP `doc_id`:** `help-what-is-gdp` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
 
 Git Diff Patcher (GDP); Windows, macOS ve Linux üzerindeki Git depoları için yerel odaklı bir doğrulama ve kontrol düzlemidir. Depo, terminal ve politika yetkisi sizin bilgisayarınızda kalır.
 
@@ -14,7 +14,7 @@ Git Diff Patcher (GDP); **Windows**’ta (native GDP Desktop çalışma alanı +
 
 ## Gerektiğinde yapay zekâ istemcisi bağlayın
 
-ChatGPT, Claude veya uyumlu başka bir uzak MCP istemcisinden çalışmak için [genel MCP bağlantı kılavuzunu](https://mcp.methe.tech/tr/gdp/mcp) izleyin ve tarayıcı OAuth ya da yerel Desktop devir akışını tamamlayın. Yönetilen Gateway istemciniz ile yetkili GDP düğümünüz arasında istek ve sonuç taşır; ancak her dosya yazma işlemi, korumalı kontrol, seçili Git yayını, yerel model çağrısı (`local_model`) veya eklentisiz yerel uygulama işlemi (`local_app`, örneğin Blender) bilgisayarınızdaki yerel politikaya tabidir.
+ChatGPT, Claude veya uyumlu başka bir uzak MCP istemcisinden çalışmak için [genel MCP bağlantı kılavuzunu](https://mcp.methe.tech/tr/gdp/mcp) izleyin ve tarayıcı OAuth ya da yerel Desktop devir akışını tamamlayın. Yönetilen Gateway istemciniz ile yetkili GDP düğümünüz arasında istek ve sonuç taşır; ancak her dosya yazma işlemi, korumalı kontrol, seçili Git yayını, yerel model çağrısı (`local_model`) veya eklentisiz yerel uygulama işlemi (`inspect_local_app` / `manage_local_app_*` / `run_local_app_script`, örneğin Blender veya Unity) bilgisayarınızdaki yerel politikaya tabidir.
 
 ## Öneriden doğrulamaya kadar değişikliği izleyin
 
@@ -41,4 +41,4 @@ Kuyruğa alınan öneri, diske yazılan yama, geçen korumalı kontrol ve uzak d
 - Linux (`x86_64`), yerel **Sistem Tepsisi / `systemd --user` çalışma zamanı + `gdp` CLI** ikilisini görsel fark inceleme, canlı terminal ve uzaktan denetim için **GDP Web** ile birleştirir.
 - Uzak yapay zekâ istemcilerine sınırsız kabuk erişimi vermeden yerelde `bubblewrap` süreç izolasyonunu zorunlu kılar.
 
-> **Yüzey:** `cross-surface` · **Kategori:** `concept` · **Kaynak Doğrulama:** 2026-12-07
+> **Yüzey:** `cross-surface` · **Kategori:** `concept` · **Kaynak Doğrulama:** 2026-12-28

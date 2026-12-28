@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/blender-ve-yerel-uygulamalari-otomasyonla-yonetmek/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/automate-blender-and-local-apps/](../../en/help/help-local-app-blender.md)  
-> **MCP `doc_id`:** `help-local-app-blender` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-local-app-blender` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
 
 GDP’nin kalıcı yerel uygulama köprüsü sayesinde üçüncü taraf eklenti kurmadan Blender’ı canlı arayüz veya arka plan modunda nasıl güvenli biçimde yöneteceğinizi öğrenin.
 
@@ -31,7 +31,7 @@ GDP’nin Blender profili, Blender 3.x, 4.x ve 5.x sürümlerini ek hiçbir ekle
 
 `local.app_bridge.v1`, **Hold My Beer** açık olduğunda bile aşılamayan sıkı güvenlik kuralları uygular:
 
-- **Değiştirilemez engelli yürütülebilir listesi:** Genel kabuklar (`cmd`, `powershell`, `pwsh`, `bash`, `zsh`), betik yorumlayıcıları (`python`, `node`, `perl`, `ruby`), terminaller, indiriciler (`curl`, `wget`), kapsayıcı araçları (`docker`, `kubectl`) ve sistem yönetim araçları `local_app` üzerinden asla başlatılamaz.
+- **Değiştirilemez engelli yürütülebilir listesi:** Genel kabuklar (`cmd`, `powershell`, `pwsh`, `bash`, `zsh`), betik yorumlayıcıları (`python`, `node`, `perl`, `ruby`), terminaller, indiriciler (`curl`, `wget`), kapsayıcı araçları (`docker`, `kubectl`) ve sistem yönetim araçları `local.app_bridge.v1` üzerinden asla başlatılamaz.
 - **Temizlenmiş ortam değişkenleri:** Başlatılan her uygulama, GDP veya bulut belirteçlerinden tamamen arındırılmış bir ortam alır; yalnızca dar uygulama önekli (`BLENDER_*`, `GDP_APP_*` gibi) değişkenlere izin verilir.
 - **Çalışma alanı yol çiti ve açık izinler:** Her `scene_file`, `asset_path` ve `export_path` onaylı deponuzun içinde doğrulanır. Hold My Beer açıkken onaylı depolar kesintisiz çalışır; aksi halde yerel izinleri CLI’dan yönetebilirsiniz:
 
@@ -42,6 +42,6 @@ gdp app-bridge grant blender --repo <repo_id> --no-code-exec
 gdp app-bridge revoke blender --repo <repo_id>
 ```
 
-**Acil Duraklatma (Emergency Pause)** açıldığında tüm çalışma alanlarındaki `local_app` işlemleri anında durur.
+**Acil Duraklatma (Emergency Pause)** açıldığında tüm çalışma alanlarındaki `local.app_bridge.v1` yerel uygulama işlemleri anında durur.
 
-> **Yüzey:** `cross-surface` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-26
+> **Yüzey:** `cross-surface` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-28

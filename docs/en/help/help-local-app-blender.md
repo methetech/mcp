@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/automate-blender-and-local-apps/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/blender-ve-yerel-uygulamalari-otomasyonla-yonetmek/](../../tr/help/help-local-app-blender.md)  
-> **MCP `doc_id`:** `help-local-app-blender` · **Collection:** `help` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-local-app-blender` · **Collection:** `help` · **Updated:** 2026-12-28
 
 How GDP’s single permanent local application bridge runs Blender in live GUI or headless mode with zero third-party plugins, strict PathFence staging, and non-overridable safety guardrails.
 
@@ -31,7 +31,7 @@ GDP’s Blender profile supports Blender 3.x, 4.x, and 5.x purely through Blende
 
 `local.app_bridge.v1` enforces strict non-overridable security invariants even when **Hold My Beer** is active:
 
-- **Non-overridable binary blocklist:** Generic shells (`cmd`, `powershell`, `pwsh`, `bash`, `zsh`), script interpreters (`python`, `node`, `perl`, `ruby`), terminals, downloaders (`curl`, `wget`), container CLIs (`docker`, `kubectl`), and OS admin utilities can never be launched through `local_app`.
+- **Non-overridable binary blocklist:** Generic shells (`cmd`, `powershell`, `pwsh`, `bash`, `zsh`), script interpreters (`python`, `node`, `perl`, `ruby`), terminals, downloaders (`curl`, `wget`), container CLIs (`docker`, `kubectl`), and OS admin utilities can never be launched through `local.app_bridge.v1`.
 - **Sanitized child environment:** Every launched application inherits a stripped environment with zero GDP or cloud tokens, and only narrow app-prefixed variables (`BLENDER_*`, `GDP_APP_*`, etc.) are permitted.
 - **Workspace `PathFence` and explicit grants:** Every `scene_file`, `asset_path`, and `export_path` is validated inside your approved repository. Under Hold My Beer, approved repositories run smoothly without approval friction; otherwise manage explicit local grants from the CLI:
 
@@ -42,6 +42,6 @@ gdp app-bridge grant blender --repo <repo_id> --no-code-exec
 gdp app-bridge revoke blender --repo <repo_id>
 ```
 
-Enabling **Emergency Pause** immediately halts all `local_app` operations across every workspace.
+Enabling **Emergency Pause** immediately halts all `local.app_bridge.v1` local app operations across every workspace.
 
-> **Surface:** `cross-surface` · **Category:** `how-to` · **Source Reviewed:** 2026-12-26
+> **Surface:** `cross-surface` · **Category:** `how-to` · **Source Reviewed:** 2026-12-28
