@@ -4,19 +4,20 @@
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/google/antigravity](../../tr/integrations/gdp-with-antigravity.md)  
 > **MCP `doc_id`:** `gdp-with-antigravity` · **Collection:** `integrations` · **Updated:** 2026-12-26
 
-Pair Antigravity IDE and CLI workflows with GDP’s hosted MCP control plane for multi-node routing, continuity checkpoints, Patch Doctor proof, and cross-provider handoffs.
+Install the GDP Antigravity plugin from GitHub. Connect via OAuth and use shared task continuity, Agora coordination, multi-node routing and verifiable Git publication.
 
 ---
 
-**Native IDE/CLI · Hosted MCP** — Supercharge Antigravity IDE and CLI with shared continuity, multi-node routing, Agora workspace coordination, and verifiable Git publication.
+**GitHub plugin · Hosted MCP** — Install Me the Tech’s independent GDP plugin from GitHub to connect Antigravity IDE and CLI with shared task continuity, Agora workspace coordination, and verifiable Git publication.
 
 ## Technical Connection Profile
 
 - **Direction:** Bidirectional · Native MCP Plugin + external_agent Runtime
 - **Channel:** `https://mcp.methe.tech/gdp/mcp ↔ GDP Desktop`
-- **Authentication:** OAuth 2.1 + GDP Coworker Control Plane
+- **Authentication:** OAuth 2.0 (PKCE) + GDP account
 - **Authority:** Local Git ownership, Agora claims & proof receipts
 - **Key GDP Tools:** `inspect_task_context`, `checkpoint_context`, `inspect_workspace_chronicle`, `prove_patch`, `request_git_publication`
+- **View plugin on GitHub:** https://github.com/methetech/gdp-agy (Public GitHub distribution by Me the Tech. Independent integration, not endorsed by Google.)
 
 ## How It Works
 
@@ -38,21 +39,25 @@ Checkpoint long Antigravity sessions into GDP so ChatGPT, Codex, Claude, or anot
 
 ## Step-by-Step Setup
 
-### 1. Run GDP Desktop on your machine
+### 1. Install from GitHub
 
-Keep GDP Desktop online with your target repositories approved in Inspect so both local and remote nodes stay discoverable.
+With the Antigravity CLI (agy) installed, run the command below to install Git Diff Patcher directly from the public repository.
 
-### 2. Connect GDP MCP in Antigravity
+```text
+agy plugin install https://github.com/methetech/gdp-agy
+```
 
-Add https://mcp.methe.tech/gdp/mcp in Antigravity MCP servers (or install the GDP plugin) and authorize via browser OAuth.
+### 2. Sign in to GDP
+
+When prompted, or through /plugin or /mcp, choose Sign in / Authenticate and complete OAuth 2.0 (PKCE) in your browser. The plugin connects to the hosted GDP MCP endpoint.
 
 ```text
 https://mcp.methe.tech/gdp/mcp
 ```
 
-### 3. Checkpoint before every handoff
+### 3. Start a session and verify access
 
-Use checkpoint_context at major milestones so context compaction or switching to Codex/Claude never loses verified proof.
+Start a conversation in Antigravity CLI, App, IDE, or Remote Agents. Explore the demo or discover your authorized devices and workspaces. Real repository work requires a connected GDP Desktop or GDP Node and local permission.
 
 ## Example Starter Prompts
 
@@ -71,7 +76,7 @@ Use checkpoint_context at major milestones so context compaction or switching to
 
 ## Local Security & Authority Boundaries
 
-- GDP coordinates continuity, proof, and multi-node routing without replacing Antigravity’s native editor speed.
+- Antigravity keeps its native editing and terminal tools. GDP adds shared task continuity, proof, and multi-node routing.
 - Unrelated dirty files are preserved; Git publication stays explicit.
 - External Antigravity sessions orchestrated via GDP obey local policy and Emergency Pause.
 
@@ -87,7 +92,7 @@ Antigravity provides fast local agentic editing and terminal execution, while GD
 
 ### How do I connect Antigravity to GDP?
 
-Add https://mcp.methe.tech/gdp/mcp to Antigravity’s MCP servers (or enable the GDP plugin), sign in through browser OAuth, and keep GDP Desktop running with your approved repositories.
+Install the public GDP plugin with agy plugin install https://github.com/methetech/gdp-agy and sign in through browser OAuth (PKCE). Manual MCP configuration uses https://mcp.methe.tech/gdp/mcp. Hosted account continuity can work without an online device; local repository work requires an authorized online GDP Desktop or GDP Node and applicable local policy.
 
 ### Why should Antigravity call inspect_task_context before substantive work?
 

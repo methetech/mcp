@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/solutions/commerce/migration-modernization/  
 > **Turkish Version:** [https://methe.tech/cozumler/ticaret/gecis-ve-modernizasyon/](../../tr/services/service-commerce-migration-modernization.md)  
-> **MCP `doc_id`:** `service-commerce-migration-modernization` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-commerce-migration-modernization` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Move commerce systems through staged data migration, URL planning, dry runs, cutover validation, reconciliation and rollback preparation.
 
@@ -71,6 +71,15 @@ The engineering goal is to make the expected loss, risk and recovery behavior ex
 
 Bring the source platform, intended destination, data volume, integrations and the parts of the operation that cannot tolerate ambiguity during cutover.
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: solution_service
+- Journey stages: build, connect, prove
+- Product assets (scope-dependent): Ekobol
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on zero-surprise platform migrations from WooCommerce, Magento, Ticimax, or legacy PHP, password/order continuity, and phased cutovers.
@@ -93,8 +102,8 @@ Non-exportable password hashes transition via secure reset or first-login verifi
 
 ### How is historical customer, order, and SKU data verified during migration?
 
-We write repeatable migration scripts with row-count, checksum, financial-total, and referential-integrity assertions so every dry run proves data parity before final cutover.
+Define scope and reconcile row counts, checksums, financial totals and relationships as applicable. Test representative exceptions and cutover criteria; a successful dry run alone does not prove complete parity.
 
 ### What happens immediately after cutover day?
 
-We actively monitor live HTTP 404/5xx logs, redirect hits, checkout conversion, webhook health, and sitemap/IndexNow discovery so any edge-case mismatch is fixed within minutes rather than weeks.
+Agree a post-cutover observation and response window, monitor redirects, errors, payments and synchronization where applicable, and use the rollback or remediation criteria. Response time is defined by the scope, not a guaranteed minutes-level fix.

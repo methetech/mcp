@@ -1,10 +1,10 @@
-# FAQ: GDP With OpenAI, Anthropic & Google (ChatGPT, Codex, Claude, Gemini, Antigravity)
+# FAQ: GDP integrations — AI clients, cloud, web, commerce and local applications
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile](../../tr/faq/faq-gdp-integrations.md)  
 > **MCP `doc_id`:** `faq-gdp-integrations` · **Collection:** `faq` · **Updated:** 2026-12-26
 
-102 page-specific answered questions across 10 source sections.
+257 page-specific answered questions across 37 source sections.
 
 ---
 
@@ -14,7 +14,15 @@ How GDP connects multiple AI providers, preserves Task and Lane continuity acros
 
 ### Why does GDP say "With" instead of only "AI clients"?
 
-Because GDP is bidirectional. Remote AI environments like ChatGPT, Claude, and Gemini call GDP over MCP, and GDP Desktop can also discover, launch, observe, and coordinate local coding agents like Codex, Antigravity, Claude Code, Gemini CLI, and OpenCode through external_agent under your local policy.
+GDP supports inbound MCP access and policy-controlled outbound work through connected local nodes and authorized services. Discover local agents with external_agent: current session adapters include Codex, Antigravity, Claude Code, Gemini CLI and separately gated Ollama. OpenCode is a recognized schema option, not a verified execution adapter. Action readiness varies by runtime, installed node and policy.
+
+### Does GDP work beyond AI clients?
+
+The product registry also covers Cloudflare Pages, D1 and Workers; Google Cloud, Search Console, Analytics, PageSpeed Insights, Tag Manager, Merchant Center and Business Profile; GitHub, Azure Virtual Machines, WSL2, Ollama, Blender, Wix Sites, Unity Editor, Unreal Engine and Godot Engine. These are separate integration surfaces, not a claim of universal live access. Discover the enabled tools and verify the authorized target, supported operation and required permissions before acting.
+
+### Is the same tool count available to every user?
+
+No. The effective hosted MCP tools/list depends on account, exposure preset and session; local execution also depends on node capabilities and policy. Use inspect_server and inspect_authority when exposed, rather than treating a documented count as an entitlement.
 
 ### Can I start a task in ChatGPT and continue it in Codex, Claude, or Antigravity?
 
@@ -40,13 +48,13 @@ All hosted MCP integrations share one public HTTPS endpoint: https://mcp.methe.t
 
 GDP provides workspace coordination, file-scope visibility, and chronicle logs (inspect_workspace_coordination, inspect_workspace_chronicle) alongside Patch Doctor preimage checks so parallel or sequential agents can see active claims and avoid clobbering uncommitted work.
 
-### Will GDP support local LLMs in the future?
+### Does GDP support local LLMs?
 
-Yes — local and sovereign model continuation is part of GDP’s architecture roadmap. Because Task, Lane, checkpoint, and policy rules live in GDP rather than inside a cloud vendor’s chat history, the same control plane is designed to hand off cleanly to self-hosted local models.
+Yes. GDP v1.0.3.0 introduced local LLM inference. The local_model broker discovers and runs installed Ollama models when permitted by local policy; model output is data, not execution authority. Multi-turn Ollama agent sessions via external_agent are gated separately.
 
 ### Which operating system runs GDP Desktop?
 
-GDP Desktop currently targets Windows 10 (build 19041+) and Windows 11 as a signed Microsoft Store MSIX package. Remote MCP apps such as ChatGPT or Claude can connect from macOS, Linux, iOS, Android, or any browser as long as your authorized Windows GDP Desktop node is online.
+GDP supports Windows 10 (build 19041+) and Windows 11 with native GDP Desktop, macOS Apple Silicon (macOS 13+) with GDP Node and Menu Bar, and Linux x86_64 with GDP Node and system tray. On macOS and Linux, use GDP Web with the native node and gdp CLI for visual workbench functionality. Remote clients can target authorized online nodes; platform, runtime and local policy govern available capabilities.
 
 ### How does GDP prevent an AI from silently committing or pushing code?
 
@@ -60,7 +68,7 @@ Instead of losing progress or guessing what finished, GDP records durable operat
 
 No. Git Diff Patcher (GDP) is an independent product built by Me the Tech. It integrates through standard protocols such as MCP, OAuth 2.1, and local agent runtimes while keeping you free from vendor lock-in.
 
-## OpenAI
+## OpenAI — provider
 
 Answers on connecting ChatGPT and OpenAI Codex to GDP, official Plugin vs. custom MCP setup, plan compatibility, and handing off work beyond OpenAI.
 
@@ -104,7 +112,7 @@ No. Any action executed through GDP Desktop or coordinated via external_agent ob
 
 Because passing a test check and publishing commits to a remote branch are separate risk boundaries. GDP keeps Git commit and push under explicit local Desktop authority so nothing ships silently.
 
-## Anthropic
+## Anthropic — provider
 
 Answers on connecting Claude and Claude Code to GDP, remote MCP connector permissions, local external_agent orchestration, and cross-provider handoffs.
 
@@ -148,9 +156,21 @@ Yes. Organization Owners, Primary Owners, or authorized Library managers add htt
 
 No. Connector authorization only establishes authenticated MCP access. Every repository still requires explicit approval in GDP Desktop Inspect and obeys your chosen local policy mode.
 
-## Google
+## Google — provider
 
-Answers on pairing Gemini, Gemini CLI, and Antigravity with GDP Desktop, multi-node routing, continuity checkpoints, and handing off across AI providers.
+Answers on using Gemini, Antigravity, Google Cloud, web measurement and commerce products with GDP.
+
+### Which Google products can I use through GDP?
+
+The Google guides cover Gemini, Antigravity, Google Cloud, Search Console, Google Analytics, PageSpeed Insights, Tag Manager, Merchant Center, and Business Profile. Resource access depends on the connection and permissions for that product.
+
+### Can I use one URL to check search, analytics and performance together?
+
+Yes. Use audit_url_full for PageSpeed and CrUX. Include a connected Search Console property and GA4 property ID to enrich the same review with available search and traffic data.
+
+### Which connection should I use for Google Cloud?
+
+Use an approved Google Cloud connection on an online GDP Node for the intended project. Search Console, Analytics and commerce use the relevant Google product authorization.
 
 ### How do Gemini and Antigravity fit together in a GDP workflow?
 
@@ -158,7 +178,7 @@ Gemini excels at wide-context repository analysis, tracing cross-file dependenci
 
 ### How do I connect Antigravity IDE or CLI to GDP?
 
-Configure the hosted GDP MCP endpoint https://mcp.methe.tech/gdp/mcp in Antigravity (or install the GDP plugin), complete browser OAuth authorization, and keep GDP Desktop open with your approved local repositories.
+Install the public GDP plugin with agy plugin install https://github.com/methetech/gdp-agy and sign in through browser OAuth (PKCE). Manual MCP configuration uses https://mcp.methe.tech/gdp/mcp. Hosted account continuity can work without an online device; local repository work requires an authorized online GDP Desktop or GDP Node and applicable local policy.
 
 ### Does GDP replace Antigravity’s native file and terminal tools?
 
@@ -178,7 +198,7 @@ Yes. Record your verified progress and exact file scope with checkpoint_context,
 
 ### Can Antigravity control a different Windows computer through GDP?
 
-Yes. With multi-node routing (list_gdp_nodes, select_gdp_node, get_selected_gdp_node), Antigravity can target another authorized GDP Desktop machine on your account without hardcoding private IPs or opening SSH ports.
+Yes. With multi-node routing (list_gdp_nodes, select_gdp_node, get_selected_gdp_node), Antigravity can target another authorized online GDP Desktop or GDP Node on your account, including Windows, macOS and Linux, without hardcoding private IPs or opening SSH ports. Available operations depend on the target capability and local policy.
 
 ### Does GDP resell Google AI or Gemini quotas?
 
@@ -188,11 +208,719 @@ No. Your Google, Gemini, and Antigravity plans remain completely separate from G
 
 GDP’s workspace coordination, Agora chronicle, and Patch Doctor preimage checks make active scopes visible and prevent silent overwrites of concurrent local work.
 
-### Is GDP Desktop required on macOS or Linux if I run Antigravity there?
+### Can I connect from Antigravity on macOS or Linux?
 
-GDP Desktop currently runs on Windows for local policy execution. An Antigravity or Gemini client running on macOS or Linux can connect remotely through https://mcp.methe.tech/gdp/mcp to any online, authorized Windows GDP Desktop node on your account.
+Yes. Install the public plugin or connect through https://mcp.methe.tech/gdp/mcp. Authorized online targets include Windows GDP Desktop (Windows 10 build 19041+ or Windows 11), macOS GDP Node (Apple Silicon, macOS 13+) and Linux GDP Node (x86_64). macOS and Linux pair GDP Node and the gdp CLI with GDP Web for visual review. Verify runtime capability and local policy before executing work.
 
-## ChatGPT
+## Microsoft — provider
+
+Microsoft products you can use with GDP.
+
+### Which Microsoft products can I use through GDP?
+
+Use GitHub to publish reviewed changes, Azure Virtual Machines for authorized target operations, and WSL2 for scoped checks on a Windows GDP device.
+
+### Who authorizes Azure VM operations?
+
+A human operator must approve the specific plan before execution. The Azure connection also needs permission for the target.
+
+### Does a WSL2 grant apply to all repositories?
+
+The grant belongs to a specific approved repository, distribution and non-root user.
+
+### Whose permissions control a push?
+
+GDP checks the repository’s local publication policy. GitHub checks whether the local Git credentials can write to the target remote and branch.
+
+### How do I confirm the publication?
+
+Read the GDP publication receipt and compare its verified remote HEAD with your intended commit.
+
+## Cloudflare — provider
+
+Cloudflare access and approval in GDP.
+
+### Which Cloudflare products can I use with GDP?
+
+The integration supports Pages, D1, Workers, R2, KV and selected zone, DNS, cache, security and analytics operations. Availability depends on the permissions of your connection.
+
+### Can I connect with read-only permissions?
+
+Yes. Choose read permissions for the Cloudflare products you want to inspect. If you later need to make changes, review and authorize the additional permissions for those operations.
+
+### How do I know the OAuth connection is ready?
+
+After granting access in your browser, check the connection status for the same GDP Node. Once the connection is active, use it to list a resource you expect to see in that Cloudflare account.
+
+### Can I use more than one Cloudflare account?
+
+Yes. List the connections on your GDP Node and select the connection ID for the intended account. If there is only one active Cloudflare Platform connection, GDP can choose it automatically for read operations. Change previews require the connection ID.
+
+### When is local approval required?
+
+Production and destructive changes require local approval of the exact preview on the GDP device.
+
+### Does a preview change Cloudflare?
+
+A preview records the operation to review. Applying the matching request is a separate action.
+
+### What if I change the target after reviewing a preview?
+
+Generate a new preview for the updated request. The apply call uses the request ID and exact SHA-256 from its matching preview, and any required local approval applies to that exact change.
+
+### What should I check if an operation stops responding?
+
+Look up the change receipt using the original request ID, then read the target resource again to see what Cloudflare reports. Use both results to decide whether any work remains before sending another request.
+
+### Can I purge the cache for selected URLs?
+
+Yes. Preview a URL-scoped purge by supplying the Cloudflare zone and the exact URLs. Review that list before applying the request.
+
+## Ollama Inc. — provider
+
+Using Ollama from GDP.
+
+### Which Ollama installation does GDP use?
+
+GDP uses the local service on your selected device. The Ollama guide explains how to check the installed models and choose an inference mode.
+
+### How do I start with one model?
+
+List the installed models, select the exact tag and try a small request in an approved repository.
+
+## Blender Foundation — provider
+
+Using Blender from GDP.
+
+### Which Blender session does GDP use?
+
+Choose the connected device and approved workspace. The Blender guide shows how to inspect that scene and capture its viewport.
+
+### What should I check before exporting?
+
+Review the output path, preset and warnings from the dry run before requesting the export.
+
+## Wix — provider
+
+Wix and GDP connection questions.
+
+### Does Wix require GDP Desktop?
+
+Wix uses the hosted GDP Gateway and an authorized Wix connection. A local device is optional.
+
+### Which sites can I connect?
+
+Use the sites your Wix account authorizes and select the intended site by ID.
+
+### Where do I authorize my Wix account?
+
+Start the connection from your GDP-enabled client and open the Wix authorization link in your browser. Sign in there and check the account before granting access.
+
+### Why is a site missing from the list?
+
+Check the Wix connection status and the account you authorized. Verify that the same account can open the site in Wix, then list sites again and look for its exact site ID.
+
+### Can I work on several sites from one connection?
+
+Yes, when the connected Wix account can access those sites. Confirm the site ID each time you switch and review the site name before approving a change.
+
+### How do I switch Wix accounts in GDP?
+
+Disconnect the current Wix connection through manage_wix, then start a new connection. Select the intended Wix account in the browser and check the site list after authorization.
+
+## Unity — provider
+
+Unity compatibility and setup.
+
+### Which editor does GDP use?
+
+Discover a supported Unity 2021.3 through Unity 6 installation that matches the project’s recorded version.
+
+### Where does the editor run?
+
+Unity runs on the connected GDP Desktop device where it is installed.
+
+### What should I check before selecting a Unity project?
+
+Choose the GDP device with the Unity installation and the approved workspace containing Assets and ProjectSettings. That is the project root the editor expects.
+
+### Can I use this from an AI client on another computer?
+
+A GDP-connected client can target the authorized device that has Unity and the project. Keep that device online and check that its editor bridge is available before starting.
+
+### Unity is installed. Why does GDP still report a license issue?
+
+Open Unity Hub on the device running Unity. Check that the local user is signed in and has an active Editor license, then rerun discovery or launch the editor again.
+
+### What can I check before enabling editor changes?
+
+Use inspect_local_app to discover the installation and check the selected project. With an authorized editor session you can also inspect the scene hierarchy and diagnostics using read-only operations.
+
+## Epic Games — provider
+
+Using Unreal Engine with GDP.
+
+### Which Epic Games product is supported here?
+
+The guide covers local Unreal Engine 5 projects and the Unreal Editor Python workflow.
+
+### What does the Python Editor Script Plugin do?
+
+It provides the Unreal Editor Python environment GDP uses for supported editor operations.
+
+### Do I link my Epic Games account to GDP?
+
+The workflow uses a local Unreal Editor installation through GDP Desktop. Start by choosing the authorized device where Unreal and the project are available.
+
+### There are several Unreal versions on my device. Which should I choose?
+
+Check the engine association on the project’s .uproject file and compare it with the installations reported by discovery. Launch using the editor that matches the project.
+
+### What is a safe first check for a new Unreal project?
+
+Discover Unreal on the selected GDP device and confirm the project path and plugin requirements. Once the intended level is open, inspect its actor list and editor diagnostics.
+
+### Who controls whether an editor script can run?
+
+The local GDP workspace policy controls editor scripts. Use discovery to check which operations are available and review the intended project and effect before authorizing a script.
+
+## Godot Foundation — provider
+
+Using the Godot Engine editor with GDP.
+
+### Which Godot installation should I use?
+
+Use a supported Godot 4 installation on the GDP device and match the project requirements.
+
+### Can I use Godot without a visible editor window?
+
+Supported headless operations run without a window. Viewport capture needs a graphics-capable session.
+
+### Do I need a Godot Foundation account?
+
+You connect to the authorized GDP Desktop device with Godot Engine installed. Editor discovery uses the Godot installation and workspace on that device.
+
+### Which folder should I open if I have multiple Godot games in a repository?
+
+Find the project.godot file for the game you want to work on and identify that project within the approved workspace. Confirm the project and scene when you run inspection.
+
+### Godot opens manually. Why can GDP not find it?
+
+Make sure discovery is targeting the same device where you opened Godot. Check the installed version and discovery result for that device before requesting a session.
+
+### What can I do before giving permission to write files?
+
+Check the editor and project through discovery. In an authorized session, inspect the selected scene and review its nodes, resources and diagnostics with read-only operations.
+
+## Pages — product / tool
+
+Pages deployments and bindings in GDP.
+
+### How do I verify that a release is serving?
+
+Read the change receipt and query the deployment again. Check the expected URL separately to verify what users receive.
+
+### Can I inspect a D1 database alongside Pages?
+
+Yes. Give the Pages project name and D1 database ID to the project audit.
+
+### Can I change a binding only in preview?
+
+Yes. Specify the preview environment when preparing a binding change, then verify that same environment after applying it. GDP supports bindings to D1, R2 and KV, as well as plain-text environment variables.
+
+### Can GDP show the values of Pages secrets?
+
+Project inspection shows the names of secret variables so you can verify their configuration. Cloudflare keeps the values hidden.
+
+### What do I need to retry or roll back a deployment?
+
+For a retry, specify the Pages project and the deployment ID to retry. For a rollback, select the deployment ID you want to return to. After applying the matching preview, check which deployment is serving.
+
+### Can I attach a custom domain through GDP?
+
+Yes. Preview the custom domain on the selected Pages project. After applying the change, check its status in the project’s domain list and test the address.
+
+## D1 — product / tool
+
+D1 migration and recovery workflows in GDP.
+
+### Where do migration files come from?
+
+GDP reads the ordered SQL files you select from an approved repository on the target node.
+
+### What does a recovery preview identify?
+
+It identifies the target database and the exact Time Travel bookmark for review before applying the restore.
+
+### Can I inspect one table without changing the database?
+
+Yes. Specify the database ID and the exact table name. GDP can show columns, indexes and foreign keys through schema inspection.
+
+### How do I find which SQL migrations are still pending?
+
+Inspect the migration history for the database. Give GDP the approved repository and migration directory so it can compare the recorded migrations with the SQL files.
+
+### Can I find a Time Travel bookmark for a specific time?
+
+Yes. Give GDP the database ID and an ISO 8601 timestamp. Review the bookmark Cloudflare returns before using it in a restore preview.
+
+### How do I check an interrupted migration?
+
+Look up the original change receipt and request a read-only reconciliation if the migration was interrupted or applied without confirmation. GDP checks the migration ledger, schema counts and Time Travel bookmark before you decide how to proceed.
+
+## Workers — product / tool
+
+Worker versions, routes and storage in GDP.
+
+### Does uploading a version activate it?
+
+GDP exposes upload and activation as separate operations. The activation preview identifies the exact version to deploy.
+
+### What can I inspect in R2 and KV?
+
+GDP can list R2 buckets and objects and KV namespaces and keys. The available resources depend on your scoped Cloudflare connection.
+
+### What do I need to upload a Worker version?
+
+Give GDP the Worker name, the approved repository, the path to the built ESM bundle in that repository and its expected SHA-256. The upload preview is tied to that bundle.
+
+### How do I check which Worker handles a route?
+
+List Worker routes for the Cloudflare zone ID and find the matching route pattern. Compare the attached Worker with its deployment information, then check the actual URL if you want to verify what is serving.
+
+### What do I need to change a Worker route?
+
+Preview the change with the Cloudflare zone ID, the route pattern and the target Worker name. Check the route list and the actual URL after applying the change.
+
+### Which storage changes can I preview?
+
+With the necessary permissions, you can preview creating an R2 bucket, creating a KV namespace, or writing or deleting a specific KV key. A KV write can include an expiration period.
+
+## Google Cloud — product / tool
+
+Google Cloud connections, VM changes and verification in GDP.
+
+### Which connection do I use?
+
+Select the approved Google Cloud connection on the online GDP Node for the intended project.
+
+### Can I inspect VMs without changing them?
+
+Yes. List instances through the approved connection and read their reported zone and status.
+
+### Which VM changes can I preview?
+
+The GDP Compute Engine workflow supports previews for creating, starting and stopping an instance.
+
+### Does billing linkage tell me what a VM will cost?
+
+The read shows the project’s billing linkage. Check current cost, credits and quotas separately for the intended machine and region.
+
+### How do I verify a VM change?
+
+Read the change receipt and query the same instance in Compute Engine again.
+
+## Search Console — product / tool
+
+Search properties, URL inspection and sitemaps.
+
+### Why is my property missing?
+
+Check which Google account GDP is connected to and confirm that it can see the property in Search Console.
+
+### Which URL should I inspect?
+
+Use the exact URL you want diagnosed and the Search Console property that covers it.
+
+### Can I see the canonical URL chosen by Google?
+
+Read the URL Inspection result for Google’s reported canonical when it is available.
+
+### Why does a report only include some rows?
+
+Check the filters, dimensions and requested row limit. Use narrower date or page criteria for a focused follow-up.
+
+### Can I submit a sitemap through GDP?
+
+Yes. Preview the exact sitemap URL and target property, then apply the approved request and recheck the sitemap list.
+
+## Google Analytics — product / tool
+
+GA4 properties, report scope and realtime.
+
+### Which identifier do I give GDP?
+
+Give GDP the GA4 property ID for the site or app whose reports you want to read.
+
+### Can I read one page only?
+
+Yes. Use the page-path filter and confirm whether it targets an exact path or a group of paths.
+
+### When should I use realtime?
+
+Use it to observe recent activity in the selected property, for example during a controlled tracking check.
+
+### How do I compare two reports?
+
+Align the property, dates, page filters and metric definitions. Check the returned row cap and any reported sampling information.
+
+### Can I change my tracking from this workflow?
+
+The Analytics workflow reads reports. For tag changes, use the authorized Tag Manager workspace or the relevant site configuration.
+
+## PageSpeed Insights — product / tool
+
+Lab results, real-user data and scope.
+
+### Do I need to connect a Google account?
+
+A public URL is enough for the PageSpeed and CrUX workflow. Private Search Console or GA4 enrichment uses an authorized connection.
+
+### Why are Lighthouse and CrUX different?
+
+Lighthouse runs a lab measurement. CrUX aggregates available real-user observations over time.
+
+### Why is there no field data for my URL?
+
+Check the scope and coverage in the result. CrUX may have data for the overall origin or no eligible field data for the requested scope.
+
+### Can I compare mobile and desktop?
+
+Run each strategy against the same URL and keep the device and field-data scope visible in the comparison.
+
+### How do I check a performance fix?
+
+Measure the published URL again with matching lab settings and track field results as they become available.
+
+## Tag Manager — product / tool
+
+GTM accounts, workspaces and live publication.
+
+### Which workspace am I inspecting?
+
+Match the Google account, container ID and workspace ID to the intended environment before reviewing tags.
+
+### Can I inventory triggers and variables?
+
+Yes. Inspect the selected workspace to read its tags, triggers and variables.
+
+### Does updating a workspace publish live code?
+
+Workspace edits and version publishing are separate operations. Use the live publish preview and its explicit confirmation to release a version.
+
+### What should I verify in the publish preview?
+
+Verify the exact container and version you intend to release and review what that version contains.
+
+### How do I check whether an event is collected?
+
+Test the tag under controlled conditions and observe recent activity in the destination measurement property.
+
+## Merchant Center — product / tool
+
+Merchant accounts, item disapprovals and catalog changes.
+
+### Can I see why a product was disapproved?
+
+Yes. Audit disapprovals for the Merchant account, then review the issue Google reports against the exact product.
+
+### Does the audit inspect the whole catalog?
+
+The result is bounded. Check how many products were scanned before drawing conclusions about the entire account.
+
+### What data source do I use for a product update?
+
+Use the exact Merchant API data source for the affected product and verify it in the change preview.
+
+### Can I review a promotion?
+
+List promotions visible to the account. Preview a supported promotion change with its exact target before applying it.
+
+### How do I check that an item issue cleared?
+
+Read the item and its current diagnostics again. Review the new status reported by Google for the original issue.
+
+## Business Profile — product / tool
+
+Location access, reviews and public updates.
+
+### Why is a location missing?
+
+Check the authorized Google account, the listing’s access permissions and whether Business Profile API access is available to the connection.
+
+### Can I find reviews that need a reply?
+
+Yes. Read the reviews for the selected location and request the unreplied-only filter.
+
+### Will a reply preview publish the text?
+
+The preview shows the target review and reply text. Publishing requires applying the matching approved request.
+
+### Can I update opening hours?
+
+Yes, with the required permissions. Preview the exact location and new hours, then check the displayed result after applying the update.
+
+### How do I compare local performance?
+
+Choose the same location, date range and metrics for each comparison. Review the coverage returned by Google.
+
+## GitHub — product / tool
+
+Review and verification for GitHub publishing in GDP.
+
+### Can I publish just a few files?
+
+Yes. Request selective publication with the exact repository-relative paths or an already applied GDP patch ID.
+
+### Can GDP create a GitHub repository?
+
+A supported node can create a remote when the repository has no origin. The operation requires local authorization and defaults to a private GitHub repository.
+
+### Can I publish a commit I already made?
+
+Yes. Use the existing-commit publication request with the intended branch, remote and full expected commit SHA.
+
+### How do I know the push reached GitHub?
+
+Inspect the publication receipt and compare the verified remote HEAD with the expected commit.
+
+### What if the request times out?
+
+Check the existing publication receipt and current remote HEAD before creating another request.
+
+## Azure Virtual Machines — product / tool
+
+Azure VM targets, approvals and execution records.
+
+### Which VMs can I inspect?
+
+Targets registered for the authorized Azure connection and visible to the current GDP session.
+
+### Who approves execution?
+
+A human operator approves the specific operation. An agent can request approval.
+
+### How do I verify an execution?
+
+Read the recorded target, status and available output using the execution ID.
+
+### What if the result is still uncertain?
+
+Check the existing execution record and resolve its result before retrying.
+
+## WSL2 — product / tool
+
+Repository-scoped WSL2 checks on Windows.
+
+### What does a WSL2 grant cover?
+
+An approved repository, a distribution, a non-root user and a set of permitted operations.
+
+### Who manages the grant?
+
+The operator of the Windows GDP device manages the grant locally.
+
+### How do I verify the backend?
+
+Check the result record for host_wsl_broker_v1 and read the exit code.
+
+### Which scripts can I use?
+
+Reviewed scripts inside the approved repository, when explicitly listed in the grant.
+
+## Ollama — product / tool
+
+Local models, batch jobs and result visibility.
+
+### Where does the model run?
+
+On the device where GDP connects to the local Ollama service. Start by verifying that the installed model is local.
+
+### Can GDP install a missing model?
+
+Install models in Ollama on the device, then use GDP to discover their tags and run inference.
+
+### What can leave the device?
+
+The local policy can allow metadata only, local artifact output, or masked text in a remote reply.
+
+### How do I resume a batch?
+
+Keep the job ID. Inspect its progress and use the resume operation for an eligible checkpointed job.
+
+### How do I keep the model version consistent?
+
+Discover the installed tag and its digest, then supply the expected digest when starting an inference that must use that model revision.
+
+## Blender — product / tool
+
+Blender scenes, viewport evidence and local asset files.
+
+### Does the scene open on my GDP device?
+
+Yes. GDP connects to the supported Blender installation running on the selected device.
+
+### Can I check a scene before editing?
+
+Use scene inspection and a viewport PNG to confirm the hierarchy and visible state first.
+
+### Can I preview an export before it writes files?
+
+Use the export dry run with the target path and preset. Review its manifest and warnings before requesting the export.
+
+### Where do exported files go?
+
+They go to the requested repository-relative location inside the approved workspace.
+
+### Can I capture the viewport after a script runs?
+
+An authorized script can request an immediate viewport PNG with look_after. Check the capture and workspace changes before saving or publishing.
+
+## Wix Sites — product / tool
+
+Inspecting and changing authorized Wix sites.
+
+### What can a site audit read?
+
+The bounded overview reads selected pages, products, orders and CMS collections for the authorized site.
+
+### Does a preview publish my site?
+
+A preview leaves the site unchanged. Publishing requires the matching approval hash and explicit publishing confirmation.
+
+### How many records does a site audit return?
+
+You can request a sample of 1 to 25 items per inspected resource group. The overview is a starting point. Use a targeted resource read when you need details about a particular collection, product or order.
+
+### Can GDP rewrite my page layout in Wix Editor?
+
+This connection supports updates to specific fields such as store products, CMS items and SEO settings. Use Wix Editor or Wix Studio for visual layout changes.
+
+### Can I change the status of a Wix order?
+
+Orders are available for inspection. Handle fulfillment, refunds and other order changes in Wix’s order management tools.
+
+### What if I change the text after approving a preview?
+
+Create a new preview for the revised text or target. The approval hash is tied to the exact change you reviewed, so use the hash from the new preview when applying it.
+
+### Does importing an image place it on a page?
+
+The approved image import adds an asset to Wix Media Manager. Check it there, then use it in the intended page or content through the appropriate Wix workflow.
+
+### How can I check that a publish reached visitors?
+
+After the publish result is returned, open the public page URL and check the changed content. Use the public page when comparing what visitors see with what you approved.
+
+## Unity Editor — product / tool
+
+Scene inspection and builds in Unity.
+
+### What if the editor version differs?
+
+Check the version in ProjectVersion.txt and discover the matching editor before starting work.
+
+### Can a headless session capture the viewport?
+
+Use a graphics-capable session for viewport capture and check that the editor supports the requested operation.
+
+### How can I tell which scene GDP is inspecting?
+
+Check the project and scene paths in the inspection result before acting. If several scenes have similar names, give the workspace-relative .unity path explicitly.
+
+### Why does an Android build fail even though the scene opens?
+
+Check the build diagnostics and verify Android Build Support for that exact Unity version in Unity Hub. Also check the SDK and NDK configuration reported for the project.
+
+### How do I check a long build without starting it again?
+
+Keep the build_id returned by an asynchronous Unity build. Use it to check progress, Console logs and the verified output hash when it becomes available.
+
+### What should I check if a glTF or GLB asset is missing after import?
+
+Review the import warnings and check whether the project has a compatible glTF importer such as glTFast. An FBX export can be an option for an asset intended for Unity’s standard model importer.
+
+### When is a scene change written to disk?
+
+An editor operation can change the open scene. Read the operation result, check the scene in Unity, and use the approved save operation when you want to keep the changes in the scene file.
+
+### Can GDP run tests already set up in my Unity project?
+
+The Unity test operation requires Unity Test Framework in the project. Check the package and requested test mode, then review the test result and Console errors from the run.
+
+## Unreal Engine — product / tool
+
+Unreal Editor project and level workflows.
+
+### What project path should I select?
+
+Select the approved workspace containing the intended .uproject file. If you have several projects, confirm the exact target.
+
+### Does this work inside a packaged Unreal game?
+
+The integration uses the editor’s Python environment. Use Unreal Editor for these workflows.
+
+### The Python plugin is enabled. Why does the bridge still fail to start?
+
+Check the plugin in the exact project you are opening and restart Unreal Editor if it requests a restart. Launch the same .uproject and review the editor log if discovery succeeds but the session fails.
+
+### Can I get a viewport image from a headless Unreal session?
+
+A session using -nullrhi has no rendering for viewport PNG captures. Use a graphical editor session for a viewport image and use read-only level inspection for a text summary of actors.
+
+### Where does an asset go when I import it?
+
+Review the source file inside the approved workspace and the destination in the project’s Content Browser. Unreal denotes the project content root as /Game. After importing, check the returned asset path in that folder.
+
+### How do I verify what is in the currently loaded level?
+
+Run a read-only scene inspection and check the reported level before relying on the actor inventory. If you need visual context, capture the viewport in the same graphical session.
+
+### What should I do before stopping a managed Unreal session?
+
+Check which level and assets have unsaved changes and save what you intend to keep. Stopping a managed session can close the editor and interrupt unsaved edits.
+
+### How do I verify an asset is usable after import?
+
+Open the returned asset in the target project’s Content Browser. Review import warnings, verify the asset type, and check that the intended materials or linked resources are present before placing it in a level.
+
+## Godot Engine — product / tool
+
+Godot editor inspection and project exports.
+
+### What is required for a Godot export?
+
+Configure the project export preset, install matching export templates and approve the intended destination.
+
+### Can I inspect a scene without exporting?
+
+Yes. Start with the supported read-only inspection to review scene nodes, resources and diagnostics.
+
+### How do I target a specific Godot scene?
+
+Give the target scene path inside the approved project and check the scene reported in the result. This matters when a game has separate menu, test and gameplay scenes.
+
+### What does a cold import cache mean?
+
+Godot may still need to process assets before it can load their imported resources. Open the project in the matching editor and let the import finish, then inspect the same resource again.
+
+### Where should I look when a scene reports a GDScript parse error?
+
+Open the project in Godot and follow the file and line reported in the diagnostic. Fix or review that script, then inspect the original scene again to check whether it loads.
+
+### Why is my export platform missing?
+
+Check Project → Export for a preset for that platform and verify that the approved project contains export_presets.cfg. Confirm that the installed export templates match your Godot version.
+
+### What does res:// mean in an imported asset path?
+
+It refers to the root of the active Godot project. Open the path in Godot’s FileSystem dock and verify that it points to the file in the project you selected.
+
+### How do I verify a finished Godot export?
+
+Check the returned export result and open its output location. Confirm the preset and expected files, then run the artifact on the target platform when you have a suitable test environment.
+
+## ChatGPT — product / tool
 
 Practical answers on the official ChatGPT Plugin, custom MCP setup, OAuth sign-in, plan limits, and safe local repository control.
 
@@ -236,7 +964,7 @@ GDP only returns the exact files or diffs requested by your active tool calls in
 
 You can revoke connected sessions anytime from your Me the Tech profile or GDP Desktop Connections, or pause local execution instantly with Emergency Pause in GDP Desktop.
 
-## Codex
+## Codex — product / tool
 
 Questions on connecting Codex to GDP MCP, orchestrating local Codex sessions via external_agent, workspace claims, and cross-provider handoffs.
 
@@ -280,7 +1008,7 @@ Open the repository tab in GDP Desktop Inspect to review clean file diffs, verif
 
 Yes. You can cancel a running turn cleanly through GDP or trigger Emergency Pause in GDP Desktop to halt local agent work immediately.
 
-## Claude
+## Claude — product / tool
 
 Answers on connecting Claude and Claude Desktop to GDP over remote MCP, organization connectors, local approval boundaries, and cross-provider handoffs.
 
@@ -324,7 +1052,7 @@ GDP never fakes completion. The operation explicitly reports pending or node una
 
 Yes. On multi-computer GDP plans, you link each GDP Desktop device to your Me the Tech account and pick the exact target device with list_gdp_nodes and select_gdp_node inside Claude.
 
-## Claude Code
+## Claude Code — product / tool
 
 Answers on connecting Claude Code to GDP MCP, external_agent coordination, avoiding merge collisions, and preserving checkpoints across compactions.
 
@@ -368,7 +1096,7 @@ No. Claude Code runs locally on your machine; GDP only syncs the bounded metadat
 
 Review the working tree in GDP Desktop Inspect and use selective Git publication to commit and push only the exact verified paths you intend to ship.
 
-## Gemini
+## Gemini — product / tool
 
 Answers on connecting Gemini and Gemini CLI to GDP, structured file packs, multi-node routing, local authority, and handing off to Antigravity or Codex.
 
@@ -412,7 +1140,7 @@ No. Your Google and Gemini subscriptions remain strictly yours with zero markup 
 
 Keep GDP Desktop in Approval mode. Every patch proposed via submit_patch lands in Inspect for line-by-line review and one-click rollback safety.
 
-## Antigravity
+## Antigravity — product / tool
 
 Answers on connecting Antigravity IDE and CLI to GDP, Agora coordination, multi-node routing, proof enforcement, and cross-provider handoffs.
 
@@ -422,7 +1150,7 @@ Antigravity provides fast local agentic editing and terminal execution, while GD
 
 ### How do I connect Antigravity to GDP?
 
-Add https://mcp.methe.tech/gdp/mcp to Antigravity’s MCP servers (or enable the GDP plugin), sign in through browser OAuth, and keep GDP Desktop running with your approved repositories.
+Install the public GDP plugin with agy plugin install https://github.com/methetech/gdp-agy and sign in through browser OAuth (PKCE). Manual MCP configuration uses https://mcp.methe.tech/gdp/mcp. Hosted account continuity can work without an online device; local repository work requires an authorized online GDP Desktop or GDP Node and applicable local policy.
 
 ### Why should Antigravity call inspect_task_context before substantive work?
 

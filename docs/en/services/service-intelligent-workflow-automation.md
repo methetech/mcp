@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/autonomous-systems/intelligent-workflow-automation/  
 > **Turkish Version:** [https://methe.tech/hizmetler/otonom-sistemler/akilli-is-akisi-otomasyonu/](../../tr/services/service-intelligent-workflow-automation.md)  
-> **MCP `doc_id`:** `service-intelligent-workflow-automation` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-intelligent-workflow-automation` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Automate repetitive operational work with APIs, events, scripts, rules, browser actions, or agents according to the complexity the workflow actually needs.
 
@@ -63,6 +63,14 @@ Automation outcomes depend on workload volume, source-system behavior, exception
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: specialization
+- Journey stages: build, connect, operate, optimize
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on automating cross-system operations, graduating beyond no-code glue like Zapier or n8n, and preventing duplicate side effects.
@@ -77,7 +85,7 @@ No-code platforms fit simple low-volume glue well. Version-controlled custom wor
 
 ### How do you prevent duplicate invoices, emails, or CRM records when an external API times out mid-workflow?
 
-Every mutating workflow step relies on deterministic idempotency keys, transactional state markers, and safe replay queues so retrying after a network timeout never creates duplicate charges, tickets, or outbound messages.
+Use idempotency keys, persisted state, reconciliation and explicit error queues where the destination supports them. A timeout may hide a completed effect; verify external state before replaying a payment, invoice, message or other mutation.
 
 ### What happens when an automated workflow hits an ambiguous edge case?
 
@@ -89,4 +97,4 @@ Order and invoice reconciliation, document intake, catalog normalization, suppor
 
 ### How do we monitor and maintain automated workflows after launch?
 
-Every workflow ships with dead-letter handling, structured run logs, alerting on failure rates or schema drift, and clean documentation so your team owns operations transparently.
+Agree applicable logs, exception queues, alerts, documentation and maintenance ownership in the delivery scope. Post-launch monitoring and response hours require explicit operating arrangements.

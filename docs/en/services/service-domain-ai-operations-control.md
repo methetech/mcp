@@ -41,7 +41,7 @@ Yes. Many engagements begin after an internal team launches an initial AI workfl
 
 ### How do you prove an AI prompt or model upgrade improved quality instead of regressing?
 
-We build curated golden datasets and deterministic plus rubric-based evals that compare accuracy, schema compliance, latency, and cost per run before every production deployment.
+Agree applicable deterministic checks, rubric-based evaluation and representative cases; compare baseline and candidate behavior and inspect actual results before release. A passing suite is evidence for its cases, not proof of universal model improvement.
 
 ### How much can AI FinOps and model routing reduce LLM bills without harming quality?
 

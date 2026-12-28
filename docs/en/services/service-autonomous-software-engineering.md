@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/product-software/autonomous-software-engineering/  
 > **Turkish Version:** [https://methe.tech/hizmetler/urun-yazilim-muhendisligi/otonom-yazilim-muhendisligi/](../../tr/services/service-autonomous-software-engineering.md)  
-> **MCP `doc_id`:** `service-autonomous-software-engineering` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-autonomous-software-engineering` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Software delivery systems that can carry work through implementation, verification, and recovery while keeping responsibility explicit.
 
@@ -61,6 +61,15 @@ Autonomous software engineering does not remove human ownership. Publishing, pro
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: gdp_backed_available — GDP-backed delivery can be scoped where appropriate.
+- Offer level: flagship
+- Journey stages: build, operate, prove, optimize
+- Product assets (scope-dependent): GDP
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on AI-assisted engineering workflows, repository governance, verification gates, and scaling beyond individual IDE licenses.
@@ -75,7 +84,7 @@ Individual editor licenses speed up single developers but leave architecture dri
 
 ### How do you prevent AI-generated code from introducing silent regressions or security flaws?
 
-Every change runs through deterministic build, typecheck, test, security, and architectural verification gates before merge. AI agents propose patches and run checks, while merge and release authority stay bounded by your review rules.
+Agree repository-specific gates such as builds, type checks, regression tests and review; run and inspect the actual checks for each change. GDP can support scoped execution, but passing checks are not universal proof of safety or permission to merge or release.
 
 ### Can legacy or low-test-coverage repositories adopt agentic coding workflows safely?
 

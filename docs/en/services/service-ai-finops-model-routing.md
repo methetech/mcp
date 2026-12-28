@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/ai-operations-control/ai-economics-finops-model-strategy/  
 > **Turkish Version:** [https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yapay-zeka-ekonomisi-finops-ve-model-stratejisi/](../../tr/services/service-ai-finops-model-routing.md)  
-> **MCP `doc_id`:** `service-ai-finops-model-routing` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-ai-finops-model-routing` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Control AI operating cost by routing work according to task requirements, model capability, latency, context size, cache behavior, and measurable outcome.
 
@@ -65,6 +65,14 @@ Lower model cost is not valuable if task quality collapses. Optimization is judg
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: specialization
+- Journey stages: operate, prove, optimize
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on cutting LLM spend, prompt caching versus smaller-model routing, protecting edge-case quality, and unit-cost visibility.
@@ -75,7 +83,7 @@ Sending every simple classification or formatting task to the largest frontier m
 
 ### How much savings come from prompt caching and context pruning versus switching to smaller models?
 
-Both compound cleanly: stabilizing static prefixes for prompt caching and trimming irrelevant context frequently lowers input spend immediately with zero quality change, while routing routine triage or extraction to smaller models delivers another major tier of unit-cost savings.
+Prompt caching, pruning and smaller-model routing can reduce spend, but benefit depends on cache hit rate, workload, provider pricing, retries and quality. Benchmark cost per successful task against a representative baseline before adopting changes.
 
 ### How does model routing cut costs without degrading user-facing quality?
 

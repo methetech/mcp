@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/autonomous-systems/browser-legacy-automation/  
 > **Turkish Version:** [https://methe.tech/hizmetler/otonom-sistemler/tarayici-ve-eski-sistem-is-akisi-otomasyonu/](../../tr/services/service-browser-legacy-automation.md)  
-> **MCP `doc_id`:** `service-browser-legacy-automation` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-browser-legacy-automation` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Automate work trapped in portals, desktop surfaces, and legacy systems when a clean API is unavailable or incomplete.
 
@@ -61,6 +61,15 @@ UI automation is inherently more sensitive to interface changes than stable API 
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: gdp_backed_available — GDP-backed delivery can be scoped where appropriate.
+- Offer level: specialization
+- Journey stages: connect, operate, prove
+- Product assets (scope-dependent): GDP
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on automating web portals and legacy interfaces, Playwright versus enterprise RPA suites, and strict anti-bot/2FA boundaries.
@@ -83,7 +92,7 @@ Automated runners never bypass CAPTCHAs, anti-bot gates, or unauthorized access 
 
 ### How are credentials, sessions, and security handled for automated browser runs?
 
-Runs execute inside isolated browser profiles with scoped credentials, strict domain allowlists, and full action audit trails so every portal interaction stays traceable and tightly bounded.
+Use authorized browser profiles, scope credentials, restrict targets and keep appropriate action evidence. Confirm portal terms, supported runtime and local approvals; do not claim every interaction is captured or safe by default.
 
 ### Can browser automation pause for 2FA or human review before final submission?
 

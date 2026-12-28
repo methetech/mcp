@@ -14,8 +14,12 @@ The hosted Gateway handles identity, authentication, tool discovery and routing 
 
 Me the Tech operates two purpose-built MCP servers with a clean security boundary:
 
-1. **Public Docs & Knowledge MCP (`https://mcp.methe.tech`)** — Zero authentication, strictly read-only, sub-millisecond static edge knowledge server with 3 GDP-standard tools (`inspect_methetech`, `search_docs`, `read_docs`). Any MCP client (ChatGPT, Claude, Cursor, Codex, Antigravity, Gemini CLI) can connect directly to query official Me the Tech documentation, Help Center guides, GDP Tool Atlas (88 tools), AI integrations, pricing, release notes, every page FAQ, philosophy, services, and all 142 released MIT agent artifacts from Me the Tech Feed.
-2. **Git Diff Patcher (GDP) Execution MCP (`https://mcp.methe.tech/gdp/mcp`)** — Account-linked OAuth 2.1 MCP workbench connecting AI clients to authorized local repositories, Patch Doctor preflight checks, sandboxed terminal commands, selective Git publication, zero-plugin local apps (`local_app`), local LLMs (`local_model`), and explicitly enrolled cloud connections on Windows, macOS, and Linux.
+1. **Public Docs & Knowledge MCP (`https://mcp.methe.tech`)** — No account authentication; read-only knowledge tools (`inspect_methetech`, `search_docs`, `read_docs`) provide indexed bilingual public documentation, Help, GDP Tool Atlas, integrations, pricing, releases, services, FAQs and Feed artifacts. Check the deployed corpus fingerprint and catalog to verify current coverage.
+2. **Git Diff Patcher (GDP) Execution MCP (`https://mcp.methe.tech/gdp/mcp`)** — Account-linked OAuth 2.1 workbench connecting compatible clients to approved repositories, Patch Doctor, sandboxed checks, selective Git publication, typed local application tools, Ollama inference and enrolled cloud/web services. Discover live tools and check target authority and node readiness before execution.
+
+## Search, read and verify answer evidence
+
+The public MCP retrieves ranked sources; it does not invoke a language model or generate a standalone answer. Ask in English or Turkish using `search_docs`, select the matching language and inspect the relevant excerpts with `read_docs`. Cite the document URL and date; section IDs are MCP retrieval pointers, not guaranteed website anchors. No sufficiently relevant match is not proof of absence. See the [public information guide](https://methe.tech/help/gdp/find-authoritative-public-information-and-updates/).
 
 ## Quick Links
 
@@ -24,7 +28,7 @@ Me the Tech operates two purpose-built MCP servers with a clean security boundar
 - GDP Product Overview: [mcp.methe.tech/gdp](https://mcp.methe.tech/gdp)
 - GDP Download (Windows, macOS, Linux): [mcp.methe.tech/gdp/download](https://mcp.methe.tech/gdp/download)
 - GDP Pricing & Plans: [mcp.methe.tech/gdp/pricing](https://mcp.methe.tech/gdp/pricing)
-- GDP × AI Ecosystem (ChatGPT, Codex, Claude, Gemini, Antigravity): [mcp.methe.tech/gdp/with](https://mcp.methe.tech/gdp/with)
+- GDP ecosystem integration guides: [mcp.methe.tech/gdp/with](https://mcp.methe.tech/gdp/with)
 - GDP Web Workbench: [gdp.methe.tech](https://gdp.methe.tech/)
 - Me the Tech Feed (142 MIT Agent Artifacts): [feed.methe.tech](https://feed.methe.tech/) · [github.com/methetech/feed](https://github.com/methetech/feed)
 - Open Knowledge Repository: [github.com/methetech/mcp](https://github.com/methetech/mcp)
@@ -35,7 +39,7 @@ How mcp.methe.tech works as a hosted MCP Gateway, OAuth 2.1 security, local stdi
 
 ### What is the role of mcp.methe.tech in the Me the Tech ecosystem?
 
-mcp.methe.tech is the hosted Model Context Protocol (MCP) Gateway and coordination surface for Me the Tech. It authenticates supported AI clients via OAuth, resolves authorized workspaces, and routes bounded tool calls without executing repository or terminal work on its own.
+The root https://mcp.methe.tech is the unauthenticated read-only public documentation MCP. The separate https://mcp.methe.tech/gdp/mcp endpoint is GDP’s OAuth-authenticated execution gateway. Only authorized GDP execution requests are routed to approved devices and workspaces under local policy.
 
 ### How is a hosted MCP Gateway like mcp.methe.tech different from a local stdio MCP server?
 
@@ -51,7 +55,7 @@ GDP is provider-independent: compatible remote MCP clients use the same endpoint
 
 ### How does mcp.methe.tech secure OAuth sessions and access tokens?
 
-mcp.methe.tech uses browser-based OAuth with the available Desktop or account-linked authorization flow. Never put access tokens in URLs or chat prompts. Each session is scoped to authorized tools; account-linked sessions can be managed from your account settings.
+The GDP execution endpoint /gdp/mcp uses browser-based OAuth with Desktop or account-linked authorization. Never put access tokens in URLs or chat prompts. The root public documentation endpoint does not require OAuth or an account and grants no account, device, or local execution access.
 
 ### Can mcp.methe.tech route requests across multiple machines or workspaces?
 
@@ -63,4 +67,8 @@ The Gateway architecture pairs fast targeted dispatch when an eligible GDP node 
 
 ### What is live on mcp.methe.tech today versus planned for later?
 
-Git Diff Patcher (GDP) and its hosted production MCP endpoint (/gdp/mcp) are live today. Additional ecosystem connectors remain clearly labeled as planned until they pass production verification.
+The public Docs MCP and authenticated GDP Execution MCP are distinct published interfaces. The root provides public documentation only, while /gdp/mcp provides authorized GDP execution tools. Additional integrations must be described by their independently verified release status.
+
+### What if the GDP node is offline or a tool is not admissible on this route?
+
+Account-linked catalog visibility is not node reachability or execution authority. Queueing is not completion. Inspect the exact route and prerequisites with inspect_server, inspect_authority and inspect_tool; do not resubmit an unresolved operation.

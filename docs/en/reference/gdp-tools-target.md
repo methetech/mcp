@@ -1,14 +1,14 @@
-# GDP Tools: NODE, IDENTITY & POLICY (14 Tools)
+# GDP Tools: NODE, IDENTITY & POLICY (13 Tools)
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp#tools  
 > **Turkish Version:** [https://mcp.methe.tech/tr/gdp#tools](../../tr/reference/gdp-tools-target.md)  
 > **MCP `doc_id`:** `gdp-tools-target` · **Collection:** `reference` · **Updated:** 2026-12-26
 
-14 GDP tools in NODE, IDENTITY & POLICY: list_gdp_nodes, select_gdp_node, get_selected_gdp_node, inspect_caller_identity, inspect_server, search_tools, inspect_tool, inspect_authority, inspect_limits, explain_policy_decision, explain_error, validate_tool_call, preview_tool_call, compile_invocation_plan.
+13 GDP tools in NODE, IDENTITY & POLICY: list_gdp_nodes, select_gdp_node, get_selected_gdp_node, inspect_caller_identity, inspect_server, search_tools, inspect_tool, inspect_authority, inspect_limits, explain_policy_decision, validate_tool_call, preview_tool_call, compile_invocation_plan.
 
 ---
 
-Complete reference, policy boundaries, inputs, outputs, and workflow roles for all **14 tools** in the **NODE, IDENTITY & POLICY** group of the GDP Tool Atlas.
+Complete reference, policy boundaries, inputs, outputs, and workflow roles for all **13 tools** in the **NODE, IDENTITY & POLICY** group of the GDP Tool Atlas.
 
 ## list_gdp_nodes
 
@@ -18,6 +18,7 @@ Lists up to 100 active GDP Desktop nodes owned by the signed-in account together
 - **Inputs:** Optional: include_diagnostics (boolean) for node health detail.
 - **Outputs:** Node list with node_id, display labels, online state, and opaque workspace IDs.
 - **Workflow Role:** First step in multi-machine sessions to identify which GDP Desktop node is online.
+- **How-to guide:** Diagnose GDP account identity, routing and authority (`help-mcp-connection-authority`)
 
 ## select_gdp_node
 
@@ -27,6 +28,7 @@ Binds the current MCP conversation to an exact account-owned GDP Desktop node an
 - **Inputs:** Required: node_id. Optional: workspace_id, create_execution_context (boolean).
 - **Outputs:** Active node and workspace binding, routing enforcement status, and optional signed execution_context token.
 - **Workflow Role:** Locks target routing before reading repositories or submitting patches in multi-node setups.
+- **How-to guide:** Diagnose GDP account identity, routing and authority (`help-mcp-connection-authority`)
 
 ## get_selected_gdp_node
 
@@ -36,6 +38,7 @@ Reads the currently bound GDP execution node and workspace stored for the active
 - **Inputs:** No required arguments.
 - **Outputs:** Current node_id, workspace_id, selection status, and routing enforcement state.
 - **Workflow Role:** Verifies the exact machine and workspace targeted before executing sensitive reads or writes.
+- **How-to guide:** Diagnose GDP account identity, routing and authority (`help-mcp-connection-authority`)
 
 ## inspect_caller_identity
 
@@ -45,6 +48,7 @@ Returns a privacy-bounded diagnostic summary of the authenticated MCP caller ses
 - **Inputs:** No required arguments.
 - **Outputs:** Authentication mode, caller scope classification, and non-secret session diagnostics.
 - **Workflow Role:** Troubleshoots OAuth connection scope or client identity before escalating access errors.
+- **How-to guide:** Diagnose GDP account identity, routing and authority (`help-mcp-connection-authority`)
 
 ## inspect_server
 
@@ -54,6 +58,7 @@ Reports GDP MCP server identity, protocol capabilities, connected Desktop status
 - **Inputs:** No required arguments.
 - **Outputs:** Server version, protocol capabilities, node connectivity status, catalog SHA-256, and runtime caps.
 - **Workflow Role:** Establishes catalog hash and capability baseline at the start of automated tool plans.
+- **How-to guide:** Diagnose GDP account identity, routing and authority (`help-mcp-connection-authority`)
 
 ## search_tools
 
@@ -63,6 +68,7 @@ Searches the tools actually exposed to the current caller by name, description, 
 - **Inputs:** Required: query. Optional: max_results, min_score, precision_mode, related_queries, response_mode.
 - **Outputs:** Ranked matching tool names, relevance scores, and compact capability summaries.
 - **Workflow Role:** Helps AI clients find the exact specialized GDP tool instead of guessing tool names.
+- **How-to guide:** Diagnose GDP account identity, routing and authority (`help-mcp-connection-authority`)
 
 ## inspect_tool
 
@@ -72,6 +78,7 @@ Returns the exact JSON input/output schema, behavioral annotations, and runtime 
 - **Inputs:** Required: name (exact tool name).
 - **Outputs:** Declared JSON parameter schema, required keys, constraints, and availability metadata.
 - **Workflow Role:** Inspects exact required fields before calling complex tools like execute_plan or manage_azure_vms.
+- **How-to guide:** Diagnose GDP account identity, routing and authority (`help-mcp-connection-authority`)
 
 ## inspect_authority
 
@@ -81,6 +88,7 @@ Separates runtime installation, effective visibility, static policy, open-reposi
 - **Inputs:** Required: name. Optional: repo_id.
 - **Outputs:** Structured authority breakdown across visibility, policy rule, target repo readiness, and consent state.
 - **Workflow Role:** Pinpoints the exact missing precondition when a tool is gated by local policy.
+- **How-to guide:** Diagnose GDP account identity, routing and authority (`help-mcp-connection-authority`)
 
 ## inspect_limits
 
@@ -90,6 +98,7 @@ Reports non-secret server payload caps, scan bounds, rate limits, and optional e
 - **Inputs:** Optional: name (tool name for per-tool limit breakdown).
 - **Outputs:** Payload byte caps, concurrency limits, scan bounds, and execution-class constraints.
 - **Workflow Role:** Sizes batch reads, image uploads, or patch payloads so requests stay within safe bounds.
+- **How-to guide:** Diagnose GDP account identity, routing and authority (`help-mcp-connection-authority`)
 
 ## explain_policy_decision
 
@@ -99,15 +108,7 @@ Explains whether a specific tool request satisfies static visibility, node polic
 - **Inputs:** Required: name. Optional: repo_id.
 - **Outputs:** Allow/gate/deny verdict with exact policy reasons and target precondition checks.
 - **Workflow Role:** Checks policy readiness before constructing large mutation payloads or orchestration steps.
-
-## explain_error
-
-Classifies a GDP or MCP error code or message into structured retry safety, reconciliation, and effect-uncertainty guidance.
-
-- **Policy Boundary:** Pure stateless classification; never reads private logs, exposes hidden reasoning, or retries the failed call.
-- **Inputs:** Optional: error (text), error_code (string), tool_name.
-- **Outputs:** Error class, safe-to-retry flag, reconciliation steps, and recommended next read/check call.
-- **Workflow Role:** Prevents blind retries after timeouts or ambiguous failures by prescribing safe reconciliation.
+- **How-to guide:** Diagnose GDP account identity, routing and authority (`help-mcp-connection-authority`)
 
 ## validate_tool_call
 
@@ -117,6 +118,7 @@ Validates one proposed MCP tool call against its JSON schema, pinned catalog dig
 - **Inputs:** Required: name. Optional: arguments (object), catalog_sha256.
 - **Outputs:** Validation pass/fail status, schema violation details, and policy/target precondition findings.
 - **Workflow Role:** Catches malformed arguments or target mismatches before calling mutation tools like submit_patch.
+- **How-to guide:** Check an MCP call before running it (`help-mcp-flight-deck`)
 
 ## preview_tool_call
 
@@ -126,6 +128,7 @@ Produces a deterministic static preview of expected scope and side effects for o
 - **Inputs:** Required: name. Optional: arguments (object), catalog_sha256.
 - **Outputs:** Validation status, predicted effect class, impacted scope summary, and required approval gates.
 - **Workflow Role:** Gives human reviewers and agents a clear impact preview before triggering high-risk actions.
+- **How-to guide:** Check an MCP call before running it (`help-mcp-flight-deck`)
 
 ## compile_invocation_plan
 
@@ -135,3 +138,4 @@ Dry-runs up to 12 proposed tool calls together, returning per-step validation, p
 - **Inputs:** Required: calls (array of 1-12 tool call specs). Optional: catalog_sha256, goal.
 - **Outputs:** Compiled multi-step validation report, per-step previews, detected blockers, and stop rules.
 - **Workflow Role:** Checks declared requirements and blockers before separately authorized execution; does not establish runtime success.
+- **How-to guide:** Check an MCP call before running it (`help-mcp-flight-deck`)

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/solutions/commerce/catalog-inventory-order-automation/  
 > **Turkish Version:** [https://methe.tech/cozumler/ticaret/katalog-stok-siparis-otomasyonu/](../../tr/services/service-catalog-inventory-order-automation.md)  
-> **MCP `doc_id`:** `service-catalog-inventory-order-automation` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-catalog-inventory-order-automation` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Automate catalog, inventory and order flows with explicit source ownership, idempotency, reconciliation and exception handling.
 
@@ -69,17 +69,26 @@ Ekobol may support suitable operational flows but is not required.
 
 Bring the systems that hold products, stock and orders, plus examples of where their current state diverges.
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: solution_service
+- Journey stages: connect, operate, prove, optimize
+- Product assets (scope-dependent): Ekobol
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on overselling prevention, Logo/Mikro/Paraşüt ERP bridges, bundle/kit inventory math, and AI-assisted catalog cleanup.
 
 ### How do you prevent overselling when stock moves across storefronts, warehouses, and marketplaces?
 
-We establish a clear inventory source of truth with atomic stock reservations at checkout, near-real-time event propagation to connected channels, and safety buffers plus scheduled reconciliation sweeps.
+Designate stock ownership, reservation and reconciliation rules across connected channels. Test concurrent purchases, cancellations, delayed updates and outages against representative data; prevention of overselling depends on actual channel contracts and is not guaranteed.
 
 ### Can you connect inventory and order automation with Turkish ERP and accounting systems like Logo, Mikro, or Paraşüt?
 
-Yes. We engineer resilient API or batch synchronization adapters with explicit master-data ownership, conflict queues, and automated reconciliation so stock levels, e-invoices, and order statuses stay aligned with systems like Logo, Mikro, or Paraşüt.
+Logo, Mikro, Paraşüt and other ERP/accounting systems are potential integration targets subject to current APIs, accounts, permissions and agreed data ownership. Validate synchronization and reconciliation on actual records before rollout.
 
 ### How do you handle product bundles, kits, and shared-component inventory without miscounting stock?
 

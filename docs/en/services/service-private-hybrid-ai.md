@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/infrastructure-integration/private-hybrid-sovereign-ai/  
 > **Turkish Version:** [https://methe.tech/hizmetler/altyapi-entegrasyon/ozel-hibrit-ve-egemen-yapay-zeka-altyapisi/](../../tr/services/service-private-hybrid-ai.md)  
-> **MCP `doc_id`:** `service-private-hybrid-ai` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-private-hybrid-ai` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Design AI deployments that place models, data, and execution in the environments that best fit privacy, latency, cost, and operational ownership.
 
@@ -63,6 +63,14 @@ Private, hybrid, or sovereign architecture can reduce selected external dependen
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
 
+## Engagement and delivery scope
+
+- Availability: select_engagements — Selected engagements only; suitability assessed before acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: flagship
+- Journey stages: build, connect, operate, optimize
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on sovereign deployments, self-hosted vLLM/Ollama versus enterprise cloud endpoints, PII redaction, and regional residency.
@@ -73,11 +81,11 @@ Private, Hybrid, or Sovereign AI becomes essential when regulated customer data,
 
 ### When does self-hosting open-weights models via vLLM or Ollama beat enterprise cloud endpoints like Vertex AI or Azure OpenAI?
 
-Regional enterprise cloud APIs usually win at low or spiky traffic with zero GPU operations burden. Self-hosted vLLM or private GPU inference beats per-token cloud endpoints under sustained high volume, strict air-gap mandates, or specialized fine-tuned workloads.
+Choose managed API, local inference or hybrid deployment by measuring representative quality, latency, capacity and full operating cost under the required data boundary. None is universally cheaper or automatically private; this service is offered for selected engagements.
 
 ### What does a hybrid AI topology look like in practice?
 
-Sensitive classification, redaction, embeddings, or private document tasks run locally or inside your private VPC on open-weights models, while only sanitized or non-sensitive workloads route to regional enterprise cloud APIs when frontier reasoning is required.
+Define which tasks and fields stay in the chosen environment, which may call an external model, and what happens when a boundary or fallback cannot be satisfied. Verify egress and actual provider terms rather than relying on a local-first label.
 
 ### How do you prevent sensitive PII from leaking when a hybrid topology routes fallback requests to cloud models?
 

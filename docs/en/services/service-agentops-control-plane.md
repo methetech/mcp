@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/ai-operations-control/agentops-control-plane/  
 > **Turkish Version:** [https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/agentops-ve-yapay-zeka-kontrol-duzlemi/](../../tr/services/service-agentops-control-plane.md)  
-> **MCP `doc_id`:** `service-agentops-control-plane` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-agentops-control-plane` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Operate agentic systems through explicit registry, routing, policy, queue, recovery, evidence, and status controls instead of scattered automation.
 
@@ -63,6 +63,15 @@ A control plane coordinates and observes execution. It does not replace downstre
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: gdp_backed_available — GDP-backed delivery can be scoped where appropriate.
+- Offer level: flagship
+- Journey stages: connect, operate, prove, optimize
+- Product assets (scope-dependent): GDP
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on centralizing policy, routing, and emergency controls across live AI agents, SaaS gateway limits, and fail-closed behavior.
@@ -81,11 +90,11 @@ Yes. By routing tool calls and policies through a unified gateway and policy bou
 
 ### What happens if the control plane itself experiences a network outage or degraded dependency?
 
-Critical mutating actions fail closed by default whenever policy verification is unreachable, while pre-approved read-only paths degrade gracefully with immediate operator alerts and clear recovery runbooks.
+Design policy-sensitive mutations to fail closed when authorization cannot be established. Authorized read-only behavior, alerts and recovery depend on the actual deployment; exercise failure modes before relying on them.
 
 ### What emergency controls are built into a production control plane?
 
-Per-tool kill switches, rate and budget circuit breakers, instant policy tightening, version rollback, and clear operator visibility into queued versus active runs.
+Possible controls include bounded queues, policy tightening, operation cancellation, budget limits and verified recovery. The actual availability, scope and effect of each control must be shown for the deployment; cancellation is not rollback.
 
 ### How does this relate to Git Diff Patcher (GDP)?
 

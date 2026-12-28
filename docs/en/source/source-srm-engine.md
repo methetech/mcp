@@ -2,11 +2,15 @@
 
 > **Canonical Live Page:** https://methe.tech/source/srm-engine/  
 > **Turkish Version:** [https://methe.tech/kaynak/srm-engine/](../../tr/source/source-srm-engine.md)  
-> **MCP `doc_id`:** `source-srm-engine` · **Collection:** `source` · **Updated:** 2026-02-28
+> **MCP `doc_id`:** `source-srm-engine` · **Collection:** `source` · **Updated:** 2026-12-28
 
-An advanced AI system prompt designed for open source projects that deconstructs an existing image, turning everything from PBR materials to camera settings into a machine-readable XML manifest to ensure reproducible generation across models like DALL-E, Flux, and Gemini.
+A published system prompt asking a compatible image-capable model to interpret materials, camera and scene structure in XML.
 
 ---
+
+## Scope, measurement and license
+
+SRM Engine is a publicly released, copyable XML-oriented image interpretation prompt. Publication is not a blanket open-source license grant. It does not guarantee accurate physical measurement or deterministic visual generation. Check the publication's terms and verify model estimates independently.
 
 ## Why XML Instead of JSON?
 
@@ -14,15 +18,15 @@ Image generation models often struggle with fine-grained semantics. Instead of f
 
 ## Physically Based Rendering (PBR) Details
 
-You have likely noticed that vague instructions always produce unpredictable results. Instead of asking for a 'beautiful sunset', I supply precise mathematical values like 5500K color temperature, a 15 degree sun angle, and volumetric god rays piercing through atmospheric haze. SRM does not just describe the scenery; it defines it technically. I assign 3D material properties to every surface. I define the exact physics of light sources and the spatial coordinates of objects. This guarantees that your output remains totally reproducible across different platforms.
+Numerical examples such as a 5500K color temperature or a sun angle help express a scene in structured form. SRM asks the model to propose these properties in the prompt template; it does not measure exact light physics, lens or coordinates from one image. Verify estimates; results depend on model and settings.
 
 ## Persistent Assistant or Reverse Engineering
 
-You can utilize this engine in two primary ways. You can integrate it into a Custom GPT or Gemini as a persistent system assistant, keeping it ready as your default analyzer for every conversation. Alternatively, you can reverse engineer an existing image by feeding it into the system. The SRM Engine will extract the visual DNA of your image, detailing everything from the optical lens type to surface wear and tear. It then provides you with platform specific generation commands that you can execute instantly on DALL-E, Flux, or Gemini.
+Add the prompt to a compatible image-capable assistant or request an XML interpretation based on an image. The interpretation can include estimates about lens and material properties and suggested generation prompts. It does not establish actual values or guaranteed compatibility with any named model.
 
 ## Full System Prompt
 
-You can start using SRM Engine immediately by pasting the following prompt as a system instruction into any large language model (ChatGPT, Gemini, Claude, etc.).
+Use the following prompt subject to your chosen model's image-input and system-instruction support. The published prompt below is unchanged.
 
 ```xml
 # System Prompt: Scene Reconstruction Manifest (SRM) Engine v1.0

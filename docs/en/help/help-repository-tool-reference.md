@@ -14,14 +14,15 @@ Use your client's tool list or `search_tools` when exposed. For an account-linke
 
 ## Start with the smallest useful read
 
-Use focused read-only tools first: `git_status` for working-tree state (including read-only `git symbolic-ref` branch checks), `git_diff` for changes, `list_files` / `read_folder` (backed by `fs.list.v1`, which also reports bounded `empty_directories` alongside files), `read_file` / `read_files` for exact content, and `read_patch` to inspect staged/incoming patch payloads. Confirm the target before requesting broader context.
+Use focused read-only tools first: `git_status` for working-tree state (including read-only `git symbolic-ref` branch checks), `git_diff` for changes, `list_files` / `read_folder` (backed by `fs.list.v1`, which also reports bounded `empty_directories` alongside files), and `read_file` / `read_files` for exact content. Inspect incoming patches with `list_incoming_patches` and exact recorded outcomes with `inspect_operation` when exposed. Confirm the target before requesting broader context.
 
 ## Keep patch intake, verification, and local capabilities separate
 
 `submit_patch` and `submit_suggested_checks` queue changes or verification commands under local policy; inspect actual outcomes separately in GDP Desktop **Inspect** or **[GDP Web](https://gdp.methe.tech)**.
 
 Modern `gdp-capability/1` nodes can also expose optional local tools when advertised and enabled:
-- **`local_model` (`local.inference.v1`):** routes single-turn inference directly to local Ollama, LM Studio, or loopback OpenAI-compatible servers under explicit privacy modes (`metadata_only`, `local_artifact`, `remote_response`).
+- **`local_model` (`local.inference.v1`):** the implemented adapter discovers installed Ollama models for policy-gated single-turn inference (`metadata_only`, `local_artifact`, `remote_response`); other engines are not verified adapters.
+- **Current local app MCP tools:** `inspect_local_app`, `manage_local_app_session`, `manage_local_app_assets`, `run_local_app_script`. Inspect first; session lifecycle, asset/save/build, and script execution each have separate policy-gated contracts. The legacy alias below is not advertised.
 - **`local_app` (`local.app_bridge.v1`):** bridges zero-plugin local desktop applications (such as Blender) via safe executable discovery, PathFenced file staging, bounded headless/GUI execution, and `127.0.0.1`-only loopback RPC.
 - **`feedback`:** lets users explicitly submit redacted bug reports or feature requests to the GDP team (never invoked silently without user intent).
 

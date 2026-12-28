@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/infrastructure-integration/mcp-tool-api-integration/  
 > **Turkish Version:** [https://methe.tech/hizmetler/altyapi-entegrasyon/mcp-arac-ve-api-entegrasyonu/](../../tr/services/service-mcp-tool-api-integration.md)  
-> **MCP `doc_id`:** `service-mcp-tool-api-integration` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-mcp-tool-api-integration` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Connect AI systems to real capabilities through explicit tool schemas, APIs, MCP surfaces, authentication, and controlled action boundaries.
 
@@ -62,6 +62,15 @@ Connecting a tool does not mean every caller may use every capability. Authentic
 ## Start
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
+
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: gdp_backed_available — GDP-backed delivery can be scoped where appropriate.
+- Offer level: flagship
+- Journey stages: connect, operate, prove
+- Product assets (scope-dependent): GDP
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
 
 ## Frequently Asked Questions
 

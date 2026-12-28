@@ -2,11 +2,15 @@
 
 > **Canonical Live Page:** https://methe.tech/blog/antigravity-tips/  
 > **Turkish Version:** [https://methe.tech/blogum/antigravity-ipuclari/](../../tr/blog/blog-antigravity-tips.md)  
-> **MCP `doc_id`:** `blog-antigravity-tips` · **Collection:** `blog` · **Updated:** 2026-03-06
+> **MCP `doc_id`:** `blog-antigravity-tips` · **Collection:** `blog` · **Updated:** 2026-12-28
 
 Discover everything you need to maximize your Antigravity experience, from GPU launch arguments and settings.json configurations to the art of AI interaction and multi-model quota management.
 
 ---
+
+## Article date and current GDP connection
+
+This is a February–March 2026 field article. The December 28, 2026 review did not validate Google's current model names, quotas, prices, menus or IDE behavior. Do not treat version-specific details below as current instructions or capacity guarantees. Preserve provider permissions, quotas and safety boundaries. GDP's independent MIT-licensed Antigravity plugin is published on [GitHub](https://github.com/methetech/gdp-agy) and uses the managed OAuth MCP endpoint `https://mcp.methe.tech/gdp/mcp`. Hosted GDP is separate; no Google endorsement is implied. See [Help](https://methe.tech/help/) for current GDP guidance.
 
 ## Introduction: Breaking the Speed Limits in the AI Era
 
@@ -14,23 +18,13 @@ One of the biggest hurdles when coding and designing with artificial intelligenc
 
 ## Ending Stutters with GPU Optimization
 
-Heavy electron/chromium-based interfaces like Google Antigravity often act conservatively in their default settings to avoid stressing the system. To prevent interface slowdowns and lighten the load on the processor (CPU), we must engage the graphics processing unit (GPU) at full capacity.
-
-You can force hardware acceleration by adding the following commands to the application's launch arguments:
-`--disable-gpu-driver-bug-workarounds --ignore-gpu-blacklist --enable-gpu-rasterization`
-
-You can integrate these codes into your system as follows:
-
-- **Windows Users:** Right-click your Antigravity shortcut and go to "Properties". Paste these arguments at the very end of the "Target" line, leaving one space.
-- **Mac/Linux Users:** When launching the application via Terminal or in the `Exec=` line of your `.desktop` files, append these parameters after the executable path.
-
-These three parameters, respectively: disable unnecessary 'safe mode' brakes on your graphics card driver, boldly force hardware acceleration even if your graphics card is blacklisted, and completely dump the interface drawing load (pixel painting) onto the graphics card. This has proven to significantly improve interface fluidity on Windows systems.
+Graphics performance depends on driver, hardware and IDE version. Start with supported settings and current drivers; measure interface latency separately from model or connection latency. Forced Chromium launch flags suggested in the older article can override supported defaults, driver workarounds and device compatibility; they are not presented as current installation instructions.
 
 ## Interface Control and Optimization Settings
 
 When your system's RAM consumption spikes or you start experiencing screen tearing, instead of completely closing and reopening the application, you can refresh the system in seconds using the developer command palette. Opening the palette with the `CTRL(⌘) + Shift + P` shortcut and executing the `Developer: Reload Window` command not only flushes the RAM but also forcefully terminates stuck processes, restoring the screen to its initial fluidity.
 
-Additionally, the `settings.json` file (found in the `.gemini/` folder), which acts as the brain of Antigravity, determines the fate of your project. You must prevent the AI from reading and indexing massive package folders like `node_modules` or executing unnecessary visual plugins that will exclusively stress the graphics card. Marking these unnecessary scanning processes as `false` in this file will literally cut token waste and waiting times in half.
+Consider limiting unnecessary indexing through supported IDE settings. Configuration paths and options are version-dependent; back up and measure changes rather than treating unverified performance percentages as guarantees.
 
 ## The Art of Interacting with AI
 

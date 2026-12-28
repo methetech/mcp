@@ -2,11 +2,15 @@
 
 > **Canonical Live Page:** https://methe.tech/blog/agent-as-a-service/  
 > **Turkish Version:** [https://methe.tech/blogum/hizmet-olarak-ajan-aaas/](../../tr/blog/blog-agent-as-a-service.md)  
-> **MCP `doc_id`:** `blog-agent-as-a-service` · **Collection:** `blog` · **Updated:** 2026-02-28
+> **MCP `doc_id`:** `blog-agent-as-a-service` · **Collection:** `blog` · **Updated:** 2026-12-28
 
-Agent as a Service (AaaS) shifts software from manual tools to autonomous workers, eliminating the drudgery of SaaS interfaces by enabling AI entities to execute complex tasks and deliver direct outcomes without constant human operation.
+An architecture perspective on agents that receive work, wait, resume and deliver outcomes under human oversight.
 
 ---
+
+## Scope note
+
+This February 2026 article is a conceptual architecture essay, not a promise that current commercial software can perform every action autonomously. GDP actions depend on connection, authority, local policy and user approval where required; a checkpoint is not evidence that an action occurred.
 
 ## The End of the Manual Tool Era
 

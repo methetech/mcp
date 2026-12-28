@@ -18,6 +18,7 @@ Queues one complete unified diff together with patch-specific verification comma
 - **Inputs:** Required: patch (unified diff). Optional: title, intent, verification_plan, base_file_fingerprints, base_agora_sequence, client_submission_id, repo_id.
 - **Outputs:** Incoming patch ID, content_hash, Patch Doctor preflight verdict, and attached verification check IDs.
 - **Workflow Role:** Core write boundary replacing fragile chat code blocks with verified, idempotent local patch delivery.
+- **How-to guide:** Track GDP operations, checks and restart requirements (`help-operation-tracking-and-restart`)
 
 ## doctor_patch
 
@@ -27,6 +28,7 @@ Dry-runs a unified diff through Patch Doctor to diagnose line drift, malformed h
 - **Inputs:** Required: patch. Optional: repo_id.
 - **Outputs:** Per-file hunk diagnosis, conflict lines, repair hints, and clean-apply readiness verdict.
 - **Workflow Role:** Diagnoses broken or rejected diffs when a submit_patch preflight fails or needs surgical repair.
+- **How-to guide:** Track GDP operations, checks and restart requirements (`help-operation-tracking-and-restart`)
 
 ## submit_reviewer_reply
 
@@ -36,15 +38,17 @@ Parses a structured reviewer reply against a Context Export packet and routes an
 - **Inputs:** Required: context_packet, reply_text. Optional: title, goal, state, limits, client_submission_id, repo_id.
 - **Outputs:** Parsed review note status and queued incoming patch ID if a valid diff was extracted.
 - **Workflow Role:** Bridges second-opinion code reviews directly into local Patch Intake without manual copy-paste.
+- **How-to guide:** Prepare a handoff from Inspect evidence (`help-proofloop-context-export`)
 
 ## submit_suggested_checks
 
-Queues a bundle of standalone terminal verification commands (argv arrays) with sequential or parallel scheduling preferences.
+Queues a bundle of standalone terminal verification commands (argv arrays) with sequential or parallel scheduling preferences and optional approved read-only companion repositories.
 
-- **Policy Boundary:** Bridge records suggestions only; GDP Desktop enforces local command allowlists, timeouts, and approval rules before running anything.
-- **Inputs:** Required: checks (array of {title, command[]}). Optional: execution_mode, patch_id, run_after_apply, client_submission_id, repo_id.
+- **Policy Boundary:** Bridge records suggestions only; local policy enforces approvals and isolation. Companion mounts are explicitly scoped, read-only, and require a supporting node; the target remains writable.
+- **Inputs:** Required: checks (array of {title, command[]}). Per-check: read_only_repos (up to four approved repo IDs, use @gdp-ro:<name|id> argv tokens if supported). Optional: execution_mode, patch_id, run_after_apply, client_submission_id, repo_id.
 - **Outputs:** Queued check suggestion IDs, normalized argv commands, and scheduling mode receipt.
 - **Workflow Role:** Requests builds, typechecks, linters, or test suites independently of a patch submission.
+- **How-to guide:** Track GDP operations, checks and restart requirements (`help-operation-tracking-and-restart`)
 
 ## list_incoming_patches
 
@@ -54,6 +58,7 @@ Lists exact queued incoming patch items waiting in local GDP Desktop review with
 - **Inputs:** Optional: repo_id.
 - **Outputs:** Incoming patch IDs, titles, statuses, content hashes, and timestamps.
 - **Workflow Role:** Audits exact pending review items when multiple patches are staged in the same repository.
+- **How-to guide:** Track GDP operations, checks and restart requirements (`help-operation-tracking-and-restart`)
 
 ## list_suggested_checks
 
@@ -63,6 +68,7 @@ Lists exact Auto-Terminal check suggestion items queued for the selected reposit
 - **Inputs:** Optional: repo_id.
 - **Outputs:** Suggestion IDs, command titles, execution status, and linked patch references.
 - **Workflow Role:** Inspects individual suggested check items before waiting or diagnosing skipped checks.
+- **How-to guide:** Track GDP operations, checks and restart requirements (`help-operation-tracking-and-restart`)
 
 ## list_check_runs
 
@@ -72,6 +78,7 @@ Lists executed Auto-Terminal runs with privacy-masked output/failure previews pl
 - **Inputs:** Optional: repo_id.
 - **Outputs:** Check run IDs, exit codes, masked stdout/stderr previews, Git branch/HEAD, and queue counters.
 - **Workflow Role:** Primary single-call status screen to verify build/test outcomes and queue health together.
+- **How-to guide:** Track GDP operations, checks and restart requirements (`help-operation-tracking-and-restart`)
 
 ## read_check_run_output
 
@@ -81,6 +88,7 @@ Reads full captured stdout, stderr, exit code, and timing metadata for one alrea
 - **Inputs:** Optional: run_id, check_id, repo_id.
 - **Outputs:** Full bounded stdout/stderr streams, exit status, duration, and execution metadata.
 - **Workflow Role:** Drills into exact compiler errors or stack traces whenever a check run fails.
+- **How-to guide:** Track GDP operations, checks and restart requirements (`help-operation-tracking-and-restart`)
 
 ## await_gdp_cycle
 
@@ -90,6 +98,7 @@ Performs a bounded read-only wait (up to 20s) for a queued patch, check batch, o
 - **Inputs:** Optional: check_ids, check_id, after_incoming_id, after_run_id, after_suggestion_id, after_agora_sequence.
 - **Outputs:** Updated lifecycle state (in_progress, completed, rejected, timed_out) and recommended next_tool_call.
 - **Workflow Role:** Replaces noisy polling loops right after submit_patch or submit_suggested_checks.
+- **How-to guide:** Track GDP operations, checks and restart requirements (`help-operation-tracking-and-restart`)
 
 ## inspect_operation
 
@@ -99,6 +108,7 @@ Reads the exact durable journal state and timeline events for one typed GDP oper
 - **Inputs:** Required: operation_id. Optional: max_events, node_id, repo_id.
 - **Outputs:** Authoritative operation status, ordered journal events, linked receipts, and terminal verdict.
 - **Workflow Role:** Grounds verification and recovery decisions in machine-recorded operation truth.
+- **How-to guide:** Track GDP operations, checks and restart requirements (`help-operation-tracking-and-restart`)
 
 ## cancel_operation
 
@@ -108,6 +118,7 @@ Requests fail-closed cancellation or manual-review fencing for a supported pendi
 - **Inputs:** Required: operation_id. Optional: reason, repo_id.
 - **Outputs:** Cancellation/fence verdict, preserved operation state, and audit receipt.
 - **Workflow Role:** Cleanly halts superseded patch suggestions or stale checks before submitting a replacement.
+- **How-to guide:** Track GDP operations, checks and restart requirements (`help-operation-tracking-and-restart`)
 
 ## list_activity_feed
 
@@ -117,6 +128,7 @@ Lists recent read-only GDP Desktop bridge operational events for the active repo
 - **Inputs:** Optional: repo_id.
 - **Outputs:** Chronological bridge events covering patch intake, apply results, and check completions.
 - **Workflow Role:** Provides quick high-level operational telemetry across recent local bridge activity.
+- **How-to guide:** Track GDP operations, checks and restart requirements (`help-operation-tracking-and-restart`)
 
 ## inspect_restart_requirements
 
@@ -126,3 +138,4 @@ Classifies a list of changed repository paths into advisory restart, reconnect, 
 - **Inputs:** Required: changed_paths (string array).
 - **Outputs:** Required lifecycle actions per path plus content-free runtime freshness counters.
 - **Workflow Role:** Tells engineers whether modified config or runtime files require a service restart before testing.
+- **How-to guide:** Track GDP operations, checks and restart requirements (`help-operation-tracking-and-restart`)

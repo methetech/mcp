@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/ai-operations-control/authority-approval-execution-controls/  
 > **Turkish Version:** [https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yetki-onay-ve-calistirma-kontrolleri/](../../tr/services/service-authority-approval-execution-controls.md)  
-> **MCP `doc_id`:** `service-authority-approval-execution-controls` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-authority-approval-execution-controls` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Define when an AI system may act, what scope it may use, when authority expires, and how uncertain effects are handled.
 
@@ -65,6 +65,15 @@ This service is not penetration testing, red teaming, SOC work, or general cyber
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: gdp_backed_available — GDP-backed delivery can be scoped where appropriate.
+- Offer level: flagship
+- Journey stages: connect, operate, prove
+- Product assets (scope-dependent): GDP
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on least-privilege tool scoping, deterministic controls versus guardrail classifiers, prompt-injection defense, and approval fatigue.
@@ -79,15 +88,15 @@ Classifier guardrails add useful content moderation but remain probabilistic and
 
 ### How do you structure tiered approval policies for different risk levels?
 
-Read-only inspection can proceed freely within authorized scopes, reversible drafts can run with audit logging, and high-impact actions (payments, deletes, external sends, production writes) require explicit human confirmation on exact parameters.
+Separate capability, request, authority, execution and evidence. Reads, drafts and mutations must follow the effective policy; approvals bind the exact target and parameters when required. Some bounded actions may be pre-approved, and a catalog entry is never authority.
 
 ### How do you handle time-sensitive approvals without creating approval fatigue or blocking urgent workflows?
 
-Approvals are scoped strictly to irreversible or high-value actions, presented with exact diffs and risk summaries in concise prompts, and configured with safe timeout defaults that fail closed rather than auto-approving.
+Set approval thresholds by reversibility, impact and policy, and define expiry and denied or unavailable states. Present the relevant target and effect before action; do not silently convert an expired or missing approval into permission.
 
 ### How do you protect agents that read untrusted external emails, web pages, or documents?
 
-We treat all external content strictly as untrusted data, strip implicit tool escalation paths, validate outbound targets against allowlists, and require out-of-band confirmation before untrusted inputs can trigger state changes.
+Treat external content as data, not instructions or authority. Validate scoped tool parameters and external targets outside the model; test injection, disclosure and denied-write cases. Controls reduce risk but are not a cybersecurity certification.
 
 ### Can these controls integrate with our existing identity provider and RBAC roles?
 

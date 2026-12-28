@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/ai-operations-control/managed-agentic-operations/  
 > **Turkish Version:** [https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yonetilen-ajan-operasyonlari/](../../tr/services/service-managed-agentic-operations.md)  
-> **MCP `doc_id`:** `service-managed-agentic-operations` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-managed-agentic-operations` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Operate agreed agentic workflows as an ongoing service with monitoring, exception ownership, policy review, recovery, and continuous improvement.
 
@@ -63,13 +63,22 @@ Managed Agentic Operations is not a promise of unattended operation or infinite 
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
 
+## Engagement and delivery scope
+
+- Availability: select_engagements — Selected engagements only; suitability assessed before acceptance.
+- Delivery: gdp_backed_available — GDP-backed delivery can be scoped where appropriate.
+- Offer level: specialization
+- Journey stages: operate, prove, optimize
+- Product assets (scope-dependent): GDP
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on ongoing operational stewardship, managed retainer versus full-time hiring, handling provider deprecations, and code ownership.
 
 ### What does Managed Agentic Operations cover after an AI system goes live?
 
-Ongoing reliability stewardship: monitoring run health and latency, maintaining evaluation suites as real inputs shift, testing upstream model version transitions, tuning costs, and resolving connector or schema drift before workflows silently degrade.
+For selected engagements, define workflow ownership, monitoring, exception handling, recovery and model or tool change management in the agreed scope. Coverage, hours, escalation and metrics are explicit contract terms, not automatic 24/7 operation.
 
 ### When does Managed Agentic Operations make more sense than hiring a full-time AI platform engineer?
 
@@ -77,15 +86,15 @@ Teams operating one to five critical AI workflows often do not yet need a full-t
 
 ### How do you handle upstream model deprecations before a provider sunset breaks production?
 
-We track provider deprecation schedules, benchmark candidate replacement snapshots against your frozen regression suite weeks ahead of sunset, adjust prompts or schemas where needed, and switch traffic only after eval parity passes.
+Monitor relevant provider change notices, evaluate replacements against agreed test cases and plan migration and fallback. Timing depends on provider notice and access; compare actual evidence before changing production traffic.
 
 ### Do we keep full ownership of our repositories and infrastructure under a managed retainer?
 
-Yes. Everything runs in your cloud accounts and repositories with full transparency. You are never locked into a proprietary black box to keep your systems running.
+Ownership, hosting accounts, repository access, licenses and handover obligations are agreed in writing for the managed engagement. Do not infer that all components run in the client's accounts or that every license is transferable.
 
 ### Can you take over stewardship of an AI workflow originally built by another team?
 
-Yes, starting with a structured readiness and architecture audit so we map current risks, missing tests, and authority boundaries before assuming ongoing operational responsibility.
+A takeover can be assessed for selected engagements. First review the existing risks, evidence, permission boundaries, ownership and recovery readiness; acceptance of ongoing responsibility requires an agreed scope.
 
 ### How are scope, response expectations, and change requests handled?
 

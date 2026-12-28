@@ -18,19 +18,19 @@ Official ChatGPT Plugin, Hosted MCP, and Local Codex Runtime
 - Hosted OAuth MCP
 - Codex Local Bridge
 
-## Why Pair With GDP?
+## Prepare a patch for publication
 
-### Instant Reach in ChatGPT
+### Scope the change in ChatGPT
 
-Connect through the live ChatGPT Plugin or custom MCP server without exposing your local filesystem to the public internet.
+Inspect the approved repository and record the affected files and acceptance checks in GDP.
 
-### Disciplined Codex Loops
+### Test the patch in Codex
 
-Keep Codex inside approved repositories with Patch Doctor repair, bounded check runs, and explicit Git publication gates.
+Resume the task in Codex, review the diff in GDP and run the checks for the changed files.
 
-### Zero OpenAI Lock-In
+### Select the paths to publish
 
-Save a GDP checkpoint mid-task in ChatGPT or Codex and continue immediately in Claude, Claude Code, Gemini, or Antigravity.
+Review the test results and choose the exact files and branch before requesting Git publication.
 
 ## ChatGPT ↔ Codex Bridge
 
@@ -39,6 +39,11 @@ Start a feature breakdown or bug investigation in ChatGPT, checkpoint the exact 
 - **ChatGPT:** Planning, triage & remote review (`gdp-with-chatgpt`)
 - **GDP Desktop & Continuity:** `checkpoint_context`, `doctor_patch`, `prove_patch`
 - **Codex:** Local branch edits & check runs (`gdp-with-codex`)
+
+## Product and tool pages
+
+- **ChatGPT** (`gdp-with-chatgpt`): Connect via the live ChatGPT Plugin or custom MCP server to inspect repos, stage verified patches, and hand off tasks. — https://mcp.methe.tech/gdp/with/openai/chatgpt
+- **Codex** (`gdp-with-codex`): Connect Codex to GDP MCP or orchestrate local Codex sessions through GDP Desktop with Patch Doctor and proof. — https://mcp.methe.tech/gdp/with/openai/codex
 
 > GDP is an independent product by Me the Tech and is not affiliated with or endorsed by OpenAI. OpenAI, ChatGPT, and Codex are trademarks of their respective owners.
 

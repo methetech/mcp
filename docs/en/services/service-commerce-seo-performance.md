@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/solutions/commerce/seo-performance/  
 > **Turkish Version:** [https://methe.tech/cozumler/ticaret/seo-performans/](../../tr/services/service-commerce-seo-performance.md)  
-> **MCP `doc_id`:** `service-commerce-seo-performance` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-commerce-seo-performance` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Improve commerce crawlability, structured data, feeds, page performance and technical search foundations without ranking guarantees.
 
@@ -67,6 +67,14 @@ Content strategy and paid acquisition can affect the same outcomes but are separ
 
 Bring the store URL, platform, search or feed diagnostics and the performance problems you can already observe.
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: solution_service
+- Journey stages: prove, optimize
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on technical commerce SEO, balancing edge caching with live price/stock accuracy, retired SKU handling, and AI search (GEO).
@@ -77,7 +85,7 @@ Faceted filter URL explosions wasting crawl budget, duplicate canonicals across 
 
 ### How do you balance fast edge caching with real-time price and stock accuracy on product pages?
 
-Static or edge-cached product HTML delivers fast LCP and clean crawlability, while lightweight stock/price hydration or event-driven cache revalidation keeps live availability and Offer structured data accurate without slowing page load.
+Choose suitable cache and revalidation rules for product HTML, stock, price and Offer data. Test freshness and performance targets against actual catalog state; stale stock or price must be handled rather than assuming instantaneous consistency.
 
 ### How do you handle faceted navigation and product variants cleanly for search engines?
 

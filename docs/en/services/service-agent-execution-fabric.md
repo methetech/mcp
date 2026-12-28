@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/infrastructure-integration/agent-execution-fabric/  
 > **Turkish Version:** [https://methe.tech/hizmetler/altyapi-entegrasyon/ajan-entegrasyonu-ve-calistirma-altyapisi/](../../tr/services/service-agent-execution-fabric.md)  
-> **MCP `doc_id`:** `service-agent-execution-fabric` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-agent-execution-fabric` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Create the connective runtime that lets models, agents, tools, workspaces, and providers cooperate without collapsing identity, routing, and authority into one layer.
 
@@ -63,6 +63,15 @@ An execution fabric creates reachability and coordination. It does not by itself
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: gdp_backed_available — GDP-backed delivery can be scoped where appropriate.
+- Offer level: specialization
+- Journey stages: connect, operate, prove
+- Product assets (scope-dependent): GDP
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on runtime execution planes, serverless queue tradeoffs, crash recovery, leases, and hybrid cloud-local orchestration.
@@ -81,11 +90,11 @@ Yes. Just like our own GDP architecture, we design hybrid control planes where c
 
 ### How do you handle long-running tools or worker crashes mid-execution without losing completed progress?
 
-Execution steps persist deterministic checkpoints and heartbeats with explicit lease expiration, allowing crashed or timed-out workers to resume cleanly from the last verified step or trigger a safe compensating rollback.
+Use durable checkpoints, operation receipts and bounded leases where the system supports them. Reconcile the actual effect before resuming a failed step; compensate only when rollback is defined and authorized. Timeout or lost receipt is not proof of failure.
 
 ### How do you handle concurrency, locking, and partial failures?
 
-We use idempotency keys, target leases, bounded queues, explicit state transitions, and deterministic recovery plans so retried jobs never duplicate side effects or leave shared state corrupted.
+Scope worker ownership, use idempotency keys and target leases, and test duplicate, partial-failure and concurrent-write paths. Retry safety depends on the target contract and reconciliation; uncertain mutations must not be blindly replayed.
 
 ### What observability comes built into the execution layer?
 

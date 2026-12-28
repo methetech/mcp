@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/knowledge-data/decision-intelligence/  
 > **Turkish Version:** [https://methe.tech/hizmetler/bilgi-veri-sistemleri/karar-zekasi/](../../tr/services/service-decision-intelligence.md)  
-> **MCP `doc_id`:** `service-decision-intelligence` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-decision-intelligence` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Connect operational data, metrics, analysis, and AI-assisted interpretation so decisions can be made with clearer evidence.
 
@@ -63,6 +63,14 @@ Decision intelligence supports judgment. It does not transfer business accountab
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: specialization
+- Journey stages: build, connect, prove, optimize
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on operational analytics, complementing BI suites like Power BI or Looker, safe text-to-SQL boundaries, and lean data stacks.
@@ -81,7 +89,7 @@ Yes. We design clean ingestion and modeling pipelines that reconcile disparate S
 
 ### How do you prevent text-to-SQL AI features from generating wrong joins or exposing restricted tables?
 
-AI query interfaces never execute unrestricted raw SQL against production operational databases. Queries run strictly against read-only, role-scoped analytical views and approved metric definitions with row caps and SQL inspection.
+Use approved, role-scoped analytical interfaces and validate query shape, row limits and target permissions outside the model. Prefer read-only views for analysis; test restricted tables, joins and denied operations for the actual schema.
 
 ### Where does AI help in Decision Intelligence without inventing numbers?
 

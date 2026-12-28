@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/start-here/  
 > **Turkish Version:** [https://methe.tech/hizmetler/buradan-baslayin/](../../tr/services/service-ai-autonomous-systems-readiness.md)  
-> **MCP `doc_id`:** `service-ai-autonomous-systems-readiness` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-ai-autonomous-systems-readiness` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Map workflows, data, authority, evaluation and architecture before deciding where AI or autonomous systems actually belong.
 
@@ -65,6 +65,14 @@ It is not legal advice, regulatory certification, statutory audit, cybersecurity
 
 Bring the workflow, system or outcome you are trying to improve. I can begin from an incomplete picture and turn it into a concrete engineering path.
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: entry
+- Journey stages: build, connect, operate, prove, optimize
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 What happens during the readiness engagement, how it compares to jumping straight into a pilot, and what artifacts you walk away with.
@@ -79,7 +87,7 @@ Jumping straight into a POC often produces a fragile demo wired to unclean data 
 
 ### How long does an AI & Autonomous Systems Readiness engagement typically take?
 
-A typical AI & Autonomous Systems Readiness engagement runs one to two weeks of focused workflow discovery, architecture inspection, and technical interviews. You walk away with an execution-ready blueprint rather than months of abstract strategy slides.
+Duration depends on workflow count, system access, data quality and stakeholder availability. Agree the assessment scope, deliverables and schedule first; there is no guaranteed one- or two-week window.
 
 ### What if the readiness audit concludes that we do not need AI agents yet?
 
@@ -99,4 +107,4 @@ No. The readiness deliverables stand on their own. You can execute the roadmap w
 
 ### Who from our team needs to participate during readiness?
 
-Usually one operational owner who knows where daily work stalls and one technical lead who understands your existing systems, data ownership, and security constraints are enough to complete readiness efficiently.
+Identify an operational owner and a technical owner; additional data, security or decision owners may be needed depending on the workflow and data boundaries.

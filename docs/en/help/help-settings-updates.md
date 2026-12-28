@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/settings-updates-and-channels/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/ayarlar-guncellemeler-ve-kanallar/](../../tr/help/help-settings-updates.md)  
-> **MCP `doc_id`:** `help-settings-updates` · **Collection:** `help` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-updates` · **Collection:** `help` · **Updated:** 2026-12-28
 
 How GDP separates in-app signed release metadata from operating-system package ownership across Microsoft Store MSIX, macOS DMG/tarball, and Linux .deb/tarball installations.
 
@@ -26,7 +26,7 @@ Two user-configurable switches (`Cloud Sync v1`) under **Settings → Updates** 
 
 ## Compare Windows, macOS, and Linux update channels
 
-Every platform shares the same signed release metadata endpoint (`https://methe.tech/gdp/download`) while using native OS packaging conventions:
+The [GDP Download page](https://mcp.methe.tech/gdp/download) is a human-facing page, not a signed metadata API. Windows Store release metadata is served at `https://methe.tech/api/gdp/store-release`; macOS and Linux use the distinct `https://methe.tech/gdp/downloads/cross-platform.json` manifest with artifact SHA-256 values. Check the selected package and channel separately:
 
 - **Windows 10/11 (x64):** Distributed as signed 4-part versioned Microsoft Store MSIX packages (for example `1.0.9.0`). Updates arrive automatically through Microsoft Store.
 - **macOS Apple Silicon (arm64):** Distributed as `.dmg` and `.tar.gz` bundles with a user-level `install.sh` installer that cleanly stops `GDPTray`, `GDPControl`, and `GDPNode`, replaces `~/Applications/GDP Node.app`, refreshes `~/Library/LaunchAgents/tech.methe.gdp-node.plist`, and preserves your repositories and settings.

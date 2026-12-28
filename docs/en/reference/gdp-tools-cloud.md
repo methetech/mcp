@@ -18,6 +18,9 @@ Reads locally approved Google Cloud or Cloudflare connections on an online GDP N
 - **Inputs:** Optional: action (list_connections, get_provider_connection_status, query_d1_rows, preview_vm_change, preview_project_change), connection_id, columns, change, command.
 - **Outputs:** Approved connection states, bounded D1 schema/rows, or SHA-256 approval preview hashes for cloud changes.
 - **Workflow Role:** Inspects live Cloudflare D1 or GCP infrastructure and produces exact SHA-256 previews before any cloud mutation.
+- **How-to guide:** Connect and scope cloud providers on a GDP Node (`help-cloud-provider-connections`)
+- **How-to guide:** Inspect and manage Google Cloud Compute and project resources (`help-google-cloud-compute`)
+- **How-to guide:** Inspect Cloudflare D1 rows and Pages deployment diagnostics (`help-cloudflare-rows-and-deployment-diagnostics`)
 
 ## change_cloud
 
@@ -27,6 +30,9 @@ Starts or disconnects locally approved cloud OAuth connections or submits SHA-25
 - **Inputs:** Optional: action, connection_id, authorization_request_id, access_mode, change, command.
 - **Outputs:** OAuth handoff state or durable cloud-change receipt ID for reconciliation.
 - **Workflow Role:** Executes audited, human-approved cloud infrastructure changes with deterministic receipt tracking.
+- **How-to guide:** Connect and scope cloud providers on a GDP Node (`help-cloud-provider-connections`)
+- **How-to guide:** Inspect and manage Google Cloud Compute and project resources (`help-google-cloud-compute`)
+- **How-to guide:** Inspect Cloudflare D1 rows and Pages deployment diagnostics (`help-cloudflare-rows-and-deployment-diagnostics`)
 
 ## inspect_provider_inventory
 
@@ -36,6 +42,8 @@ Reads locally approved Google Cloud connections and Compute Engine VM instance s
 - **Inputs:** Optional: node_id, connection_id, operation, zone, instance.
 - **Outputs:** Bounded inventory of up to 100 Compute Engine instances, zones, and live status metadata.
 - **Workflow Role:** Checks live GCP fleet health and instance inventory directly from an AI client.
+- **How-to guide:** Connect and scope cloud providers on a GDP Node (`help-cloud-provider-connections`)
+- **How-to guide:** Inspect and manage Google Cloud Compute and project resources (`help-google-cloud-compute`)
 
 ## manage_azure_vms
 
@@ -45,3 +53,4 @@ Action-discriminated Azure Execution Bridge for allowlisted VM inventory, R0-R5 
 - **Inputs:** Required: action (list_connections, list_targets, inspect_target, plan_execution, request_approval, submit_execution, reconcile_execution, get_execution_output, etc.). Optional: approval_ref, command_profile, description, actor.
 - **Outputs:** VM inventory, R0-R5 preflight risk plan, approval request ticket, execution receipt, or streamed command output.
 - **Workflow Role:** Brings the same plan → approve → execute → reconcile discipline from local Git repos to production Azure VM fleets.
+- **How-to guide:** Plan and verify Azure VM execution (`help-azure-vm-execution`)

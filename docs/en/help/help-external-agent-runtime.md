@@ -10,9 +10,9 @@ GDP bridges supported local coding agent sessions through your authorized Window
 
 ## Discover the local agent runtime
 
-When your account-linked connection exposes `external_agent`, ask the assistant to discover available local agent runtimes for your selected repository. The bridge supports **Antigravity**, **Codex**, **Claude Code**, **Gemini CLI**, **OpenCode**, and **Ollama** agent runtimes—provided the runtime is installed, reachable, and qualified on your machine for the requested operation. A listed runtime or session is not automatically ready for a write.
+When your account-linked connection exposes `external_agent`, discover runtimes for your selected repository. The Node implementation recognizes Antigravity, Codex, Gemini CLI, Claude Code and Ollama; installation and qualification for each action must be established by discovery. OpenCode and `other` appear in the schema but are not verified as working adapters on this Node.
 
-A runtime identifies the local agent harness rather than a hosted model subscription, and GDP does not install missing tools or guarantee your local provider sign-in is active. If you only need direct single-turn local model inference (without a multi-turn coding agent harness), use the dedicated `local_model` (`local.inference.v1`) capability instead, which routes directly to local Ollama, LM Studio, or OpenAI-compatible loopback endpoints under explicit privacy controls.
+A runtime identifies the local agent harness rather than a hosted model subscription, and GDP does not install missing tools or guarantee your local provider sign-in is active. If you only need direct single-turn local model inference (without a multi-turn coding agent harness), use the dedicated `local_model` (`local.inference.v1`) capability instead, which routes directly to the local Ollama loopback endpoint under explicit privacy controls.
 
 ## Choose the session and its permission scope
 
@@ -22,7 +22,7 @@ Review the effective external-agent policy from discovery. Choose approval for e
 
 ## Observe and message the exact session
 
-Use the exact `session_id` returned by discovery or creation. The `observe` action reads available incremental events; `await` can wait for new events or for the current turn to finish within a bounded timeout. Use the returned event cursor to avoid rereading the whole session.
+Use the exact `session_id` returned by discovery or creation. The `observe` action reads available incremental events; `await` can wait for new events or for the current turn to finish within a bounded timeout. Use the returned event cursor to avoid rereading the whole session. For Codex and Antigravity, V2 indexes authorized local profile history read-only; it can expose session titles, timestamps, message counts, published summaries and masked tool/command timelines without sending a message.
 
 To send a new instruction or cancel a running turn, GDP uses an exact session and its current runtime generation. If the runtime restarted, rediscover the session before sending another instruction. A send request also carries an idempotency key. Never retry a possibly accepted send as a new task merely because its response timed out.
 

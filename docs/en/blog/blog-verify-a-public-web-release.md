@@ -2,11 +2,15 @@
 
 > **Canonical Live Page:** https://methe.tech/blog/verify-a-public-web-release/  
 > **Turkish Version:** [https://methe.tech/blogum/web-yayinini-dogrulama/](../../tr/blog/blog-verify-a-public-web-release.md)  
-> **MCP `doc_id`:** `blog-verify-a-public-web-release` · **Collection:** `blog` · **Updated:** 2026-12-06
+> **MCP `doc_id`:** `blog-verify-a-public-web-release` · **Collection:** `blog` · **Updated:** 2026-12-28
 
 Use the source revision, deployment identity and a public readback to verify what visitors receive after a web release.
 
 ---
+
+## Local evidence and public release
+
+A local Git revision, passing check or GDP checkpoint alone does not establish a public release. Deployment authority is a separate step. Match the deployment ID to an independent public URL readback; if no live result exists, report local verification only.
 
 ## Record the source, deployment and public result
 

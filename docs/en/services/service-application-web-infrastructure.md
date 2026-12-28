@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/infrastructure-integration/application-web-infrastructure/  
 > **Turkish Version:** [https://methe.tech/hizmetler/altyapi-entegrasyon/uygulama-ve-web-altyapisi/](../../tr/services/service-application-web-infrastructure.md)  
-> **MCP `doc_id`:** `service-application-web-infrastructure` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-application-web-infrastructure` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Build the runtime, deployment, API, edge, storage, and delivery foundations that keep modern applications operable after launch.
 
@@ -63,6 +63,14 @@ This service is engineering and implementation, not a blanket managed-hosting or
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: specialization
+- Journey stages: build, connect, operate, optimize
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on Cloudflare Workers and Pages versus VPS/containers, CDN caching, instant rollbacks, and security hardening.
@@ -81,7 +89,7 @@ Yes. We often deliver major latency and stability wins by fixing caching layers,
 
 ### How do you handle cache invalidation and zero-downtime rollbacks if a bad release slips through?
 
-Static bundles ship with immutable versioned hashes, dynamic edge caches use explicit invalidation tags, and deployments keep pinned previous release generations so reverting production traffic takes seconds without mixed-asset breakage.
+Use versioned releases, appropriate cache controls, staged verification and a tested rollback procedure. Database migrations, external dependencies and traffic cutover can limit reversibility; zero downtime is a target to verify, not a guarantee.
 
 ### How do you verify deployments before cutting production traffic over?
 

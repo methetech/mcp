@@ -67,7 +67,7 @@ You agree not to use the Service in any manner that could damage, disable, overb
 For paid services and products, the following terms apply.
 
 - All prices are listed in the currency specified on the product or service page. Applicable taxes may be included in the displayed price or calculated by the payment provider based on location and applicable law; the total shown before payment confirmation controls.
-- GDP Cloud checkout and recurring subscription payments are processed through Lemon Squeezy's hosted payment infrastructure. I do not store your full credit card details on Me the Tech servers.
+- GDP Cloud checkout and recurring subscription payments use the hosted payment infrastructure of supported providers such as Lemon Squeezy or Creem, depending on enabled configuration and the subscription channel. I do not store your full credit card details on Me the Tech servers.
 - For subscription or recurring services, you will be billed at the agreed-upon intervals until you cancel.
 - You can manage the payment method, view available billing documents, and cancel an eligible GDP Cloud subscription through the billing-management action in your profile, which opens the provider's hosted customer portal.
 - Cancellation stops future renewals. Unless the provider, the purchase terms, or mandatory law requires otherwise, access continues through the already-paid billing period and unused time is not automatically refunded.

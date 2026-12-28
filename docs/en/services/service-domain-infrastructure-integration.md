@@ -41,7 +41,7 @@ An Agent Execution Fabric is the runtime layer managing queues, leases, sandboxe
 
 ### Can Me the Tech engineer traditional web and edge infrastructure without AI components?
 
-Yes. Application & Web Infrastructure covers Cloudflare Workers/Pages, API gateways, PostgreSQL/D1 architecture, CDN caching, security headers, and reproducible zero-downtime deployment pipelines for any web workload.
+Yes, Application & Web Infrastructure can be scoped without AI. The architecture may use edge compute, databases, caches and reproducible deployments where appropriate. Hosting compatibility, operational requirements and rollback need explicit verification.
 
 ### How do you keep secrets and credentials safe across connected integrations?
 

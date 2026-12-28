@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/privacy-policy/  
 > **Turkish Version:** [https://methe.tech/gizlilik-politikasi/](../../tr/legal/legal-privacy.md)  
-> **MCP `doc_id`:** `legal-privacy` · **Collection:** `legal` · **Updated:** 2026-07-16
+> **MCP `doc_id`:** `legal-privacy` · **Collection:** `legal` · **Updated:** 2026-12-28
 
 Your data is not a commodity. It is a responsibility I take seriously.
 
@@ -56,6 +56,7 @@ I integrate with a limited number of trusted third-party services, each chosen f
 - Google OAuth: Used for optional Google Sign-In. I receive only your name, email, and profile picture. I do not access your Google contacts, calendar, or any other Google service data through your login.
 - Cloudflare Email Sending: Delivers transactional emails such as password resets and email verification; processes recipient addresses and the message data required for delivery. Google Workspace handles business mailbox correspondence and related email data. The previous Brevo service is no longer used for new methe.tech application emails; historical records may remain subject to applicable retention obligations.
 - Lemon Squeezy: Processes GDP Cloud checkout, recurring subscription payments, invoices, payment-method management, and cancellation through its hosted checkout and customer portal. It receives the billing and transaction information needed to provide those services under its own terms and privacy policy.
+- Creem: May be used for hosted GDP Cloud checkout and subscription processing when the channel is enabled and configured. The billing and transaction information needed for these operations is processed under the provider's own terms and privacy policy.
 - Cloudflare Turnstile: A privacy-preserving CAPTCHA alternative used to protect forms from automated abuse. Unlike traditional CAPTCHAs, it does not track users.
 
 ## Google API Services User Data Policy
@@ -70,12 +71,12 @@ Me the Tech's use and transfer to any other app of information received from Goo
 
 ## GDP / MCP Gateway Data Flow
 
-[GDP](https://mcp.methe.tech/gdp) / [MCP Gateway](https://mcp.methe.tech/) acts as a temporary relay between ChatGPT or another AI host and your local GDP Desktop session. I did not design the gateway as a source-code hosting service, permanent log archive, or analytics database.
+The [GDP execution MCP endpoint](https://mcp.methe.tech/gdp/mcp) supports relay between an authorized AI host and connected GDP Desktop or Node runtime, plus account-scoped continuity features. The [public knowledge MCP](https://mcp.methe.tech/) is a separate read-only documentation surface and grants no device authority. GDP is not a source-code hosting service.
 
 - When you use a GDP tool, the data required to complete that call may pass through the gateway. This may include metadata about repositories open in GDP, selected file contents, diff or context output, Patch Doctor reports, patch text, and queue status information.
-- I do not retain GDP / MCP Gateway tool-call payloads as permanent product data. Tool-call arguments are used only to dispatch the request to the connected GDP Desktop session; immediately after dispatch, they are automatically scrubbed and deleted. Completed tool-call records are automatically deleted after the result is delivered to the AI host.
-- Expired OAuth codes, access tokens, abandoned calls, and old disconnected sessions are removed through automatic cleanup processes according to their lifecycle. The purpose of the gateway is not to retain data, but to relay requests through a short-lived transfer flow.
-- GDP Desktop runs on your local machine. Repository-changing actions such as applying patches, rollback, commit, push, reset, and clean are not performed by the gateway. Those actions happen only inside GDP Desktop after your local approval.
+- Transient tool-call arguments and results are scrubbed during the dispatch and delivery lifecycle; completed or expired call records are eligible for automatic cleanup. Delivery or expiry does not imply immediate physical deletion of every record.
+- Account-scoped Lane, Task, checkpoint, Agora, Chronicle and Wire continuity records explicitly saved for collaboration are distinct from transient relay payloads. Optional synchronization, diagnostic, security and billing records have separate retention scopes. Do not add secrets or unnecessary personal data to these records.
+- Repository-changing actions remain subject to the connected authorized runtime's local policy and user approval where required. The public knowledge MCP does not perform those actions.
 - GDP is local-first, but the hosted gateway is not zero-knowledge while a request is in flight. If an AI host calls GDP tools, selected repository context may pass through both the AI host and the gateway. Do not connect repositories or request file context that you do not want to pass through that flow.
 - You must not use GDP / MCP Gateway to develop, transmit, or facilitate unlawful, harmful, abusive, or rights-infringing content or activity. You are responsible for the data you select, the instructions you provide, the patch proposals you generate, and any local actions you take in GDP Desktop. I fulfill the gateway's temporary processing and automatic deletion responsibilities, but you remain responsible for your use of the tools and the results of that use.
 
@@ -111,7 +112,7 @@ I retain your data only as long as necessary for the purposes described in this 
 - Contact form submissions are retained for 1 year.
 - GDP Cloud subscription, entitlement, invoice-reference, and usage records are retained while needed to provide the subscription, reconcile payments, resolve disputes, prevent abuse, and meet legal or accounting obligations.
 - Server logs are automatically rotated and deleted after 30 days.
-- GDP / MCP Gateway tool-call arguments are automatically scrubbed and deleted immediately after dispatch, and completed tool-call records are automatically deleted after the result is delivered to the AI host.
+- Transient GDP tool-call payloads are scrubbed according to the call lifecycle and call records are eligible for automatic cleanup. Explicitly saved account continuity, security and billing records have separate retention scopes.
 - Authentication sessions expire after 7 days and expired session records are periodically purged.
 
 ## Your Rights

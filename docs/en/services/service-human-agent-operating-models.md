@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/autonomous-systems/human-agent-operating-models/  
 > **Turkish Version:** [https://methe.tech/hizmetler/otonom-sistemler/insan-ve-ajan-isletim-modeli-muhendisligi/](../../tr/services/service-human-agent-operating-models.md)  
-> **MCP `doc_id`:** `service-human-agent-operating-models` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-human-agent-operating-models` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Define who owns work when people and AI systems share tasks, authority, context, review, and recovery.
 
@@ -65,6 +65,15 @@ This is systems and operating-model engineering. It is not employment-law advice
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
 
+## Engagement and delivery scope
+
+- Availability: select_engagements — Selected engagements only; suitability assessed before acceptance.
+- Delivery: gdp_backed_available — GDP-backed delivery can be scoped where appropriate.
+- Offer level: specialization
+- Journey stages: build, operate, prove
+- Product assets (scope-dependent): GDP
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on team roles, replacing shadow AI with formal governance, approval handoffs, and preventing reviewer bottlenecks.
@@ -79,7 +88,7 @@ Shadow AI scatters company data across personal chat accounts with zero audit tr
 
 ### How do you decide which actions stay human-approved versus automated?
 
-We classify every workflow action by reversibility, financial or reputational impact, and verifiability. Reversible, verifiable work can run with bounded autonomy, while irreversible or policy-sensitive actions keep explicit human sign-off.
+Classify actions by reversibility, impact, evidence and actual policy. Scope delegated actions, keep human decision points where needed, and verify the effective approval rule rather than assuming that every reversible action is pre-approved.
 
 ### How do you handle reviewer bottlenecks when human-in-the-loop queues grow too large?
 

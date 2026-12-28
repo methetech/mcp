@@ -14,7 +14,7 @@ Direct answers about Me the Tech software products, release stages, local-first 
 
 ### Which Me the Tech products are available today, and which are in R&D?
 
-Git Diff Patcher (GDP) is live today with local execution in GDP Desktop and hosted OAuth MCP connectivity on mcp.methe.tech. Ekobol is an active R&D initiative for multi-marketplace commerce infrastructure, while the Academic Article and Media Analysis Platform is open for pilot applications.
+GDP is the released execution product; the public MIT-licensed Me the Tech Feed is a released artifact catalog, not execution authority. Ekobol is R&D and the Academic Article and Media Analysis Platform accepts pilot applications without general product availability. SRM Engine is a separately published prompt in Source; see each artifact's stated license and requirements.
 
 ### How do Me the Tech products differ from custom engineering services?
 
@@ -22,7 +22,7 @@ Me the Tech products are reusable software systems built around recurring operat
 
 ### Do Me the Tech products lock users into a single AI model provider?
 
-No. Me the Tech products like Git Diff Patcher (GDP) connect the supported AI clients and subscriptions you already pay for, such as ChatGPT and Claude, without reselling model tokens or forcing proprietary model lock-in.
+GDP connects supported clients and local or provider-managed model paths within their actual contracts. AI subscriptions, model availability, runtime compatibility and data terms are provider-specific; GDP Cloud connectivity is separate from model access.
 
 ### How does Me the Tech’s local-first product design differ from cloud-only SaaS tools?
 
@@ -30,15 +30,15 @@ GDP is local-first: eligible repository operations execute in GDP Desktop under 
 
 ### Why are Me the Tech products built on open standards like MCP and XML?
 
-Open standards such as the Model Context Protocol (MCP) and structured XML schemas keep your workflows portable across AI clients and models. You avoid brittle vendor-specific browser extensions and retain inspectable contracts as new models ship.
+MCP tool contracts and XML structures can make integrations and instructions inspectable and portable. Actual host support, model behavior, protocol versions, licenses and authority still need verification; portability is not automatic compatibility.
 
 ### Can a Me the Tech product be deployed privately or customized for a team?
 
-Yes. Organizations needing self-hosted gateway deployments, custom approval policies, audit retention, or bespoke integrations around GDP or commerce architectures can scope an enterprise deployment directly through the Me the Tech contact page.
+Contact Me the Tech to scope enterprise or private deployment and integration needs. Confirm the available components, licensing, data-flow boundary, hosting responsibility and acceptance criteria; private deployment is not a general availability or self-hosting guarantee for every product.
 
 ### How can I evaluate or pilot a Me the Tech product before committing?
 
-You can start using Git Diff Patcher (GDP) immediately on the Free ($0/month) tier, apply directly for pilot access on the Academic Analysis Platform page, or request a technical briefing for Ekobol and commerce architectures via the contact page.
+Review GDP's Free plan and actual setup requirements, browse Feed without an account, submit the academic pilot form for review, or request an Ekobol briefing. The pilot application and R&D description are not released product access.
 
 ## Ekobol
 
@@ -46,23 +46,23 @@ Answers about Ekobol, how it compares to conventional marketplace integrators, c
 
 ### What problem is Ekobol being built to solve?
 
-Ekobol is designed to give smaller retailers enterprise-grade commerce coordination without hiring a large operations team. It brings multi-marketplace inventory sync, catalog variants, margin-aware pricing, and unified order workflows into one operating system.
+Ekobol is designed around multi-channel commerce coordination: inventory reconciliation, catalog variants, assisted pricing and order flow. These are R&D design targets, not a released service-level guarantee.
 
 ### How does Ekobol differ from conventional marketplace integrators like Entegra, Dopigo, or Propars?
 
-Conventional integrators focus mostly on tabular listing sync and basic order pulls while leaving pricing margins, catalog cleanup, and operational exceptions manual. Ekobol treats inventory, AI-assisted catalog normalization, net profitability after commissions, and cross-channel reconciliation as one automated command center.
+The intended design combines inventory, catalog normalization, channel-level net margins and reconciliation. Comparing production coverage with an existing integrator requires verified channel and feature tests, not a product-description comparison.
 
 ### How does Ekobol prevent overselling across multiple sales channels?
 
-Ekobol uses centralized stock reconciliation across connected marketplaces and storefronts. Whenever an order, cancellation, or return occurs on one channel, inventory rules propagate updated availability to every other channel to prevent overselling and stockouts.
+Ekobol targets centralized stock reconciliation to propagate channel changes to other authorized channels. While in R&D, actual channel coverage, latency and failure behavior need separate verification; overselling prevention is not guaranteed.
 
 ### Which marketplaces and commerce channels is Ekobol designed around?
 
-Ekobol’s architecture targets multi-channel commerce operations spanning major Turkish marketplaces such as Trendyol and Hepsiburada alongside direct e-commerce storefronts and unified fulfillment workflows.
+Trendyol, Hepsiburada, direct stores and fulfillment systems are public design targets. Confirm authorized channel credentials, supported API operations and a tested release before treating an integration as active.
 
 ### How does Ekobol calculate real-time net product margin?
 
-Ekobol models channel-specific commission rates, shipping and fulfillment costs, and return rates directly alongside SKU prices so merchants see true unit profitability per marketplace rather than misleading gross revenue.
+The intended design models channel commissions, shipping, fulfillment and returns alongside SKU pricing to expose net unit profitability. Data freshness and calculation coverage need separate verification.
 
 ### Is Ekobol publicly launched as a self-serve SaaS right now?
 
@@ -82,24 +82,24 @@ The Academic Article and Media Analysis Platform is built for instructors, acade
 
 ### How does this platform differ from NotebookLM, Elicit, or Turnitin?
 
-NotebookLM and Elicit run as cloud-hosted tools focused on broad summarization or discovery, while Turnitin centers on similarity scoring. Me the Tech’s platform is built as a local privacy-preserving assessment workstation focused on granular claim mapping, exact passage lineage, and cross-source contradiction detection.
+The public R&D design focuses on claim mapping, passage lineage and cross-source evidence comparison. It is not a verified feature-by-feature benchmark against other products or proof of fully local processing.
 
 ### How does the platform protect unpublished manuscripts and sensitive student work?
 
-The Academic Article and Media Analysis Platform operates as a local privacy-preserving workstation. Source documents, evidence maps, and assessment records remain under local institutional or instructor control rather than entering external model training pools.
+The platform is designed around local PII masking and local assessment; the design also includes masked model calls and external reference checks. Verify the actual pilot data flow and provider terms before supplying sensitive material. General production availability or entirely local processing is not guaranteed.
 
 ### What makes claim mapping more reliable than a generic AI PDF summarizer?
 
-Generic PDF summarizers compress arguments into smooth prose that can hide unsupported leaps. Claim mapping links every extracted statement back to exact source passages, exposes citation dependencies, and explicitly flags where sources agree, conflict, or lack evidence.
+The design targets links from extracted claims to supporting passages, with citation dependencies and disagreement or missing-evidence flags. Actual citation completeness and extraction accuracy must be verified on the pilot material.
 
 ### Does the platform support both Turkish and English academic and media sources?
 
-Yes. The analysis pipeline is designed for bilingual Turkish and English literature and media workflows, preserving original terminology and source quotes alongside structured evaluation views.
+Turkish and English are design and pilot intake targets. Confirm language, material and layout coverage with representative documents; the application form is not a supported-language benchmark.
 
 ### How is human academic judgment kept in control during assessment?
 
-The workstation never replaces instructor or researcher sign-off with opaque scores. Every observation is surfaced with traceable line-level evidence so the human evaluator inspects, overrides, and owns the final judgment.
+Human assessment is a design boundary; the intended workflow surfaces evidence for inspection and correction rather than replacing the evaluator's judgment. Pilot acceptance tests must establish actual traceability and coverage.
 
 ### How can an instructor or research group apply for pilot access?
 
-You can apply directly through the pilot application form linked on this page or reach out through the Me the Tech contact page for a methodology walkthrough tailored to your department.
+Apply through the linked pilot form. A recorded application is not access or general availability; review and scheduling are separate. https://methe.tech/help/gdp/apply-for-academic-analysis-pilot/

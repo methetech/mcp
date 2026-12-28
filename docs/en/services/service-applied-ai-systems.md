@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/product-software/applied-ai-systems/  
 > **Turkish Version:** [https://methe.tech/hizmetler/urun-yazilim-muhendisligi/uygulamali-yapay-zeka-sistemleri/](../../tr/services/service-applied-ai-systems.md)  
-> **MCP `doc_id`:** `service-applied-ai-systems` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-applied-ai-systems` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Purpose-built AI systems for products and workflows that do not fit a generic model wrapper.
 
@@ -60,6 +60,14 @@ AI does not automatically improve a product. Accuracy, privacy, performance, and
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: flagship
+- Journey stages: build, prove, optimize
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on integrating practical AI capabilities into production software products, build-vs-buy choices, and runtime reliability.
@@ -78,7 +86,7 @@ Yes. We design clean service boundaries around your existing APIs and databases 
 
 ### How do you handle LLM timeouts, rate limits, or malformed JSON inside live product requests?
 
-Production Applied AI endpoints enforce strict schema validation with bounded retries, secondary model fallback routing, deterministic degraded states, and circuit breakers so an upstream model hiccup never breaks core application flows.
+Design schema validation, bounded retries, fallback where authorized, and explicit degraded states. Verify timeouts, malformed output and downstream side effects; fallback does not guarantee an uninterrupted application flow.
 
 ### How do you choose between commercial frontier models and open-weights models?
 

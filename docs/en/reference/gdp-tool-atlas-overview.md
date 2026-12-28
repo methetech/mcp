@@ -1,21 +1,23 @@
-# GDP Tool Atlas — All 88 Tools & Workflow Recipes
+# GDP Tool Atlas — All 106 Tools & Workflow Recipes
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp#tools  
 > **Turkish Version:** [https://mcp.methe.tech/tr/gdp#tools](../../tr/reference/gdp-tool-atlas-overview.md)  
 > **MCP `doc_id`:** `gdp-tool-atlas-overview` · **Collection:** `reference` · **Updated:** 2026-12-26
 
-Complete index of all 88 GDP MCP tools across 8 families plus 6 core engineering workflow recipes.
+Complete index of all 106 GDP MCP tools across 12 families plus 6 core engineering workflow recipes.
 
 ---
 
-Complete catalog of **88 structured tools** across 8 domains in the Git Diff Patcher (GDP) hosted MCP control plane, together with multi-step workflow recipes.
+Complete catalog of **106 structured tools** across 12 domains in the Git Diff Patcher (GDP) hosted MCP control plane, together with multi-step workflow recipes.
 
 ## Catalog Scope
 
-- **Product Catalog:** 88 tools
-- **Local Runtime Dispatcher:** 88 tools
-- **Hosted Gateway Active:** 88 tools
+- **Documented tools:** 106
+- **Historical local dispatcher reference count:** 88
+- **Observed account-effective Gateway catalog (28 December 2026):** 106
 - **Live MCP Endpoint:** `https://mcp.methe.tech/gdp/mcp`
+
+These counts describe the product catalog and published source metadata, not the tools available to every account or workspace. Verify live tools/list after OAuth and check local execution policy.
 
 ## Workflow Recipes
 
@@ -45,7 +47,7 @@ Complete catalog of **88 structured tools** across 8 domains in the Git Diff Pat
 
 ## Tool Groups (Deep Per-Group References)
 
-### NODE, IDENTITY & POLICY (14) — `gdp-tools-target`
+### NODE, IDENTITY & POLICY (13) — `gdp-tools-target`
 
 - `list_gdp_nodes` — Lists up to 100 active GDP Desktop nodes owned by the signed-in account together with opaque workspace IDs and online status.
 - `select_gdp_node` — Binds the current MCP conversation to an exact account-owned GDP Desktop node and workspace, optionally issuing a signed execution context.
@@ -57,7 +59,6 @@ Complete catalog of **88 structured tools** across 8 domains in the Git Diff Pat
 - `inspect_authority` — Separates runtime installation, effective visibility, static policy, open-repository readiness, and user consent state for one specific tool.
 - `inspect_limits` — Reports non-secret server payload caps, scan bounds, rate limits, and optional execution-class limits for one tool.
 - `explain_policy_decision` — Explains whether a specific tool request satisfies static visibility, node policy, and repository target preconditions.
-- `explain_error` — Classifies a GDP or MCP error code or message into structured retry safety, reconciliation, and effect-uncertainty guidance.
 - `validate_tool_call` — Validates one proposed MCP tool call against its JSON schema, pinned catalog digest, static policy, and open repository target.
 - `preview_tool_call` — Produces a deterministic static preview of expected scope and side effects for one proposed tool invocation.
 - `compile_invocation_plan` — Dry-runs up to 12 proposed tool calls together, returning per-step validation, previews, blockers, and stop conditions.
@@ -96,7 +97,7 @@ Complete catalog of **88 structured tools** across 8 domains in the Git Diff Pat
 - `submit_patch` — Queues one complete unified diff together with patch-specific verification commands for local review, running Patch Doctor preflight automatically.
 - `doctor_patch` — Dry-runs a unified diff through Patch Doctor to diagnose line drift, malformed hunks, or context mismatches without queueing.
 - `submit_reviewer_reply` — Parses a structured reviewer reply against a Context Export packet and routes any unified diff into local Patch Intake.
-- `submit_suggested_checks` — Queues a bundle of standalone terminal verification commands (argv arrays) with sequential or parallel scheduling preferences.
+- `submit_suggested_checks` — Queues a bundle of standalone terminal verification commands (argv arrays) with sequential or parallel scheduling preferences and optional approved read-only companion repositories.
 - `list_incoming_patches` — Lists exact queued incoming patch items waiting in local GDP Desktop review without returning raw patch bodies.
 - `list_suggested_checks` — Lists exact Auto-Terminal check suggestion items queued for the selected repository.
 - `list_check_runs` — Lists executed Auto-Terminal runs with privacy-masked output/failure previews plus compact branch, HEAD, and queue counts.
@@ -136,7 +137,7 @@ Complete catalog of **88 structured tools** across 8 domains in the Git Diff Pat
 - `await_workspace_chronicle` — Waits briefly for a fresh workspace Chronicle delta instead of repeatedly polling inspect_workspace_chronicle.
 - `prepare_planning_roles` — Creates or reuses a local read-only planning group with up to three named role slots inside GDP Desktop.
 - `assign_worker_scope` — Assigns a scoped, read-only work packet (responsibility, sources, non-goals, evidence criteria, TTL) to a planning role slot.
-- `external_agent` — Bridges local coding agent sessions (Antigravity, Codex, Claude Code, Gemini CLI, OpenCode) to discover, observe, await, create, message, or cancel runs.
+- `external_agent` — Discovers and coordinates local coding agent sessions under policy. Codex, Antigravity, Claude Code, Gemini CLI and separately gated Ollama have runtime adapters; OpenCode is schema-recognized, not verified execution support. Codex and Antigravity have V2 action-readiness contracts.
 
 ### GIT PUBLICATION & NEWSROOM (9) — `gdp-tools-publish`
 
@@ -156,3 +157,34 @@ Complete catalog of **88 structured tools** across 8 domains in the Git Diff Pat
 - `change_cloud` — Starts or disconnects locally approved cloud OAuth connections or submits SHA-256-approved Google Cloud VM and project changes.
 - `inspect_provider_inventory` — Reads locally approved Google Cloud connections and Compute Engine VM instance status (up to 100 instances) on a specified online GDP Node.
 - `manage_azure_vms` — Action-discriminated Azure Execution Bridge for allowlisted VM inventory, R0-R5 risk planning, approval requests, Managed Run Command execution, and reconciliation.
+
+### ACCOUNT & FEEDBACK (2) — `gdp-tools-identity`
+
+- `get_profile` — Read the connected Me the Tech account profile.
+- `feedback` — List recent feedback or submit user-confirmed bug, feature, UX or general feedback, even when Desktop is offline.
+
+### LOCAL MODELS & APPLICATIONS (5) — `gdp-tools-local-ai`
+
+- `local_model` — Discover installed Ollama models, inspect digests, run single or durable batch inference, observe, resume or cancel jobs.
+- `inspect_local_app` — Discover and inspect installed Blender, Unity, Unreal Engine or Godot profiles, sessions, scene metadata and viewport images.
+- `manage_local_app_session` — Launch GUI/headless sessions, attach to authorized local loopback sessions or stop managed app sessions.
+- `manage_local_app_assets` — Import/export workspace assets with provenance options, save scenes and run or poll engine builds or tests.
+- `run_local_app_script` — Run bounded application-native scripts in supported Blender, Unity, Unreal or Godot sessions, optionally capture viewport after.
+
+### HOSTED WEBSITE & COMMERCE CONNECTORS (6) — `gdp-tools-hosted-integrations`
+
+- `inspect_wix` — Inspect authorized Wix sites, apps, products, orders, CMS, pages, SEO, bookings and related resources; preview typed changes.
+- `manage_wix` — Connect/disconnect Wix OAuth or apply previewed content updates, media imports and site lifecycle changes.
+- `inspect_google_web` — Read PageSpeed/CrUX, Search Console, GA4 and Tag Manager; audit URLs and GTM health; preview changes.
+- `manage_google_web` — Authorize incremental Google capability packs or apply previewed Search Console sitemap and GTM draft/publish changes.
+- `inspect_google_commerce` — Inspect Merchant API v1 products, disapprovals, reports and promotions; Business Profile locations, reviews, performance, local posts and Q&A.
+- `manage_google_commerce` — Apply previewed Merchant product/promotion updates or Business Profile review replies, posts and opening hours changes.
+
+### CLOUDFLARE PLATFORM (6) — `gdp-tools-cloudflare`
+
+- `inspect_cloudflare_d1_pages` — Inspect D1 schema, migrations and Time Travel bookmarks, Pages projects, domains and bindings; preview changes and read receipts.
+- `manage_cloudflare_d1_pages` — Apply approved D1 database creation, repo-fenced migrations, bookmark restore, Pages project/binding/deployment/domain actions.
+- `inspect_cloudflare_workers_storage` — Inspect Workers, routes, KV namespaces/keys and R2 buckets/objects; audit runtime, preview changes and read receipts.
+- `manage_cloudflare_workers_storage` — Apply previewed Worker version upload/activation, route upserts, KV namespace/key changes and R2 bucket creation.
+- `inspect_cloudflare_edge` — Inspect zones, DNS, cache, SSL, WAF, redirects, Turnstile sitekeys, analytics and audit logs; preview edge changes.
+- `manage_cloudflare_edge` — Apply reviewed DNS, cache, zone, WAF, redirect and Turnstile changes.

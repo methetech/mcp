@@ -18,6 +18,7 @@ Lists repository image candidates filtered by extension, aspect ratio, or duplic
 - **Inputs:** Optional: extensions, aspect_ratio, duplicate_only, include_tracked, include_ignored, cursor.
 - **Outputs:** Paginated list of workspace image paths with lightweight metadata.
 - **Workflow Role:** Discovers screenshots, icons, and UI assets before inspecting metadata or batch-reading selected images.
+- **How-to guide:** Inspect repository images and capture local previews (`help-visual-repository-inspection`)
 
 ## inspect_image
 
@@ -27,6 +28,7 @@ Validates one repository PNG or JPEG and returns exact pixel dimensions, format,
 - **Inputs:** Required: path. Optional: repo_id.
 - **Outputs:** Width, height, byte length, format, alpha/color metadata, and SHA-256 digest.
 - **Workflow Role:** Audits asset resolutions and aspect ratios cheaply before deciding which images need pixel inspection.
+- **How-to guide:** Inspect repository images and capture local previews (`help-visual-repository-inspection`)
 
 ## read_image
 
@@ -36,6 +38,7 @@ Reads one safe repository PNG or JPEG and returns it as native typed image conte
 - **Inputs:** Required: path. Optional: repo_id.
 - **Outputs:** Native typed image payload plus validated dimensions and hash metadata.
 - **Workflow Role:** Lets AI clients visually inspect a screenshot, mockup, or icon directly from the local repository.
+- **How-to guide:** Inspect repository images and capture local previews (`help-visual-repository-inspection`)
 
 ## read_images
 
@@ -45,6 +48,7 @@ Reads an ordered batch of up to 10 repository PNG or JPEG files in one all-or-no
 - **Inputs:** Required: paths (1-10 unique repository-relative image paths). Optional: repo_id.
 - **Outputs:** Ordered array of native image contents with per-image dimensions and digests.
 - **Workflow Role:** Reviews multi-theme or multi-viewport screenshot sets in one turn instead of sequential calls.
+- **How-to guide:** Inspect repository images and capture local previews (`help-visual-repository-inspection`)
 
 ## read_image_region
 
@@ -54,6 +58,7 @@ Returns one bounded raw-pixel crop from a repository PNG or JPEG for inspecting 
 - **Inputs:** Required: path, x, y, width, height. Optional: output_width, output_height, repo_id.
 - **Outputs:** Native PNG crop covering the exact requested bounding box.
 - **Workflow Role:** Zooms into micro-typography, border alignment, or icon alignment defects on high-res captures.
+- **How-to guide:** Inspect repository images and capture local previews (`help-visual-repository-inspection`)
 
 ## compare_images
 
@@ -63,6 +68,7 @@ Compares two repository PNG or JPEG images without implicit resizing and compute
 - **Inputs:** Required: left_path, right_path. Optional: repo_id.
 - **Outputs:** SHA-256 parity, dimension match, changed pixel ratio, alpha diff, MAE/RMSE, and perceptual similarity scores.
 - **Workflow Role:** Proves visual regression safety objectively by comparing before-and-after UI screenshots.
+- **How-to guide:** Inspect repository images and capture local previews (`help-visual-repository-inspection`)
 
 ## capture_page_image
 
@@ -72,6 +78,7 @@ Captures a clean PNG screenshot from an approved local loopback HTTP preview URL
 - **Inputs:** Required: url (loopback URL with explicit port). Optional: viewport_width, viewport_height, color_scheme, device_scale_factor, delay_ms, repo_id.
 - **Outputs:** Native rendered PNG capture with viewport and color-scheme metadata.
 - **Workflow Role:** Captures live local dev-server views across desktop, mobile, light, and dark modes for visual QA.
+- **How-to guide:** Inspect repository images and capture local previews (`help-visual-repository-inspection`)
 
 ## transform_image_asset
 
@@ -81,6 +88,7 @@ Applies a deterministic non-generative image transform recipe (crop, resize, con
 - **Inputs:** Required: source_path, operations, target_path. Optional: operation, overwrite, idempotency_key, repo_id.
 - **Outputs:** Native preview image plus durable Image Asset Review item ID and output metadata.
 - **Workflow Role:** Prepares optimized thumbnails, cropped screenshots, or resized assets with human-in-the-loop review.
+- **How-to guide:** Inspect repository images and capture local previews (`help-visual-repository-inspection`)
 
 ## submit_image_asset
 
@@ -90,3 +98,4 @@ Validates and stages one image asset in private GDP state and creates a durable 
 - **Inputs:** Required: target_path. Optional: data_base64, source_path, source_repo_id, overwrite, idempotency_key, source_metadata, repo_id.
 - **Outputs:** Durable review item ID, validated image format/hash metadata, and target path status.
 - **Workflow Role:** Safely hands off generated icons, diagrams, or media assets into local repository review.
+- **How-to guide:** Inspect repository images and capture local previews (`help-visual-repository-inspection`)

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/linux-setup-systemd-and-bubblewrap/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/linux-kurulum-systemd-ve-bubblewrap/](../../tr/help/help-linux-install-and-systemd.md)  
-> **MCP `doc_id`:** `help-linux-install-and-systemd` · **Collection:** `help` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-linux-install-and-systemd` · **Collection:** `help` · **Updated:** 2026-12-28
 
 Complete Linux setup guide covering ~/.local/opt/gdp installation, hardened user systemd unit, bubblewrap/Landlock isolation, user-private AF_UNIX sockets, and GDP Web.
 
@@ -10,9 +10,9 @@ Complete Linux setup guide covering ~/.local/opt/gdp installation, hardened user
 
 ## Install GDP Node and enable the user systemd service
 
-GDP distributes Linux `x86_64` packages as both `.deb` installers and zero-root `.tar.gz` archives containing `install.sh` at `https://methe.tech/gdp/download`:
+GDP distributes Linux `x86_64` packages as both `.deb` installers and zero-root `.tar.gz` archives containing `install.sh` at `https://mcp.methe.tech/gdp/download`:
 
-1. Extract the `.tar.gz` archive and run `./install.sh` (or install the `.deb` package on Debian/Ubuntu systems).
+1. Extract the `.tar.gz` archive and run `./install.sh` (or install the `.deb` package on Debian/Ubuntu systems with the privileges required by your package manager; the archive installer is the rootless option).
 2. `install.sh` installs binaries cleanly into `~/.local/opt/gdp` (override with `GDP_INSTALL_DIR`), symlinks `gdp`, `gdp-node`, `gdp-control`, and `gdp-tray` into `~/.local/bin`, and registers a hardened `0600` user-level `systemd` unit at `~/.config/systemd/user/gdp-node.service`.
 3. The `systemd` unit never runs as root and enforces `NoNewPrivileges=yes`, `PrivateTmp=yes`, `ProtectSystem=full` (keeping `/usr`, `/boot`, and `/etc` read-only while allowing patches inside user-approved repositories under `$HOME`), and `UMask=0077`, with zero secrets in `Environment=` or `ExecStart=`.
 

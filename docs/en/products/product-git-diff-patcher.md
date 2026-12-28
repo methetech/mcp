@@ -17,7 +17,7 @@ GDP gives supported AI clients a controlled way to work with repositories, tools
 ## Key Highlights
 
 - Local work in GDP Desktop
-- 88+ tools in the GDP product catalog
+- 106 tools in the GDP product catalog
 - Patch Doctor & Verification
 
 ## Execution & Trust Boundary Layers
@@ -25,14 +25,14 @@ GDP gives supported AI clients a controlled way to work with repositories, tools
 1. **AI Provider (Model & Reasoning):** Your supported AI environment (ChatGPT, Claude, Codex, Gemini, Antigravity, or local LLM). The model does not need to run locally.
 2. **Managed MCP Gateway (Connection & Routing):** Coordinates OAuth 2.1 identity, target context, and bounded routing without executing repository or machine work.
 3. **GDP Desktop / Node (Local Policy & Execution):** Runs eligible work on your own machine under your explicit approval and automation policy (Manual, Scoped Autopilot, Hold My Beer, Emergency Pause).
-4. **Your Machine (Repos, Tools & Workflows):** Local Git repositories, sandboxed terminal, local apps (`local_app`), local LLMs (`local_model`), and explicitly enrolled cloud connections.
+4. **Your Machine (Repos, Tools & Workflows):** Local Git repositories, sandboxed terminal, typed local application tools, local LLMs (`local_model`), and explicitly enrolled cloud connections.
 
 ## Operational Capabilities
 
 - **Repository & Codebase Synthesis:** Deep workspace reconnaissance, bounded multi-file reading, AST/regex search, and structural diff generation grounded in live working-tree truth.
 - **Patch Doctor & Recovery Planning:** Diagnoses malformed diffs, repairs rejected hunks before files are modified, builds explicit recovery plans, and proves exact applied patch SHA-256 hashes.
 - **Sandboxed Terminal Execution:** OS-native kernel isolation (`windows_psec_v1`, macOS Seatbelt, Linux bubblewrap) + opt-in WSL2 broker with streamed live output and deterministic exit receipts.
-- **Universal Local Application Bridge (`local_app`):** Zero-plugin local desktop & engine control (starting with Blender 3.x–5.x) without per-app Node updates.
+- **Typed Local Application Bridge:** Discover and inspect Blender, Unity, Unreal Engine and Godot via `inspect_local_app`, `manage_local_app_session`, `manage_local_app_assets` and `run_local_app_script`. Verify the selected app, profile, runtime and local permissions before executing.
 - **Multi-Node Fleet & Agent Coordination:** Target exact online devices across Windows, macOS, and Linux, preserve Task/Lane checkpoints across AI providers, and orchestrate local coding agents via `external_agent`.
 
 ## Supported Platforms & Surfaces
@@ -62,11 +62,11 @@ Copy-pasting from chat misses surrounding file context, drops lines on large dif
 
 ### Does GDP upload my source code or execute terminal commands on Me the Tech servers?
 
-No. GDP Desktop executes repository edits, patch checks, and terminal commands locally on your own Windows machine under your chosen approval rules. The hosted mcp.methe.tech Gateway coordinates OAuth identity and bounded routing without gaining unrestricted filesystem access.
+Repository edits, patch verification and terminal checks run on your selected authorized GDP Desktop or Node on Windows, macOS or Linux under local policy. The hosted GDP Execution MCP at https://mcp.methe.tech/gdp/mcp coordinates identity and bounded routing. Approved repository reads and tool results may be returned to the connected AI client through that route; do not assume that all content stays on your device. The separate public documentation MCP has no local execution authority.
 
 ### What is Patch Doctor inside GDP and why does it matter?
 
-Patch Doctor diagnoses malformed diffs, repairs rejected hunks before files are modified, and builds explicit recovery plans. Paired with automated local verification checks, Patch Doctor prevents partial or corrupted edits from silently landing in your working tree.
+Patch Doctor diagnoses malformed diffs before application and may propose bounded hunk repair or recovery. Separately check local application and verification receipts and the actual working tree; preflight is not a success guarantee.
 
 ### Does GDP include or mark up my OpenAI or Anthropic subscription?
 
@@ -76,9 +76,13 @@ No. GDP never resells AI model access or adds token markups. Free local GDP star
 
 This page summarizes GDP inside the Me the Tech product portfolio. The dedicated technical platform at mcp.methe.tech/gdp hosts the interactive Tool Atlas, runtime documentation, setup guides, pricing calculator, and the production MCP endpoint.
 
+### Does GDP only apply code patches?
+
+No. Authorized routes also support repository and batch context reads, local checks, evidence verification, visual inspection, local tool bridges and scoped cloud operations. Local policy, connection and approval apply to each capability. Current guides: https://methe.tech/help/.
+
 ### What do I need to install to start using Git Diff Patcher (GDP)?
 
-Install GDP Desktop on Windows to run local repository, patch and terminal work under your own policy. Start with GDP Free without an account. To connect a compatible remote AI client through mcp.methe.tech, follow the available Desktop handoff or account-linked authorization flow.
+Install GDP Desktop on Windows or the native GDP Node on supported macOS or Linux; use GDP Web for visual review on macOS/Linux. GDP Free supports local use without an account. Remote AI clients use the authorized GDP execution endpoint https://mcp.methe.tech/gdp/mcp.
 
 ### How is GDP different from Cursor, Windsurf, or Claude Code?
 
@@ -86,7 +90,7 @@ Cursor, Windsurf, and Claude Code are AI code editors or CLI agents that bundle 
 
 ### Which operating systems support GDP Desktop and connected AI clients?
 
-GDP Desktop currently targets Windows for local repository execution and policy enforcement. Remote MCP clients such as ChatGPT or Claude can initiate authorized requests from any operating system as long as a linked Windows GDP Desktop node is online for the target workspace.
+GDP supports Windows 10 (build 19041+) and Windows 11 with native GDP Desktop, macOS Apple Silicon (macOS 13+) with GDP Node and Menu Bar, and Linux x86_64 with GDP Node and system tray. On macOS and Linux, use GDP Web with the native node and gdp CLI for visual workbench functionality. Remote clients can target authorized online nodes; platform, runtime and local policy govern available capabilities.
 
 ### How does GDP Desktop control what an AI client is allowed to execute?
 
@@ -112,6 +116,38 @@ Remote gateway requests cannot execute local repository mutations while GDP Desk
 
 GDP works bidirectionally across OpenAI (ChatGPT via the live plugin or custom MCP, and Codex), Anthropic (Claude and Claude Code), and Google (Gemini and Antigravity). You can start a mission in one provider, preserve structured Task and Lane checkpoints in GDP, and continue cleanly in another under your local GDP Desktop policy.
 
+### Can GDP inspect and manage connected cloud services and local creative engines?
+
+Where the effective catalog and scoped provider authorization permit, GDP offers typed Cloudflare D1/Pages, Workers/KV/R2 and DNS/edge tools, Google web measurement and commerce tools, Wix, scoped Google Cloud Compute Engine/guest operations, Azure VM execution and Blender/Unity/Unreal/Godot tooling. Start with read-only discovery and the source-reviewed guides at https://methe.tech/help/. A connection or preview is not authorization to apply an external effect; verify the matching receipt and actual state.
+
+### How can I install GDP in Antigravity?
+
+Install the independently distributed plugin with agy plugin install https://github.com/methetech/gdp-agy and complete browser OAuth. See https://methe.tech/help/gdp/connect-antigravity-to-gdp/. GitHub distribution does not imply Google endorsement.
+
 ### How does GDP Cloud pricing work alongside my AI subscription?
 
 You keep your existing AI subscription with zero token markup. Free ($0/month) includes local GDP Desktop execution. For account-linked use, the plans differ in shared monthly Gateway Tokens, registered and connected computers, active jobs and queue priority. See Pricing for current values.
+
+### Does seeing a GDP tool guarantee it can run?
+
+No. Check the effective account, node, route, compiler, policy, provider and approval prerequisites with inspect_server, inspect_tool and inspect_authority. https://methe.tech/help/gdp/diagnose-mcp-identity-and-authority/
+
+### Can GDP read context across several repositories in a batch?
+
+Yes, through authorized repository IDs, read_files, read_context and bounded read-only execute_plan/scout_read_batch workflows. Partial output is not complete evidence. https://methe.tech/help/gdp/collect-bounded-repository-context/
+
+### How do I know a patch or command really finished, and what if the result is uncertain?
+
+Inspect exact operation and check receipts using inspect_operation, verify_operation and prove_patch. A timeout does not justify automatic replay; review evidence with build_recovery_plan and semantic_idempotency_check. https://methe.tech/help/gdp/recover-uncertain-gdp-operations/
+
+### Can GDP inspect and manage Google Cloud VMs?
+
+On a suitable authorized node and explicitly scoped connection, inspect the inspect_cloud and change_cloud contracts for Compute Engine inventory, VM lifecycle and supported guest work. Local approval and result verification are required. https://methe.tech/help/gdp/inspect-and-manage-google-cloud-compute/
+
+### Can GDP compare images and screenshots?
+
+Supported routes offer visual reads such as read_image_region, compare_images and capture_page_image. Transforming an image or queueing an asset for application has separate authority; catalog visibility is not execution readiness. https://methe.tech/help/gdp/inspect-images-and-local-preview-pages/
+
+### Can GDP coordinate teams and prepare evidence-based release drafts?
+
+Supported routes expose Agora coordination, discussions, Chronicle and Newsroom/Wire drafts. A draft or internal record is not external publication; separate publication authorization is required. https://methe.tech/help/gdp/prepare-evidence-based-release-drafts/

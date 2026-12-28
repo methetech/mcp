@@ -1,10 +1,10 @@
-# Understand GDP plans and account access
+# GDP Free: patch code locally without an account and understand plan entitlements
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/understand-gdp-plans-and-entitlements/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-planlari-ve-entitlementi-anlamak/](../../tr/help/help-plans-and-entitlements.md)  
-> **MCP `doc_id`:** `help-plans-and-entitlements` · **Collection:** `help` · **Updated:** 2026-12-06
+> **MCP `doc_id`:** `help-plans-and-entitlements` · **Collection:** `help` · **Updated:** 2026-12-28
 
-Use the pricing page for plan comparisons and your Me the Tech account for the subscription and usage limits that apply to you.
+GDP Free supports local patch review and application without signing in. Hosted MCP usage requires a linked account and applicable permissions.
 
 ---
 
@@ -14,7 +14,9 @@ Compare shared monthly Gateway Tokens, registered and concurrently connected com
 
 Visit the GDP product page and open Pricing. Compare the billing period, managed Gateway usage, connection capacity, and limits shown for each plan. For your active subscription and usage, sign in to the Me the Tech profile.
 
-## Check local permission in GDP Desktop
+## Can I patch local code for free without an account?
+
+Yes. GDP Free supports reviewing and applying a patch to a local repository in GDP Desktop without creating an account. Hosted MCP access and AI-client connections are separate from local patch work; an AI provider may have its own access requirements.
 
 A plan can affect hosted usage and capacity; GDP Free also supports local work without account sign-in. A higher plan cannot approve an unauthorized repository, enable a disabled tool or override local automation and command rules. Check the selected workspace, tool exposure and local automation settings in GDP Desktop.
 

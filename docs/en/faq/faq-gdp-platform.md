@@ -4,7 +4,7 @@
 > **Turkish Version:** [https://mcp.methe.tech/tr/gdp](../../tr/faq/faq-gdp-platform.md)  
 > **MCP `doc_id`:** `faq-gdp-platform` · **Collection:** `faq` · **Updated:** 2026-12-26
 
-47 page-specific answered questions across 6 source sections.
+57 page-specific answered questions across 6 source sections.
 
 ---
 
@@ -22,11 +22,11 @@ Copy-pasting from chat misses surrounding file context, drops lines on large dif
 
 ### Does GDP upload my source code or execute terminal commands on Me the Tech servers?
 
-No. GDP Desktop executes repository edits, patch checks, and terminal commands locally on your own Windows machine under your chosen approval rules. The hosted mcp.methe.tech Gateway coordinates OAuth identity and bounded routing without gaining unrestricted filesystem access.
+Repository edits, patch verification and terminal checks run on your selected authorized GDP Desktop or Node on Windows, macOS or Linux under local policy. The hosted GDP Execution MCP at https://mcp.methe.tech/gdp/mcp coordinates identity and bounded routing. Approved repository reads and tool results may be returned to the connected AI client through that route; do not assume that all content stays on your device. The separate public documentation MCP has no local execution authority.
 
 ### What is Patch Doctor inside GDP and why does it matter?
 
-Patch Doctor diagnoses malformed diffs, repairs rejected hunks before files are modified, and builds explicit recovery plans. Paired with automated local verification checks, Patch Doctor prevents partial or corrupted edits from silently landing in your working tree.
+Patch Doctor diagnoses malformed diffs before application and may propose bounded hunk repair or recovery. Separately check local application and verification receipts and the actual working tree; preflight is not a success guarantee.
 
 ### Does GDP include or mark up my OpenAI or Anthropic subscription?
 
@@ -36,13 +36,17 @@ No. GDP never resells AI model access or adds token markups. Free local GDP star
 
 This page summarizes GDP inside the Me the Tech product portfolio. The dedicated technical platform at mcp.methe.tech/gdp hosts the interactive Tool Atlas, runtime documentation, setup guides, pricing calculator, and the production MCP endpoint.
 
+### Does GDP only apply code patches?
+
+No. Authorized routes also support repository and batch context reads, local checks, evidence verification, visual inspection, local tool bridges and scoped cloud operations. Local policy, connection and approval apply to each capability. Current guides: https://methe.tech/help/.
+
 ## GDP Technical Platform
 
 Complete technical FAQ on GDP Desktop, Cursor/Claude Code comparison, Windows runtime, safety policies, Patch Doctor, and pricing.
 
 ### What do I need to install to start using Git Diff Patcher (GDP)?
 
-Install GDP Desktop on Windows to run local repository, patch and terminal work under your own policy. Start with GDP Free without an account. To connect a compatible remote AI client through mcp.methe.tech, follow the available Desktop handoff or account-linked authorization flow.
+Install GDP Desktop on Windows or the native GDP Node on supported macOS or Linux; use GDP Web for visual review on macOS/Linux. GDP Free supports local use without an account. Remote AI clients use the authorized GDP execution endpoint https://mcp.methe.tech/gdp/mcp.
 
 ### How is GDP different from Cursor, Windsurf, or Claude Code?
 
@@ -50,7 +54,7 @@ Cursor, Windsurf, and Claude Code are AI code editors or CLI agents that bundle 
 
 ### Which operating systems support GDP Desktop and connected AI clients?
 
-GDP Desktop currently targets Windows for local repository execution and policy enforcement. Remote MCP clients such as ChatGPT or Claude can initiate authorized requests from any operating system as long as a linked Windows GDP Desktop node is online for the target workspace.
+GDP supports Windows 10 (build 19041+) and Windows 11 with native GDP Desktop, macOS Apple Silicon (macOS 13+) with GDP Node and Menu Bar, and Linux x86_64 with GDP Node and system tray. On macOS and Linux, use GDP Web with the native node and gdp CLI for visual workbench functionality. Remote clients can target authorized online nodes; platform, runtime and local policy govern available capabilities.
 
 ### How does GDP Desktop control what an AI client is allowed to execute?
 
@@ -76,9 +80,41 @@ Remote gateway requests cannot execute local repository mutations while GDP Desk
 
 GDP works bidirectionally across OpenAI (ChatGPT via the live plugin or custom MCP, and Codex), Anthropic (Claude and Claude Code), and Google (Gemini and Antigravity). You can start a mission in one provider, preserve structured Task and Lane checkpoints in GDP, and continue cleanly in another under your local GDP Desktop policy.
 
+### Can GDP inspect and manage connected cloud services and local creative engines?
+
+Where the effective catalog and scoped provider authorization permit, GDP offers typed Cloudflare D1/Pages, Workers/KV/R2 and DNS/edge tools, Google web measurement and commerce tools, Wix, scoped Google Cloud Compute Engine/guest operations, Azure VM execution and Blender/Unity/Unreal/Godot tooling. Start with read-only discovery and the source-reviewed guides at https://methe.tech/help/. A connection or preview is not authorization to apply an external effect; verify the matching receipt and actual state.
+
+### How can I install GDP in Antigravity?
+
+Install the independently distributed plugin with agy plugin install https://github.com/methetech/gdp-agy and complete browser OAuth. See https://methe.tech/help/gdp/connect-antigravity-to-gdp/. GitHub distribution does not imply Google endorsement.
+
 ### How does GDP Cloud pricing work alongside my AI subscription?
 
 You keep your existing AI subscription with zero token markup. Free ($0/month) includes local GDP Desktop execution. For account-linked use, the plans differ in shared monthly Gateway Tokens, registered and connected computers, active jobs and queue priority. See Pricing for current values.
+
+### Does seeing a GDP tool guarantee it can run?
+
+No. Check the effective account, node, route, compiler, policy, provider and approval prerequisites with inspect_server, inspect_tool and inspect_authority. https://methe.tech/help/gdp/diagnose-mcp-identity-and-authority/
+
+### Can GDP read context across several repositories in a batch?
+
+Yes, through authorized repository IDs, read_files, read_context and bounded read-only execute_plan/scout_read_batch workflows. Partial output is not complete evidence. https://methe.tech/help/gdp/collect-bounded-repository-context/
+
+### How do I know a patch or command really finished, and what if the result is uncertain?
+
+Inspect exact operation and check receipts using inspect_operation, verify_operation and prove_patch. A timeout does not justify automatic replay; review evidence with build_recovery_plan and semantic_idempotency_check. https://methe.tech/help/gdp/recover-uncertain-gdp-operations/
+
+### Can GDP inspect and manage Google Cloud VMs?
+
+On a suitable authorized node and explicitly scoped connection, inspect the inspect_cloud and change_cloud contracts for Compute Engine inventory, VM lifecycle and supported guest work. Local approval and result verification are required. https://methe.tech/help/gdp/inspect-and-manage-google-cloud-compute/
+
+### Can GDP compare images and screenshots?
+
+Supported routes offer visual reads such as read_image_region, compare_images and capture_page_image. Transforming an image or queueing an asset for application has separate authority; catalog visibility is not execution readiness. https://methe.tech/help/gdp/inspect-images-and-local-preview-pages/
+
+### Can GDP coordinate teams and prepare evidence-based release drafts?
+
+Supported routes expose Agora coordination, discussions, Chronicle and Newsroom/Wire drafts. A draft or internal record is not external publication; separate publication authorization is required. https://methe.tech/help/gdp/prepare-evidence-based-release-drafts/
 
 ## MCP Gateway
 
@@ -86,7 +122,7 @@ How mcp.methe.tech works as a hosted MCP Gateway, OAuth 2.1 security, local stdi
 
 ### What is the role of mcp.methe.tech in the Me the Tech ecosystem?
 
-mcp.methe.tech is the hosted Model Context Protocol (MCP) Gateway and coordination surface for Me the Tech. It authenticates supported AI clients via OAuth, resolves authorized workspaces, and routes bounded tool calls without executing repository or terminal work on its own.
+The root https://mcp.methe.tech is the unauthenticated read-only public documentation MCP. The separate https://mcp.methe.tech/gdp/mcp endpoint is GDP’s OAuth-authenticated execution gateway. Only authorized GDP execution requests are routed to approved devices and workspaces under local policy.
 
 ### How is a hosted MCP Gateway like mcp.methe.tech different from a local stdio MCP server?
 
@@ -102,7 +138,7 @@ GDP is provider-independent: compatible remote MCP clients use the same endpoint
 
 ### How does mcp.methe.tech secure OAuth sessions and access tokens?
 
-mcp.methe.tech uses browser-based OAuth with the available Desktop or account-linked authorization flow. Never put access tokens in URLs or chat prompts. Each session is scoped to authorized tools; account-linked sessions can be managed from your account settings.
+The GDP execution endpoint /gdp/mcp uses browser-based OAuth with Desktop or account-linked authorization. Never put access tokens in URLs or chat prompts. The root public documentation endpoint does not require OAuth or an account and grants no account, device, or local execution access.
 
 ### Can mcp.methe.tech route requests across multiple machines or workspaces?
 
@@ -114,7 +150,11 @@ The Gateway architecture pairs fast targeted dispatch when an eligible GDP node 
 
 ### What is live on mcp.methe.tech today versus planned for later?
 
-Git Diff Patcher (GDP) and its hosted production MCP endpoint (/gdp/mcp) are live today. Additional ecosystem connectors remain clearly labeled as planned until they pass production verification.
+The public Docs MCP and authenticated GDP Execution MCP are distinct published interfaces. The root provides public documentation only, while /gdp/mcp provides authorized GDP execution tools. Additional integrations must be described by their independently verified release status.
+
+### What if the GDP node is offline or a tool is not admissible on this route?
+
+Account-linked catalog visibility is not node reachability or execution authority. Queueing is not completion. Inspect the exact route and prerequisites with inspect_server, inspect_authority and inspect_tool; do not resubmit an unresolved operation.
 
 ## MCP Endpoint (/gdp/mcp)
 

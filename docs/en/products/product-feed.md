@@ -1,7 +1,7 @@
 # Me the Tech Feed (v1.0.0)
 
 > **Canonical Live Page:** https://feed.methe.tech/  
-> **Turkish Version:** [https://github.com/methetech/feed](../../tr/products/product-feed.md)  
+> **Turkish Version:** [https://feed.methe.tech/](../../tr/products/product-feed.md)  
 > **MCP `doc_id`:** `product-feed` · **Collection:** `products` · **Updated:** 2026-12-26
 
 Open-source MIT catalog of 142 portable AI agent Skills, Prompts, Rules, Agents, Workflows, Policies, Profiles, Connections, Packs, and Conformance Evals.
@@ -37,7 +37,14 @@ All 142 released Feed v1.0.0 artifacts are indexed natively in `https://mcp.meth
 - Search across Feed + Docs in one call: `search_docs({ query: "evidence first repo", collection: "feed", include_top_docs: 2 })`
 - Batch-read multiple artifacts cleanly: `read_docs({ items: [{ doc_id: "feed-evidence-first-repo-work" }, { doc_id: "feed-bounded-capability-design" }] })`
 
+## Safe Adoption & Release Boundaries
+
+Review the host compatibility and security declarations before installing an artifact; L1/L2 are static checks, not proof of live model performance. See `help-mtt-feed-usage` for released catalog vs inventory and verification details.
+
 ## Canonical Links
 
 - Live Catalog: [feed.methe.tech](https://feed.methe.tech/)
 - Canonical Source Repository (MIT): [github.com/methetech/feed](https://github.com/methetech/feed)
+- Machine-readable release catalog: [catalog.json](https://feed.methe.tech/catalog.json)
+- Inventory (not a release guarantee): [inventory.json](https://feed.methe.tech/inventory.json)
+- Discovery: [llms.txt](https://feed.methe.tech/llms.txt) · [llms-full.txt](https://feed.methe.tech/llms-full.txt) · [Atom](https://feed.methe.tech/atom.xml)

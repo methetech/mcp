@@ -41,7 +41,7 @@ Use deterministic code whenever inputs, validation rules, and edge cases are pre
 
 ### Do autonomous systems operate without human approval?
 
-Never blindly. Production agent systems enforce tiered authority: low-risk reads and drafts run automatically, while financial, customer-facing, or destructive actions pause at structured human approval checkpoints with audit logs.
+Not by default merely because a capability exists. The effective runtime policy distinguishes authorized reads and drafts, pre-approved bounded actions, and operations requiring explicit approval. Verify exact target, approval and result before claiming execution.
 
 ### Can you automate legacy software or supplier portals that have no API?
 

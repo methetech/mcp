@@ -1,10 +1,10 @@
-# Publish selected Git changes with GDP
+# Publish selected Git changes with GDP and verify a push
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/publish-selected-git-changes/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/secili-git-degisikliklerini-yayinlamak/](../../tr/help/help-desktop-selective-git-publication.md)  
-> **MCP `doc_id`:** `help-desktop-selective-git-publication` · **Collection:** `help` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop-selective-git-publication` · **Collection:** `help` · **Updated:** 2026-12-28
 
-Use selective Git publication through a supported, linked MCP client when only specific paths should go into a commit. Decide explicitly whether that commit should stay local, push to an existing remote, or bootstrap a new private remote.
+Applying a patch is not pushing. A linked AI client can request Git publication only under effective local policy and repository permissions; verify remote push through the publication receipt.
 
 ---
 

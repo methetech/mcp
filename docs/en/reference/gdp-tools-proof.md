@@ -18,6 +18,7 @@ Freezes explicit caller-defined acceptance criteria against one exact GDP operat
 - **Inputs:** Required: operation_id, criteria. Optional: repo_id.
 - **Outputs:** Frozen proof_contract object bound to the exact operation_id for verify_operation.
 - **Workflow Role:** Turns informal expectations into machine-checkable proof obligations before closing a task.
+- **How-to guide:** Verify operations, patch proofs and structured claims (`help-operation-proof-contracts`)
 
 ## verify_operation
 
@@ -27,6 +28,7 @@ Evaluates one frozen proof contract strictly against GDP-owned local journal evi
 - **Inputs:** Required: proof_contract. Optional: repo_id.
 - **Outputs:** Pass/fail/inconclusive verification verdict with per-criterion journal evidence references.
 - **Workflow Role:** Proves that a dispatched operation actually completed and met its acceptance contract.
+- **How-to guide:** Verify operations, patch proofs and structured claims (`help-operation-proof-contracts`)
 
 ## verify_claim
 
@@ -36,6 +38,7 @@ Re-derives proof for one structured assertion directly from GDP-owned operation 
 - **Inputs:** Required: claim (structured claim object). Optional: repo_id.
 - **Outputs:** Verified, contradicted, or unverified claim status linked to exact GDP evidence records.
 - **Workflow Role:** Audits critical claims ("tests passed", "patch applied") against machine truth before reporting done.
+- **How-to guide:** Verify operations, patch proofs and structured claims (`help-operation-proof-contracts`)
 
 ## prove_patch
 
@@ -45,6 +48,7 @@ Classifies one exact incoming patch from durable GDP full-apply receipts and has
 - **Inputs:** Required: incoming_id, content_hash. Optional: repo_id.
 - **Outputs:** Patch proof classification (applied/verified/pending/rejected) bound to exact content_hash.
 - **Workflow Role:** Confirms a specific patch hash landed cleanly on disk and passed post-apply checks.
+- **How-to guide:** Verify operations, patch proofs and structured claims (`help-operation-proof-contracts`)
 
 ## audit_evidence_gaps
 
@@ -54,6 +58,7 @@ Audits which GDP-owned evidence is still missing, stale, contradictory, or unver
 - **Inputs:** Required: claim. Optional: repo_id.
 - **Outputs:** Categorized list of missing, stale, or conflicting evidence items and what checks close each gap.
 - **Workflow Role:** Surfaces hidden proof gaps before sign-off or Git publication.
+- **How-to guide:** Verify operations, patch proofs and structured claims (`help-operation-proof-contracts`)
 
 ## evidence_diff
 
@@ -63,6 +68,7 @@ Compares a saved canonical proof baseline against a freshly re-derived GDP proof
 - **Inputs:** Required: baseline, proof_contract. Optional: repo_id.
 - **Outputs:** Structured diff of status transitions, newly satisfied checks, and regressions since baseline.
 - **Workflow Role:** Tracks exact verification progress across multi-round debugging and fix iterations.
+- **How-to guide:** Verify operations, patch proofs and structured claims (`help-operation-proof-contracts`)
 
 ## semantic_idempotency_check
 
@@ -72,6 +78,7 @@ Compares a prior MCP call against a proposed follow-up call under one pinned cat
 - **Inputs:** Required: prior_call, proposed_call, catalog_sha256.
 - **Outputs:** Idempotency classification, parameter deltas, and duplicate side-effect risk notes.
 - **Workflow Role:** Prevents accidental double-submissions when recovering from network hiccups or timeouts.
+- **How-to guide:** Recover interrupted or uncertain GDP operations without blind retries (`help-recover-uncertain-operations`)
 
 ## inspect_uncertainty
 
@@ -81,6 +88,7 @@ Produces a bounded uncertainty register from GDP operation and proof evidence so
 - **Inputs:** Required: operation_id. Optional: proof_contract, repo_id.
 - **Outputs:** Structured register of unresolved state questions, stale checks, and unconfirmed effects.
 - **Workflow Role:** Prevents premature "done" claims when async operations or checks have ambiguous states.
+- **How-to guide:** Verify operations, patch proofs and structured claims (`help-operation-proof-contracts`)
 
 ## build_recovery_plan
 
@@ -90,6 +98,7 @@ Derives a bounded, no-authority recovery recommendation from exact GDP operation
 - **Inputs:** Required: operation_id. Optional: proof_contract, prior_call, proposed_call, catalog_sha256, repo_id.
 - **Outputs:** Ordered safe recovery steps, required pre-checks, and stop conditions.
 - **Workflow Role:** Guides operators and agents cleanly out of stalled, partial, or failed patch cycles.
+- **How-to guide:** Recover interrupted or uncertain GDP operations without blind retries (`help-recover-uncertain-operations`)
 
 ## rehearse_failure
 
@@ -99,3 +108,4 @@ Simulates how GDP safety guards and recovery rules evaluate an existing operatio
 - **Inputs:** Required: operation_id. Optional: proof_contract, prior_call, proposed_call, catalog_sha256, repo_id.
 - **Outputs:** Predicted guard responses, recovery classifications, and precondition checks per failure mode.
 - **Workflow Role:** Stress-tests recovery assumptions before high-stakes releases or risky refactors.
+- **How-to guide:** Recover interrupted or uncertain GDP operations without blind retries (`help-recover-uncertain-operations`)

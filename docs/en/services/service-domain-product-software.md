@@ -35,7 +35,7 @@ Product & Software Engineering covers user-facing software products, web applica
 
 ### Why does Me the Tech often prefer static-first Astro + edge architectures over heavy SPAs?
 
-Heavy single-page JavaScript apps ship slow mobile bundles and hurt SEO indexing. Static-first Astro combined with Cloudflare Workers edge APIs delivers instant HTML, strong Core Web Vitals, clean crawlability, and interactive islands only where users actually need client state.
+Static-first and edge rendering can reduce client work and support crawlable HTML when suitable. Measure real routes and interaction performance against an agreed target; no framework ensures instant delivery, rankings or Core Web Vitals by itself.
 
 ### How do you keep AI product features fast, reliable, and cost-bounded for end users?
 

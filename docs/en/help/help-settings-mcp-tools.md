@@ -24,8 +24,8 @@ The **Settings → MCP Tools** panel manages tool availability across every conn
 Below the two catalog controls, **Settings → MCP Tools** lists every live capability with its category badge (`core`, `repo`, `patch`, `checks`, `git`, `agents`, `apps`, `ai`) and read-only indicator:
 
 - **Core orientation tools stay enabled:** Essential inspection tools such as `inspect_server`, `inspect_authority`, and `list_repos` remain available so AI clients can always read active constraints instead of guessing.
-- **Toggling a tool on does not bypass local policy:** Enabling `request_git_publication`, `local_app`, `local_model`, or `submit_suggested_checks` makes the tool schema discoverable to your AI client; actual execution still enforces workspace approval, PathFence, Emergency Pause, Blocked Commands, and per-repo automation grants.
-- **Zero-update hosted expansion:** Because capabilities like `local_app` (powered by `local.app_bridge.v1`) live in the hosted MCP catalog, newly supported local desktop engines appear here automatically without reinstalling Windows MSIX, macOS, or Linux packages.
+- **Toggling a tool on does not bypass local policy:** Enabling `request_git_publication`, `local_model`, `run_local_app_script`, or `submit_suggested_checks` makes the schema discoverable; actual execution still enforces workspace approval, PathFence, Emergency Pause, Blocked Commands, and applicable per-repo automation grants.
+- **Hosted catalog expansion:** The current local app family is `inspect_local_app`, `manage_local_app_session`, `manage_local_app_assets`, `run_local_app_script` (`local.app_bridge.v1`); `local_app` is an unadvertised legacy compatibility name. Hosted catalog changes need not require a Desktop update, but execution requires the relevant installed node capability, application and local policy.
 
 > Changing a preset or individual tool toggle updates your active tool filter immediately after clicking **Apply Changes**; some AI clients cache their tool list until you start a fresh chat or refresh the connector.
 

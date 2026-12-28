@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/product-software/ai-native-product-interaction/  
 > **Turkish Version:** [https://methe.tech/hizmetler/urun-yazilim-muhendisligi/yapay-zeka-yerlesik-urun-ve-etkilesim-muhendisligi/](../../tr/services/service-ai-native-product-interaction.md)  
-> **MCP `doc_id`:** `service-ai-native-product-interaction` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-ai-native-product-interaction` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Interaction design for products where people delegate work to software, review outcomes, and stay in control of consequential decisions.
 
@@ -60,6 +60,14 @@ This service does not claim that emotion inference, biometric prediction, or inv
 ## Start
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
+
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: specialization
+- Journey stages: build, operate, prove
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
 
 ## Frequently Asked Questions
 

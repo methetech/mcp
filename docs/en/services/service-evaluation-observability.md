@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/ai-operations-control/ai-reliability-evaluation/  
 > **Turkish Version:** [https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yapay-zeka-guvenilirligi-ve-degerlendirme/](../../tr/services/service-evaluation-observability.md)  
-> **MCP `doc_id`:** `service-evaluation-observability` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-evaluation-observability` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Measure what AI and agentic systems actually do through task-level evaluation, traces, regression checks, failure replay, and production evidence.
 
@@ -63,17 +63,26 @@ Evaluation reduces uncertainty; it does not prove universal correctness. Metrics
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: gdp_backed_available — GDP-backed delivery can be scoped where appropriate.
+- Offer level: flagship
+- Journey stages: operate, prove, optimize
+- Product assets (scope-dependent): GDP
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on automated AI evals, LangSmith/Langfuse integration versus Git-native CI harnesses, flaky LLM-judge prevention, and tracing.
 
 ### How do you test non-deterministic AI systems reliably?
 
-We layer deterministic assertions (schema validity, tool arguments, forbidden actions, latency, token bounds) with rubric-based evaluations on curated golden test sets, running them automatically on every prompt, retrieval, or model change.
+Combine deterministic assertions with rubric-based evaluation on representative cases. Choose appropriate change gates and regression criteria, and retain actual results; passing tests cover only the evaluated cases.
 
 ### Do you integrate with tools like LangSmith, Langfuse, or Braintrust, or build in-house eval harnesses?
 
-We support both approaches. Teams already running Langfuse, LangSmith, or OpenTelemetry keep their existing observability stack, while teams requiring zero third-party data egress receive Git-native CI eval runners and self-hosted structured trace storage.
+An engagement may integrate an existing observability stack or scope a self-hosted evaluation harness. Confirm compatibility, trace storage, model calls and data egress in the actual implementation; self-hosting does not establish zero third-party exposure.
 
 ### How do you avoid flaky LLM-as-a-judge scores that create false alarms in CI/CD?
 

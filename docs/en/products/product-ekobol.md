@@ -4,15 +4,15 @@
 > **Turkish Version:** [https://methe.tech/urunler/ekobol/](../../tr/products/product-ekobol.md)  
 > **MCP `doc_id`:** `product-ekobol` · **Collection:** `products` · **Updated:** 2026-12-26
 
-A small retailer should be able to work across several marketplaces without first building a large operations team. Ekobol brings inventory, catalog work, pricing, orders, and marketplace operations into one operating system.
+Ekobol is an R&D commerce infrastructure designed to help small retailers coordinate inventory, catalogue, pricing, orders and marketplace operations. These are development objectives, not a general-availability or supported-connector commitment.
 
 ---
 
 **Multi-Marketplace Commerce Infrastructure** (R&D · AUTONOMOUS COMMERCE)
 
-A small retailer should be able to work across several marketplaces without first building a large operations team. Ekobol brings inventory, catalog work, pricing, orders, and marketplace operations into one operating system.
+Ekobol is an R&D commerce infrastructure designed to help small retailers coordinate inventory, catalogue, pricing, orders and marketplace operations. These are development objectives, not a general-availability or supported-connector commitment.
 
-Ekobol brings part of the operating capacity usually associated with larger commerce teams within reach of smaller businesses.
+Ekobol explores how smaller businesses could access operating capacity usually associated with larger commerce teams.
 
 ## Key Highlights
 
@@ -24,20 +24,20 @@ Ekobol brings part of the operating capacity usually associated with larger comm
 ## Commerce Operations Architecture
 
 ### Multi-Marketplace Inventory Sync
-Tracks stock changes in real time across all sales channels, preventing overselling and stockouts through automated reconciliation rules.
+The R&D design targets inventory reconciliation across authorized channels. Actual coverage, latency and overselling risk need verification.
 
 ### Assisted Catalog & Pricing Engine
-Manages category mapping, product variants, and dynamic margin calculations tailored to channel-specific commission and fee structures.
+Targets category mapping, product variants and margin calculations using channel-specific fees.
 
 ### Unified Order Flow
-Ingests orders from diverse marketplaces into a standardized fulfillment queue, orchestrating shipping, logistics, and status updates centrally.
+The design targets a standardized order queue and centrally coordinated shipping, logistics and status updates.
 
 ### Real-Time Margin Visibility
-Calculates net unit profitability in real time after deducting marketplace commissions, fulfillment costs, shipping, and return rates.
+The design targets net unit profitability after commissions, fulfillment, shipping and returns. Live availability and accuracy are not established.
 
 ## R&D Status & Links
 
-Ekobol is an active R&D initiative focused on autonomous multi-channel commerce synchronization architecture.
+Ekobol is an active R&D initiative, not a generally available self-service SaaS. For current commerce integration work, contact Me the Tech.
 - Website: [ekobol.com](https://ekobol.com/)
 - Related Services: [Commerce Solutions](https://methe.tech/solutions/commerce/) (`service-solution-commerce`)
 - Contact: [methe.tech/contact](https://methe.tech/contact/)
@@ -48,23 +48,23 @@ Answers about Ekobol, how it compares to conventional marketplace integrators, c
 
 ### What problem is Ekobol being built to solve?
 
-Ekobol is designed to give smaller retailers enterprise-grade commerce coordination without hiring a large operations team. It brings multi-marketplace inventory sync, catalog variants, margin-aware pricing, and unified order workflows into one operating system.
+Ekobol is designed around multi-channel commerce coordination: inventory reconciliation, catalog variants, assisted pricing and order flow. These are R&D design targets, not a released service-level guarantee.
 
 ### How does Ekobol differ from conventional marketplace integrators like Entegra, Dopigo, or Propars?
 
-Conventional integrators focus mostly on tabular listing sync and basic order pulls while leaving pricing margins, catalog cleanup, and operational exceptions manual. Ekobol treats inventory, AI-assisted catalog normalization, net profitability after commissions, and cross-channel reconciliation as one automated command center.
+The intended design combines inventory, catalog normalization, channel-level net margins and reconciliation. Comparing production coverage with an existing integrator requires verified channel and feature tests, not a product-description comparison.
 
 ### How does Ekobol prevent overselling across multiple sales channels?
 
-Ekobol uses centralized stock reconciliation across connected marketplaces and storefronts. Whenever an order, cancellation, or return occurs on one channel, inventory rules propagate updated availability to every other channel to prevent overselling and stockouts.
+Ekobol targets centralized stock reconciliation to propagate channel changes to other authorized channels. While in R&D, actual channel coverage, latency and failure behavior need separate verification; overselling prevention is not guaranteed.
 
 ### Which marketplaces and commerce channels is Ekobol designed around?
 
-Ekobol’s architecture targets multi-channel commerce operations spanning major Turkish marketplaces such as Trendyol and Hepsiburada alongside direct e-commerce storefronts and unified fulfillment workflows.
+Trendyol, Hepsiburada, direct stores and fulfillment systems are public design targets. Confirm authorized channel credentials, supported API operations and a tested release before treating an integration as active.
 
 ### How does Ekobol calculate real-time net product margin?
 
-Ekobol models channel-specific commission rates, shipping and fulfillment costs, and return rates directly alongside SKU prices so merchants see true unit profitability per marketplace rather than misleading gross revenue.
+The intended design models channel commissions, shipping, fulfillment and returns alongside SKU pricing to expose net unit profitability. Data freshness and calculation coverage need separate verification.
 
 ### Is Ekobol publicly launched as a self-serve SaaS right now?
 

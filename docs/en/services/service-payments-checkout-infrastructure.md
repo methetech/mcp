@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/solutions/commerce/payments-checkout/  
 > **Turkish Version:** [https://methe.tech/cozumler/ticaret/odeme-ve-odeme-tamamlama/](../../tr/services/service-payments-checkout-infrastructure.md)  
-> **MCP `doc_id`:** `service-payments-checkout-infrastructure` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-payments-checkout-infrastructure` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Engineer checkout and payment flows with explicit order state, webhook handling, idempotency, refunds and reconciliation.
 
@@ -68,6 +68,14 @@ Provider availability, settlement behavior and commercial terms remain subject t
 
 Bring the current checkout flow, payment provider, order states and examples of the failures or edge cases you need to handle.
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: solution_service
+- Journey stages: build, connect, operate, prove
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on checkout conversion, multi-PSP routing across iyzico/PayTR/Stripe, 3D Secure mobile recovery, and idempotent webhooks.
@@ -78,15 +86,15 @@ Duplicate charges on retry, orphaned orders when payment webhooks arrive late or
 
 ### Can you build multi-PSP routing across Turkish providers like iyzico or PayTR alongside global gateways like Stripe?
 
-Yes. Behind a unified payment adapter contract, checkout can route domestic TRY card installments through providers like iyzico or PayTR while processing international multi-currency cards via Stripe or equivalent gateways without duplicating UI logic.
+A multi-provider payment adapter can be scoped for supported merchant accounts and available APIs. iyzico, PayTR and Stripe are candidate providers; currency, country, installments, terms and enabled routes must be verified, not assumed.
 
 ### How do you recover cleanly when a shopper completes 3D Secure at the bank but closes the mobile browser before returning?
 
-Server-to-server signed webhooks paired with scheduled gateway status reconciliation verify the captured charge independently of the browser redirect, finalizing the order and triggering confirmation without losing the sale.
+Design payment status reconciliation using the authorized provider's verified server-side event or status API, independently of the browser return. A closed browser is not proof of success or loss; inspect payment and order state before fulfillment or retry.
 
 ### How do you make payment webhooks and order confirmation reliable?
 
-Every payment intent and webhook handler uses signature verification, idempotency keys, explicit order state transitions, and automated reconciliation jobs so every paid transaction maps cleanly to one fulfilled order.
+Use valid signatures, idempotency, explicit order state and reconciliation where supported. Test duplicate, delayed, out-of-order and failed events, and confirm actual payment and fulfillment state. These controls reduce risk rather than guarantee perfect execution.
 
 ### Can you integrate regional installment plans and fallback payment routing cleanly?
 
@@ -94,4 +102,4 @@ Yes. Isolating provider specifics inside adapter modules lets you add BIN-based 
 
 ### How do you handle sensitive card data security?
 
-Card collection stays inside PCI-compliant hosted fields or tokenized gateway flows so raw payment card numbers never touch your application servers or logs.
+Prefer hosted or tokenized payment fields to minimize raw card-data exposure. Confirm the provider and actual architecture, avoid logging sensitive data, and have applicable compliance obligations reviewed; integration alone is not PCI certification.

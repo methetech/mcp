@@ -1,10 +1,10 @@
-# Choose which MCP tools GDP exposes
+# Which GDP MCP tools are available to your AI client?
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/choose-gdp-desktop-mcp-tools/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-desktop-mcp-araclarini-secmek/](../../tr/help/help-desktop-mcp-tool-exposure.md)  
-> **MCP `doc_id`:** `help-desktop-mcp-tool-exposure` · **Collection:** `help` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop-mcp-tool-exposure` · **Collection:** `help` · **Updated:** 2026-12-28
 
-MCP catalog settings control tool exposure on Windows Desktop and remotely in GDP Web Settings for macOS and Linux; repository approval, local node capabilities, and execution policy remain separate.
+The 106-tool source catalog snapshot is not the set exposed to every AI client. Node capability, caller policy and local permission affect effective visibility.
 
 ---
 
@@ -16,9 +16,11 @@ Open **Settings → MCP Tools** in Windows GDP Desktop—or open **[GDP Web Sett
 
 Use the compact search box and inline category filters in **Settings** to narrow the **Hosted MCP Tool Catalog Explorer** quickly. Review individual tool toggles and the **Automatically enable newly added hosted MCP tools** policy (`tools.auto_enable_new`). Changing tool visibility never approves a repository, selects a workspace, or overrides execution policy.
 
-Some tools are also **capability-gated** by your connected local node: for example, `local_model` (`local.inference.v1`) and `local_app` (`local.app_bridge.v1`) appear dynamically only when the selected GDP node version and local environment advertise those capabilities.
+Some tools are also **capability-gated** by your connected local node: for example, `local_model` (`local.inference.v1`) and the local app family (`inspect_local_app`, `manage_local_app_session`, `manage_local_app_assets`, `run_local_app_script`, backed by `local.app_bridge.v1`). Discoverability is not proof of local runtime readiness or permission to execute.
 
-## Verify connection and local permission
+## Are all 106 tools always available to every AI client?
+
+No. The 28 December 2026 documented catalog snapshot contains 106 entries; it is not a guarantee of caller-effective visibility or execution permission.
 
 Use `inspect_server`, when exposed, to read the effective live catalog for your session. Use `inspect_authority` for one exact tool and repository, and `inspect_limits` for the effective schema and payload limits. These are read-only checks, not grants or execution receipts.
 

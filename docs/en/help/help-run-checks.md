@@ -24,6 +24,12 @@ Run executes the typed command; Run All executes pending suggested checks for th
 
 When a connected MCP client submits `submit_suggested_checks`, group related checks in one bundle (sequential fail-fast for dependent steps, or parallel lanes when independent and permitted). Keep the exact check IDs, wait with `await_gdp_cycle`, read full recorded stdout/stderr and metadata via `read_check_run_output`, and use `cancel_operation` (or the Inspect / GDP Web cancel control) to stop a stuck command or cancel an entire lane cleanly. A completed batch or a passing sibling check never proves a blocked, skipped, or cancelled check passed.
 
+## Use approved read-only companion repositories
+
+A build can run in one selected repository while reading explicit companion repositories. When `supports_read_only_repos` is reported and the live `submit_suggested_checks` schema exposes `checks[].read_only_repos`, include up to four approved companion `repo_id` values and pass each source root as a separate argv token such as `@gdp-ro:shared-library`. The target remains the only writable repository; use repo-relative output paths. A registered sibling is not implicitly readable, and this option neither transfers patch/Git permission nor disables PSEC. Recheck the actual command receipt and exit code.
+
+For example, a check using `command: ["node", "scripts/build.mjs", "--source", "@gdp-ro:shared-library", "--out", ".tmp/preview"]` with `read_only_repos: ["<approved companion repo_id>"]` is still one check on one target repository. The build script must support a source-root argument.
+
 ## Choose whether checks should run unattended
 
 Use **Run** for one-off commands. **Always Run** executes the current command or selected check now and, only after successful execution and policy validation, adds its extracted prefix to **Global Allowed Commands**. That allowlist is local to the device and does not grant Auto-Run consent to a repository by itself. Review the prefix and the repository's **Auto-Run** toggle before enabling unattended runs.

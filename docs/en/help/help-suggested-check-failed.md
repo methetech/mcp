@@ -20,6 +20,7 @@ Open the exact repository in GDP Desktop or GDP Web and inspect the check ID, sa
    - **Windows WSL2 / Docker (`wsl.exe` failing inside `windows_psec_v1`):** Windows kernel AppContainer containment (`windows_psec_v1`) intentionally blocks nested WSL2 / Docker virtualization bridges. Rather than weakening sandbox security, grant repository-scoped WSL broker access (`host_wsl_broker_v1`) locally using `gdp wsl-broker` for that specific approved repository.
    - **PowerShell `ExecutionPolicy` blocks:** If a local `.ps1` script fails due to Windows PowerShell script execution policy, inspect the exact error and run the underlying explicit interpreter or signed script permitted by your local policy.
    - **Windows 10 `GDPSandbox.exe` helper errors:** Verify your Windows 10 build meets `19041+` and run `gdp doctor` to inspect kernel containment health.
+   - **`ENOENT` for a sibling repo or virtual drive path in PSEC:** Check the source file inside its own approved repository. If the live check schema supports `read_only_repos`, request only the needed companion repo IDs and use explicit `@gdp-ro:<name|id>` source-root arguments. Do not assume `../sibling` works inside the isolation boundary or disable containment. See Run and read verification checks.
 3. In MCP check bundles, inspect every command's admission, status, and exit code separately—sequential fail-fast stops remaining commands after an error, while parallel lanes settle independently.
 
 ## Check local policy and approvals if it did not run

@@ -41,7 +41,7 @@ No retrieval architecture guarantees zero probabilistic errors on its own. Combi
 
 ### Can retrieval enforce our existing user, department, or customer access permissions?
 
-Yes. Role and tenant access controls are indexed directly alongside document metadata and enforced at query time before chunks ever reach the model, never left to prompt instructions.
+Retrieval should apply applicable user and tenant permissions outside the model before returning restricted chunks. Verify authorization, cache behavior and denied cases on the actual corpus and indexes; a prompt is not an access control.
 
 ### Do your document and retrieval pipelines handle Turkish and English business files cleanly?
 

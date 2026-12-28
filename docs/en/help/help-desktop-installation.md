@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/install-gdp-desktop-on-windows/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-desktopu-windowsta-kurmak/](../../tr/help/help-desktop-installation.md)  
-> **MCP `doc_id`:** `help-desktop-installation` · **Collection:** `help` · **Updated:** 2026-12-25
+> **MCP `doc_id`:** `help-desktop-installation` · **Collection:** `help` · **Updated:** 2026-12-28
 
 GDP distributes native packages for Windows (Microsoft Store MSIX), macOS Apple Silicon (.dmg, .tar.gz, install.sh), and Linux x86_64 (.deb, .tar.gz, install.sh). Always confirm the installed version on your device.
 
@@ -31,7 +31,10 @@ The small web installer triggers installation of the official Store MSIX package
 **macOS (Apple Silicon) and Linux (x86_64):** Use the SHA-256 verified one-line installer from the Download page:
 
 ~~~bash
-curl -fsSL https://methe.tech/gdp/downloads/install.sh | sh
+# macOS (Apple Silicon)
+curl -fsSL https://methe.tech/gdp/downloads/macos/install.sh | bash
+# Linux (x86_64)
+curl -fsSL https://methe.tech/gdp/downloads/linux/install.sh | bash
 ~~~
 
 Alternatively, download the official `.dmg` (macOS), `.deb` (Debian/Ubuntu), or `.tar.gz` archive directly from the Download page. Because the direct macOS `.dmg` bundle is ad-hoc signed rather than App Store notarized, macOS Gatekeeper may prompt on first launch when dragged manually; the verified `install.sh` script handles installation and verification cleanly. Never install packages from unverified mirrors or disable OS security controls to force an unexpected binary.

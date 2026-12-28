@@ -2,11 +2,15 @@
 
 > **Canonical Live Page:** https://methe.tech/blog/google-antigravity-user-manual-2026/  
 > **Turkish Version:** [https://methe.tech/blogum/google-antigravity-kullanim-kilavuzu-2026/](../../tr/blog/blog-google-antigravity-user-manual-2026.md)  
-> **MCP `doc_id`:** `blog-google-antigravity-user-manual-2026` · **Collection:** `blog` · **Updated:** 2026-04-13
+> **MCP `doc_id`:** `blog-google-antigravity-user-manual-2026` · **Collection:** `blog` · **Updated:** 2026-12-28
 
 Google Antigravity is a central mission control where autonomous agents execute the entire development cycle from editor to terminal via planning artifacts, allowing me to manage my projects from an architectural layer.
 
 ---
+
+## Article date and current GDP connection
+
+This is a April 2026 field article. The December 28, 2026 review did not validate Google's current model names, quotas, prices, menus or IDE behavior. Do not treat version-specific details below as current instructions or capacity guarantees. Preserve provider permissions, quotas and safety boundaries. GDP's independent MIT-licensed Antigravity plugin is published on [GitHub](https://github.com/methetech/gdp-agy) and uses the managed OAuth MCP endpoint `https://mcp.methe.tech/gdp/mcp`. Hosted GDP is separate; no Google endorsement is implied. See [Help](https://methe.tech/help/) for current GDP guidance.
 
 ## Understanding the Agent Centric Paradigm of Antigravity
 

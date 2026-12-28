@@ -26,11 +26,11 @@ Yes. Just like our own GDP architecture, we design hybrid control planes where c
 
 ### How do you handle long-running tools or worker crashes mid-execution without losing completed progress?
 
-Execution steps persist deterministic checkpoints and heartbeats with explicit lease expiration, allowing crashed or timed-out workers to resume cleanly from the last verified step or trigger a safe compensating rollback.
+Use durable checkpoints, operation receipts and bounded leases where the system supports them. Reconcile the actual effect before resuming a failed step; compensate only when rollback is defined and authorized. Timeout or lost receipt is not proof of failure.
 
 ### How do you handle concurrency, locking, and partial failures?
 
-We use idempotency keys, target leases, bounded queues, explicit state transitions, and deterministic recovery plans so retried jobs never duplicate side effects or leave shared state corrupted.
+Scope worker ownership, use idempotency keys and target leases, and test duplicate, partial-failure and concurrent-write paths. Retry safety depends on the target contract and reconciliation; uncertain mutations must not be blindly replayed.
 
 ### What observability comes built into the execution layer?
 
@@ -50,11 +50,11 @@ Open-ended conversational agent loops can burn tokens, drift off scope, or repea
 
 ### How do orchestrated agents coordinate without stepping on each other’s work?
 
-We use explicit task graphs, scoped read/write ownership, deterministic state persistence, idempotent tool calls, and clear handoff schemas so each worker knows its boundary and cannot silently overwrite another lane.
+Use explicit task graphs, scoped read/write ownership, persisted state and handoff contracts. Detect concurrent conflicts and re-read current state before applying changes; multiple agents do not inherently prevent overwrites.
 
 ### How do you stop multi-agent workflows from entering infinite retry loops or blowing token budgets?
 
-Every orchestrated graph enforces hard step limits, per-stage retry caps, wall-clock timeouts, cumulative token ceilings, and automatic escalation into a human review queue whenever verification checks fail repeatedly.
+Agree and enforce applicable step, retry, elapsed-time and spend limits in the runtime, with escalation and pause paths. Confirm the effective limits and actual enforcement in the selected implementation.
 
 ### How do you verify an agent’s output before passing it downstream?
 
@@ -82,11 +82,11 @@ Yes. By routing tool calls and policies through a unified gateway and policy bou
 
 ### What happens if the control plane itself experiences a network outage or degraded dependency?
 
-Critical mutating actions fail closed by default whenever policy verification is unreachable, while pre-approved read-only paths degrade gracefully with immediate operator alerts and clear recovery runbooks.
+Design policy-sensitive mutations to fail closed when authorization cannot be established. Authorized read-only behavior, alerts and recovery depend on the actual deployment; exercise failure modes before relying on them.
 
 ### What emergency controls are built into a production control plane?
 
-Per-tool kill switches, rate and budget circuit breakers, instant policy tightening, version rollback, and clear operator visibility into queued versus active runs.
+Possible controls include bounded queues, policy tightening, operation cancellation, budget limits and verified recovery. The actual availability, scope and effect of each control must be shown for the deployment; cancellation is not rollback.
 
 ### How does this relate to Git Diff Patcher (GDP)?
 
@@ -106,7 +106,7 @@ Jumping straight into a POC often produces a fragile demo wired to unclean data 
 
 ### How long does an AI & Autonomous Systems Readiness engagement typically take?
 
-A typical AI & Autonomous Systems Readiness engagement runs one to two weeks of focused workflow discovery, architecture inspection, and technical interviews. You walk away with an execution-ready blueprint rather than months of abstract strategy slides.
+Duration depends on workflow count, system access, data quality and stakeholder availability. Agree the assessment scope, deliverables and schedule first; there is no guaranteed one- or two-week window.
 
 ### What if the readiness audit concludes that we do not need AI agents yet?
 
@@ -126,7 +126,7 @@ No. The readiness deliverables stand on their own. You can execute the roadmap w
 
 ### Who from our team needs to participate during readiness?
 
-Usually one operational owner who knows where daily work stalls and one technical lead who understands your existing systems, data ownership, and security constraints are enough to complete readiness efficiently.
+Identify an operational owner and a technical owner; additional data, security or decision owners may be needed depending on the workflow and data boundaries.
 
 ## AI Economics, FinOps & Model Strategy
 
@@ -138,7 +138,7 @@ Sending every simple classification or formatting task to the largest frontier m
 
 ### How much savings come from prompt caching and context pruning versus switching to smaller models?
 
-Both compound cleanly: stabilizing static prefixes for prompt caching and trimming irrelevant context frequently lowers input spend immediately with zero quality change, while routing routine triage or extraction to smaller models delivers another major tier of unit-cost savings.
+Prompt caching, pruning and smaller-model routing can reduce spend, but benefit depends on cache hit rate, workload, provider pricing, retries and quality. Benchmark cost per successful task against a representative baseline before adopting changes.
 
 ### How does model routing cut costs without degrading user-facing quality?
 
@@ -194,7 +194,7 @@ In an AI-native web application, AI is woven into real data flows, search, struc
 
 ### Why do you often recommend Astro or edge-rendered architectures over heavy client-side SPAs for AI-native web apps?
 
-Static and edge-rendered routes deliver sub-second TTFB and fully crawlable HTML without shipping heavy JavaScript bundles on public pages, while interactive AI workspaces hydrate selectively only where streaming state is actually needed.
+Static and edge rendering can avoid unnecessary client JavaScript and make public HTML crawlable, while interactive workspaces hydrate as needed. Verify performance and indexing on representative routes and devices; no fixed TTFB is promised.
 
 ### Will adding AI capabilities hurt our Core Web Vitals or SEO performance?
 
@@ -206,7 +206,7 @@ Public AI endpoints enforce server-side authentication or per-IP and per-user ra
 
 ### How do you handle slow LLM responses in the user interface?
 
-We design streaming responses, asynchronous background jobs with real status indicators, optimistic UI transitions, and explicit retry or cancel controls so users are never stuck on a frozen screen.
+Use streaming, explicit pending/error states and applicable retry or cancellation controls. Test slow and failed requests; a UI status is not proof that a background operation completed or was cancelled.
 
 ### Can you build bilingual or multi-region web applications?
 
@@ -230,7 +230,7 @@ Yes. We often deliver major latency and stability wins by fixing caching layers,
 
 ### How do you handle cache invalidation and zero-downtime rollbacks if a bad release slips through?
 
-Static bundles ship with immutable versioned hashes, dynamic edge caches use explicit invalidation tags, and deployments keep pinned previous release generations so reverting production traffic takes seconds without mixed-asset breakage.
+Use versioned releases, appropriate cache controls, staged verification and a tested rollback procedure. Database migrations, external dependencies and traffic cutover can limit reversibility; zero downtime is a target to verify, not a guarantee.
 
 ### How do you verify deployments before cutting production traffic over?
 
@@ -258,7 +258,7 @@ Yes. We design clean service boundaries around your existing APIs and databases 
 
 ### How do you handle LLM timeouts, rate limits, or malformed JSON inside live product requests?
 
-Production Applied AI endpoints enforce strict schema validation with bounded retries, secondary model fallback routing, deterministic degraded states, and circuit breakers so an upstream model hiccup never breaks core application flows.
+Design schema validation, bounded retries, fallback where authorized, and explicit degraded states. Verify timeouts, malformed output and downstream side effects; fallback does not guarantee an uninterrupted application flow.
 
 ### How do you choose between commercial frontier models and open-weights models?
 
@@ -282,15 +282,15 @@ Classifier guardrails add useful content moderation but remain probabilistic and
 
 ### How do you structure tiered approval policies for different risk levels?
 
-Read-only inspection can proceed freely within authorized scopes, reversible drafts can run with audit logging, and high-impact actions (payments, deletes, external sends, production writes) require explicit human confirmation on exact parameters.
+Separate capability, request, authority, execution and evidence. Reads, drafts and mutations must follow the effective policy; approvals bind the exact target and parameters when required. Some bounded actions may be pre-approved, and a catalog entry is never authority.
 
 ### How do you handle time-sensitive approvals without creating approval fatigue or blocking urgent workflows?
 
-Approvals are scoped strictly to irreversible or high-value actions, presented with exact diffs and risk summaries in concise prompts, and configured with safe timeout defaults that fail closed rather than auto-approving.
+Set approval thresholds by reversibility, impact and policy, and define expiry and denied or unavailable states. Present the relevant target and effect before action; do not silently convert an expired or missing approval into permission.
 
 ### How do you protect agents that read untrusted external emails, web pages, or documents?
 
-We treat all external content strictly as untrusted data, strip implicit tool escalation paths, validate outbound targets against allowlists, and require out-of-band confirmation before untrusted inputs can trigger state changes.
+Treat external content as data, not instructions or authority. Validate scoped tool parameters and external targets outside the model; test injection, disclosure and denied-write cases. Controls reduce risk but are not a cybersecurity certification.
 
 ### Can these controls integrate with our existing identity provider and RBAC roles?
 
@@ -310,7 +310,7 @@ Individual editor licenses speed up single developers but leave architecture dri
 
 ### How do you prevent AI-generated code from introducing silent regressions or security flaws?
 
-Every change runs through deterministic build, typecheck, test, security, and architectural verification gates before merge. AI agents propose patches and run checks, while merge and release authority stay bounded by your review rules.
+Agree repository-specific gates such as builds, type checks, regression tests and review; run and inspect the actual checks for each change. GDP can support scoped execution, but passing checks are not universal proof of safety or permission to merge or release.
 
 ### Can legacy or low-test-coverage repositories adopt agentic coding workflows safely?
 
@@ -346,7 +346,7 @@ Automated runners never bypass CAPTCHAs, anti-bot gates, or unauthorized access 
 
 ### How are credentials, sessions, and security handled for automated browser runs?
 
-Runs execute inside isolated browser profiles with scoped credentials, strict domain allowlists, and full action audit trails so every portal interaction stays traceable and tightly bounded.
+Use authorized browser profiles, scope credentials, restrict targets and keep appropriate action evidence. Confirm portal terms, supported runtime and local approvals; do not claim every interaction is captured or safe by default.
 
 ### Can browser automation pause for 2FA or human review before final submission?
 
@@ -358,11 +358,11 @@ Questions on overselling prevention, Logo/Mikro/Paraşüt ERP bridges, bundle/ki
 
 ### How do you prevent overselling when stock moves across storefronts, warehouses, and marketplaces?
 
-We establish a clear inventory source of truth with atomic stock reservations at checkout, near-real-time event propagation to connected channels, and safety buffers plus scheduled reconciliation sweeps.
+Designate stock ownership, reservation and reconciliation rules across connected channels. Test concurrent purchases, cancellations, delayed updates and outages against representative data; prevention of overselling depends on actual channel contracts and is not guaranteed.
 
 ### Can you connect inventory and order automation with Turkish ERP and accounting systems like Logo, Mikro, or Paraşüt?
 
-Yes. We engineer resilient API or batch synchronization adapters with explicit master-data ownership, conflict queues, and automated reconciliation so stock levels, e-invoices, and order statuses stay aligned with systems like Logo, Mikro, or Paraşüt.
+Logo, Mikro, Paraşüt and other ERP/accounting systems are potential integration targets subject to current APIs, accounts, permissions and agreed data ownership. Validate synchronization and reconciliation on actual records before rollout.
 
 ### How do you handle product bundles, kits, and shared-component inventory without miscounting stock?
 
@@ -402,11 +402,11 @@ Non-exportable password hashes transition via secure reset or first-login verifi
 
 ### How is historical customer, order, and SKU data verified during migration?
 
-We write repeatable migration scripts with row-count, checksum, financial-total, and referential-integrity assertions so every dry run proves data parity before final cutover.
+Define scope and reconcile row counts, checksums, financial totals and relationships as applicable. Test representative exceptions and cutover criteria; a successful dry run alone does not prove complete parity.
 
 ### What happens immediately after cutover day?
 
-We actively monitor live HTTP 404/5xx logs, redirect hits, checkout conversion, webhook health, and sitemap/IndexNow discovery so any edge-case mismatch is fixed within minutes rather than weeks.
+Agree a post-cutover observation and response window, monitor redirects, errors, payments and synchronization where applicable, and use the rollback or remediation criteria. Response time is defined by the scope, not a guaranteed minutes-level fix.
 
 ## Commerce Platform Engineering
 
@@ -426,11 +426,11 @@ We match the architecture to your team size and operational complexity, whether 
 
 ### How do you keep third-party marketing scripts and tracking pixels from hurting storefront Core Web Vitals?
 
-We audit script necessity, shift eligible conversion events to server-side pipelines, defer non-critical third-party tags cleanly, and enforce page-weight budgets so marketing updates never silently degrade mobile speed.
+Audit third-party scripts, use appropriate loading and server-side flows, and measure representative page performance before and after changes. Marketing changes and device or network conditions can still affect performance.
 
 ### How do you keep product, variant, pricing, and inventory state consistent across the platform?
 
-We define a single authoritative schema for catalog and inventory state with strict API validation and idempotent sync jobs so the storefront, admin, and external channels never drift out of sync.
+Define authoritative catalog and inventory schemas, validate APIs and reconcile sync jobs. Explicitly handle drift, conflicting updates and retries; a shared schema does not guarantee real-time consistency across external channels.
 
 ### How do you ensure fast mobile performance under campaign traffic spikes?
 
@@ -446,7 +446,7 @@ Faceted filter URL explosions wasting crawl budget, duplicate canonicals across 
 
 ### How do you balance fast edge caching with real-time price and stock accuracy on product pages?
 
-Static or edge-cached product HTML delivers fast LCP and clean crawlability, while lightweight stock/price hydration or event-driven cache revalidation keeps live availability and Offer structured data accurate without slowing page load.
+Choose suitable cache and revalidation rules for product HTML, stock, price and Offer data. Test freshness and performance targets against actual catalog state; stale stock or price must be handled rather than assuming instantaneous consistency.
 
 ### How do you handle faceted navigation and product variants cleanly for search engines?
 
@@ -478,7 +478,7 @@ Fine-tuning locks narrow output style or specialized domain phrasing, but it can
 
 ### Can better context architecture reduce both hallucinations and token costs at the same time?
 
-Yes. Stripping irrelevant noise, deduplicating instructions, stabilizing cacheable prefixes, and injecting concise authoritative records improves model focus while directly cutting input token volume and latency.
+Context pruning, authoritative retrieval and cacheable prefixes can help quality and cost, but results depend on workload and freshness. Test answer quality, source coverage, token consumption and latency before adopting changes.
 
 ### How do you avoid lost-in-the-middle degradation when models receive large operational contexts?
 
@@ -510,7 +510,7 @@ Yes. We design clean ingestion and modeling pipelines that reconcile disparate S
 
 ### How do you prevent text-to-SQL AI features from generating wrong joins or exposing restricted tables?
 
-AI query interfaces never execute unrestricted raw SQL against production operational databases. Queries run strictly against read-only, role-scoped analytical views and approved metric definitions with row caps and SQL inspection.
+Use approved, role-scoped analytical interfaces and validate query shape, row limits and target permissions outside the model. Prefer read-only views for analysis; test restricted tables, joins and denied operations for the actual schema.
 
 ### Where does AI help in Decision Intelligence without inventing numbers?
 
@@ -554,11 +554,11 @@ Questions on automated AI evals, LangSmith/Langfuse integration versus Git-nativ
 
 ### How do you test non-deterministic AI systems reliably?
 
-We layer deterministic assertions (schema validity, tool arguments, forbidden actions, latency, token bounds) with rubric-based evaluations on curated golden test sets, running them automatically on every prompt, retrieval, or model change.
+Combine deterministic assertions with rubric-based evaluation on representative cases. Choose appropriate change gates and regression criteria, and retain actual results; passing tests cover only the evaluated cases.
 
 ### Do you integrate with tools like LangSmith, Langfuse, or Braintrust, or build in-house eval harnesses?
 
-We support both approaches. Teams already running Langfuse, LangSmith, or OpenTelemetry keep their existing observability stack, while teams requiring zero third-party data egress receive Git-native CI eval runners and self-hosted structured trace storage.
+An engagement may integrate an existing observability stack or scope a self-hosted evaluation harness. Confirm compatibility, trace storage, model calls and data egress in the actual implementation; self-hosting does not establish zero third-party exposure.
 
 ### How do you avoid flaky LLM-as-a-judge scores that create false alarms in CI/CD?
 
@@ -590,7 +590,7 @@ Shadow AI scatters company data across personal chat accounts with zero audit tr
 
 ### How do you decide which actions stay human-approved versus automated?
 
-We classify every workflow action by reversibility, financial or reputational impact, and verifiability. Reversible, verifiable work can run with bounded autonomy, while irreversible or policy-sensitive actions keep explicit human sign-off.
+Classify actions by reversibility, impact, evidence and actual policy. Scope delegated actions, keep human decision points where needed, and verify the effective approval rule rather than assuming that every reversible action is pre-approved.
 
 ### How do you handle reviewer bottlenecks when human-in-the-loop queues grow too large?
 
@@ -618,7 +618,7 @@ No-code platforms fit simple low-volume glue well. Version-controlled custom wor
 
 ### How do you prevent duplicate invoices, emails, or CRM records when an external API times out mid-workflow?
 
-Every mutating workflow step relies on deterministic idempotency keys, transactional state markers, and safe replay queues so retrying after a network timeout never creates duplicate charges, tickets, or outbound messages.
+Use idempotency keys, persisted state, reconciliation and explicit error queues where the destination supports them. A timeout may hide a completed effect; verify external state before replaying a payment, invoice, message or other mutation.
 
 ### What happens when an automated workflow hits an ambiguous edge case?
 
@@ -630,7 +630,7 @@ Order and invoice reconciliation, document intake, catalog normalization, suppor
 
 ### How do we monitor and maintain automated workflows after launch?
 
-Every workflow ships with dead-letter handling, structured run logs, alerting on failure rates or schema drift, and clean documentation so your team owns operations transparently.
+Agree applicable logs, exception queues, alerts, documentation and maintenance ownership in the delivery scope. Post-launch monitoring and response hours require explicit operating arrangements.
 
 ## Knowledge & Retrieval Systems
 
@@ -654,7 +654,7 @@ Retrieval pipelines enforce minimum relevance thresholds and explicit abstention
 
 ### Can answers always link back to the exact source document and section?
 
-Yes. Every retrieved chunk preserves provenance metadata (document ID, section, revision, timestamp), enabling verifiable inline citations rather than ungrounded answers.
+Preserve source IDs, versions and relevant section or passage provenance where available. Test citation resolution, freshness and access control; when evidence is absent or incomplete, the answer should report uncertainty rather than invent a citation.
 
 ### How do you enforce department or customer-level permissions during retrieval?
 
@@ -666,7 +666,7 @@ Questions on ongoing operational stewardship, managed retainer versus full-time 
 
 ### What does Managed Agentic Operations cover after an AI system goes live?
 
-Ongoing reliability stewardship: monitoring run health and latency, maintaining evaluation suites as real inputs shift, testing upstream model version transitions, tuning costs, and resolving connector or schema drift before workflows silently degrade.
+For selected engagements, define workflow ownership, monitoring, exception handling, recovery and model or tool change management in the agreed scope. Coverage, hours, escalation and metrics are explicit contract terms, not automatic 24/7 operation.
 
 ### When does Managed Agentic Operations make more sense than hiring a full-time AI platform engineer?
 
@@ -674,15 +674,15 @@ Teams operating one to five critical AI workflows often do not yet need a full-t
 
 ### How do you handle upstream model deprecations before a provider sunset breaks production?
 
-We track provider deprecation schedules, benchmark candidate replacement snapshots against your frozen regression suite weeks ahead of sunset, adjust prompts or schemas where needed, and switch traffic only after eval parity passes.
+Monitor relevant provider change notices, evaluate replacements against agreed test cases and plan migration and fallback. Timing depends on provider notice and access; compare actual evidence before changing production traffic.
 
 ### Do we keep full ownership of our repositories and infrastructure under a managed retainer?
 
-Yes. Everything runs in your cloud accounts and repositories with full transparency. You are never locked into a proprietary black box to keep your systems running.
+Ownership, hosting accounts, repository access, licenses and handover obligations are agreed in writing for the managed engagement. Do not infer that all components run in the client's accounts or that every license is transferable.
 
 ### Can you take over stewardship of an AI workflow originally built by another team?
 
-Yes, starting with a structured readiness and architecture audit so we map current risks, missing tests, and authority boundaries before assuming ongoing operational responsibility.
+A takeover can be assessed for selected engagements. First review the existing risks, evidence, permission boundaries, ownership and recovery readiness; acceptance of ongoing responsibility requires an agreed scope.
 
 ### How are scope, response expectations, and change requests handled?
 
@@ -710,11 +710,11 @@ Schema validators and sync monitors catch rejected payloads immediately, parse e
 
 ### Which channels can you connect?
 
-Major Turkish and international marketplaces, custom B2B dealer portals, Google Shopping / Meta product feeds, and your own direct storefront through one maintainable integration layer.
+Trendyol, Hepsiburada, direct stores, B2B portals and Google or Meta product feeds are example targets. Each integration depends on authorized accounts, available endpoints, channel terms, rate limits and acceptance tests.
 
 ### What happens if a marketplace API goes down temporarily?
 
-Outbound updates queue durably with exponential backoff, idempotency protection, and operator alerts so updates catch up automatically once the channel recovers without losing orders.
+Use durable queues, retries with idempotency where supported, visible exceptions and reconciliation. Confirm recovered orders and stock against the source after an outage; third-party availability or zero data loss cannot be guaranteed.
 
 ## MCP, Tool & API Integration
 
@@ -754,15 +754,15 @@ Duplicate charges on retry, orphaned orders when payment webhooks arrive late or
 
 ### Can you build multi-PSP routing across Turkish providers like iyzico or PayTR alongside global gateways like Stripe?
 
-Yes. Behind a unified payment adapter contract, checkout can route domestic TRY card installments through providers like iyzico or PayTR while processing international multi-currency cards via Stripe or equivalent gateways without duplicating UI logic.
+A multi-provider payment adapter can be scoped for supported merchant accounts and available APIs. iyzico, PayTR and Stripe are candidate providers; currency, country, installments, terms and enabled routes must be verified, not assumed.
 
 ### How do you recover cleanly when a shopper completes 3D Secure at the bank but closes the mobile browser before returning?
 
-Server-to-server signed webhooks paired with scheduled gateway status reconciliation verify the captured charge independently of the browser redirect, finalizing the order and triggering confirmation without losing the sale.
+Design payment status reconciliation using the authorized provider's verified server-side event or status API, independently of the browser return. A closed browser is not proof of success or loss; inspect payment and order state before fulfillment or retry.
 
 ### How do you make payment webhooks and order confirmation reliable?
 
-Every payment intent and webhook handler uses signature verification, idempotency keys, explicit order state transitions, and automated reconciliation jobs so every paid transaction maps cleanly to one fulfilled order.
+Use valid signatures, idempotency, explicit order state and reconciliation where supported. Test duplicate, delayed, out-of-order and failed events, and confirm actual payment and fulfillment state. These controls reduce risk rather than guarantee perfect execution.
 
 ### Can you integrate regional installment plans and fallback payment routing cleanly?
 
@@ -770,7 +770,7 @@ Yes. Isolating provider specifics inside adapter modules lets you add BIN-based 
 
 ### How do you handle sensitive card data security?
 
-Card collection stays inside PCI-compliant hosted fields or tokenized gateway flows so raw payment card numbers never touch your application servers or logs.
+Prefer hosted or tokenized payment fields to minimize raw card-data exposure. Confirm the provider and actual architecture, avoid logging sensitive data, and have applicable compliance obligations reviewed; integration alone is not PCI certification.
 
 ## Private, Hybrid & Sovereign AI Infrastructure
 
@@ -782,11 +782,11 @@ Private, Hybrid, or Sovereign AI becomes essential when regulated customer data,
 
 ### When does self-hosting open-weights models via vLLM or Ollama beat enterprise cloud endpoints like Vertex AI or Azure OpenAI?
 
-Regional enterprise cloud APIs usually win at low or spiky traffic with zero GPU operations burden. Self-hosted vLLM or private GPU inference beats per-token cloud endpoints under sustained high volume, strict air-gap mandates, or specialized fine-tuned workloads.
+Choose managed API, local inference or hybrid deployment by measuring representative quality, latency, capacity and full operating cost under the required data boundary. None is universally cheaper or automatically private; this service is offered for selected engagements.
 
 ### What does a hybrid AI topology look like in practice?
 
-Sensitive classification, redaction, embeddings, or private document tasks run locally or inside your private VPC on open-weights models, while only sanitized or non-sensitive workloads route to regional enterprise cloud APIs when frontier reasoning is required.
+Define which tasks and fields stay in the chosen environment, which may call an external model, and what happens when a boundary or fallback cannot be satisfied. Verify egress and actual provider terms rather than relying on a local-first label.
 
 ### How do you prevent sensitive PII from leaking when a hybrid topology routes fallback requests to cloud models?
 

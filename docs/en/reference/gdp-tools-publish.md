@@ -18,6 +18,7 @@ Runs a read-only preflight verifying authenticated workspace binding, incoming p
 - **Inputs:** Required: paths, incoming_id. Optional: repo_id.
 - **Outputs:** Bounded readiness flags and exact admission blockers (if any) before requesting Git publication.
 - **Workflow Role:** Confirms clean publication eligibility before creating a durable Git publication request.
+- **How-to guide:** Publish selected Git changes with GDP and verify a push (`help-desktop-selective-git-publication`)
 
 ## request_git_publication
 
@@ -27,6 +28,7 @@ Creates one durable local Git publication request for exact selected paths, capt
 - **Inputs:** Required: paths. Optional: action, title, incoming_id, client_submission_id, repo_id.
 - **Outputs:** Durable gpr_* publication request ID, pinned HEAD/file SHA snapshot, and local review status.
 - **Workflow Role:** Separates verified code changes from explicit, auditable Git commit and push publication.
+- **How-to guide:** Publish selected Git changes with GDP and verify a push (`help-desktop-selective-git-publication`)
 
 ## inspect_git_publication
 
@@ -36,6 +38,7 @@ Reads one exact durable gpr_* Git publication receipt as a privacy-bounded statu
 - **Inputs:** Required: request_id (gpr_* ID).
 - **Outputs:** Publication lifecycle state, commit/push outcome metadata, and upstream recovery hints if drifted.
 - **Workflow Role:** Confirms whether a requested Git publication was approved, published, or held for upstream sync.
+- **How-to guide:** Publish selected Git changes with GDP and verify a push (`help-desktop-selective-git-publication`)
 
 ## sync_upstream
 
@@ -45,6 +48,7 @@ Safely fast-forwards an approved local repository to its configured upstream aft
 - **Inputs:** Required: node_id, repo_id, target_branch, remote, expected_head, expected_remote_head, confirm_upstream_sync, client_submission_id.
 - **Outputs:** Fast-forward synchronization receipt with updated local HEAD and verification status.
 - **Workflow Role:** Recovers cleanly from remote branch drift so verified work can be re-checked and published safely.
+- **How-to guide:** Publish selected Git changes with GDP and verify a push (`help-desktop-selective-git-publication`)
 
 ## inspect_newsroom
 
@@ -54,6 +58,7 @@ Classifies evidence-linked release and product-news candidates from the durable 
 - **Inputs:** Optional: after_sequence, audience, candidate_limit, min_score, story_max_bytes, repo_id.
 - **Outputs:** Ranked candidate IDs with public readiness status, claim scope, warnings, and recommended channels.
 - **Workflow Role:** Surfaces verified engineering milestones eligible for release notes or announcements.
+- **How-to guide:** Prepare evidence-based release notes with Newsroom and Wire (`help-evidence-based-release-drafts`)
 
 ## compose_newsroom_draft
 
@@ -63,6 +68,7 @@ Composes one exact Newsroom candidate into a deterministic bounded draft for int
 - **Inputs:** Required: candidate_id, channel. Optional: language, max_chars, after_sequence, story_max_bytes.
 - **Outputs:** Bounded channel-formatted draft text grounded in exact candidate evidence.
 - **Workflow Role:** Turns verified technical milestones into accurate release notes without overclaiming.
+- **How-to guide:** Prepare evidence-based release notes with Newsroom and Wire (`help-evidence-based-release-drafts`)
 
 ## inspect_wire
 
@@ -72,6 +78,7 @@ Reads evidence-linked product stories recorded on the internal workspace Wire.
 - **Inputs:** Optional: after_sequence, audience, language, story_limit, story_max_bytes, repo_id.
 - **Outputs:** Ordered internal Wire stories with linked evidence certainty and scope.
 - **Workflow Role:** Reviews recorded project milestones before compiling changelogs or stakeholder updates.
+- **How-to guide:** Prepare evidence-based release notes with Newsroom and Wire (`help-evidence-based-release-drafts`)
 
 ## compose_wire_story
 
@@ -81,6 +88,7 @@ Formats one exact recorded Wire story into a bounded human-readable summary for 
 - **Inputs:** Required: story_id, format_name. Optional: language, max_chars, after_sequence, story_max_bytes.
 - **Outputs:** Formatted human-readable story draft with attached evidence constraints.
 - **Workflow Role:** Adapts internal engineering milestones into clean release summaries.
+- **How-to guide:** Prepare evidence-based release notes with Newsroom and Wire (`help-evidence-based-release-drafts`)
 
 ## record_wire_story
 
@@ -90,3 +98,4 @@ Persists AI-written presentation copy for one exact current Newsroom candidate i
 - **Inputs:** Required: candidate_id, headline, plain_summary. Optional: hook, why_it_matters, next_action, language, writer_label, idempotency_key.
 - **Outputs:** Recorded internal Wire story ID with GDP-attached evidence certainty metadata.
 - **Workflow Role:** Logs a concise, verified milestone summary at the end of a shipped engineering wave.
+- **How-to guide:** Prepare evidence-based release notes with Newsroom and Wire (`help-evidence-based-release-drafts`)

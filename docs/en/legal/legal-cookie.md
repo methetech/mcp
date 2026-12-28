@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/cookie-policy/  
 > **Turkish Version:** [https://methe.tech/cerez-politikasi/](../../tr/legal/legal-cookie.md)  
-> **MCP `doc_id`:** `legal-cookie` · **Collection:** `legal` · **Updated:** 2026-02-19
+> **MCP `doc_id`:** `legal-cookie` · **Collection:** `legal` · **Updated:** 2026-12-28
 
 Cookie and browser-storage preferences remain under your control.
 
@@ -10,7 +10,7 @@ Cookie and browser-storage preferences remain under your control.
 
 ## The Short Version
 
-This site may use cookies together with localStorage, sessionStorage, security mechanisms, and optional cookie-free analytics. Non-essential preferences and analytics are off on first visit; you can Accept, Reject, or customize Preferences and later change the decision through Privacy Preferences. See the [Privacy Policy](https://methe.tech/privacy-policy) for the broader data picture.
+This site may use cookies together with localStorage, sessionStorage, security mechanisms, and optional cookie-free analytics. Optional preferences and analytics only take effect if you give permission. **Accept all** enables both categories. In **Options**, you can continue with essential cookies only or choose which optional categories to allow. See the [Privacy Policy](https://methe.tech/privacy-policy) for the broader data picture.
 
 ## What Are Cookies?
 
@@ -53,10 +53,10 @@ The philosophy extends beyond cookies. The entire platform is built on the princ
 
 ## Managing Your Cookies
 
-You are in control. On first visit you can Accept, Reject, or customize Preferences; later you can change your choice through the Privacy Preferences control. You can also delete browser storage through your browser settings.
+In **Options**, you can accept all categories, keep only essential cookies, or save your own selections. To change your choice later, open **Privacy preferences** in the site footer. You can also delete browser storage through your browser settings.
 
 - Most browsers allow you to view, manage, and delete cookies in Settings > Privacy or Settings > Cookies.
-- Clearing cookies will log you out and reset your language preference, but that's it. No data is lost on the server side.
+- Clearing browser cookies or site storage may sign you out and remove device-saved preferences, drafts or guest cart data. This does not delete server-side account data. Manage optional categories through Privacy preferences in the site footer.
 - You can also use browser extensions or privacy tools to block specific cookies if you prefer.
 
 ## Changes to This Policy

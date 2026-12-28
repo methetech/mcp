@@ -4,13 +4,13 @@
 > **Turkish Version:** [https://methe.tech/urunler/akademik-makale-ve-medya-analiz-platformu/](../../tr/products/product-academic-article-and-media-analysis-platform.md)  
 > **MCP `doc_id`:** `product-academic-article-and-media-analysis-platform` · **Collection:** `products` · **Updated:** 2026-12-26
 
-Finding sources is only part of research. This system follows claims across academic papers and media sources, keeps citation paths visible, and makes conflicting evidence easier to compare.
+The R&D platform is designed to follow claims across academic and media sources, retain citation paths and compare contradictory evidence. Published design objectives and pilot applications do not establish general availability or automated verification accuracy.
 
 ---
 
 **Literature Analysis · Claim Mapping · Source Verification** (R&D · EVIDENCE ANALYSIS)
 
-Finding sources is only part of research. This system follows claims across academic papers and media sources, keeps citation paths visible, and makes conflicting evidence easier to compare.
+The R&D platform is designed to follow claims across academic and media sources, retain citation paths and compare contradictory evidence. Published design objectives and pilot applications do not establish general availability or automated verification accuracy.
 
 The harder problem is seeing which claim depends on which source and where the evidence agrees, conflicts, or simply stops.
 
@@ -23,7 +23,7 @@ The harder problem is seeing which claim depends on which source and where the e
 
 This advanced product is designed to consolidate academic article, new-media, and student assignment evaluation processes into a single high-performance desktop workstation. When an instructor uploads submissions, the system locally normalizes the data, creates a dynamic paragraph- and sentence-level document map, masks personal information locally before model calls, applies evaluation criteria through structured XML profiles, checks citations with deterministic verification layers, and coordinates the entire flow (analysis, scoring, feedback, and audit) in a traceable pipeline.
 
-## Core System Engines
+## Intended System Engines (R&D)
 
 ### Local Privacy Shield (Ghost Mode)
 
@@ -43,7 +43,7 @@ Citations and reference matching are never left to model hallucination. In-text 
 
 ## Evidence-Backed Architecture & Pilot Access
 
-Like all Me the Tech systems, this workstation prioritizes verifiable proof and traceable citation/evidence lineage over ungrounded generative summaries.
+The workstation design targets verifiable evidence and traceable citations. Public pilot applications are an intake process, not immediate product access or a guarantee of acceptance.
 - Apply for Pilot Access: [methe.tech/products/academic-article-and-media-analysis-platform/apply](https://methe.tech/products/academic-article-and-media-analysis-platform/apply/)
 - Contact: [methe.tech/contact](https://methe.tech/contact/)
 
@@ -57,24 +57,24 @@ The Academic Article and Media Analysis Platform is built for instructors, acade
 
 ### How does this platform differ from NotebookLM, Elicit, or Turnitin?
 
-NotebookLM and Elicit run as cloud-hosted tools focused on broad summarization or discovery, while Turnitin centers on similarity scoring. Me the Tech’s platform is built as a local privacy-preserving assessment workstation focused on granular claim mapping, exact passage lineage, and cross-source contradiction detection.
+The public R&D design focuses on claim mapping, passage lineage and cross-source evidence comparison. It is not a verified feature-by-feature benchmark against other products or proof of fully local processing.
 
 ### How does the platform protect unpublished manuscripts and sensitive student work?
 
-The Academic Article and Media Analysis Platform operates as a local privacy-preserving workstation. Source documents, evidence maps, and assessment records remain under local institutional or instructor control rather than entering external model training pools.
+The platform is designed around local PII masking and local assessment; the design also includes masked model calls and external reference checks. Verify the actual pilot data flow and provider terms before supplying sensitive material. General production availability or entirely local processing is not guaranteed.
 
 ### What makes claim mapping more reliable than a generic AI PDF summarizer?
 
-Generic PDF summarizers compress arguments into smooth prose that can hide unsupported leaps. Claim mapping links every extracted statement back to exact source passages, exposes citation dependencies, and explicitly flags where sources agree, conflict, or lack evidence.
+The design targets links from extracted claims to supporting passages, with citation dependencies and disagreement or missing-evidence flags. Actual citation completeness and extraction accuracy must be verified on the pilot material.
 
 ### Does the platform support both Turkish and English academic and media sources?
 
-Yes. The analysis pipeline is designed for bilingual Turkish and English literature and media workflows, preserving original terminology and source quotes alongside structured evaluation views.
+Turkish and English are design and pilot intake targets. Confirm language, material and layout coverage with representative documents; the application form is not a supported-language benchmark.
 
 ### How is human academic judgment kept in control during assessment?
 
-The workstation never replaces instructor or researcher sign-off with opaque scores. Every observation is surfaced with traceable line-level evidence so the human evaluator inspects, overrides, and owns the final judgment.
+Human assessment is a design boundary; the intended workflow surfaces evidence for inspection and correction rather than replacing the evaluator's judgment. Pilot acceptance tests must establish actual traceability and coverage.
 
 ### How can an instructor or research group apply for pilot access?
 
-You can apply directly through the pilot application form linked on this page or reach out through the Me the Tech contact page for a methodology walkthrough tailored to your department.
+Apply through the linked pilot form. A recorded application is not access or general availability; review and scheduling are separate. https://methe.tech/help/gdp/apply-for-academic-analysis-pilot/

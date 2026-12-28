@@ -18,19 +18,19 @@ Remote Claude MCP Connector and Local Claude Code Runtime
 - Claude Desktop & Web
 - Claude Code Local Bridge
 
-## Why Pair With GDP?
+## Verify a change with Claude
 
-### Evidence-First Reviews in Claude
+### Review the diff in Claude
 
-Let Claude read exact repository state, inspect diffs, and audit proof obligations without giving up local Git authority.
+Use the repository diff and existing GDP test results to identify what still needs checking.
 
-### Policy-Bounded Claude Code
+### Run the check in Claude Code
 
-Coordinate local Claude Code sessions via external_agent with idempotent dispatch, runtime generation checks, and emergency brakes.
+Pass the exact path and check to Claude Code. Run it in the approved repository under local policy.
 
-### Seamless Exit to Any Model
+### Record the result
 
-Hit a session limit or want a second opinion? Resume your exact GDP Lane in OpenAI Codex, ChatGPT, Gemini, or Antigravity.
+Keep the test result and any open question in the GDP task so the next reviewer can pick up the same scope.
 
 ## Claude ↔ Claude Code Bridge
 
@@ -39,6 +39,11 @@ Draft invariants and architectural trade-offs in Claude, checkpoint them into GD
 - **Claude:** Design specs, audits & diff review (`gdp-with-claude`)
 - **GDP Desktop & Continuity:** `inspect_continuity`, `external_agent`, `verify_operation`
 - **Claude Code:** Terminal refactors & test loops (`gdp-with-claude-code`)
+
+## Product and tool pages
+
+- **Claude** (`gdp-with-claude`): Link Claude web, Cowork, or Claude Desktop via remote MCP to inspect local code, review patches, and verify proof. — https://mcp.methe.tech/gdp/with/anthropic/claude
+- **Claude Code** (`gdp-with-claude-code`): Bind terminal Claude Code sessions to GDP continuity, workspace claims, proof receipts, and local external_agent control. — https://mcp.methe.tech/gdp/with/anthropic/claude-code
 
 > GDP is an independent product by Me the Tech and is not affiliated with or endorsed by Anthropic. Anthropic, Claude, and Claude Code are trademarks of their respective owners.
 

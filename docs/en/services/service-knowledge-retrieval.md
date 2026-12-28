@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/knowledge-data/knowledge-retrieval/  
 > **Turkish Version:** [https://methe.tech/hizmetler/bilgi-veri-sistemleri/bilgi-ve-erisim-sistemleri/](../../tr/services/service-knowledge-retrieval.md)  
-> **MCP `doc_id`:** `service-knowledge-retrieval` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-knowledge-retrieval` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Build retrieval systems that connect applications and AI workflows to approved knowledge with provenance, freshness, and measurable search quality.
 
@@ -63,6 +63,14 @@ RAG does not guarantee factual output. Source coverage, retrieval quality, permi
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: flagship
+- Journey stages: build, connect, prove, optimize
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on hybrid BM25 plus vector RAG, standalone vector DB limits, abstention rules, citations, and access-controlled search.
@@ -85,7 +93,7 @@ Retrieval pipelines enforce minimum relevance thresholds and explicit abstention
 
 ### Can answers always link back to the exact source document and section?
 
-Yes. Every retrieved chunk preserves provenance metadata (document ID, section, revision, timestamp), enabling verifiable inline citations rather than ungrounded answers.
+Preserve source IDs, versions and relevant section or passage provenance where available. Test citation resolution, freshness and access control; when evidence is absent or incomplete, the answer should report uncertainty rather than invent a citation.
 
 ### How do you enforce department or customer-level permissions during retrieval?
 

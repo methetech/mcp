@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/product-software/ai-native-web-applications/  
 > **Turkish Version:** [https://methe.tech/hizmetler/urun-yazilim-muhendisligi/yapay-zeka-yerlesik-web-ve-uygulama-muhendisligi/](../../tr/services/service-ai-native-web-applications.md)  
-> **MCP `doc_id`:** `service-ai-native-web-applications` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-ai-native-web-applications` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Web and application systems designed so AI capabilities fit the product architecture instead of being bolted onto the interface.
 
@@ -61,6 +61,14 @@ AI-native does not mean every interaction becomes conversational or autonomous. 
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: specialization
+- Journey stages: build, connect, optimize
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on fast, maintainable, SEO-sound web applications with integrated AI capabilities, rendering architecture, and endpoint abuse controls.
@@ -71,7 +79,7 @@ In an AI-native web application, AI is woven into real data flows, search, struc
 
 ### Why do you often recommend Astro or edge-rendered architectures over heavy client-side SPAs for AI-native web apps?
 
-Static and edge-rendered routes deliver sub-second TTFB and fully crawlable HTML without shipping heavy JavaScript bundles on public pages, while interactive AI workspaces hydrate selectively only where streaming state is actually needed.
+Static and edge rendering can avoid unnecessary client JavaScript and make public HTML crawlable, while interactive workspaces hydrate as needed. Verify performance and indexing on representative routes and devices; no fixed TTFB is promised.
 
 ### Will adding AI capabilities hurt our Core Web Vitals or SEO performance?
 
@@ -83,7 +91,7 @@ Public AI endpoints enforce server-side authentication or per-IP and per-user ra
 
 ### How do you handle slow LLM responses in the user interface?
 
-We design streaming responses, asynchronous background jobs with real status indicators, optimistic UI transitions, and explicit retry or cancel controls so users are never stuck on a frozen screen.
+Use streaming, explicit pending/error states and applicable retry or cancellation controls. Test slow and failed requests; a UI status is not proof that a background operation completed or was cancelled.
 
 ### Can you build bilingual or multi-region web applications?
 

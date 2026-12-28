@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/ai-operations-control/ai-traceability-technical-governance/  
 > **Turkish Version:** [https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/yapay-zeka-izlenebilirligi-ve-teknik-yonetisim/](../../tr/services/service-technical-ai-governance-audit-readiness.md)  
-> **MCP `doc_id`:** `service-technical-ai-governance-audit-readiness` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-technical-ai-governance-audit-readiness` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Make AI systems easier to review by documenting inventory, ownership, data flows, controls, decisions, model changes, and technical evidence.
 
@@ -64,6 +64,14 @@ This is technical governance engineering. It is not legal advice, certification,
 ## Start
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
+
+## Engagement and delivery scope
+
+- Availability: select_engagements — Selected engagements only; suitability assessed before acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: specialization
+- Journey stages: operate, prove, optimize
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
 
 ## Frequently Asked Questions
 

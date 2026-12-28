@@ -4,7 +4,7 @@
 > **Turkish Version:** [https://methe.tech/hizmetler/](../../tr/faq/faq-services-domains.md)  
 > **MCP `doc_id`:** `faq-services-domains` · **Collection:** `faq` · **Updated:** 2026-12-26
 
-46 page-specific answered questions across 7 source sections.
+47 page-specific answered questions across 7 source sections.
 
 ---
 
@@ -26,23 +26,27 @@ Me the Tech uses deterministic software whenever rules, calculations, or API flo
 
 ### Can Me the Tech integrate with our existing ERP, CRM, databases, and cloud stack?
 
-Yes. Most engagements build directly around your existing systems via typed APIs, webhooks, MCP servers, or controlled workers across Google Cloud, Cloudflare, AWS, Azure, or private on-premise infrastructure.
+Yes, integrations can be scoped around existing systems using supported APIs, webhooks, MCP or controlled workers. Provider, interface, permissions and environment must be verified for the particular engagement; the catalog is not a list of preinstalled connectors.
 
 ### What does a typical timeline look like from discovery to production?
 
-A readiness assessment typically runs 1 to 2 weeks, a focused single-workflow pilot or integration takes 2 to 6 weeks, and multi-layer platform modernizations roll out in staged 2-week milestones with verifiable outputs at each checkpoint.
+Readiness, focused pilots and staged platform changes are separate scopes. Agree the discovery effort, access dependencies, milestones, acceptance evidence and schedule in writing; no catalog-wide fixed duration is promised.
 
 ### Do we receive full source code and infrastructure ownership when the project finishes?
 
-Yes. Custom software, prompts, evaluation harnesses, MCP servers, and deployment scripts built for your engagement live in your repositories with full ownership and zero proprietary vendor lock-in.
+Repository access, source delivery, infrastructure ownership, reusable assets, third-party licenses and handover are agreed in the project scope. Do not assume an automatic transfer of every component or unrestricted reuse rights.
 
 ### How is pricing structured across consulting and implementation work?
 
-Initial 60-minute discovery is free to verify technical feasibility. Focused advisory is billed hourly, while build engagements use transparent milestone scopes tied to concrete deliverables agreed upfront.
+Request an agreed scope and tailored proposal before starting. Advisory and milestone-based implementation can be priced separately by agreement. The old booking flow is retired; neither the website nor a legacy cart amount establishes a free session or a project quote.
+
+### Can I book or pay for a project online?
+
+Online consultation booking has been retired. Contact Me the Tech to agree a discussion and proposal; general project checkout is a manual-offer path. https://methe.tech/help/gdp/start-a-project-or-contact-support/
 
 ### Do you provide post-launch support and reliability stewardship?
 
-Yes. Every delivery includes a post-launch stabilization window for fixes and handover, and teams running live AI workflows can continue under Managed Agentic Operations for ongoing evals, model transitions, and monitoring.
+Stabilization, handover, ongoing maintenance, response hours and responsibilities are defined in the written scope. Managed Agentic Operations is a separate, selected-engagement service, not an automatic support or unlimited uptime commitment.
 
 ## Product & Software Engineering
 
@@ -58,7 +62,7 @@ Product & Software Engineering covers user-facing software products, web applica
 
 ### Why does Me the Tech often prefer static-first Astro + edge architectures over heavy SPAs?
 
-Heavy single-page JavaScript apps ship slow mobile bundles and hurt SEO indexing. Static-first Astro combined with Cloudflare Workers edge APIs delivers instant HTML, strong Core Web Vitals, clean crawlability, and interactive islands only where users actually need client state.
+Static-first and edge rendering can reduce client work and support crawlable HTML when suitable. Measure real routes and interaction performance against an agreed target; no framework ensures instant delivery, rankings or Core Web Vitals by itself.
 
 ### How do you keep AI product features fast, reliable, and cost-bounded for end users?
 
@@ -90,7 +94,7 @@ Use deterministic code whenever inputs, validation rules, and edge cases are pre
 
 ### Do autonomous systems operate without human approval?
 
-Never blindly. Production agent systems enforce tiered authority: low-risk reads and drafts run automatically, while financial, customer-facing, or destructive actions pause at structured human approval checkpoints with audit logs.
+Not by default merely because a capability exists. The effective runtime policy distinguishes authorized reads and drafts, pre-approved bounded actions, and operations requiring explicit approval. Verify exact target, approval and result before claiming execution.
 
 ### Can you automate legacy software or supplier portals that have no API?
 
@@ -122,7 +126,7 @@ No retrieval architecture guarantees zero probabilistic errors on its own. Combi
 
 ### Can retrieval enforce our existing user, department, or customer access permissions?
 
-Yes. Role and tenant access controls are indexed directly alongside document metadata and enforced at query time before chunks ever reach the model, never left to prompt instructions.
+Retrieval should apply applicable user and tenant permissions outside the model before returning restricted chunks. Verify authorization, cache behavior and denied cases on the actual corpus and indexes; a prompt is not an access control.
 
 ### Do your document and retrieval pipelines handle Turkish and English business files cleanly?
 
@@ -150,7 +154,7 @@ An Agent Execution Fabric is the runtime layer managing queues, leases, sandboxe
 
 ### Can Me the Tech engineer traditional web and edge infrastructure without AI components?
 
-Yes. Application & Web Infrastructure covers Cloudflare Workers/Pages, API gateways, PostgreSQL/D1 architecture, CDN caching, security headers, and reproducible zero-downtime deployment pipelines for any web workload.
+Yes, Application & Web Infrastructure can be scoped without AI. The architecture may use edge compute, databases, caches and reproducible deployments where appropriate. Hosting compatibility, operational requirements and rollback need explicit verification.
 
 ### How do you keep secrets and credentials safe across connected integrations?
 
@@ -174,7 +178,7 @@ Yes. Many engagements begin after an internal team launches an initial AI workfl
 
 ### How do you prove an AI prompt or model upgrade improved quality instead of regressing?
 
-We build curated golden datasets and deterministic plus rubric-based evals that compare accuracy, schema compliance, latency, and cost per run before every production deployment.
+Agree applicable deterministic checks, rubric-based evaluation and representative cases; compare baseline and candidate behavior and inspect actual results before release. A passing suite is evidence for its cases, not proof of universal model improvement.
 
 ### How much can AI FinOps and model routing reduce LLM bills without harming quality?
 
@@ -190,7 +194,7 @@ Answers on Me the Tech Commerce Solutions, Shopify/ikas/WooCommerce comparisons,
 
 ### What makes Me the Tech Commerce Solutions different from a template e-commerce agency?
 
-Template agencies stack fragile plugins onto a storefront theme. Me the Tech engineers catalog data, inventory reconciliation, checkout reliability, marketplace APIs, technical SEO, and migrations as one connected operational system with explicit data contracts.
+Commerce Solutions combines six independently scoped engineering services for platform, payment, catalog and inventory, channel integration, SEO and migration. It is a solution practice, not a fixed storefront package.
 
 ### How does custom Commerce Engineering compare to Shopify, ikas, Ticimax, or WooCommerce?
 
@@ -202,20 +206,20 @@ Yes. Each of the six commerce services can be scoped independently around your h
 
 ### Which marketplaces, ERPs, and payment gateways do you integrate with?
 
-We engineer resilient integrations with Trendyol, Hepsiburada, Google/Meta feeds, ERP and accounting backends (such as Logo, Paraşüt, or custom SQL APIs), and payment gateways including iyzico, PayTR, and Stripe using idempotent webhook handling.
+Trendyol, Hepsiburada, product feeds, ERP/accounting platforms and payment providers such as iyzico, PayTR or Stripe are candidate integration targets. Confirm the current API, merchant account, permissions, geography and commercial agreement before committing; no universal ready-made connector list is promised.
 
 ### How do you protect SEO rankings and live revenue during an e-commerce migration?
 
-We freeze the complete legacy URL inventory before touching production, verify 1-to-1 permanent 301 redirect maps automatically, audit Product/Offer structured data and Core Web Vitals on staging, and cut over in reversible stages.
+Map the accessible legacy URL inventory, test redirects and structured data, reconcile order and customer state, then agree staged cutover and rollback criteria. SEO rankings, sales and uninterrupted operation cannot be guaranteed.
 
 ### How do you keep commerce storefronts fast during flash sales and campaign traffic spikes?
 
-We separate edge-cached catalog browsing (static/CDN edge delivery with lean JavaScript) from isolated checkout and atomic stock-reservation APIs so sudden campaign bursts never crash product pages or cause double-sold stock.
+Separate cacheable browsing from transactional checkout and stock operations where appropriate; verify load, inventory reconciliation and failure behavior under representative traffic. This reduces risk but cannot guarantee uptime or prevention of overselling.
 
 ### How does Ekobol relate to Me the Tech Commerce Solutions?
 
-Ekobol is our internal R&D product exploring autonomous multi-marketplace operations. The exact reconciliation, margin-tracking, and catalog-automation patterns proven in Ekobol directly inform our custom Commerce Solutions engagements today.
+Ekobol is an exploratory R&D product for autonomous multi-marketplace operations. The public service registry references it as an optional product asset for selected commerce services, not a prerequisite or proof that its production integrations are released.
 
 ### Do you also optimize e-commerce catalogs for AI search engines (GEO) alongside Google?
 
-Yes. Clean server-rendered HTML, accurate Product/Offer/Breadcrumb/FAQ structured data, disciplined canonicals on variant URLs, and fast edge TTFB make catalogs readable to both Google Search and AI shopping assistants.
+Structured product data, accurate canonicals, server-rendered HTML and performance checks can improve machine discoverability. Search indexing, recommendation, ranking and AI answer visibility depend on external systems and are not guaranteed.

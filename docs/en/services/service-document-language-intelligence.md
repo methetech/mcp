@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/knowledge-data/document-language-intelligence/  
 > **Turkish Version:** [https://methe.tech/hizmetler/bilgi-veri-sistemleri/dokuman-ve-dil-zekasi/](../../tr/services/service-document-language-intelligence.md)  
-> **MCP `doc_id`:** `service-document-language-intelligence` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-document-language-intelligence` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Turn text, documents, and language-heavy workflows into searchable, structured, and reviewable information systems.
 
@@ -62,6 +62,14 @@ Language models can assist interpretation, but they should not be presented as p
 ## Start
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
+
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: specialization
+- Journey stages: build, connect, prove
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
 
 ## Frequently Asked Questions
 

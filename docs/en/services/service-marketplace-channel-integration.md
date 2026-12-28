@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/solutions/commerce/marketplace-channel-integration/  
 > **Turkish Version:** [https://methe.tech/cozumler/ticaret/pazaryeri-kanal-entegrasyonu/](../../tr/services/service-marketplace-channel-integration.md)  
-> **MCP `doc_id`:** `service-marketplace-channel-integration` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-marketplace-channel-integration` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Connect marketplaces and sales channels with explicit product mapping, order flow, rate-limit handling and operational recovery.
 
@@ -69,6 +69,15 @@ Commercial rules and API behavior remain subject to each channel.
 
 Bring the channels you need to connect, current product and order sources, and examples of platform-specific exceptions.
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: solution_service
+- Journey stages: connect, operate, prove
+- Product assets (scope-dependent): Ekobol
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on integrating Trendyol, Hepsiburada, and multi-channel APIs, custom connectors versus Entegra/Dopigo/Propars, and schema changes.
@@ -91,8 +100,8 @@ Schema validators and sync monitors catch rejected payloads immediately, parse e
 
 ### Which channels can you connect?
 
-Major Turkish and international marketplaces, custom B2B dealer portals, Google Shopping / Meta product feeds, and your own direct storefront through one maintainable integration layer.
+Trendyol, Hepsiburada, direct stores, B2B portals and Google or Meta product feeds are example targets. Each integration depends on authorized accounts, available endpoints, channel terms, rate limits and acceptance tests.
 
 ### What happens if a marketplace API goes down temporarily?
 
-Outbound updates queue durably with exponential backoff, idempotency protection, and operator alerts so updates catch up automatically once the channel recovers without losing orders.
+Use durable queues, retries with idempotency where supported, visible exceptions and reconciliation. Confirm recovered orders and stock against the source after an outage; third-party availability or zero data loss cannot be guaranteed.

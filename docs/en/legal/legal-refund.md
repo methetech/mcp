@@ -80,6 +80,7 @@ Refund requests are reviewed with the minimum information reasonably needed to i
 <li>Contact support@methe.tech or use the Contact page and identify the account email, relevant order or subscription if available, and the reason for the request.</li>
 <li>Do not send full payment-card numbers, passwords, access tokens, repository secrets, or unrelated private data with a refund request.</li>
 <li>If a refund is approved for a payment processed by Lemon Squeezy, Me the Tech will initiate or approve the refund through the provider workflow. The provider and payment network determine when funds appear on the original payment method.</li>
+<li>For payments processed by another supported provider such as Creem, an approved refund uses the applicable provider workflow; provider confirmation and payment network timing are checked separately.</li>
 <li>Refunds may be full or partial depending on the facts, the service involved, mandatory law, and any applicable agreement.</li>
 <li>A refund decision does not require storing GDP MCP tool-call payloads or repository contents as billing evidence.</li>
 </ul>

@@ -20,7 +20,7 @@ Transient tool-call payloads and intentionally saved records are distinct. Once 
 
 **Image tools, local models, local apps, and feedback.**
 
-- **`local_model` (`local.inference.v1`):** Runs inference directly on your local machine against Ollama, LM Studio, or local OpenAI-compatible servers. Explicit privacy modes control what returns to the remote client: `metadata_only` returns run stats without prompt/response text, `local_artifact` writes the output inside the approved repository, and `remote_response` returns the bounded model output to the caller.
+- **`local_model` (`local.inference.v1`):** Runs inference directly on your local machine against Ollama. Explicit privacy modes control what returns to the remote client: `metadata_only` returns run stats without prompt/response text, `local_artifact` writes the output inside the approved repository, and `remote_response` returns the bounded model output to the caller.
 - **`local_app` (`local.app_bridge.v1`):** Launches local desktop tools (such as Blender) with a **secret-stripped child environment** (API keys and credential environment variables are withheld), enforces **`PathFence`** workspace staging so scripts cannot escape the approved repository, and restricts live session RPC strictly to **`127.0.0.1` loopback** with no external network bridge.
 - **`feedback`:** Only sends user-initiated diagnostic or feature reports, and automatically runs secret and local-path redaction before submission.
 - **Image tools (`submit_image_asset` / `transform_image_asset`):** Only share images you intend to transmit over an eligible route; staging a review item never modifies or deletes the repository file on disk until explicitly applied locally.

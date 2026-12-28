@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/services/autonomous-systems/orchestration/  
 > **Turkish Version:** [https://methe.tech/hizmetler/otonom-sistemler/orkestrasyon/](../../tr/services/service-agentic-orchestration.md)  
-> **MCP `doc_id`:** `service-agentic-orchestration` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-agentic-orchestration` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Bounded agent systems that can plan, use approved tools, coordinate specialized work, verify progress, and recover without losing ownership.
 
@@ -63,6 +63,15 @@ An agent that can call a tool is not automatically authorized to use it for ever
 
 The first step is to define the workflow, current system, constraints, and acceptance criteria. If the correct service boundary is still unclear, begin with [AI & Autonomous Systems Readiness](https://methe.tech/services/start-here/).
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: gdp_backed_available — GDP-backed delivery can be scoped where appropriate.
+- Offer level: flagship
+- Journey stages: build, connect, operate, prove
+- Product assets (scope-dependent): GDP
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on multi-agent architectures, explicit state machines versus open agent loops, tool contracts, and bounded autonomy.
@@ -77,11 +86,11 @@ Open-ended conversational agent loops can burn tokens, drift off scope, or repea
 
 ### How do orchestrated agents coordinate without stepping on each other’s work?
 
-We use explicit task graphs, scoped read/write ownership, deterministic state persistence, idempotent tool calls, and clear handoff schemas so each worker knows its boundary and cannot silently overwrite another lane.
+Use explicit task graphs, scoped read/write ownership, persisted state and handoff contracts. Detect concurrent conflicts and re-read current state before applying changes; multiple agents do not inherently prevent overwrites.
 
 ### How do you stop multi-agent workflows from entering infinite retry loops or blowing token budgets?
 
-Every orchestrated graph enforces hard step limits, per-stage retry caps, wall-clock timeouts, cumulative token ceilings, and automatic escalation into a human review queue whenever verification checks fail repeatedly.
+Agree and enforce applicable step, retry, elapsed-time and spend limits in the runtime, with escalation and pause paths. Confirm the effective limits and actual enforcement in the selected implementation.
 
 ### How do you verify an agent’s output before passing it downstream?
 

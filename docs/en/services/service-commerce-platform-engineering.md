@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/solutions/commerce/platform-engineering/  
 > **Turkish Version:** [https://methe.tech/cozumler/ticaret/platform-muhendisligi/](../../tr/services/service-commerce-platform-engineering.md)  
-> **MCP `doc_id`:** `service-commerce-platform-engineering` · **Collection:** `services` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `service-commerce-platform-engineering` · **Collection:** `services` · **Updated:** 2026-12-28
 
 Build commerce platforms around clear catalog, inventory, order, customer and integration contracts rather than isolated storefront features.
 
@@ -69,6 +69,15 @@ Ekobol may support delivery where its product capabilities fit. It is not requir
 
 Bring the platforms you use today, the systems that own commerce data and the operational problems you want to remove.
 
+## Engagement and delivery scope
+
+- Availability: available_now — Available for scoped work; an inquiry does not establish acceptance.
+- Delivery: standard — Standard scoped delivery; GDP is not required.
+- Offer level: solution_service
+- Journey stages: build, connect, operate
+- Product assets (scope-dependent): Ekobol
+These labels are not installed software or fixed commercial commitments. Acceptance, permissions and deliverables require an agreed written scope.
+
 ## Frequently Asked Questions
 
 Questions on storefront architecture, choosing between Shopify/ikas/Ticimax/WooCommerce and custom headless, and keeping mobile speed intact.
@@ -87,11 +96,11 @@ We match the architecture to your team size and operational complexity, whether 
 
 ### How do you keep third-party marketing scripts and tracking pixels from hurting storefront Core Web Vitals?
 
-We audit script necessity, shift eligible conversion events to server-side pipelines, defer non-critical third-party tags cleanly, and enforce page-weight budgets so marketing updates never silently degrade mobile speed.
+Audit third-party scripts, use appropriate loading and server-side flows, and measure representative page performance before and after changes. Marketing changes and device or network conditions can still affect performance.
 
 ### How do you keep product, variant, pricing, and inventory state consistent across the platform?
 
-We define a single authoritative schema for catalog and inventory state with strict API validation and idempotent sync jobs so the storefront, admin, and external channels never drift out of sync.
+Define authoritative catalog and inventory schemas, validate APIs and reconcile sync jobs. Explicitly handle drift, conflicting updates and retries; a shared schema does not guarantee real-time consistency across external channels.
 
 ### How do you ensure fast mobile performance under campaign traffic spikes?
 
