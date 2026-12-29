@@ -13,7 +13,7 @@ Me the Tech, tek kullanımlık demolar yerine kalıcı, yerel öncelikli yazıl�
 ## Ürün Portföyü
 
 1. **Git Diff Patcher (GDP)** (`product-git-diff-patcher`) — Yapay zekâ istemcilerini Windows, macOS, Linux ve GDP Web üzerinden yerel kod depolarına, Patch Doctor’a, yalıtımlı terminallere, eklentisiz yerel uygulamalara (Blender), yerel modellere ve onaylı bulut bağlantılarına bağlayan canlı kontrol düzlemi. [mcp.methe.tech/tr/gdp](https://mcp.methe.tech/tr/gdp)
-2. **Me the Tech Feed (v1.0.0)** (`product-feed`) — 142 yeniden kullanılabilir, MIT lisanslı ajan varlığının yayınlanmış kataloğu; yapısal ve sözleşme testleri canlı model performansı garantisi değildir. [feed.methe.tech](https://feed.methe.tech/)
+2. **Me the Tech Feed (v1.0.0)** (`product-feed`) — 146 yeniden kullanılabilir, MIT lisanslı ajan varlığının yayınlanmış kataloğu; yapısal ve sözleşme testleri canlı model performansı garantisi değildir. [feed.methe.tech](https://feed.methe.tech/)
 3. **Ekobol** (`product-ekobol`) — Çoklu pazaryeri stok senkronizasyonu, katalog/fiyatlandırma, birleşik sipariş akışı ve net marj analizini hedefleyen Ar-Ge ticaret altyapısı. [methe.tech/urunler/ekobol](https://methe.tech/urunler/ekobol/)
 4. **Akademik Makale ve Medya Analiz Platformu** (`product-academic-article-and-media-analysis-platform`) — Özel kanıt analizi için Ar-Ge tasarımı; kamusal pilot başvurusu onaylanmış erişim değildir. [Platform](https://methe.tech/urunler/akademik-makale-ve-medya-analiz-platformu/)
 

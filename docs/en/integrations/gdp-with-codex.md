@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/openai/codex  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/openai/codex](../../tr/integrations/gdp-with-codex.md)  
-> **MCP `doc_id`:** `gdp-with-codex` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-codex` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Run OpenAI Codex against local repositories with GDP MCP tools, external_agent orchestration, Patch Doctor verification, and cross-provider continuity.
 

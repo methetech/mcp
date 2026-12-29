@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/read-public-articles-and-releases/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/kamusal-yazilari-ve-yayinlari-okuma/](../../tr/help/help-mtt-public-articles-and-sources.md)  
-> **MCP `doc_id`:** `help-mtt-public-articles-and-sources` · **Collection:** `help` · **Updated:** 2026-12-28
+> **MCP `doc_id`:** `help-mtt-public-articles-and-sources` · **Collection:** `help` · **Updated:** 2026-12-30
 
 Tell technical essays apart from current instructions and check licensing and endpoint boundaries.
 
@@ -18,6 +18,6 @@ Tell technical essays apart from current instructions and check licensing and en
 
 ## Choose the MCP surface
 
-The public read-only knowledge server at https://mcp.methe.tech/ provides published knowledge and has no repository or device execution authority. GDP's OAuth execution MCP is https://mcp.methe.tech/gdp/mcp; it requires authorized connection and appropriate runtime policy. A local check is not a deployed release.
+The public zero-auth Streamable HTTP knowledge server at https://mcp.methe.tech/ is live for any MCP client (`inspect_methetech`, `search_docs`, `read_docs`), alongside Markdown content negotiation (`Accept: text/markdown`), `/.well-known/search?q={query}`, and `/.well-known/ai-catalog.json` across `methe.tech`, `mcp.methe.tech`, `feed.methe.tech`, `gdp.methe.tech`, and `circle.methe.tech`; it provides published documentation only and carries zero repository or device execution authority. GDP's OAuth 2.1 execution MCP is https://mcp.methe.tech/gdp/mcp; it requires an authorized connection and appropriate local runtime policy. A local check is not a deployed release.
 
-> **Surface:** `website` · **Category:** `how-to` · **Source Reviewed:** 2026-12-28
+> **Surface:** `website` · **Category:** `how-to` · **Source Reviewed:** 2026-12-30

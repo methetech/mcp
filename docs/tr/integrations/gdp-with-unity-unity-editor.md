@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/unity/unity-editor  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/unity/unity-editor](../../en/integrations/gdp-with-unity-unity-editor.md)  
-> **MCP `doc_id`:** `gdp-with-unity-unity-editor` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-unity-unity-editor` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 GDP Desktop’ı Unity projenize bağlayın. Sahne nesnelerini ve tanıları inceleyin, editör görünümünü alın ve desteklenen derlemeleri yerel politika kapsamında çalıştırın.
 

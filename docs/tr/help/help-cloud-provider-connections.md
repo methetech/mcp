@@ -1,24 +1,24 @@
-# GDP Node üzerinde bulut sağlayıcılarını bağlayın ve kapsamlandırın
+# GDP Node üzerinde bulut sağlayıcılarını bağlayın, kalıcı kılın ve kapsamlandırın
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/bulut-saglayicilarini-baglama-ve-kapsamlandirma/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/connect-and-scope-cloud-providers/](../../en/help/help-cloud-provider-connections.md)  
-> **MCP `doc_id`:** `help-cloud-provider-connections` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
+> **MCP `doc_id`:** `help-cloud-provider-connections` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-30
 
-Yerelde onaylanmış sağlayıcı envanterini inceleyin, kullanıcının tarayıcısında kesin izinleri yetkilendirin ve bulut değişikliği öncesi bağlantı durumunu uzlaştırın.
+Onaylı Cloudflare ve Google Cloud bağlantılarını inceleyin, kapsamlı OAuth veya DPAPI mühürlü kalıcı API token kaydedin; 24 saatlik önizleme TTL, toplu onay ve Güvenli Bulut Otopilotunu yönetin.
 
 ---
 
 ## Onaylı bağlantı envanterini inceleyin
 
-`inspect_provider_inventory` kesin çevrimiçi düğümde yerelde onaylı Google Cloud bağlantılarını ve Compute Engine envanterini okur; instance sonuçları 100 ile sınırlıdır. list_connections ile `inspect_cloud` yerelde onaylı Google Cloud ve Cloudflare bağlantılarını, kullanılabilir connection_operations işlemlerini kapsar. Düğüm kapsamındaki bu işlemler tahmini depo değil açık düğüm kimliği gerektirir. Kimlik bilgileri cihazda kalır; sohbete token yapıştırmak gerekmez.
+`inspect_provider_inventory` kesin çevrimiçi düğümde yerelde onaylı Google Cloud bağlantılarını ve Compute Engine envanterini (en çok 100 örnek) okur; `inspect_google_cloud(operation="discover_local_gcp")` ise çoklu proje kaydı için doğrulanmış yerel `gcloud` hesaplarını ve erişilebilir GCP projelerini keşfeder. `inspect_cloud(operation="list_connections")` onaylı Google Cloud ve Cloudflare bağlantılarını ve izinli `connection_operations` işlemlerini listeler. Kimlik bilgileri cihazınızda mühürlü kalır; sohbete asla token veya gizli anahtar yapıştırmayın.
 
-## En dar yetkili kayıt akışını seçin
+## En dar yetkili OAuth veya kalıcı yerel token kaydını seçin
 
-connection_operations izin veriyorsa `change_cloud` kullanıcının yerel tarayıcısında sağlayıcı yetkilendirmesini başlatabilir/yeniden bağlayabilir, bekleyen yetkilendirmeyi iptal edebilir veya onaylı bağlantıyı kesebilir. Cloudflare kaydı start_cloudflare_connection ve yeni UUID v4 request_id kullanır. En dar access_mode’u seçin: örneğin pages_read, d1_pages_full, workers_read, storage_read, edge_read veya açık capability_packs ile custom_packs. Her görev için geniş read_write ya da platform_full gerekmez. Yükseltme veya yenileme isteği kullanıcı onayı değildir; kapsam sessizce genişletilmemelidir.
+`connection_operations` izin verdiğinde `change_cloud` kullanıcının yerel tarayıcısında sağlayıcı yetkilendirmesini başlatabilir/yeniden bağlayabilir, bekleyen yetkilendirmeyi iptal edebilir veya onaylı bağlantıyı kesebilir. Cloudflare OAuth kaydı (`start_cloudflare_connection` ve yeni UUID v4 `request_id`) 30 dakikalık pencere ve dar `access_mode` ön ayarları (`pages_read`, `d1_pages_full`, `workers_read`, `storage_read`, `edge_read` veya `custom_packs`) sunar. Kısa ömürlü OAuth belirteçlerinin yenileme belirteci olmadan dolduğu uzun oturumlarda `gdp cloud token-connect` ile kapsamlı Cloudflare API anahtarını yerel olarak kaydedin (DPAPI / Keychain / Secret Service mühürlü).
 
-## Onayı, hedefi ve etkin kapsamı doğrulayın
+## Rıza, izinler ve otopilot sınırlarını doğrulayın
 
-Kullanıcı tarayıcı yetkilendirmesini bitirdikten sonra `inspect_cloud` üzerinden get_provider_connection_status ve Cloudflare kaydı için get_cloudflare_enrollment_status kullanın. request_id’yi yalnızca aynı kesin niyette yeniden kullanın; bağlantı kimliğini, hedef proje/hesabı, `effective_status`, `ready_for_api_calls`, izinli işlemleri ve yerel D1 veritabanı izinlerini (`gdp cloud d1-list` / `gdp cloud d1-grant <connection_id> <database_id>`) doğrulayın. Yetki eksikse veya `token_expired` bildiriliyorsa tahmin yürütmek yerine ilgili bağlantı için `change_cloud(operation="reconnect_provider")` ile yeniden bağlanın. Bulut değişikliği için türlendirilmiş önizlemeyi ve kesin onay SHA-256 değerini inceleyin, yerelde `gdp cloud review` veya `gdp cloud approve` ile onay verin ve yalnızca eşleşen niyeti uygulayın; karşılık gelen kaydı okuyun. Bu akış, barındırılan Google Web/Commerce yetkilendirmesi ve Azure VM yürütmesinden ayrıdır.
+Kayıt sonrasında `inspect_cloud` üzerinden `effective_status`, `ready_for_api_calls`, izinli işlemleri ve yerel D1 izinlerini (`gdp cloud d1-list` / `gdp cloud d1-grant <connection_id> <database_id>`) doğrulayın. OAuth belirteci görev sırasında dolarsa ilgili bağlantıyı `change_cloud(operation="reconnect_provider")` ile yenileyin. 24 saat–7 gün `preview_ttl_seconds`, toplu `127.0.0.1` onayları (`gdp cloud approve --all-pending`) ve süreli **Güvenli Bulut Otopilotu** yetkileri için özel **Cloudflare Güvenli Otopilot ve Onaylar** rehberine bakın.
 
 ## Platforma Özgü Notlar (Windows, macOS ve Linux)
 
@@ -37,4 +37,4 @@ Kullanıcı tarayıcı yetkilendirmesini bitirdikten sonra `inspect_cloud` üzer
 - Linux `x86_64` üzerinde sağlayıcı belirteçlerini düğümde tutarken SSH veya yerel terminallerden `gdp cloud pending`, `gdp cloud review --no-browser` ve `gdp cloud d1-grant` kullanın.
 - Düğüm erişilebilirliğini ve değişiklik makbuzlarını **GDP Web**’de doğrulayın.
 
-> **Yüzey:** `cloud` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-28
+> **Yüzey:** `cloud` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-30

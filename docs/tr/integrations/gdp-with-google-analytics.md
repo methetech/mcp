@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/google/analytics  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/google/analytics](../../en/integrations/gdp-with-google-analytics.md)  
-> **MCP `doc_id`:** `gdp-with-google-analytics` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-google-analytics` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Seçtiğiniz mülk ve dönem için GA4 raporlarını okuyun. Yayın veya ölçüm kontrolü sırasında son etkinliği gerçek zamanlı verilerle inceleyin.
 

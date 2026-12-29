@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/anthropic/claude  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/anthropic/claude](../../tr/integrations/gdp-with-claude.md)  
-> **MCP `doc_id`:** `gdp-with-claude` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-claude` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Connect Claude and Claude Desktop to local Git repositories via GDP’s hosted OAuth MCP endpoint while keeping execution policy and proof local in GDP Desktop.
 

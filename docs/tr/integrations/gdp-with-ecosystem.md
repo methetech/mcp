@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with](../../en/integrations/gdp-with-ecosystem.md)  
-> **MCP `doc_id`:** `gdp-with-ecosystem` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-ecosystem` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 GDP’yi uyumlu yapay zekâ istemcileri, yerel uygulamalar ve yetkili bulut veya web hizmetleri arasında ortak kontrol düzlemi olarak kullanın. Kaydedilen checkpoint bilgi ve kanıtı korur, yürütme yetkisini devretmez. İşlem öncesinde canlı araçları ve hedef izinlerini doğrulayın.
 
@@ -29,9 +29,9 @@ Yetkili istemciler Task/Lane checkpoint’lerini keşfedebilir ve yerel politika
 - **Godot Foundation** (`gdp-with-godot`): Açık kaynaklı Godot Engine’i cihazınızda GDP ile kullanın. Sahne incelemesinden veya dışa aktarmadan önce projeyi ve editörü doğrulayın. — https://mcp.methe.tech/gdp/ile/godot
 
 - **Pages** (Yayınlar ve bağlantılar, `gdp-with-cloudflare-pages`): Yayınları, proje ayarlarını ve kaynak bağlantılarını inceleyin. Yayın veya geri dönüş işlemini önizleyin. — https://mcp.methe.tech/gdp/ile/cloudflare/pages
-- **D1** (Şema, geçiş ve geri yükleme, `gdp-with-cloudflare-d1`): Şemayı ve geçiş geçmişini inceleyin. SQL geçişini veya Time Travel noktasına geri yüklemeyi önizleyin. — https://mcp.methe.tech/gdp/ile/cloudflare/d1
+- **D1** (Şema, geçiş, koşullu SQL ve geri yükleme, `gdp-with-cloudflare-d1`): Şemayı ve geçiş geçmişini inceleyin. Sıralı SQL geçişlerini, parametreli koşullu D1 yazımlarını veya Time Travel geri yüklemesini önizleyin. — https://mcp.methe.tech/gdp/ile/cloudflare/d1
 - **Workers** (Sürümler, rotalar ve depolama, `gdp-with-cloudflare-workers`): Workers, rotalar ve depolamayı inceleyin. Sürüm yüklemeyi veya etkinleştirmeyi önizleyin. — https://mcp.methe.tech/gdp/ile/cloudflare/workers
-- **Google Cloud** (Compute Engine ve projeler, `gdp-with-google-cloud`): Compute Engine sanal makinelerini ve proje ayarlarını inceleyin. VM değişikliğini onaylı GDP Node üzerinden uygulamadan önce tam olarak neyin değişeceğini görün. — https://mcp.methe.tech/gdp/ile/google/cloud
+- **Google Cloud** (Projeler, IAM, Compute, Cloud Run ve Sırlar, `gdp-with-google-cloud`): Çok projeli Google Cloud bağlantılarını keşfedin; Faturalandırma, etkin API’ler, ETag korumalı IAM, Compute Engine VM’leri, Cloud Run, Secret Manager üst verisi, OAuth markaları ve Apps Script projelerini inceleyin; gizli değerleri MCP’ye taşımadan cihaz üstü sır rotasyonu yapın. — https://mcp.methe.tech/gdp/ile/google/cloud
 - **Search Console** (Dizine ekleme, arama performansı ve site haritaları, `gdp-with-google-search-console`): Google’ın bir URL hakkında ne bildirdiğini ve hangi standart adresi seçtiğini görün. Mülkünüzün tıklamalarını, gösterimlerini ve arama sorgularını karşılaştırın. — https://mcp.methe.tech/gdp/ile/google/search-console
 - **Google Analytics** (GA4 raporları ve gerçek zamanlı veriler, `gdp-with-google-analytics`): Seçtiğiniz mülk ve dönem için GA4 raporlarını okuyun. Yayın veya ölçüm kontrolü sırasında son etkinliği gerçek zamanlı verilerle inceleyin. — https://mcp.methe.tech/gdp/ile/google/analytics
 - **PageSpeed Insights** (Lighthouse ve CrUX, `gdp-with-google-pagespeed-insights`): Herkese açık bir URL’yi Lighthouse ile ölçün ve mevcut gerçek kullanıcı verilerini CrUX üzerinden görün. Neyi düzelteceğinize karar vermeden önce veri kapsamını ve cihazı kontrol edin. — https://mcp.methe.tech/gdp/ile/google/pagespeed-insights

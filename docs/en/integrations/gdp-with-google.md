@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/google  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/google](../../tr/integrations/gdp-with-google.md)  
-> **MCP `doc_id`:** `gdp-with-google` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-google` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Connect Gemini and Antigravity to GDP, inspect Google Cloud VMs and explore workflows for Search Console, Google Analytics, Merchant Center and other Google products.
 
@@ -42,7 +42,7 @@ Use Gemini to trace complex cross-file interactions across a large codebase, loc
 
 ## Product and tool pages
 
-- **Google Cloud** (`gdp-with-google-cloud`): Inspect Compute Engine instances and project settings. Review the exact change to a VM before applying it through an approved GDP Node. — https://mcp.methe.tech/gdp/with/google/cloud
+- **Google Cloud** (`gdp-with-google-cloud`): Discover multi-project Google Cloud connections, inspect Billing, enabled APIs, ETag-guarded IAM, Compute Engine VMs, Cloud Run, Secret Manager metadata, OAuth brands and Apps Script, and rotate shared secrets on-device without exposing secret values to MCP. — https://mcp.methe.tech/gdp/with/google/cloud
 - **Search Console** (`gdp-with-google-search-console`): Find what Google reports about a URL, inspect the selected canonical, and compare clicks, impressions and search queries for your property. — https://mcp.methe.tech/gdp/with/google/search-console
 - **Google Analytics** (`gdp-with-google-analytics`): Read GA4 reports for a selected property and period, then use realtime data to check recent activity during a release or tracking review. — https://mcp.methe.tech/gdp/with/google/analytics
 - **PageSpeed Insights** (`gdp-with-google-pagespeed-insights`): Measure a public URL with Lighthouse and see available real-user data from CrUX. Check the scope and device before deciding what to fix. — https://mcp.methe.tech/gdp/with/google/pagespeed-insights

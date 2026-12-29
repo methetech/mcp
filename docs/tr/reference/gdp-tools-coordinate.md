@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/tr/gdp#tools  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp#tools](../../en/reference/gdp-tools-coordinate.md)  
-> **MCP `doc_id`:** `gdp-tools-coordinate` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-coordinate` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-30
 
 SÜREKLİLİK, KOORDİNASYON VE AJANLAR grubundaki 15 GDP aracı: discover_contexts, inspect_continuity, resume_context, checkpoint_context, complete_context, recall_context, inspect_workspace_coordination, manage_workspace_coordination, inspect_team_discussions, manage_team_discussions, inspect_workspace_chronicle, await_workspace_chronicle, prepare_planning_roles, assign_worker_scope, external_agent.
 
@@ -12,12 +12,12 @@ GDP Tool Atlas grubu **SÜREKLİLİK, KOORDİNASYON VE AJANLAR** kapsamındaki *
 
 ## discover_contexts
 
-Yetkili depo içinde kayıtlı çalışma bağlamlarını (görevler, kalıcı çalışma hatları ve son kontrol noktaları) arar veya listeler.
+Tek bir depoda, birden çok repo_ids listesinde veya tüm yetkili çalışma alanlarında (scope="all_authorized") kayıtlı çalışma bağlamlarını (görevler, çalışma hatları ve son kontrol noktaları) arar ya da listeler.
 
 - **Politika Sınırı:** Salt okunur süreklilik dizinidir; hiçbir görevi sürdürmez, değiştirmez veya çalıştırmaz.
-- **Girdiler:** İsteğe bağlı: query, repo_id, limit, cursor, include_terminal.
-- **Çıktılar:** Eşleşen lane_id, task_id, başlıklar, durum bayrakları ve son kontrol noktası bağlantıları.
-- **İş Akışı Rolü:** Farklı sohbet veya cihazlardaki önceki işi inspect_continuity ya da resume_context öncesi bulur.
+- **Girdiler:** İsteğe bağlı: query, repo_id, repo_ids, scope ("single_repo" | "all_authorized"), limit, cursor, include_terminal.
+- **Çıktılar:** Eşleşen lane_id, task_id, bağlı repo_ids listesi, başlıklar, durum bayrakları ve son kontrol noktası bağlantıları.
+- **İş Akışı Rolü:** Farklı sohbet veya cihazlardaki tek ya da çok depolu önceki işi inspect_continuity veya resume_context öncesi bulur.
 - **Kullanım rehberi:** Uzun bir konuşmaya yeni sohbette devam edin (`help-continue-conversation`)
 
 ## inspect_continuity
@@ -32,21 +32,21 @@ Seçili depodaki kalıcı Lane kaydını, aktif Segmenti, soy zincirini ve en so
 
 ## resume_context
 
-Kalıcı bir GDP çalışma hattını yeni bir yapay zeka sohbetinde kaldığı yerden sürdürür veya yeni bir hat başlatır.
+Kalıcı bir GDP çalışma hattını yeni bir yapay zeka sohbetinde kaldığı yerden sürdürür, add_repo_ids ile eşlikçi depolar bağlar veya çok depolu yeni bir hat başlatır.
 
 - **Politika Sınırı:** Yalnızca süreklilik üst verisi günceller; eski kimlik bilgileri, depo izinleri veya onay yetkileri asla devralınmaz.
-- **Girdiler:** İsteğe bağlı: lane_id, task_id, task_title, current_goal, next_action, acceptance_criteria, bootstrap_if_missing, role, repo_id.
-- **Çıktılar:** Aktif lane_id, segment_id, taşınan karar/kısıt özeti ve kesin sonraki adım.
+- **Girdiler:** İsteğe bağlı: lane_id, task_id, task_title, current_goal, next_action, acceptance_criteria, bootstrap_if_missing, role, repo_id, repo_ids, add_repo_ids.
+- **Çıktılar:** Aktif lane_id, segment_id, bağlı repo_ids listesi, taşınan karar/kısıt özeti ve kesin sonraki adım.
 - **İş Akışı Rolü:** Uzun mühendislik işlerini bağlam kaybetmeden yeni sohbet pencerelerine taşır.
 - **Kullanım rehberi:** Uzun bir konuşmaya yeni sohbette devam edin (`help-continue-conversation`)
 
 ## checkpoint_context
 
-Aktif çalışma hattında hedef, kararlar, elenen seçenekler, varsayımlar, plan ve sonraki adımı kalıcı kontrol noktası olarak kaydeder.
+Aktif çalışma hattında hedef, kararlar, elenen seçenekler, varsayımlar, plan, eşlikçi add_repo_ids depoları ve sonraki adımı kalıcı kontrol noktası olarak kaydeder.
 
 - **Politika Sınırı:** Yalnızca gözlemlenebilir görev durumunu kaydeder; gizli düşünce akışı tutmaz ve depo yetkisi vermez.
-- **Girdiler:** İsteğe bağlı: checkpoint_id, current_goal, current_plan, decisions, assumptions, important_references.
-- **Çıktılar:** Kaydedilen checkpoint_id, sürüm sırası ve kalıcı hat özeti.
+- **Girdiler:** İsteğe bağlı: checkpoint_id, current_goal, current_plan, decisions, assumptions, important_references, add_repo_ids, repo_id.
+- **Çıktılar:** Kaydedilen checkpoint_id, sürüm sırası, bağlı repo_ids listesi ve kalıcı hat özeti.
 - **İş Akışı Rolü:** Model, istemci veya sohbet değiştirmeden önce temiz devir kontrol noktası bırakır.
 - **Kullanım rehberi:** Uzun bir konuşmaya yeni sohbette devam edin (`help-continue-conversation`)
 

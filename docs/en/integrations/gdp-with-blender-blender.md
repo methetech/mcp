@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/blender/blender  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/blender/blender](../../tr/integrations/gdp-with-blender-blender.md)  
-> **MCP `doc_id`:** `gdp-with-blender-blender` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-blender-blender` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Open Blender on your connected GDP device, inspect scene state and capture the viewport. Review local script and asset export requests against the exact workspace and output path.
 

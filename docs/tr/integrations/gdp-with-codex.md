@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/openai/codex  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/openai/codex](../../en/integrations/gdp-with-codex.md)  
-> **MCP `doc_id`:** `gdp-with-codex` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-codex` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 OpenAI Codex oturumlarını GDP MCP araçları, external_agent koordinasyonu, Patch Doctor doğrulaması ve sağlayıcılar arası süreklilikle yerel depolarınızda yönetin.
 

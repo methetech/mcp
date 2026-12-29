@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/cloudflare  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/cloudflare](../../en/integrations/gdp-with-cloudflare.md)  
-> **MCP `doc_id`:** `gdp-with-cloudflare` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-cloudflare` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Cloudflare Pages, D1 ve Workers kaynaklarını GDP ile inceleyin. Değişiklikleri önizleyin, canlı ortam onaylarını yönetin ve sonucu doğrulayın.
 
@@ -43,7 +43,7 @@ Pages projesinin yapılandırmasını inceleyin. D1 veritabanı kimliğini de ve
 ## Ürün ve Araç Sayfaları
 
 - **Pages** (`gdp-with-cloudflare-pages`): Yayınları, proje ayarlarını ve kaynak bağlantılarını inceleyin. Yayın veya geri dönüş işlemini önizleyin. — https://mcp.methe.tech/gdp/ile/cloudflare/pages
-- **D1** (`gdp-with-cloudflare-d1`): Şemayı ve geçiş geçmişini inceleyin. SQL geçişini veya Time Travel noktasına geri yüklemeyi önizleyin. — https://mcp.methe.tech/gdp/ile/cloudflare/d1
+- **D1** (`gdp-with-cloudflare-d1`): Şemayı ve geçiş geçmişini inceleyin. Sıralı SQL geçişlerini, parametreli koşullu D1 yazımlarını veya Time Travel geri yüklemesini önizleyin. — https://mcp.methe.tech/gdp/ile/cloudflare/d1
 - **Workers** (`gdp-with-cloudflare-workers`): Workers, rotalar ve depolamayı inceleyin. Sürüm yüklemeyi veya etkinleştirmeyi önizleyin. — https://mcp.methe.tech/gdp/ile/cloudflare/workers
 
 > Me the Tech tarafından geliştirilen bağımsız entegrasyon. Cloudflare ile resmî bir ortaklığı yoktur.
@@ -70,7 +70,7 @@ Evet. GDP Node üzerindeki bağlantıları listeleyin ve doğru hesabın bağlan
 
 ### Yerel onay ne zaman gerekir?
 
-Canlı ortamı etkileyen ve yıkıcı değişiklikler için işlemin tam önizlemesi GDP cihazında onaylanır.
+Canlı ortam değişiklikleri GDP cihazındaki değişikliğe özel yerel SHA-256 onayına veya yapılandırdığınız Güvenli Bulut Otopilotu yetkisine uyar; yıkıcı işlemler ve apex/MX/NS DNS kayıtları her zaman açık insan onayı gerektirir.
 
 ### Önizleme Cloudflare’da değişiklik yapar mı?
 

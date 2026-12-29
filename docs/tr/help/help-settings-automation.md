@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/ayarlar-otomasyon-ve-izolasyon/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/settings-automation-and-isolation/](../../en/help/help-settings-automation.md)  
-> **MCP `doc_id`:** `help-settings-automation` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-automation` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-30
 
 Ayarlar -> Otomasyon altındaki tüm yerel politika anahtarları: yürütme profilleri, Windows Çekirdek PSEC modları, eşzamanlılık ve zaman aşımı sınırları ile Ollama çıkarım izinleri.
 
@@ -20,7 +20,7 @@ Ayarlar -> Otomasyon altındaki tüm yerel politika anahtarları: yürütme prof
 GDP, doğrulama komutlarını ve terminal kontrollerini yalnızca metin filtrelerine bırakmak yerine desteklenen her yerde işletim sistemi çekirdeği düzeyinde yalıtır:
 
 - **`automation.isolation_profile`** — *Yürütme İzolasyon Kafesi (OS Kernel Sandbox)* (varsayılan: `Auto (Windows Kernel PSEC)`). Seçenekler:
-  - `Auto (Windows Kernel PSEC)`: Mümkün olduğunda doğrulama iş yüklerini Windows 11 Çekirdek PSEC (AppContainer) içinde çalıştırır.
+  - `Auto (Windows Kernel PSEC)`: Mümkün olduğunda doğrulama iş yüklerini Windows 11 Çekirdek PSEC (AppContainer) içinde çalıştırır; kapsamlı sanal sürücü kökleri ve kısa AppContainer geçici dizini sayesinde üst dizin gezintisi açmadan yerel `workerd`, Miniflare, Wrangler ve `esbuild` SQLite testlerini çekirdek kafesi içinde destekler.
   - `Native Kernel PSEC (Fail-Closed)`: Windows Çekirdek PSEC kullanılamıyorsa yürütmeyi koşulsuz reddeder.
   - `Transactional (PSEC + Candidate)`: Dosya yazma işlemlerini aday bir çalışma alanında yalıtarak doğrulama sonrasında kontrollü biçimde terfi ettirir.
   - `Native Guarded (Job Object Only)`: Eski araç zincirleri ana sistem görünürlüğü gerektirdiğinde AppContainer yerine sınırlandırılmış Windows Job Object denetimi kullanır.
@@ -41,6 +41,10 @@ Ayrıntılı onay kutuları ve sayısal üst sınırlar, kontrolden çıkan sür
 - **`automation.command_budget_per_run`** — *Çalıştırma Başına En Fazla Doğrulama Komutu* (varsayılan: `10`, aralık `1`–`250`; Hold My Beer altında 5 kat artışla `50`).
 - **`automation.command_timeout_seconds`** — *Otomasyon Komut Zaman Aşımı (saniye)* (varsayılan: `120`, aralık `5`–`3600`; Hold My Beer altında 5 kat artışla `600`).
 - **`automation.process_limit`** — *Otomasyon Alt Süreç Sınırı* (varsayılan: `4`, aralık `1`–`64`; Hold My Beer altında 5 kat artışla `20`).
+- **`provider_broker.cloudflare_autopilot_mode`** — *Cloudflare Güvenli Otopilot Modu* (varsayılan: `Strict (Manual Review)`). Seçenekler: `Strict (Manual Review)`, `Safe Prod Auto (Reversible + Snapshots)` (geri alınabilir DNS, önbellek, zone, WAF, yönlendirme, Pages dağıtımı ve gizli olmayan ortam değişkeni işlemlerini değişiklik öncesi anlık görüntüyle yürütür) ve `Full Cloud HMB (Requires Lease + HMB)` (Hold My Beer ve etkin süreli yetki penceresi birlikte açıkken tüm geri alınabilir Cloudflare işlemlerini kapsar; gizli değişkenler, apex/MX/NS DNS ve yıkıcı silmeler her zaman elle onay gerektirir).
+- **`provider_broker.cloudflare_autopilot_lease_until`** — *Cloudflare Otopilot Süreli Yetki Penceresi* (varsayılan: `Inactive (0h)`). Seçenekler: `Devre Dışı`, `1 Saat`, `8 Saat`, `24 Saat (Önerilen)` veya `7 Gün (168 Saat)`; süre dolduğunda otomatik olarak `Strict` moduna döner.
+- **`provider_broker.preview_default_ttl_seconds`** — *Bulut Değişiklik Önizleme Geçerlilik Süresi (saniye)* (varsayılan: `86400` / 24 saat, aralık `300`–`604800`).
+- **`provider_broker.autopilot_max_changes_per_10m`** — *Bulut Otopilot Devre Kesicisi (10 dakikada en fazla işlem)* (varsayılan: `30`, aralık `1`–`200`).
 
 ## Yerel Yapay Zekâ ve Çıkarım Aracısını yönetin
 
@@ -55,4 +59,4 @@ Ayrıntılı onay kutuları ve sayısal üst sınırlar, kontrolden çıkan sür
 - **`local_inference.max_concurrency`** — *En Fazla Eşzamanlı GPU İşi* (varsayılan: `1`, aralık `1`–`4`). Ekran kartı belleğinin (VRAM) dolmasını önlemek için tekil çıkarım, toplu işler ve Ollama ajan oturumları arasında ortak eşzamanlılık sınırı uygular.
 - **`local_inference.max_keep_alive_seconds`** — *En Fazla Bellekte Tutma Tavanı (saniye)* (varsayılan: `300`, aralık `0`–`3600`). Uzak çağrıların modelin bellekte kalması için isteyebileceği en uzun `keep_alive` süresini sınırlar.
 
-> **Yüzey:** `desktop` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-26
+> **Yüzey:** `desktop` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-30

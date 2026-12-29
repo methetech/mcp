@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/cloudflare/pages  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/cloudflare/pages](../../en/integrations/gdp-with-cloudflare-pages.md)  
-> **MCP `doc_id`:** `gdp-with-cloudflare-pages` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-cloudflare-pages` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Etkin yayını bulun, önizleme ve canlı ortam bağlantılarını inceleyin. Yeniden yayınlama veya geri dönüş isteğini uygulamadan önce gözden geçirin.
 
@@ -68,7 +68,7 @@ Bağlantı durumunu kontrol edin ve hedef kaynağı inceleyin. Değişiklik gere
 
 ## Yerel Güvenlik ve Yetki Sınırları
 
-- Canlı ortamı etkileyen ve yıkıcı değişiklikler için işlemin tam önizlemesi GDP cihazında onaylanır.
+- Canlı ortam değişiklikleri GDP cihazındaki değişikliğe özel yerel SHA-256 onayına veya yapılandırdığınız Güvenli Bulut Otopilotu yetkisine uyar; yıkıcı işlemler ve apex/MX/NS DNS kayıtları her zaman açık insan onayı gerektirir.
 - Kullanılabilir işlemleri Cloudflare izinleri ve cihazdaki bağlantı politikası belirler.
 
 > Me the Tech tarafından geliştirilen bağımsız entegrasyon. Cloudflare ile resmî bir ortaklığı yoktur.

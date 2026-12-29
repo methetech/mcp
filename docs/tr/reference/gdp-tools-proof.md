@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/tr/gdp#tools  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp#tools](../../en/reference/gdp-tools-proof.md)  
-> **MCP `doc_id`:** `gdp-tools-proof` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-proof` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-30
 
 DOĞRULAMA, KANIT VE KURTARMA grubundaki 10 GDP aracı: build_proof_obligations, verify_operation, verify_claim, prove_patch, audit_evidence_gaps, evidence_diff, semantic_idempotency_check, inspect_uncertainty, build_recovery_plan, rehearse_failure.
 

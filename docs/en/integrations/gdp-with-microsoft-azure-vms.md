@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/microsoft/azure-vms  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/microsoft/azure-vms](../../tr/integrations/gdp-with-microsoft-azure-vms.md)  
-> **MCP `doc_id`:** `gdp-with-microsoft-azure-vms` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-microsoft-azure-vms` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Inspect registered Azure VMs in GDP. Review the operation plan, obtain human approval and verify the result on the selected target.
 

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp#tools  
 > **Turkish Version:** [https://mcp.methe.tech/tr/gdp#tools](../../tr/reference/gdp-tools-coordinate.md)  
-> **MCP `doc_id`:** `gdp-tools-coordinate` · **Collection:** `reference` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-coordinate` · **Collection:** `reference` · **Updated:** 2026-12-30
 
 15 GDP tools in CONTINUITY, COORDINATION & AGENTS: discover_contexts, inspect_continuity, resume_context, checkpoint_context, complete_context, recall_context, inspect_workspace_coordination, manage_workspace_coordination, inspect_team_discussions, manage_team_discussions, inspect_workspace_chronicle, await_workspace_chronicle, prepare_planning_roles, assign_worker_scope, external_agent.
 
@@ -12,12 +12,12 @@ Complete reference, policy boundaries, inputs, outputs, and workflow roles for a
 
 ## discover_contexts
 
-Searches or lists saved GDP work contexts (tasks, durable lanes, and latest checkpoints) inside the authorized repository.
+Searches or lists saved GDP work contexts (tasks, durable lanes, and latest checkpoints) across one repository, multiple repo_ids, or all authorized workspaces (scope="all_authorized").
 
 - **Policy Boundary:** Read-only continuity index; never resumes, edits, or executes any task.
-- **Inputs:** Optional: query, repo_id, limit, cursor, include_terminal.
-- **Outputs:** Matching lane_id, task_id, titles, status flags, and latest checkpoint pointers.
-- **Workflow Role:** Finds prior work across chats or machines before calling inspect_continuity or resume_context.
+- **Inputs:** Optional: query, repo_id, repo_ids, scope ("single_repo" | "all_authorized"), limit, cursor, include_terminal.
+- **Outputs:** Matching lane_id, task_id, linked repo_ids, titles, status flags, and latest checkpoint pointers.
+- **Workflow Role:** Finds prior single-repo or multi-repo work across chats or machines before calling inspect_continuity or resume_context.
 - **How-to guide:** Continue a long conversation in a new chat (`help-continue-conversation`)
 
 ## inspect_continuity
@@ -32,21 +32,21 @@ Reads the selected repository’s durable Lane, current Segment, ancestry chain,
 
 ## resume_context
 
-Resumes one durable GDP Lane across a new AI chat and returns bounded semantic hydration, or bootstraps a new lane.
+Resumes one durable GDP Lane across a new AI chat and returns bounded semantic hydration, links companion repositories via add_repo_ids, or bootstraps a new multi-repo lane.
 
 - **Policy Boundary:** Continuity metadata write only; lineage never inherits stale credentials, repository permissions, or approval authority.
-- **Inputs:** Optional: lane_id, task_id, task_title, current_goal, next_action, acceptance_criteria, bootstrap_if_missing, role, repo_id.
-- **Outputs:** Active lane_id, segment_id, hydrated decisions/constraints, and exact next action.
+- **Inputs:** Optional: lane_id, task_id, task_title, current_goal, next_action, acceptance_criteria, bootstrap_if_missing, role, repo_id, repo_ids, add_repo_ids.
+- **Outputs:** Active lane_id, segment_id, bound repo_ids, hydrated decisions/constraints, and exact next action.
 - **Workflow Role:** Continuously carries long engineering work into fresh chat windows without losing verified context.
 - **How-to guide:** Continue a long conversation in a new chat (`help-continue-conversation`)
 
 ## checkpoint_context
 
-Persists one bounded semantic snapshot (goal, decisions, rejected options, assumptions, plan, and next action) on an active Lane.
+Persists one bounded semantic snapshot (goal, decisions, rejected options, assumptions, plan, companion add_repo_ids, and next action) on an active Lane.
 
 - **Policy Boundary:** Stores observable task state only; never captures hidden chain-of-thought or grants repository/execution authority.
-- **Inputs:** Optional: checkpoint_id, current_goal, current_plan, decisions, assumptions, important_references.
-- **Outputs:** Saved checkpoint_id, sequence version, and durable lane summary.
+- **Inputs:** Optional: checkpoint_id, current_goal, current_plan, decisions, assumptions, important_references, add_repo_ids, repo_id.
+- **Outputs:** Saved checkpoint_id, sequence version, bound repo_ids, and durable lane summary.
 - **Workflow Role:** Saves clean handoff milestones before switching models, clients, or chat sessions.
 - **How-to guide:** Continue a long conversation in a new chat (`help-continue-conversation`)
 

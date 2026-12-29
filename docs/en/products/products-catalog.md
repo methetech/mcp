@@ -13,7 +13,7 @@ Me the Tech builds durable, local-first software products and open technical eco
 ## Product Portfolio
 
 1. **Git Diff Patcher (GDP)** (`product-git-diff-patcher`) — Live cross-platform AI operations control plane (Windows, macOS, Linux, GDP Web) connecting AI clients to local repositories, Patch Doctor, sandboxed terminals, zero-plugin local apps (Blender), local LLMs, and bounded cloud connections. [mcp.methe.tech/gdp](https://mcp.methe.tech/gdp)
-2. **Me the Tech Feed (v1.0.0)** (`product-feed`) — Released open MIT catalogue of 142 reusable agent artifacts; structural and contract checks are not live model performance guarantees. [feed.methe.tech](https://feed.methe.tech/)
+2. **Me the Tech Feed (v1.0.0)** (`product-feed`) — Released open MIT catalogue of 146 reusable agent artifacts; structural and contract checks are not live model performance guarantees. [feed.methe.tech](https://feed.methe.tech/)
 3. **Ekobol** (`product-ekobol`) — R&D multi-marketplace commerce infrastructure designed for inventory reconciliation, catalog & pricing, unified order flow, and net margin analysis. [methe.tech/products/ekobol](https://methe.tech/products/ekobol/)
 4. **Academic Article & Media Analysis Platform** (`product-academic-article-and-media-analysis-platform`) — R&D design for private evidence analysis; public pilot applications are not approved access. [Platform](https://methe.tech/products/academic-article-and-media-analysis-platform/)
 

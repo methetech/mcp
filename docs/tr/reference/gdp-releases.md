@@ -2,13 +2,84 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/surum-notlari  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/releases](../../en/reference/gdp-releases.md)  
-> **MCP `doc_id`:** `gdp-releases` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-releases` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-30
 
-GDP v1.0.9.0 dahil tüm yayınlanmış 9 sürümün yeni özellik, iyileştirme, hata düzeltme ve güvenlik notları.
+GDP v1.0.13.0 dahil tüm yayınlanmış 13 sürümün yeni özellik, iyileştirme, hata düzeltme ve güvenlik notları.
 
 ---
 
-Git Diff Patcher (GDP) resmi sürüm geçmişi (9 yayınlanmış sürüm). Güncel sürüm: **v1.0.9.0**.
+Git Diff Patcher (GDP) resmi sürüm geçmişi (13 yayınlanmış sürüm). Güncel sürüm: **v1.0.13.0**.
+
+## v1.0.13 (Build 1.0.13.0 · 2026-12-29 · 21.3 MB)
+
+*Windows için GDP Core — 1.0.13.0 (macOS ve Linux 1.0.13.0 eşzamanlı sürümü)*
+
+### Yeni
+
+- Güvenli Bulut Otopilotu ve Birleşik Ayarlar: Cloudflare Güvenli Üretim Otopilotu, süreli yetki pencereleri (timed lease), varsayılan 24 saatlik (7 güne kadar) önizleme geçerlilik süresi (preview_ttl_seconds) ve devre kesici sınırları artık GDPShell Ayarlar, GDP Web ve gdp cloud autopilot CLI üzerinden yapılandırılabilir.
+- Kalıcı Cloudflare API Token ve Toplu Onay Ekranı: gdp cloud token-connect ile yerel DPAPI mühürlü kapsamlı Cloudflare token kaydı, 30 dakikalık OAuth oturumu ve bekleyen Cloudflare ile Google Cloud önizlemelerini tek yerel 127.0.0.1 inceleme ekranında bir arada onaylama desteği.
+- Koşullu Atomik D1 SQL Değişiklikleri: Veritabanı saati korumaları, çoklu tablo EXISTS kontrolleri, uygulama anı önkoşul/sonkoşul doğrulaması ve otomatik Time Travel yer imleriyle parametreli tek ifadeli D1 INSERT/UPDATE/DELETE işlemleri.
+- Google Cloud Console ve Cihaz Üstü Sır Eşitleme: Çoklu GCP projesi keşfi ve kaydı, Faturalandırma, etkin API servisleri, ETag korumalı IAM bağları, Cloud Run, Secret Manager üst verisi (yalnızca adlar), OAuth markaları, Apps Script incelemesi ve gizli değerleri MCP’ye taşımadan cihaz üstü CSPRNG ile sağlayıcılar arası (GCP Secret Manager, Cloudflare Pages, Apps Script) sır rotasyonu.
+
+### Düzeltildi
+
+- Çekirdek PSEC İçinde Yerel workerd/Miniflare/esbuild Testleri: Kapsamlı sanal kökler ve kısa AppContainer geçici dizini sayesinde PSEC yalıtımı gevşetilmeden yerel workerd D1 test paketleri çalışır.
+- Temiz Quit GDP ve Daha Küçük Paket: Kapanış öncesi outbox kuyruğu boşaltılarak takılmasız çıkış sağlandı ve kullanılmayan çalışma zamanı modülleri budanarak MSIX boyutu 21.31 MB düzeyine indirildi.
+
+### Güvenlik
+
+- Fail-closed Çekirdek PSEC yalıtımı, sıfır sır sızıntısı, DPAPI/Keychain/Secret Service koruması ve sıfır geliştirici sızıntılı paketleme korundu.
+
+## v1.0.12 (Build 1.0.12.0 · 2026-12-29 · 21.1 MB)
+
+*Windows için GDP Core — 1.0.12.0*
+
+### Yeni
+
+- ~%70 Daha Hızlı Başlangıç ve Düşük Boşta Yük: Kademeli yüklenen (lazy-loaded) yetenek yürütücüleri ve sıfır içe aktarmalı yetenek manifesti sayesinde soğuk başlangıç gecikmesi ~%70 düşürüldü; boşta kullanılmayan bulut modülleri belleğe yüklenmez.
+- Daha Düşük Bulut ve Yerel IPC Maliyeti: Çalışma alanı yeniden bildirim aralığı (180 sn → 600 sn) ve uzun yoklama penceresi (35 sn → 40 sn) genişletildi; arka plan kabuk yoklaması ve boşta terminal yenilemeleri kısılarak Windows, macOS ve Linux’ta arka plan uyanmaları azaltıldı.
+- Üç Platformda Sıfır Şişkinlikli Paketleme: Windows MSIX’ten kullanılmayan standart kütüphane eklentileri çıkarıldı, macOS/Linux paketlerinden yalnızca Windows modülleri temizlendi ve Linux SecretStorage + cryptography bağımlılığı saf jeepney + OpenSSL 3 ctypes ile değiştirildi.
+
+### Düzeltildi
+
+- Güvenilir Quit GDP ve Hızlı Dosya Okumaları: Yerel kapanış sırası sertleştirilerek Quit GDP takılmaları giderildi; sınırlı çoklu dosya okuma ve depo arama performansı hızlandırıldı.
+
+### Güvenlik
+
+- Fail-closed işletim sistemi çekirdek yalıtımı (Windows PSEC, macOS Seatbelt, Linux bubblewrap), MSIX paket kimliği ve DPAPI / macOS Keychain / FreeDesktop Secret Service (RFC 2409 DH + HKDF-SHA256 + OpenSSL 3 AES-128-CBC) sır koruması korundu.
+
+## v1.0.11 (Build 1.0.11.0 · 2026-12-27 · 21.2 MB)
+
+*Windows için GDP Core — 1.0.11.0*
+
+### Yeni
+
+- Birleşik Tek Çalışma Zamanı Paketi (~%70 Küçülme): GDP Core, denetim ve Node çalışma zamanları yerleşik OpenSSL 3 destekli tek paylaşımlı çalışma zamanında birleştirildi; kurulu disk alanı ~180 MB’tan ~55 MB’a, Store indirme boyutu ~68 MB’tan ~21 MB’a düştü ve süreçler arası ortak RAM sayfası paylaşımı sağlandı.
+- Dış Ajan Çalışma Zamanı V2 (Codex ve Antigravity): Çoklu profil disk dizinleyici ve gerçek zaman damgasına göre sıralı salt okunur zaman çizelgesi gözlemcisi; mesaj göndermeden oturum başlıklarını, ileti sayılarını, düşünce özetlerini ve maskelenmiş araç/komut geçmişini sunar.
+
+### Düzeltildi
+
+- Windows 11 ve Chrome 159+ Yerel Sayfa Yakalama: Python 3.12+ geçici dizin ACL kısıtları ve Chrome başlatıcı zamanlama yarışları giderilerek yerel önizleme PNG yakalamaları güvenilir hale getirildi.
+- Daha Açık Yerel Önizleme Tanıları: Ulaşılamayan önizleme portları ve 2xx dışı yanıtlar artık genel iç hata yerine açık önkoşul mesajı döndürür.
+
+### Güvenlik
+
+- Fail-closed çekirdek yalıtımı (Windows PSEC, macOS Seatbelt, Linux bubblewrap), MSIX paket kimliği, DPAPI/Keychain sır koruması ve sıfır geliştirici sızıntılı Store paketlemesi korundu.
+
+## v1.0.10 (Build 1.0.10.0 · 2026-12-27 · 68.3 MB)
+
+*Windows için GDP Core — 1.0.10.0*
+
+### Yeni
+
+- Birinci Sınıf Unity ve Blender Yerel Uygulama Köprüsü: İstenmeyen Unity yükseltmelerini önleyen kesin proje sürümü eşleştirme, Unity C# Domain Reload port kurtarma, çökme güvenli .cs/.meta temizliği ve Blender/Unity dışa aktarım kaynak manifestleri.
+- Birleşik Cloudflare Platform v2: Artımlı OAuth kapsamları; üretim SHA-256 onayları ve tetikleyici duyarlı atomik D1 migrasyonlarıyla kontrollü D1, Pages, Workers, R2, KV, DNS, WAF, Önbellek ve Turnstile işlemleri.
+- C# Yama Koruması: Yama uygulama sırasında çevrimdışı C# sözdizimi doğrulaması, bozulma/çakışma tespiti ve dosya bazlı SHA-256 kanıt kaydı.
+
+### Düzeltildi
+
+- Windows PSEC Sanal Kök: Kapsamlı geçici sürücü kökleri, üst dizin gezintisi açmadan çekirdek AppContainer içinde Wrangler/esbuild derlemelerine olanak tanır.
+- GitHub Uzak Depo Kurulumu, D1 Atomik Migrasyonlar (PRAGMA temizliği ve sıfır tekrarlı alındı uzlaştırması) ve Masaüstü Tema Yalıtımı düzeltildi.
 
 ## v1.0.9 (Build 1.0.9.0 · 2026-12-25 · 67.3 MB)
 

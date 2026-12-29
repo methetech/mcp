@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/google/business-profile  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/google/business-profile](../../en/integrations/gdp-with-google-business-profile.md)  
-> **MCP `doc_id`:** `gdp-with-google-business-profile` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-google-business-profile` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Doğru Google İşletme Profili konumunu seçin, yorumları ve yerel performansı inceleyin. Yorum yanıtlarını veya çalışma saatlerini güncellemeden önce gözden geçirin.
 

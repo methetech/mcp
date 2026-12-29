@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/google/antigravity  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/google/antigravity](../../tr/integrations/gdp-with-antigravity.md)  
-> **MCP `doc_id`:** `gdp-with-antigravity` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-antigravity` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Install the GDP Antigravity plugin from GitHub. Connect via OAuth and use shared task continuity, Agora coordination, multi-node routing and verifiable Git publication.
 

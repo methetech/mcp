@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/google/pagespeed-insights  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/google/pagespeed-insights](../../tr/integrations/gdp-with-google-pagespeed-insights.md)  
-> **MCP `doc_id`:** `gdp-with-google-pagespeed-insights` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-google-pagespeed-insights` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Measure a public URL with Lighthouse and see available real-user data from CrUX. Check the scope and device before deciding what to fix.
 

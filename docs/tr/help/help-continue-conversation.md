@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/uzun-konusmaya-yeni-sohbette-devam-etme/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/continue-a-long-conversation/](../../en/help/help-continue-conversation.md)  
-> **MCP `doc_id`:** `help-continue-conversation` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
+> **MCP `doc_id`:** `help-continue-conversation` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-30
 
 Devir notu yeni sohbetin kaldığınız yerden başlamasına yardımcı olur. Hâlâ geçerli olan bilgileri güncel depodan ve sonuçlardan kontrol edin.
 
@@ -24,7 +24,7 @@ Araç şemasında ayrı bir changed_paths alanı yoktur. Dosya yolları devir i�
 
 Uyumlu MCP istemcinizde yeni bir sohbet başlatın ve GDP’ye yetkili hesabınız ve çalışma alanınızla bağlanın. Örneğin "Bu depodaki kayıtlı GDP dokümantasyon görevimi bul ve son checkpoint’inden devam et" diyerek görevinizi bulmasını isteyin.
 
-Varsa `discover_contexts` aracıyla kayıtlı işler aranabilir. `inspect_continuity` ile doğru Task, Lane ve checkpoint doğrulanır; ardından `resume_context` kaydedilmiş bağlamı getirebilir. Desteklenen ve kimliği doğrulanmış yeni sağlayıcı sohbeti aynı Lane’in yeni bir Segment’i olabilir.
+Varsa `discover_contexts` aracıyla tek bir depoda (`repo_id`), belirli bir depo kümesinde (`repo_ids`) veya tüm yetkili çalışma alanlarında (`scope="all_authorized"`) kayıtlı işler aranabilir. Başlık benzerliği yerine kesin kimlikle `inspect_continuity` üzerinden doğru Task, Lane ve checkpoint doğrulanır; ardından `resume_context` kaydedilmiş bağlamı getirebilir (ve birden çok depoya yayılan işlerde `add_repo_ids` ile onaylı eşlikçi depoları bağlayabilir). Desteklenen ve kimliği doğrulanmış yeni sağlayıcı sohbeti aynı Lane’in yeni bir Segment’i olabilir.
 
 Getirilen hedefi, kısıtları, kanıtları ve sonraki adımı niyetinizle karşılaştırın. Devam etmeden önce cihazı, depoyu, dalı, güncel değişiklikleri ve sonucu beklenen işlemlerin kayıtlarını yeniden kontrol edin.
 
@@ -40,4 +40,4 @@ Kayıtlı görevi ancak istenen sonucun doğrulanmasından sonra tamamlandı ola
 
 `complete_context` aracını yalnızca istenen sonuç doğrulandıktan sonra, kesin Lane ve Task kimliği ile mevcut, eşleşen checkpoint kimliği kullanarak çağırın. Kaydedilmiş durumun değişmesi yürütme veya tamamlanma kanıtı değildir.
 
-> **Yüzey:** `cross-surface` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-28
+> **Yüzey:** `cross-surface` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-30

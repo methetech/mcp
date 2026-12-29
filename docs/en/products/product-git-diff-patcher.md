@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp  
 > **Turkish Version:** [https://mcp.methe.tech/tr/gdp](../../tr/products/product-git-diff-patcher.md)  
-> **MCP `doc_id`:** `product-git-diff-patcher` · **Collection:** `products` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `product-git-diff-patcher` · **Collection:** `products` · **Updated:** 2026-12-30
 
 Connects supported AI clients to repositories, tools, terminals, and workflows on your own machine.
 
@@ -17,7 +17,7 @@ GDP gives supported AI clients a controlled way to work with repositories, tools
 ## Key Highlights
 
 - Local work in GDP Desktop
-- 106 tools in the GDP product catalog
+- 108 tools in the GDP product catalog
 - Patch Doctor & Verification
 
 ## Execution & Trust Boundary Layers

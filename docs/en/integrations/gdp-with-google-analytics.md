@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/google/analytics  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/google/analytics](../../tr/integrations/gdp-with-google-analytics.md)  
-> **MCP `doc_id`:** `gdp-with-google-analytics` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-google-analytics` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Read GA4 reports for a selected property and period, then use realtime data to check recent activity during a release or tracking review.
 

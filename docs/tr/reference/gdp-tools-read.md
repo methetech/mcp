@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/tr/gdp#tools  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp#tools](../../en/reference/gdp-tools-read.md)  
-> **MCP `doc_id`:** `gdp-tools-read` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-read` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-30
 
 DEPO OKUMA VE TOPLU PLAN grubundaki 14 GDP aracı: list_repos, repo_summary, inspect_task_context, suggest_file_pack, list_files, read_file, read_files, read_folder, read_context, search_repo, git_status, git_diff, scout_read_batch, execute_plan.
 
@@ -32,11 +32,11 @@ Seçili kod deposunun aktif dalını, HEAD commit özetini ve çalışma ağacı
 
 ## inspect_task_context
 
-Belirli bir yazılım görevi için depo üst verisi, akıllı dosya paketi içerikleri, kontrol özetleri ve kuyruk durumunu tek seferde toplar.
+Belirli bir yazılım görevi için Git durumunu, akıllı dosya paketi içeriklerini, kontrol/kuyruk özetlerini, runtime_policy politikasını ve sıfır yazmalı continuity_pulse ile coordination_pulse özetlerini tek seferde toplar.
 
 - **Politika Sınırı:** Yetkili depo içinde en fazla 12 dosyayla sınırlı salt okunur özet alır; komut çalıştırmaz veya dosya yazmaz.
 - **Girdiler:** Zorunlu: task_text. İsteğe bağlı: paths, max_paths (1-12), include_files, include_checks, include_queues, repo_id.
-- **Çıktılar:** Depo durumu, SHA-256 parmak izli dosya içerikleri, son kontrol özetleri ve gelen kuyruk sayıları.
+- **Çıktılar:** Depo durumu, SHA-256 parmak izli dosya içerikleri, son kontrol özetleri, kuyruk sayıları, runtime_policy, continuity_pulse ve coordination_pulse.
 - **İş Akışı Rolü:** Yapay zeka istemcisini tek turda canlı kod, dosya parmak izi ve kontrol durumuna oturtan ana giriş aracı.
 - **Kullanım rehberi:** Depo bağlamı toplayın ve salt okunur gruplar çalıştırın (`help-repository-context-batches`)
 
@@ -142,10 +142,10 @@ Seçili depodaki staged veya unstaged değişikliklerin birleşik Git diff çık
 
 ## execute_plan
 
-Bağımsız sunulan 1 ila 8 salt okunur GDP aracını sınırlı bir grupta yürütür. Hesap Modu aynı depo içinde veri bağlama ve birleştirmeyi destekleyebilir; Gateway anlık görüntü modu bunlar olmadan bağımsız okumaları destekler.
+Bağımsız sunulan 1 ila 8 salt okunur GDP aracını (46 desteklenen işlem) alan daraltma (project, project_items), toplulaştırma ve Hesap Modunda aynı depo içi read_only_dataflow_v1 bağlama/birleştirme yetenekleriyle tek grupta yürütür.
 
 - **Politika Sınırı:** Yalnızca kapalı salt okunur araç listesini kabul eder; yazma, terminal veya gizli işlemleri kesin olarak reddeder.
-- **Girdiler:** Zorunlu: calls (1-8 tipli okuma adımı). İsteğe bağlı: promote_steps, join, mode, max_promoted_bytes, catalog_sha256, goal.
-- **Çıktılar:** Adım bazlı filtrelenmiş çıktılar, all_ok ve tamlık bayraklarını içeren tekil kanıt nesnesi.
+- **Girdiler:** Zorunlu: calls (kardeş project/project_items/bind alanlı 1-8 tipli okuma adımı). İsteğe bağlı: promote_steps, join, mode, max_promoted_bytes, catalog_sha256, goal.
+- **Çıktılar:** Adım bazlı daraltılmış çıktılar, all_ok, requested_output_complete ve kısmi kaynak bayraklarını içeren tekil kanıt nesnesi.
 - **İş Akışı Rolü:** 8 ayrı yapay zeka turu gerektiren kod keşfini tek bir hızlı ve deterministik tura indirir.
 - **Kullanım rehberi:** Depo bağlamı toplayın ve salt okunur gruplar çalıştırın (`help-repository-context-batches`)

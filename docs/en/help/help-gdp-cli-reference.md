@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/gdp-cli-command-reference/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-cli-komut-referansi/](../../tr/help/help-gdp-cli-reference.md)  
-> **MCP `doc_id`:** `help-gdp-cli-reference` · **Collection:** `help` · **Updated:** 2026-12-28
+> **MCP `doc_id`:** `help-gdp-cli-reference` · **Collection:** `help` · **Updated:** 2026-12-30
 
 Every supported gdp subcommand, global flag (--json, --quiet, --no-color), and local zero-TCP IPC transport boundary across Windows, macOS, and Linux.
 
@@ -86,7 +86,10 @@ gdp mcp | mcp tokens [--rotate local|gateway]
 gdp cloud pending [--all]
 gdp cloud review [--no-browser]
 gdp cloud approve <request_id> --sha256 <hash>
+gdp cloud approve --all-pending [--include-destructive]
 gdp cloud reject <request_id>
+gdp cloud token-connect [--no-browser]
+gdp cloud autopilot status | set <strict|safe_prod_auto|full_cloud_hmb> | lease [--hours 24] | revoke
 gdp cloud d1-list
 gdp cloud d1-grant <connection_id> <database_id>
 gdp open web | open docs | open settings | open <path> [--line <n>]
@@ -113,4 +116,4 @@ gdp completion powershell | bash | zsh
 - Linux uses `$XDG_RUNTIME_DIR/gdp/core.sock` (fallback `~/.local/state/gdp/core.sock`) backed by the `gdp-node.service` user unit.
 - Generate shell completions with `gdp completion bash` or `gdp completion zsh`.
 
-> **Surface:** `cross-surface` · **Category:** `reference` · **Source Reviewed:** 2026-12-28
+> **Surface:** `cross-surface` · **Category:** `reference` · **Source Reviewed:** 2026-12-30

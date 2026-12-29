@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/blender  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/blender](../../en/integrations/gdp-with-blender.md)  
-> **MCP `doc_id`:** `gdp-with-blender` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-blender` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Yerel sahneyi inceleyin, görüntü alanını kaydedin ve çalışma alanındaki varlık çıktılarını doğrulayın.
 

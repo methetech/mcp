@@ -2,15 +2,15 @@
 
 > **Canlı Kanonik Sayfa:** https://feed.methe.tech/  
 > **İngilizce Sürüm:** [https://feed.methe.tech/](../../en/products/product-feed.md)  
-> **MCP `doc_id`:** `product-feed` · **Koleksiyon:** `products` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `product-feed` · **Koleksiyon:** `products` · **Güncelleme:** 2026-12-30
 
-142 taşınabilir MIT lisanslı yapay zekâ ajan Becerisi, İstemi, Kuralı, Ajanı, İş Akışı, Politikası, Profili, Bağlantısı, Paketi ve Uygunluk Değerlendirmesinden oluşan açık kaynak katalog.
+146 taşınabilir MIT lisanslı yapay zekâ ajan Becerisi, İstemi, Kuralı, Ajanı, İş Akışı, Politikası, Profili, Bağlantısı, Paketi ve Uygunluk Değerlendirmesinden oluşan açık kaynak katalog.
 
 ---
 
-**Açık Kaynak MIT Ajan Artefakt Kataloğu** (Canlı · v1.0.0 · 142 Yayınlanmış Artefakt)
+**Açık Kaynak MIT Ajan Artefakt Kataloğu** (Canlı · v1.0.0 · 146 Yayınlanmış Artefakt)
 
-Me the Tech Feed (`https://feed.methe.tech`); Beceriler (Skills), İstemler (Prompts), Kurallar (Rules), Ajanlar (Agents), İş Akışları (Workflows), Politikalar (Policies), Profiller (Profiles), Bağlantılar (Connections), Paketler (Packs) ve eşlik eden Uygunluk Değerlendirmelerini (Conformance Evals — 554 sentetik test vakası) kapsayan **142 taşınabilir MIT lisanslı yapay zekâ ajan artefaktının** açık kataloğudur.
+Me the Tech Feed (`https://feed.methe.tech`); Beceriler (Skills), İstemler (Prompts), Kurallar (Rules), Ajanlar (Agents), İş Akışları (Workflows), Politikalar (Policies), Profiller (Profiles), Bağlantılar (Connections), Paketler (Packs) ve eşlik eden Uygunluk Değerlendirmelerini (Conformance Evals — 566 sentetik test vakası) kapsayan **146 taşınabilir MIT lisanslı yapay zekâ ajan artefaktının** açık kataloğudur.
 
 ## Feed Neler İçerir?
 
@@ -18,20 +18,20 @@ Feed v1.0.0 içindeki her artefakt MIT lisansı altında sıfırdan kaleme alın
 
 | Artefakt Ailesi | Adet | MCP Katalog Filtresi |
 | --- | ---: | --- |
-| `skill` | 16 | `inspect_methetech({ topic: "catalog", collection: "feed", category: "skill" })` |
+| `skill` | 17 | `inspect_methetech({ topic: "catalog", collection: "feed", category: "skill" })` |
 | `prompt` | 11 | `inspect_methetech({ topic: "catalog", collection: "feed", category: "prompt" })` |
-| `rule` | 18 | `inspect_methetech({ topic: "catalog", collection: "feed", category: "rule" })` |
+| `rule` | 19 | `inspect_methetech({ topic: "catalog", collection: "feed", category: "rule" })` |
 | `agent` | 5 | `inspect_methetech({ topic: "catalog", collection: "feed", category: "agent" })` |
 | `workflow` | 7 | `inspect_methetech({ topic: "catalog", collection: "feed", category: "workflow" })` |
 | `policy` | 6 | `inspect_methetech({ topic: "catalog", collection: "feed", category: "policy" })` |
 | `profile` | 2 | `inspect_methetech({ topic: "catalog", collection: "feed", category: "profile" })` |
 | `connection` | 1 | `inspect_methetech({ topic: "catalog", collection: "feed", category: "connection" })` |
 | `pack` | 5 | `inspect_methetech({ topic: "catalog", collection: "feed", category: "pack" })` |
-| `eval` | 71 | `inspect_methetech({ topic: "catalog", collection: "feed", category: "eval" })` |
+| `eval` | 73 | `inspect_methetech({ topic: "catalog", collection: "feed", category: "eval" })` |
 
 ## Feed Artefaktlarını Doğrudan Bu MCP Sunucusundan Sorgulama
 
-Yayınlanmış tüm 142 Feed v1.0.0 artefaktı `https://mcp.methe.tech` altında `collection: "feed"` içinde doğrudan indekslenmiştir (Feed kaynak metinleri kanonik İngilizce MIT artefaktlarıdır):
+Yayınlanmış tüm 146 Feed v1.0.0 artefaktı `https://mcp.methe.tech` altında `collection: "feed"` içinde doğrudan indekslenmiştir (Feed kaynak metinleri kanonik İngilizce MIT artefaktlarıdır):
 
 - Aileye göre listeleme: `inspect_methetech({ topic: "catalog", collection: "feed", category: "skill" })`
 - Tek çağrıda arama + okuma: `search_docs({ query: "evidence first repo", collection: "feed", include_top_docs: 2 })`

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/kamusal-yazilari-ve-yayinlari-okuma/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/read-public-articles-and-releases/](../../en/help/help-mtt-public-articles-and-sources.md)  
-> **MCP `doc_id`:** `help-mtt-public-articles-and-sources` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
+> **MCP `doc_id`:** `help-mtt-public-articles-and-sources` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-30
 
 Teknik yazıları güncel talimatlardan ayırın; lisans ve uç nokta sınırlarını kontrol edin.
 
@@ -18,6 +18,6 @@ Teknik yazıları güncel talimatlardan ayırın; lisans ve uç nokta sınırlar
 
 ## MCP yüzeyini seçin
 
-https://mcp.methe.tech/ adresindeki kamusal salt okunur bilgi sunucusu yayımlanmış bilgi sağlar; depo veya cihaz yürütme yetkisi yoktur. GDP OAuth yürütme MCP adresi https://mcp.methe.tech/gdp/mcp olup yetkili bağlantı ve uygun çalışma zamanı politikası gerektirir. Yerel kontrol canlı yayın değildir.
+https://mcp.methe.tech/ adresindeki kamusal kimliksiz Streamable HTTP bilgi sunucusu her MCP istemcisine açıktır (`inspect_methetech`, `search_docs`, `read_docs`); ayrıca `methe.tech`, `mcp.methe.tech`, `feed.methe.tech`, `gdp.methe.tech` ve `circle.methe.tech` genelinde `Accept: text/markdown` içerik müzakeresi, `/.well-known/search?q={query}` ve `/.well-known/ai-catalog.json` keşif uç noktaları canlıdır. Kamusal bilgi yüzeyi yalnızca yayımlanmış dokümantasyon sunar; depo veya cihaz yürütme yetkisi yoktur. GDP OAuth 2.1 yürütme MCP adresi https://mcp.methe.tech/gdp/mcp olup yetkili bağlantı ve uygun yerel çalışma zamanı politikası gerektirir. Yerel kontrol canlı yayın değildir.
 
-> **Yüzey:** `website` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-28
+> **Yüzey:** `website` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-30

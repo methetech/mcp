@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/blender/blender  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/blender/blender](../../en/integrations/gdp-with-blender-blender.md)  
-> **MCP `doc_id`:** `gdp-with-blender-blender` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-blender-blender` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Bağlı GDP cihazında Blender’ı açın, sahneyi inceleyin ve görüntü alanını kaydedin. Yerel betik ve dışa aktarma isteklerini tam çalışma alanı ve çıktı yolu üzerinden gözden geçirin.
 

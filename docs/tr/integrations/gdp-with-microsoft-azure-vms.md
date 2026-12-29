@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/microsoft/azure-vms  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/microsoft/azure-vms](../../en/integrations/gdp-with-microsoft-azure-vms.md)  
-> **MCP `doc_id`:** `gdp-with-microsoft-azure-vms` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-microsoft-azure-vms` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Kayıtlı Azure VM’lerini GDP’de inceleyin. İşlem planını gözden geçirin, kullanıcı onayı alın ve seçilen hedefteki sonucu doğrulayın.
 

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/tr  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/](../../en/products/gateway-mcp.md)  
-> **MCP `doc_id`:** `gateway-mcp` · **Koleksiyon:** `products` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gateway-mcp` · **Koleksiyon:** `products` · **Güncelleme:** 2026-12-30
 
 Me the Tech MCP Gateway, desteklenen yapay zeka istemcilerini yetkili GDP yüzeylerine bağlar. Yerel makinedeki işi GDP Desktop yürütür.
 
@@ -30,7 +30,7 @@ Kamusal MCP sıralanmış kaynakları getirir; dil modeli çalıştırmaz veya t
 - GDP Fiyatlandırma ve Planlar: [mcp.methe.tech/gdp/fiyatlandirma](https://mcp.methe.tech/gdp/fiyatlandirma)
 - GDP ekosistem entegrasyon rehberleri: [mcp.methe.tech/gdp/ile](https://mcp.methe.tech/gdp/ile)
 - GDP Web Çalışma Alanı: [gdp.methe.tech](https://gdp.methe.tech/)
-- Me the Tech Feed (142 MIT Ajan Artefaktı): [feed.methe.tech](https://feed.methe.tech/) · [github.com/methetech/feed](https://github.com/methetech/feed)
+- Me the Tech Feed (146 MIT Ajan Artefaktı): [feed.methe.tech](https://feed.methe.tech/) · [github.com/methetech/feed](https://github.com/methetech/feed)
 - Açık Bilgi Deposu: [github.com/methetech/mcp](https://github.com/methetech/mcp)
 
 ## Sıkça Sorulan Sorular

@@ -2,13 +2,13 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/cloudflare/d1  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/cloudflare/d1](../../en/integrations/gdp-with-cloudflare-d1.md)  
-> **MCP `doc_id`:** `gdp-with-cloudflare-d1` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-cloudflare-d1` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
-D1 şemasını ve geçiş kayıtlarını inceleyin, deponuzdaki SQL geçişlerini önizleyin ve seçtiğiniz veritabanı için Time Travel geri yüklemesini gözden geçirin.
+D1 şemasını ve geçiş kayıtlarını inceleyin, deponuzdaki sıralı SQL geçişlerini veya korumalı koşullu D1 yazımlarını (veritabanı saati, çoklu tablo EXISTS ve CAS önkoşulları) önizleyin ve Time Travel geri yüklemesini gözden geçirin.
 
 ---
 
-**Şema, geçiş ve geri yükleme** — D1 şemasını ve geçiş kayıtlarını inceleyin, deponuzdaki SQL geçişlerini önizleyin ve seçtiğiniz veritabanı için Time Travel geri yüklemesini gözden geçirin.
+**Şema, geçiş, koşullu SQL ve geri yükleme** — D1 şemasını ve geçiş kayıtlarını inceleyin, deponuzdaki sıralı SQL geçişlerini veya korumalı koşullu D1 yazımlarını (veritabanı saati, çoklu tablo EXISTS ve CAS önkoşulları) önizleyin ve Time Travel geri yüklemesini gözden geçirin.
 
 ## Teknik Bağlantı Özeti
 
@@ -68,7 +68,7 @@ Bağlantı durumunu kontrol edin ve hedef kaynağı inceleyin. Değişiklik gere
 
 ## Yerel Güvenlik ve Yetki Sınırları
 
-- Canlı ortamı etkileyen ve yıkıcı değişiklikler için işlemin tam önizlemesi GDP cihazında onaylanır.
+- Canlı ortam değişiklikleri GDP cihazındaki değişikliğe özel yerel SHA-256 onayına veya yapılandırdığınız Güvenli Bulut Otopilotu yetkisine uyar; yıkıcı işlemler ve apex/MX/NS DNS kayıtları her zaman açık insan onayı gerektirir.
 - Kullanılabilir işlemleri Cloudflare izinleri ve cihazdaki bağlantı politikası belirler.
 
 > Me the Tech tarafından geliştirilen bağımsız entegrasyon. Cloudflare ile resmî bir ortaklığı yoktur.

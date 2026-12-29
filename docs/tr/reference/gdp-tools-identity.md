@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/tr/gdp#tools  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp#tools](../../en/reference/gdp-tools-identity.md)  
-> **MCP `doc_id`:** `gdp-tools-identity` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-identity` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-30
 
 HESAP VE GERİ BİLDİRİM grubundaki 2 GDP aracı: get_profile, feedback.
 

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp#tools  
 > **Turkish Version:** [https://mcp.methe.tech/tr/gdp#tools](../../tr/reference/gdp-tools-local-ai.md)  
-> **MCP `doc_id`:** `gdp-tools-local-ai` · **Collection:** `reference` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-local-ai` · **Collection:** `reference` · **Updated:** 2026-12-30
 
 5 GDP tools in LOCAL MODELS & APPLICATIONS: local_model, inspect_local_app, manage_local_app_session, manage_local_app_assets, run_local_app_script.
 

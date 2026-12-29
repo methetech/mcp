@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/google/merchant-center  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/google/merchant-center](../../en/integrations/gdp-with-google-merchant-center.md)  
-> **MCP `doc_id`:** `gdp-with-google-merchant-center` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-google-merchant-center` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Ürünlerin neden reddedildiğini inceleyin, uygun ürünleri veya raporları karşılaştırın ve katalog değişikliğini uygulamadan önce önizleyin.
 

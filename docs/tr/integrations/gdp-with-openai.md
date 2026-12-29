@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/openai  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/openai](../../en/integrations/gdp-with-openai.md)  
-> **MCP `doc_id`:** `gdp-with-openai` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-openai` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 ChatGPT’yi resmî GDP eklentisi veya yönetilen MCP ile bağlayın; OpenAI Codex oturumlarını GDP Desktop onayı, Patch Doctor ve sağlayıcılar arası süreklilikle yönetin.
 

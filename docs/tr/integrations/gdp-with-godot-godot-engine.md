@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/godot/godot-engine  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/godot/godot-engine](../../en/integrations/gdp-with-godot-godot-engine.md)  
-> **MCP `doc_id`:** `gdp-with-godot-godot-engine` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-godot-godot-engine` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 GDP Desktop’ı Godot 4 projenize bağlayın. Sahne ağaçlarını ve kaynakları inceleyin, içe aktarmaları kontrol edin ve yapılandırılmış hedefe çıktı alın.
 

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/anthropic/claude-code  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/anthropic/claude-code](../../en/integrations/gdp-with-claude-code.md)  
-> **MCP `doc_id`:** `gdp-with-claude-code` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-claude-code` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Claude Code terminal iş akışlarını GDP Desktop yerel politikası, çoklu ajan koordinasyonu, kanıt doğrulaması ve diğer araçlara kesintisiz devirle güçlendirin.
 

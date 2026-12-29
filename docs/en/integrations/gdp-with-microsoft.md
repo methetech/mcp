@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/microsoft  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/microsoft](../../tr/integrations/gdp-with-microsoft.md)  
-> **MCP `doc_id`:** `gdp-with-microsoft` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-microsoft` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Publish selected changes to GitHub, inspect approved Azure VMs and run scoped WSL2 checks through GDP.
 

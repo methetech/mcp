@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/ollama/ollama  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/ollama/ollama](../../en/integrations/gdp-with-ollama-ollama.md)  
-> **MCP `doc_id`:** `gdp-with-ollama-ollama` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-ollama-ollama` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 GDP cihazınızda kurulu Ollama modellerini kullanın. Tek bir çıkarımla başlayın, ardından cihazdan hangi çıktıların paylaşılabileceğini belirleyerek toplu işleri çalıştırın ve izleyin.
 

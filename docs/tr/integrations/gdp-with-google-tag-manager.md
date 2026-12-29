@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/google/tag-manager  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/google/tag-manager](../../en/integrations/gdp-with-google-tag-manager.md)  
-> **MCP `doc_id`:** `gdp-with-google-tag-manager` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-google-tag-manager` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Tag Manager kapsayıcılarını, çalışma alanlarını, etiketleri, tetikleyicileri ve değişkenleri inceleyin. Kapsayıcı sürümünü yayımlamadan önce değişikliği tam olarak görün.
 

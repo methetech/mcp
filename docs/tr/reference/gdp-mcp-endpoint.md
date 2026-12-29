@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/tr/gdp/mcp  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/mcp](../../en/reference/gdp-mcp-endpoint.md)  
-> **MCP `doc_id`:** `gdp-mcp-endpoint` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-mcp-endpoint` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-30
 
 https://mcp.methe.tech/gdp/mcp uç noktası için 4 adımlı OAuth 2.1 bağlantı sözleşmesi, güven sınırları ve uç nokta SSS.
 

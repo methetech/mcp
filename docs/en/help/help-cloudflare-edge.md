@@ -1,23 +1,23 @@
-# Audit and manage Cloudflare DNS, cache and edge
+# Audit and manage Cloudflare DNS, cache and edge rules
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/manage-cloudflare-dns-cache-and-edge/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/cloudflare-dns-onbellek-ve-edge-yonetimi/](../../tr/help/help-cloudflare-edge.md)  
-> **MCP `doc_id`:** `help-cloudflare-edge` · **Collection:** `help` · **Updated:** 2026-12-28
+> **MCP `doc_id`:** `help-cloudflare-edge` · **Collection:** `help` · **Updated:** 2026-12-30
 
-Read zone health and preview DNS, caching, security, redirect and Turnstile changes with explicit approval boundaries.
+Read zone health, DNS records (including SVCB/HTTPS), cache, WAF, redirects and Turnstile, and preview or apply SHA-256-approved edge changes.
 
 ---
 
-## Inspect the exact zone
+## Inspect the exact zone before changing DNS or edge rules
 
-Use `inspect_cloudflare_edge` on an online GDP Node with an approved connection. List zones and resolve the exact zone ID before calling `audit_zone_health`. Inspect DNS, zone/cache settings, SSL certificate packs, WAF and redirect rules, custom pages, Turnstile sitekeys (never widget secrets), analytics summaries and audit logs as needed. Start with reads; account access is not permission to change every domain.
+Use `inspect_cloudflare_edge` on an online GDP Node with an approved Cloudflare Platform connection. List zones and resolve the exact `zone_id` before calling `audit_zone_health` to inspect DNS records, zone/cache settings, SSL certificate packs, WAF and redirect rules, custom pages, Turnstile sitekeys (never widget secrets), GraphQL analytics summaries, and audit logs. For Level 1–5 AI agent web readiness scoring (`audit_agent_readiness`, zero OAuth required), see the dedicated **Audit Agent-Ready Web Surfaces** guide.
 
 ## Preview the exact external change
 
-Preview DNS upsert/delete, URL cache purge, cache/zone settings, WAF rule, redirect rule or Turnstile widget creation through the inspect tool. Supply an explicit connection and UUID v4 request ID, inspect the exact zone, record, rule or URL list and the returned SHA-256. Apply through `manage_cloudflare_edge` only with the same request ID and digest. Apex, MX and NS DNS changes, production mutations and destructive actions require explicit local hash approval. A preview performs no provider mutation.
+Preview DNS record upsert/delete (`A`, `AAAA`, `CNAME`, `TXT`, `MX`, `NS`, `SRV`, `CAA`, plus RFC 9460 `SVCB` and `HTTPS` records), URL/prefix cache purge, cache/zone settings, WAF rule, redirect rule, or Turnstile widget creation through `inspect_cloudflare_edge`. Supply a fresh UUID v4 `request_id` (and optional `preview_ttl_seconds`, default `86400`s / 24h), review the exact zone, record, rule, or URL list and returned 64-hex SHA-256, and apply via `manage_cloudflare_edge` with the matching `request_id` and `sha256`. Reversible subdomain DNS upserts and cache purges can execute under an active **Safe Cloud Autopilot** lease with pre-change rollback snapshots, whereas apex (`@`), `MX`, and `NS` DNS changes and destructive deletions always require explicit human approval.
 
 ## Verify and reconcile
 
-Read `get_change_receipt`, then fresh DNS/settings/rule or widget inventory as appropriate. Where relevant, verify external resolution or the actual public response separately; provider acceptance alone does not guarantee worldwide DNS propagation or cache behavior. Reconcile ambiguous results rather than repeating a destructive action.
+Read `get_change_receipt`, then inspect fresh DNS/settings/rule inventory and probe the live public HTTPS URL directly. Provider API acceptance alone does not guarantee worldwide DNS propagation or clean CDN caching; reconcile ambiguous outcomes via `get_change_receipt` rather than repeating a destructive mutation.
 
-> **Surface:** `cloud` · **Category:** `how-to` · **Source Reviewed:** 2026-12-28
+> **Surface:** `cloud` · **Category:** `how-to` · **Source Reviewed:** 2026-12-30

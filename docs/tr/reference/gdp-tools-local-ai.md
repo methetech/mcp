@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/tr/gdp#tools  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp#tools](../../en/reference/gdp-tools-local-ai.md)  
-> **MCP `doc_id`:** `gdp-tools-local-ai` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-local-ai` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-30
 
 YEREL MODELLER VE UYGULAMALAR grubundaki 5 GDP aracı: local_model, inspect_local_app, manage_local_app_session, manage_local_app_assets, run_local_app_script.
 

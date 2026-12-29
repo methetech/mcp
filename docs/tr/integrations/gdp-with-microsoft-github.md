@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/microsoft/github  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/microsoft/github](../../en/integrations/gdp-with-microsoft-github.md)  
-> **MCP `doc_id`:** `gdp-with-microsoft-github` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-microsoft-github` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Yamayı ve testleri inceleyin, yayımlanacak dosyaları seçin ve GitHub dalına hangi commit’in ulaştığını doğrulayın. Desteklenen cihazlarda yeni yerel depo için özel bir GitHub deposu da oluşturabilirsiniz.
 

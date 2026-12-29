@@ -12,11 +12,11 @@
 - read_docs: Batch-read 1–6 documents, exact #section_id slices, or Feed v1.0.0 MIT artifacts with partial-failure resilience.
 
 ## Corpus Totals
-- English documentation: 227 documents (docs/en/INDEX.md)
-- Turkish documentation: 227 documents (docs/tr/INDEX.md)
-- GDP Tool Atlas: 106 structured tools across 12 families
+- English documentation: 231 documents (docs/en/INDEX.md)
+- Turkish documentation: 231 documents (docs/tr/INDEX.md)
+- GDP Tool Atlas: 108 structured tools across 12 families
 - Page & Ecosystem FAQs: 47 page FAQ suites + 37 ecosystem integration FAQ suites + 6 general FAQ categories
-- Me the Tech Feed (canonical at https://github.com/methetech/feed): 142 released MIT v1.0.0 artifacts included in the public MCP corpus for https://mcp.methe.tech
+- Me the Tech Feed (canonical at https://github.com/methetech/feed): 146 released MIT v1.0.0 artifacts included in the public MCP corpus for https://mcp.methe.tech
 
 ## Key Entry Points
 - English README: README.md
@@ -29,4 +29,4 @@
 - GDP ecosystem integrations (AI, cloud, web, commerce, local applications): docs/en/integrations/gdp-with-ecosystem.md
 - Complete Platform FAQs: docs/en/faq/faq-gdp-platform.md
 - Complete Integration FAQs: docs/en/faq/faq-gdp-integrations.md
-- Corpus Manifest: MANIFEST.json (sha256: 319aa20ca730058aff1a5a5ddc1553c4bb1be997d10a3523a612b84bc2af8d90)
+- Corpus Manifest: MANIFEST.json (sha256: 2e1c525f6a15f490b83c5fba557909d595bff46285e9fe5b6e37a3826459f455)

@@ -2,13 +2,13 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/google/cloud  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/google/cloud](../../en/integrations/gdp-with-google-cloud.md)  
-> **MCP `doc_id`:** `gdp-with-google-cloud` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-google-cloud` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
-Compute Engine sanal makinelerini ve proje ayarlarını inceleyin. VM değişikliğini onaylı GDP Node üzerinden uygulamadan önce tam olarak neyin değişeceğini görün.
+Çok projeli Google Cloud bağlantılarını keşfedin; Faturalandırma, etkin API’ler, ETag korumalı IAM, Compute Engine VM’leri, Cloud Run, Secret Manager üst verisi, OAuth markaları ve Apps Script projelerini inceleyin; gizli değerleri MCP’ye taşımadan cihaz üstü sır rotasyonu yapın.
 
 ---
 
-**Compute Engine ve projeler** — Compute Engine sanal makinelerini ve proje ayarlarını inceleyin. VM değişikliğini onaylı GDP Node üzerinden uygulamadan önce tam olarak neyin değişeceğini görün.
+**Projeler, IAM, Compute, Cloud Run ve Sırlar** — Çok projeli Google Cloud bağlantılarını keşfedin; Faturalandırma, etkin API’ler, ETag korumalı IAM, Compute Engine VM’leri, Cloud Run, Secret Manager üst verisi, OAuth markaları ve Apps Script projelerini inceleyin; gizli değerleri MCP’ye taşımadan cihaz üstü sır rotasyonu yapın.
 
 ## Teknik Bağlantı Özeti
 
@@ -16,7 +16,7 @@ Compute Engine sanal makinelerini ve proje ayarlarını inceleyin. VM değişikl
 - **Kanal:** `GDP Node · Google Cloud API`
 - **Kimlik Doğrulama:** Kapsamı sınırlı Google bağlantısı
 - **Yerel Yetki:** Cihaz ve proje politikası · değişikliğe özel onay
-- **Anahtar GDP Araçları:** `inspect_cloud`, `change_cloud`
+- **Anahtar GDP Araçları:** `inspect_google_cloud`, `manage_google_cloud`, `inspect_cloud`, `change_cloud`
 - **Google Cloud belgeleri:** https://docs.cloud.google.com/compute/docs/overview (Bu akışı kendi kaynağınızda denemek için aşağıdaki GDP kurulumundan başlayın.)
 
 ## Nasıl Çalışır?
@@ -45,11 +45,11 @@ Değişiklik kaydını okuyun ve oluşan durumu doğrulamak için Compute Engine
 
 ### 2. 2. Kaynağı belirleyin
 
-Yetkili projeyi ve bağlantıyı seçin. Sanal makine için örnek adını ve bölgesini doğrulayın.
+Doğrulanmış yerel gcloud hesaplarını keşfedin veya onaylı bir proje bağlantısı seçin; kesin proje kimliğini, IAM rol/üyesini, servisi veya VM bölgesini doğrulayın.
 
 ### 3. 3. İlk incelemeyi çalıştırın
 
-Compute Engine sanal makinelerini listeleyin ve değişiklik hazırlamadan önce hedefin durumunu doğrulayın.
+Önizleme hazırlamadan önce canlı proje durumunu doğrulamak için discover_local_gcp veya get_project_billing / list_enabled_services / list_instances çalıştırın.
 
 ## Örnek Başlangıç İstemleri
 

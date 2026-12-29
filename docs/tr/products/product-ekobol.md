@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/urunler/ekobol/  
 > **İngilizce Sürüm:** [https://methe.tech/products/ekobol/](../../en/products/product-ekobol.md)  
-> **MCP `doc_id`:** `product-ekobol` · **Koleksiyon:** `products` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `product-ekobol` · **Koleksiyon:** `products` · **Güncelleme:** 2026-12-30
 
 Ekobol, küçük işletmelerin stok, katalog, fiyat, sipariş ve pazaryeri işlemlerini koordine etmesini hedefleyen bir AR-GE ticaret altyapısıdır. Bunlar geliştirme hedefleridir; genel kullanım veya hazır bağlantı taahhüdü değildir.
 

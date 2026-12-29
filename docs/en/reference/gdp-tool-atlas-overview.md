@@ -1,20 +1,20 @@
-# GDP Tool Atlas — All 106 Tools & Workflow Recipes
+# GDP Tool Atlas — All 108 Tools & Workflow Recipes
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp#tools  
 > **Turkish Version:** [https://mcp.methe.tech/tr/gdp#tools](../../tr/reference/gdp-tool-atlas-overview.md)  
-> **MCP `doc_id`:** `gdp-tool-atlas-overview` · **Collection:** `reference` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tool-atlas-overview` · **Collection:** `reference` · **Updated:** 2026-12-30
 
-Complete index of all 106 GDP MCP tools across 12 families plus 6 core engineering workflow recipes.
+Complete index of all 108 GDP MCP tools across 12 families plus 6 core engineering workflow recipes.
 
 ---
 
-Complete catalog of **106 structured tools** across 12 domains in the Git Diff Patcher (GDP) hosted MCP control plane, together with multi-step workflow recipes.
+Complete catalog of **108 structured tools** across 12 domains in the Git Diff Patcher (GDP) hosted MCP control plane, together with multi-step workflow recipes.
 
 ## Catalog Scope
 
-- **Documented tools:** 106
+- **Documented tools:** 108
 - **Historical local dispatcher reference count:** 88
-- **Observed account-effective Gateway catalog (28 December 2026):** 106
+- **Observed account-effective Gateway catalog (30 December 2026):** 108
 - **Live MCP Endpoint:** `https://mcp.methe.tech/gdp/mcp`
 
 These counts describe the product catalog and published source metadata, not the tools available to every account or workspace. Verify live tools/list after OAuth and check local execution policy.
@@ -67,7 +67,7 @@ These counts describe the product catalog and published source metadata, not the
 
 - `list_repos` — Lists repositories currently open in GDP Desktop tabs together with their stable repo_id identifiers.
 - `repo_summary` — Returns a structural snapshot of the selected repository including active branch, HEAD commit, and working-tree state.
-- `inspect_task_context` — Collects a bounded workspace snapshot for a coding goal: repo metadata, deterministic file pack contents, check summaries, and queue status.
+- `inspect_task_context` — Collects a bounded workspace snapshot for a coding goal: Git state, deterministic file pack contents, check/queue summaries, runtime_policy, and zero-write continuity_pulse and coordination_pulse metadata.
 - `suggest_file_pack` — Recommends a minimal, high-signal list of repository paths relevant to a task without transferring full file bytes.
 - `list_files` — Lists repository-relative file paths filtered by subdirectory, glob pattern, recursion depth, and entry caps.
 - `read_file` — Reads one repository-relative file with optional start/end line slicing and byte ceilings.
@@ -78,7 +78,7 @@ These counts describe the product catalog and published source metadata, not the
 - `git_status` — Reads the selected repository branch, HEAD commit, and staged, unstaged, and untracked working-tree entries.
 - `git_diff` — Reads the unified Git diff or compact diffstat for unstaged or staged changes, optionally scoped to one path.
 - `scout_read_batch` — Checks whether a proposed batch of 1 to 8 read-only tools is eligible for single-call execution via execute_plan.
-- `execute_plan` — Runs 1 to 8 independently exposed read-only GDP tools in a bounded batch. Account Mode can support same-repository binding and joins; Gateway snapshot mode supports independent reads without binding or joins.
+- `execute_plan` — Runs 1 to 8 independently exposed read-only GDP tools (46 supported operations) in a bounded batch with field projection (project, project_items), aggregation, and Account Mode same-repository read_only_dataflow_v1 binding and inner joins.
 
 ### VISUAL ASSETS & PAGE CAPTURE (9) — `gdp-tools-visual`
 
@@ -123,10 +123,10 @@ These counts describe the product catalog and published source metadata, not the
 
 ### CONTINUITY, COORDINATION & AGENTS (15) — `gdp-tools-coordinate`
 
-- `discover_contexts` — Searches or lists saved GDP work contexts (tasks, durable lanes, and latest checkpoints) inside the authorized repository.
+- `discover_contexts` — Searches or lists saved GDP work contexts (tasks, durable lanes, and latest checkpoints) across one repository, multiple repo_ids, or all authorized workspaces (scope="all_authorized").
 - `inspect_continuity` — Reads the selected repository’s durable Lane, current Segment, ancestry chain, and latest semantic checkpoint.
-- `resume_context` — Resumes one durable GDP Lane across a new AI chat and returns bounded semantic hydration, or bootstraps a new lane.
-- `checkpoint_context` — Persists one bounded semantic snapshot (goal, decisions, rejected options, assumptions, plan, and next action) on an active Lane.
+- `resume_context` — Resumes one durable GDP Lane across a new AI chat and returns bounded semantic hydration, links companion repositories via add_repo_ids, or bootstraps a new multi-repo lane.
+- `checkpoint_context` — Persists one bounded semantic snapshot (goal, decisions, rejected options, assumptions, plan, companion add_repo_ids, and next action) on an active Lane.
 - `complete_context` — Marks a saved GDP continuity task as completed using its lane ID, task ID, and an existing matching checkpoint ID.
 - `recall_context` — Recalls specific retained checkpoints or segment ancestry on demand without dumping the entire historical transcript.
 - `inspect_workspace_coordination` — Reads active teammate coordination threads, messages, attention items, and file or symbol claims in the selected repository.
@@ -151,12 +151,14 @@ These counts describe the product catalog and published source metadata, not the
 - `compose_wire_story` — Formats one exact recorded Wire story into a bounded human-readable summary for a chosen output format.
 - `record_wire_story` — Persists AI-written presentation copy for one exact current Newsroom candidate into the private internal Wire ledger.
 
-### CLOUD & INFRASTRUCTURE BRIDGES (4) — `gdp-tools-cloud`
+### CLOUD & INFRASTRUCTURE BRIDGES (6) — `gdp-tools-cloud`
 
 - `inspect_cloud` — Reads locally approved Google Cloud or Cloudflare connections on an online GDP Node, including D1 schemas, bounded row queries, and VM/project change previews.
 - `change_cloud` — Starts or disconnects locally approved cloud OAuth connections or submits SHA-256-approved Google Cloud VM and project changes.
 - `inspect_provider_inventory` — Reads locally approved Google Cloud connections and Compute Engine VM instance status (up to 100 instances) on a specified online GDP Node.
 - `manage_azure_vms` — Action-discriminated Azure Execution Bridge for allowlisted VM inventory, R0-R5 risk planning, approval requests, Managed Run Command execution, and reconciliation.
+- `inspect_google_cloud` — Discovers authenticated local gcloud accounts and GCP projects on an online GDP Node; inspects project billing, enabled APIs, IAM policies, service accounts, Cloud Run services, Secret Manager metadata (names only), OAuth brands, and Apps Script projects; or previews Google Cloud and cross-provider secret rotation changes.
+- `manage_google_cloud` — Applies a previously previewed Google Cloud change on an online GDP Node using its exact approval SHA-256 (project enrollment, API enable/disable, ETag-guarded IAM bindings, Secret Manager containers, on-device CSPRNG cross-provider secret rotation across GCP, Cloudflare Pages, and Apps Script, or Apps Script file updates), or opens an allowlisted Console screen locally.
 
 ### ACCOUNT & FEEDBACK (2) — `gdp-tools-identity`
 
@@ -175,16 +177,16 @@ These counts describe the product catalog and published source metadata, not the
 
 - `inspect_wix` — Inspect authorized Wix sites, apps, products, orders, CMS, pages, SEO, bookings and related resources; preview typed changes.
 - `manage_wix` — Connect/disconnect Wix OAuth or apply previewed content updates, media imports and site lifecycle changes.
-- `inspect_google_web` — Read PageSpeed/CrUX, Search Console, GA4 and Tag Manager; audit URLs and GTM health; preview changes.
+- `inspect_google_web` — Read PageSpeed/CrUX, Search Console, GA4 and Tag Manager; audit URLs and GTM health (with tag_firing_breakdown excluding paused tags from missing-in-realtime alerts); preview changes.
 - `manage_google_web` — Authorize incremental Google capability packs or apply previewed Search Console sitemap and GTM draft/publish changes.
 - `inspect_google_commerce` — Inspect Merchant API v1 products, disapprovals, reports and promotions; Business Profile locations, reviews, performance, local posts and Q&A.
 - `manage_google_commerce` — Apply previewed Merchant product/promotion updates or Business Profile review replies, posts and opening hours changes.
 
 ### CLOUDFLARE PLATFORM (6) — `gdp-tools-cloudflare`
 
-- `inspect_cloudflare_d1_pages` — Inspect D1 schema, migrations and Time Travel bookmarks, Pages projects, domains and bindings; preview changes and read receipts.
-- `manage_cloudflare_d1_pages` — Apply approved D1 database creation, repo-fenced migrations, bookmark restore, Pages project/binding/deployment/domain actions.
+- `inspect_cloudflare_d1_pages` — Inspect D1 schema, migrations, readonly SQL batches and Time Travel bookmarks, plus Pages projects, domains, deployments/logs and bindings; preview single-row CAS changes, parameterized conditional D1 SQL mutations (DB-clock & multi-table EXISTS guards), or Pages changes with configurable preview_ttl_seconds (default 24h).
+- `manage_cloudflare_d1_pages` — Apply approved D1 database creation, repo-fenced migrations, bookmark restore, single-row CAS or conditional parameterized D1 SQL mutations, and Pages project/binding/deployment/domain actions.
 - `inspect_cloudflare_workers_storage` — Inspect Workers, routes, KV namespaces/keys and R2 buckets/objects; audit runtime, preview changes and read receipts.
 - `manage_cloudflare_workers_storage` — Apply previewed Worker version upload/activation, route upserts, KV namespace/key changes and R2 bucket creation.
-- `inspect_cloudflare_edge` — Inspect zones, DNS, cache, SSL, WAF, redirects, Turnstile sitekeys, analytics and audit logs; preview edge changes.
-- `manage_cloudflare_edge` — Apply reviewed DNS, cache, zone, WAF, redirect and Turnstile changes.
+- `inspect_cloudflare_edge` — Inspect zones, DNS (including RFC 9460 SVCB/HTTPS DNS-AID records), cache, SSL, WAF, redirects, Turnstile sitekeys, analytics and audit logs; run hosted multi-URL AI agent readiness audits (audit_agent_readiness); preview edge changes with configurable preview_ttl_seconds.
+- `manage_cloudflare_edge` — Apply reviewed DNS (including SVCB/HTTPS), cache purge/setting, zone setting, WAF, redirect and Turnstile changes.

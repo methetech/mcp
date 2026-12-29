@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/continue-a-long-conversation/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/uzun-konusmaya-yeni-sohbette-devam-etme/](../../tr/help/help-continue-conversation.md)  
-> **MCP `doc_id`:** `help-continue-conversation` · **Collection:** `help` · **Updated:** 2026-12-28
+> **MCP `doc_id`:** `help-continue-conversation` · **Collection:** `help` · **Updated:** 2026-12-30
 
 A handoff helps a new conversation continue. Use the current repository and results to confirm what is still valid.
 
@@ -24,7 +24,7 @@ The tool schema has no dedicated changed_paths field. If paths matter to the han
 
 Start a new conversation in your compatible MCP client and connect GDP using an authorized account and workspace. Ask it to find your saved task, for example: "Find my saved GDP documentation task for this repository and resume its latest checkpoint."
 
-When available, `discover_contexts` searches saved work. Use `inspect_continuity` to confirm the exact Task, Lane and checkpoint; then `resume_context` can retrieve the saved context. A supported, verified new provider conversation may become another Segment of the same Lane.
+When available, `discover_contexts` searches saved work across a single repository (`repo_id`), an explicit multi-repository set (`repo_ids`), or all authorized workspaces (`scope="all_authorized"`). Use `inspect_continuity` to confirm the exact Task, Lane, and checkpoint by exact ID rather than title similarity; then `resume_context` can retrieve the saved context (and link approved companion repositories via `add_repo_ids` when work spans multiple repos). A supported, verified new provider conversation may become another Segment of the same Lane.
 
 Compare the recovered goal, constraints, evidence and next action with what you intended. Recheck the device, repository, branch, current changes and outstanding operation receipts before continuing.
 
@@ -40,4 +40,4 @@ Only mark the saved task complete after its requested outcome has been verified.
 
 Use `complete_context` only after the requested outcome has been verified, with the exact Lane and Task and an existing matching checkpoint ID. Changing saved task state is not proof of execution or completion.
 
-> **Surface:** `cross-surface` · **Category:** `how-to` · **Source Reviewed:** 2026-12-28
+> **Surface:** `cross-surface` · **Category:** `how-to` · **Source Reviewed:** 2026-12-30

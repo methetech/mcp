@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/tr/gdp#tools  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp#tools](../../en/reference/gdp-tools-target.md)  
-> **MCP `doc_id`:** `gdp-tools-target` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-target` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-30
 
 DÜĞÜM, KİMLİK VE POLİTİKA grubundaki 13 GDP aracı: list_gdp_nodes, select_gdp_node, get_selected_gdp_node, inspect_caller_identity, inspect_server, search_tools, inspect_tool, inspect_authority, inspect_limits, explain_policy_decision, validate_tool_call, preview_tool_call, compile_invocation_plan.
 

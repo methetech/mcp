@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/ollama  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/ollama](../../tr/integrations/gdp-with-ollama.md)  
-> **MCP `doc_id`:** `gdp-with-ollama` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-ollama` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Discover installed models, run inference locally, and choose how results are returned.
 

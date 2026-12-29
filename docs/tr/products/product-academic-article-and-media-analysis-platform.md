@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/urunler/akademik-makale-ve-medya-analiz-platformu/  
 > **İngilizce Sürüm:** [https://methe.tech/products/academic-article-and-media-analysis-platform/](../../en/products/product-academic-article-and-media-analysis-platform.md)  
-> **MCP `doc_id`:** `product-academic-article-and-media-analysis-platform` · **Koleksiyon:** `products` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `product-academic-article-and-media-analysis-platform` · **Koleksiyon:** `products` · **Güncelleme:** 2026-12-30
 
 AR-GE platformu akademik yayınlar ve medya kaynaklarındaki iddiaları izlemeyi, atıf yollarını görünür tutmayı ve çelişen kanıtları karşılaştırmayı hedefler. Yayınlanan tasarım hedefleri ve pilot başvuruları genel erişim veya otomatik doğrulama doğruluğu taahhüdü değildir.
 

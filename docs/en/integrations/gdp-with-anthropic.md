@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/anthropic  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/anthropic](../../tr/integrations/gdp-with-anthropic.md)  
-> **MCP `doc_id`:** `gdp-with-anthropic` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-anthropic` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Pair Claude’s deep reasoning and Claude Code’s terminal workflows with GDP Desktop local policies, Patch Doctor verification, and cross-provider continuity.
 

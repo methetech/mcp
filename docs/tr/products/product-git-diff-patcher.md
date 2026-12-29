@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/tr/gdp  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp](../../en/products/product-git-diff-patcher.md)  
-> **MCP `doc_id`:** `product-git-diff-patcher` · **Koleksiyon:** `products` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `product-git-diff-patcher` · **Koleksiyon:** `products` · **Güncelleme:** 2026-12-30
 
 Desteklenen yapay zeka istemcilerini kendi makinenizdeki kod depolarına, araçlara, terminale ve çalışma akışlarına bağlar.
 
@@ -17,7 +17,7 @@ GDP, desteklenen yapay zeka istemcilerinin kendi makinenizdeki kod depoları, ar
 ## Öne Çıkanlar
 
 - GDP Desktop’ta yerel çalışma
-- GDP ürün kataloğunda 106 araç
+- GDP ürün kataloğunda 108 araç
 - Patch Doctor ve Doğrulama
 
 ## Çalıştırma ve Güven Sınırı Katmanları

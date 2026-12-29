@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/anthropic/claude  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/anthropic/claude](../../en/integrations/gdp-with-claude.md)  
-> **MCP `doc_id`:** `gdp-with-claude` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-claude` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Claude ve Claude Desktop’ı GDP’nin yönetilen OAuth MCP uç noktasıyla yerel Git depolarınıza bağlayın; yürütme politikasını ve kanıtı GDP Desktop’ta yerel tutun.
 

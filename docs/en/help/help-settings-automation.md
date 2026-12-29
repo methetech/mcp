@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/settings-automation-and-isolation/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/ayarlar-otomasyon-ve-izolasyon/](../../tr/help/help-settings-automation.md)  
-> **MCP `doc_id`:** `help-settings-automation` · **Collection:** `help` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-settings-automation` · **Collection:** `help` · **Updated:** 2026-12-30
 
 Every Local Policy setting under Settings -> Automation, including execution profiles, Windows Kernel PSEC modes, concurrency and timeout ceilings, and Ollama inference permissions.
 
@@ -20,7 +20,7 @@ All settings in **Settings → Automation** are `Local Policy · Persistent`: th
 GDP isolates verification commands and terminal checks at the operating-system kernel level whenever supported rather than relying solely on string filters:
 
 - **`automation.isolation_profile`** — *Execution Isolation Cage (OS Kernel Sandbox)* (default: `Auto (Windows Kernel PSEC)`). Options:
-  - `Auto (Windows Kernel PSEC)`: Runs verification workloads inside Windows 11 Kernel PSEC (AppContainer) whenever available.
+  - `Auto (Windows Kernel PSEC)`: Runs verification workloads inside Windows 11 Kernel PSEC (AppContainer) whenever available, using scoped virtual drive roots and short AppContainer scratch temp directories so native `workerd`, Miniflare, Wrangler, and `esbuild` SQLite test suites run inside the kernel cage without granting parent-directory traversal.
   - `Native Kernel PSEC (Fail-Closed)`: Refuses execution if Windows Kernel PSEC is unavailable.
   - `Transactional (PSEC + Candidate)`: Isolates file writes inside a candidate workspace with object-bound promotion and tamper protection.
   - `Native Guarded (Job Object Only)`: Uses bounded Windows Job Object custody without AppContainer when legacy toolchains require host visibility.
@@ -41,6 +41,10 @@ Granular checkboxes and numeric ceilings bound every automated run so runaway pr
 - **`automation.command_budget_per_run`** — *Max Verification Commands per Run* (default: `10`, range `1`–`250`; auto-boosted 5x to `50` under Hold My Beer).
 - **`automation.command_timeout_seconds`** — *Automation Command Timeout (seconds)* (default: `120`, range `5`–`3600`; auto-boosted 5x to `600` under Hold My Beer).
 - **`automation.process_limit`** — *Automation Child Process Cap* (default: `4`, range `1`–`64`; auto-boosted 5x to `20` under Hold My Beer).
+- **`provider_broker.cloudflare_autopilot_mode`** — *Cloudflare Safe Autopilot Mode* (default: `Strict (Manual Review)`). Options: `Strict (Manual Review)`, `Safe Prod Auto (Reversible + Snapshots)` (auto-executes reversible DNS, cache, zone, WAF, redirect, Pages deployment, and non-secret env updates with pre-change rollback snapshots), and `Full Cloud HMB (Requires Lease + HMB)` (covers reversible Cloudflare mutations while both Hold My Beer and an active timed lease are on; secrets, apex/MX/NS DNS, and destructive deletes always require manual review).
+- **`provider_broker.cloudflare_autopilot_lease_until`** — *Cloudflare Autopilot Timed Lease* (default: `Inactive (0h)`). Presets: `Inactive / Revoke Lease`, `1 Hour`, `8 Hours`, `24 Hours (Recommended)`, or `7 Days (168h)`; automatically falls back to `Strict` on expiry.
+- **`provider_broker.preview_default_ttl_seconds`** — *Cloud Change Approval Preview TTL (seconds)* (default: `86400` / 24 hours, range `300`–`604800`).
+- **`provider_broker.autopilot_max_changes_per_10m`** — *Cloud Autopilot Circuit Breaker (max changes / 10 min)* (default: `30`, range `1`–`200`).
 
 ## Control the Local AI and Inference Broker
 
@@ -55,4 +59,4 @@ The bottom block of **Settings → Automation** governs GDP’s loopback-pinned 
 - **`local_inference.max_concurrency`** — *Local AI Max Concurrent GPU Jobs* (default: `1`, range `1`–`4`). Shared semaphore across native inference, batch jobs, and local Ollama agent sessions to prevent VRAM exhaustion.
 - **`local_inference.max_keep_alive_seconds`** — *Local AI Max Keep-Alive Ceiling (seconds)* (default: `300`, range `0`–`3600`). Caps the maximum model residency `keep_alive` duration remote callers may request.
 
-> **Surface:** `desktop` · **Category:** `reference` · **Source Reviewed:** 2026-12-26
+> **Surface:** `desktop` · **Category:** `reference` · **Source Reviewed:** 2026-12-30

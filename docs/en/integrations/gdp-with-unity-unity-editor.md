@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/unity/unity-editor  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/unity/unity-editor](../../tr/integrations/gdp-with-unity-unity-editor.md)  
-> **MCP `doc_id`:** `gdp-with-unity-unity-editor` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-unity-unity-editor` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Connect GDP Desktop to a Unity project. Inspect scene objects and diagnostics, capture the editor viewport, and run supported builds under local policy.
 

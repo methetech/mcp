@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp#tools  
 > **Turkish Version:** [https://mcp.methe.tech/tr/gdp#tools](../../tr/reference/gdp-tools-identity.md)  
-> **MCP `doc_id`:** `gdp-tools-identity` · **Collection:** `reference` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-identity` · **Collection:** `reference` · **Updated:** 2026-12-30
 
 2 GDP tools in ACCOUNT & FEEDBACK: get_profile, feedback.
 

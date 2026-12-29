@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/  
 > **Turkish Version:** [https://methe.tech/yardim/](../../tr/help/help-getting-started-index.md)  
-> **MCP `doc_id`:** `help-getting-started-index` · **Collection:** `help` · **Updated:** 2026-12-28
+> **MCP `doc_id`:** `help-getting-started-index` · **Collection:** `help` · **Updated:** 2026-12-30
 
 Start with what you want to accomplish. Learn Git Diff Patcher (GDP) across Windows, macOS, Linux, and GDP Web through real workflows, clear authority boundaries, and practical guides.
 
@@ -90,7 +90,7 @@ Review, apply, and verify a patch in a practice repository on Windows, macOS, or
 - **Verify an operation or patch with GDP evidence** (`help-operation-patch-proof`): Start with the exact repository and operation. The patch result, command result, and optional MCP proof each answer a different question.
 - **Customize GDP Desktop’s appearance** (`help-desktop-appearance`): Settings → General separates appearance, readable text and interface spacing; choose the controls available in your installed version.
 - **Navigate GDP Desktop with the keyboard** (`help-desktop-keyboard`): Keyboard shortcuts depend on focus. The installed build's F1 or Ctrl+/ shortcut guide is always authoritative.
-- **Which GDP MCP tools are available to your AI client?** (`help-desktop-mcp-tool-exposure`): The 106-tool source catalog snapshot is not the set exposed to every AI client. Node capability, caller policy and local permission affect effective visibility.
+- **Which GDP MCP tools are available to your AI client?** (`help-desktop-mcp-tool-exposure`): The 108-tool source catalog snapshot is not the set exposed to every AI client. Node capability, caller policy and local permission affect effective visibility.
 - **Edit and apply a patch in GDP Desktop** (`help-desktop-manual-patch`): Patch Input is the editable incoming-patch panel. Paste or browse a patch, inspect the target and use Apply only after reviewing the current content.
 - **Inspect and copy changes in Diff Preview** (`help-desktop-diff-preview`): Diff Preview follows the selected file rows in Uncommitted Changes or All Files and streams long diffs lazily. A preview or copied fragment is never an applied patch or a Git commit.
 - **Work with multiple repositories in Inspect** (`help-desktop-repository-tabs`): In Windows GDP Desktop, closing a live repository tab can remove its approval after confirmation; on macOS and Linux, manage workspaces from the Menu Bar, System Tray, CLI, or GDP Web. Repository files always remain on disk.
@@ -120,10 +120,10 @@ Review, apply, and verify a patch in a practice repository on Windows, macOS, or
 - **GDP CLI Command Reference** (`help-gdp-cli-reference`): Every supported gdp subcommand, global flag (--json, --quiet, --no-color), and local zero-TCP IPC transport boundary across Windows, macOS, and Linux.
 - **Use GDP Web as Your Cross-Platform Remote Workbench** (`help-gdp-web-remote-workbench`): How GDP Web (gdp.methe.tech) acts as the primary visual workbench for macOS and Linux and as a synchronized remote console for Windows while respecting local device security pins.
 - **Troubleshoot Sandbox, PathFence, and Git Errors** (`help-troubleshoot-git-and-sandbox-errors`): Exact causes and verified fixes for Wsl/E_ACCESSDENIED (4294967295), invalid_argv0, bubblewrap probe failures, PathFence blocks, hunk mismatches, and blocked Git push/publish checks.
-- **Inspect and manage Cloudflare D1 and Pages** (`help-cloudflare-d1-pages`): Audit your Pages project and D1 database, inspect schema and migration state, then preview and approve bounded changes.
+- **Inspect and manage Cloudflare D1 and Pages** (`help-cloudflare-d1-pages`): Audit Pages projects and D1 schemas, run batched read-only SQL, and preview or apply migrations, conditional D1 SQL mutations, local-only secrets and Pages deployments.
 - **Inspect Cloudflare Workers, KV and R2** (`help-cloudflare-workers-storage`): Audit serverless services and storage; preview scoped versions, routes, namespaces, keys and buckets before applying.
-- **Audit and manage Cloudflare DNS, cache and edge** (`help-cloudflare-edge`): Read zone health and preview DNS, caching, security, redirect and Turnstile changes with explicit approval boundaries.
-- **Audit web performance and measurement with Google** (`help-google-web-measurement`): Use PageSpeed, CrUX, Search Console, GA4 and Tag Manager reads, then preview specific sitemap or tag changes.
+- **Audit and manage Cloudflare DNS, cache and edge rules** (`help-cloudflare-edge`): Read zone health, DNS records (including SVCB/HTTPS), cache, WAF, redirects and Turnstile, and preview or apply SHA-256-approved edge changes.
+- **Audit web performance and measurement with Google** (`help-google-web-measurement`): Use PageSpeed, CrUX, Search Console, GA4 and Tag Manager reads (with paused-aware GTM tag firing breakdowns), then preview specific sitemap or tag changes.
 - **Audit Google Merchant and Business Profile** (`help-google-commerce-local`): Inspect product issues, commerce reports, locations and reviews; preview approved listings and public profile changes.
 - **Inspect and manage authorized Wix sites** (`help-wix-site-operations`): Connect Wix, audit scoped site resources and preview content, media and publication changes before applying.
 - **Plan and verify Azure VM execution** (`help-azure-vm-execution`): Discover allowlisted virtual machines, plan commands, obtain human approval when required, and reconcile execution receipts.
@@ -137,9 +137,9 @@ Review, apply, and verify a patch in a practice repository on Windows, macOS, or
 - **Coordinate work with Agora, Chronicle and Team Discussions** (`help-agora-chronicle-and-discussions`): Keep work coordination, incremental timeline evidence and low-stakes discussion separate; scope independent planning without granting execution authority.
 - **Prepare evidence-based release notes with Newsroom and Wire** (`help-evidence-based-release-drafts`): Classify Chronicle-derived candidates, draft only evidence-supported claims and distinguish private presentation records from external publication.
 - **Inspect repository images and capture local previews** (`help-visual-repository-inspection`): Choose metadata, image batches, crops or deterministic comparisons; capture approved loopback previews without assuming deployment.
-- **Connect and scope cloud providers on a GDP Node** (`help-cloud-provider-connections`): Inspect locally approved provider inventory, authorize exact scopes in the user's browser and reconcile connection status before applying cloud changes.
-- **Inspect and manage Google Cloud Compute and project resources** (`help-google-cloud-compute`): Read VM resources, quota, billing linkage and images; preview exact Compute or project changes and verify receipts without cost assumptions.
-- **Inspect Cloudflare D1 rows and Pages deployment diagnostics** (`help-cloudflare-rows-and-deployment-diagnostics`): Use bounded row reads, compare-and-swap row previews and approved production deployment diagnostics without replaying uncertain writes.
+- **Connect, persist and scope cloud providers on a GDP Node** (`help-cloud-provider-connections`): Inspect approved Cloudflare and Google Cloud connections, enroll scoped OAuth or persistent DPAPI API tokens, and configure 24h preview TTLs, bundle approvals and Safe Cloud Autopilot.
+- **Inspect and manage Google Cloud Compute Engine VMs** (`help-google-cloud-compute`): Inspect Compute Engine fleets, machine types, disks and quotas, preview SHA-256-bound VM or project changes, and verify provider and guest effects independently.
+- **Inspect Cloudflare D1 rows, conditional SQL and Pages deployment diagnostics** (`help-cloudflare-rows-and-deployment-diagnostics`): Use bounded row reads, compare-and-swap row or conditional SQL previews and approved production deployment diagnostics without replaying uncertain writes.
 - **Create, access and recover your Me the Tech account** (`help-mtt-account-access`): Understand email verification, Google sign-in and password recovery without mixing account or GDP authorization.
 - **Manage profile, sessions, data export and browser privacy** (`help-mtt-account-data`): Use account settings and consent controls; distinguish export, sign-out, account deletion and GDP device revocation.
 - **Start a project, request a briefing or contact support** (`help-mtt-project-inquiry`): Choose the right inquiry path; online consultation booking has been retired and work is scoped separately.
@@ -154,3 +154,7 @@ Review, apply, and verify a patch in a practice repository on Windows, macOS, or
 - **Choose current Help, dated articles and public source releases** (`help-mtt-public-articles-and-sources`): Tell technical essays apart from current instructions and check licensing and endpoint boundaries.
 - **Understand GDP data retention and subscription controls** (`help-mtt-privacy-and-billing-controls`): Distinguish transient relay, saved account continuity, browser preferences and billing support.
 - **Find official Me the Tech information and updates** (`help-mtt-public-navigation`): Find the correct public source, ask natural questions through public MCP, verify answer evidence and follow release notes without assuming notification delivery.
+- **Configure Safe Cloud Autopilot, persistent tokens and bundled approvals** (`help-cloudflare-safe-autopilot`): Reduce repetitive Cloudflare browser approvals safely using timed Safe Cloud Autopilot leases, 24h-7d preview TTLs, persistent local API tokens and bundled 127.0.0.1 review screens.
+- **Run conditional atomic Cloudflare D1 SQL mutations** (`help-cloudflare-d1-conditional-sql`): Preview and apply parameterized single-statement D1 INSERT, UPDATE and DELETE queries with DB-clock guards, multi-table EXISTS, just-in-time preconditions and zero-row protection.
+- **Manage Google Cloud Console projects, IAM, Apps Script and on-device secret rotation** (`help-google-cloud-console-and-secrets`): Discover local gcloud projects, inspect Billing, APIs, IAM, Cloud Run, Secret Manager metadata, OAuth brands and Apps Script, and rotate shared secrets on-device across GCP, Cloudflare and Apps Script.
+- **Audit Level 1-5 AI agent web readiness and DNS-AID discovery** (`help-agent-ready-web-surfaces`): Run zero-OAuth audit_agent_readiness scans across public HTTPS origins, configure Content-Signal, Link, Markdown negotiation, well-known discovery and RFC 9460 SVCB DNS-AID records, and verify live edge responses.

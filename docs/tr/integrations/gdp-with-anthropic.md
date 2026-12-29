@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/anthropic  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/anthropic](../../en/integrations/gdp-with-anthropic.md)  
-> **MCP `doc_id`:** `gdp-with-anthropic` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-anthropic` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Claude’un derin akıl yürütmesini ve Claude Code’un terminal iş akışlarını GDP Desktop yerel politikaları, Patch Doctor doğrulaması ve sağlayıcılar arası süreklilikle birleştirin.
 

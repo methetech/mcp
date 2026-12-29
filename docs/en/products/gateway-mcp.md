@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/  
 > **Turkish Version:** [https://mcp.methe.tech/tr](../../tr/products/gateway-mcp.md)  
-> **MCP `doc_id`:** `gateway-mcp` · **Collection:** `products` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gateway-mcp` · **Collection:** `products` · **Updated:** 2026-12-30
 
 Me the Tech’s hosted MCP layer connects supported AI clients to authorized capabilities, while GDP connects intelligence to local execution.
 
@@ -30,7 +30,7 @@ The public MCP retrieves ranked sources; it does not invoke a language model or 
 - GDP Pricing & Plans: [mcp.methe.tech/gdp/pricing](https://mcp.methe.tech/gdp/pricing)
 - GDP ecosystem integration guides: [mcp.methe.tech/gdp/with](https://mcp.methe.tech/gdp/with)
 - GDP Web Workbench: [gdp.methe.tech](https://gdp.methe.tech/)
-- Me the Tech Feed (142 MIT Agent Artifacts): [feed.methe.tech](https://feed.methe.tech/) · [github.com/methetech/feed](https://github.com/methetech/feed)
+- Me the Tech Feed (146 MIT Agent Artifacts): [feed.methe.tech](https://feed.methe.tech/) · [github.com/methetech/feed](https://github.com/methetech/feed)
 - Open Knowledge Repository: [github.com/methetech/mcp](https://github.com/methetech/mcp)
 
 ## Frequently Asked Questions

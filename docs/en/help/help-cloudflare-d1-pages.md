@@ -2,26 +2,26 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/manage-cloudflare-d1-and-pages/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/cloudflare-d1-ve-pages-yonetimi/](../../tr/help/help-cloudflare-d1-pages.md)  
-> **MCP `doc_id`:** `help-cloudflare-d1-pages` · **Collection:** `help` · **Updated:** 2026-12-28
+> **MCP `doc_id`:** `help-cloudflare-d1-pages` · **Collection:** `help` · **Updated:** 2026-12-30
 
-Audit your Pages project and D1 database, inspect schema and migration state, then preview and approve bounded changes.
+Audit Pages projects and D1 schemas, run batched read-only SQL, and preview or apply migrations, conditional D1 SQL mutations, local-only secrets and Pages deployments.
 
 ---
 
 ## Bind the connection and audit the stack
 
-On an online GDP Node, discover `inspect_cloudflare_d1_pages` and `manage_cloudflare_d1_pages`. Use only a locally approved Cloudflare Platform connection; supply the exact `node_id` and connection ID (one active connection can resolve automatically for ordinary reads). With `audit_project_stack`, specify the exact Pages project and optionally its D1 database ID. Inspect project configuration, custom domains, D1 inventory, schema, migration ledger and Time Travel bookmark.
+On an online GDP Node, use `inspect_cloudflare_d1_pages` and `manage_cloudflare_d1_pages` with a locally approved Cloudflare Platform connection (a single active connection auto-resolves for reads). Call `audit_project_stack` with the exact Pages `project_name` and optional D1 `database_id` to inspect project settings, recent deployments, custom domains, D1 inventory, schema, migration ledger, and Time Travel bookmark in one call—or inspect rollout logs via `list_pages_deployments`, `get_pages_deployment`, and `get_pages_deployment_logs`.
 
-Use `query_d1_readonly` for one SELECT or WITH … SELECT, including aggregates. Writes, DDL, PRAGMA and system tables are rejected. Secret binding names may appear, never their values. If a database requires an explicit local D1 grant or an expired OAuth session needs renewal, check `gdp cloud d1-list`, grant the exact database locally with `gdp cloud d1-grant <connection_id> <database_id>`, or run `change_cloud` with `reconnect_provider` for the reported `connection_id`.
+Use `query_d1_readonly` for a single parameterized `SELECT` / `WITH … SELECT` (`sql` + `bind_values`) or batch 1 to 4 read-only queries in one round trip via `queries`. Writes, DDL, `PRAGMA`, and system tables are rejected, and secret bindings expose variable names only. Manage local D1 grants via `gdp cloud d1-list` / `gdp cloud d1-grant <connection_id> <database_id>`.
 
-## Preview a database or deployment change
+## Preview a database, binding or deployment change
 
-Use the matching `preview_*` operation on the inspect tool: database creation, ordered repository-fenced SQL migrations, Time Travel restore, Pages project creation, binding updates, deployment trigger/rollback or domain addition. Use a fresh UUID v4 `request_id` and explicit connection. Inspect the proposed environment, exact target, SQL files or binding changes and returned SHA-256. For existing Wrangler-managed D1 databases whose `d1_migrations` table uses `(id, name, applied_at)` without a `sha256` column, preview inspects and preserves the legacy ledger schema (`wrangler_legacy_no_sha256`) without altering existing migration history and reports `checksum_verification_supported: false` honestly; incompatible custom ledgers fail closed at preview time. Do not substitute an arbitrary SQL write or put tokens into the chat.
+Generate a hash-bound plan on `inspect_cloudflare_d1_pages` using a fresh UUID v4 `request_id` (and optional `preview_ttl_seconds`, default `86400`s / 24h): `preview_d1_create_database`, `preview_d1_apply_migrations` (preserving legacy Wrangler `(id, name, applied_at)` ledgers cleanly), `preview_d1_restore_bookmark`, `preview_d1_row_change`, `preview_d1_conditional_sql` (see the dedicated **Conditional D1 SQL Mutations** guide for DB-clock guards and preconditions), `preview_pages_create_project`, `preview_pages_update_bindings` (`delete_env_vars` and local-only `local_secret_var_names`), `preview_pages_trigger_deployment`, `preview_pages_rollback_deployment`, or `preview_pages_add_domain`.
 
-For an intended effect, approve the exact SHA-256 locally using `gdp cloud review` (local loopback approval UI) or `gdp cloud pending` / `gdp cloud approve <request_id> --sha256 <hash>`, then pass the same request ID and SHA-256 to the matching apply operation on `manage_cloudflare_d1_pages`. Production and destructive changes require explicit local hash approval; a preview alone never changes the provider. A rollback or deployment is a real external effect, not merely a Git patch.
+Secret values listed in `local_secret_var_names` never enter chat or MCP: GDP collects them exclusively in the local `127.0.0.1` review UI (or rotates shared secrets on-device via `manage_google_cloud`), seals them with DPAPI, transmits them directly to Cloudflare on apply, and purges the local copy immediately. Apply through `manage_cloudflare_d1_pages` with the matching `request_id` and `sha256`, either after local review or under an active **Safe Cloud Autopilot** lease for reversible non-secret changes.
 
 ## Verify the effect and recover safely
 
-Read `get_change_receipt` for the same request, plus fresh provider schema, migration ledger, bookmark or deployment/configuration evidence. For an interrupted or applied-unverified migration, use receipt reconciliation to verify the ledger, schema counts and bookmark without replaying SQL. Do not rerun a timed-out migration blindly. If access or provider state is uncertain, stop at the preview and explain the missing evidence.
+Read `get_change_receipt` for the exact `request_id`, then verify live schema, row state, Time Travel bookmark, or serving Pages URL independently. For interrupted D1 migrations, pass `reconcile=true` on `get_change_receipt` to verify the migration ledger, schema counts, and bookmark without replaying SQL.
 
-> **Surface:** `cloud` · **Category:** `how-to` · **Source Reviewed:** 2026-12-28
+> **Surface:** `cloud` · **Category:** `how-to` · **Source Reviewed:** 2026-12-30

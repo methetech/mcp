@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/google/tag-manager  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/google/tag-manager](../../tr/integrations/gdp-with-google-tag-manager.md)  
-> **MCP `doc_id`:** `gdp-with-google-tag-manager` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-google-tag-manager` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Inspect Tag Manager containers, workspaces, tags, triggers and variables. Review exactly what will change before publishing a container version.
 

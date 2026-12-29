@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/google/gemini  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/google/gemini](../../en/integrations/gdp-with-gemini.md)  
-> **MCP `doc_id`:** `gdp-with-gemini` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-gemini` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Gemini CLI ve MCP destekli Gemini iş akışlarını GDP Desktop politikaları, yapısal dosya paketleri ve sağlayıcılar arası süreklilikle yerel depolarınıza bağlayın.
 

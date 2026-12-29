@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/google/pagespeed-insights  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/google/pagespeed-insights](../../en/integrations/gdp-with-google-pagespeed-insights.md)  
-> **MCP `doc_id`:** `gdp-with-google-pagespeed-insights` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-google-pagespeed-insights` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Herkese açık bir URL’yi Lighthouse ile ölçün ve mevcut gerçek kullanıcı verilerini CrUX üzerinden görün. Neyi düzelteceğinize karar vermeden önce veri kapsamını ve cihazı kontrol edin.
 

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/google/search-console  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/google/search-console](../../tr/integrations/gdp-with-google-search-console.md)  
-> **MCP `doc_id`:** `gdp-with-google-search-console` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-google-search-console` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Find what Google reports about a URL, inspect the selected canonical, and compare clicks, impressions and search queries for your property.
 

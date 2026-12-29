@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/epic-games/unreal-engine  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/epic-games/unreal-engine](../../en/integrations/gdp-with-epic-games-unreal-engine.md)  
-> **MCP `doc_id`:** `gdp-with-epic-games-unreal-engine` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-epic-games-unreal-engine` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Unreal Engine 5 projenizde GDP Desktop ile seviyeleri ve aktörleri inceleyin, editör tanılarını okuyun ve desteklenen varlık iş akışlarını kullanın.
 

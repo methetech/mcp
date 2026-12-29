@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/wix/wix-sites  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/wix/wix-sites](../../tr/integrations/gdp-with-wix-wix-sites.md)  
-> **MCP `doc_id`:** `gdp-with-wix-wix-sites` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-wix-wix-sites` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Inspect pages, CMS collections and store resources across authorized Wix sites. Review the exact content, media or publishing change before applying it.
 

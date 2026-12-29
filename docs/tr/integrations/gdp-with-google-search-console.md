@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/google/search-console  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/google/search-console](../../en/integrations/gdp-with-google-search-console.md)  
-> **MCP `doc_id`:** `gdp-with-google-search-console` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-google-search-console` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Google’ın bir URL hakkında ne bildirdiğini ve hangi standart adresi seçtiğini görün. Mülkünüzün tıklamalarını, gösterimlerini ve arama sorgularını karşılaştırın.
 

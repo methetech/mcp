@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp#tools  
 > **Turkish Version:** [https://mcp.methe.tech/tr/gdp#tools](../../tr/reference/gdp-tools-hosted-integrations.md)  
-> **MCP `doc_id`:** `gdp-tools-hosted-integrations` · **Collection:** `reference` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-hosted-integrations` · **Collection:** `reference` · **Updated:** 2026-12-30
 
 6 GDP tools in HOSTED WEBSITE & COMMERCE CONNECTORS: inspect_wix, manage_wix, inspect_google_web, manage_google_web, inspect_google_commerce, manage_google_commerce.
 
@@ -32,11 +32,11 @@ Connect/disconnect Wix OAuth or apply previewed content updates, media imports a
 
 ## inspect_google_web
 
-Read PageSpeed/CrUX, Search Console, GA4 and Tag Manager; audit URLs and GTM health; preview changes.
+Read PageSpeed/CrUX, Search Console, GA4 and Tag Manager; audit URLs and GTM health (with tag_firing_breakdown excluding paused tags from missing-in-realtime alerts); preview changes.
 
 - **Policy Boundary:** No writes; public CrUX data differs from OAuth-scoped account data.
 - **Inputs:** operation; url, site_url, property_id, account/container/workspace IDs or preview fields.
-- **Outputs:** Performance, indexing, analytics or tag diagnostics; preview approval hash.
+- **Outputs:** Performance, indexing, analytics or tag firing diagnostics; preview approval hash.
 - **Workflow Role:** Diagnose web performance and growth before changing anything.
 - **How-to guide:** Audit web performance and measurement with Google (`help-google-web-measurement`)
 

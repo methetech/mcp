@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/openai/chatgpt  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/openai/chatgpt](../../tr/integrations/gdp-with-chatgpt.md)  
-> **MCP `doc_id`:** `gdp-with-chatgpt` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-chatgpt` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Connect ChatGPT to your local Git repositories through the approved Git Diff Patcher plugin or hosted MCP endpoint with GDP Desktop local policy and verifiable diffs.
 

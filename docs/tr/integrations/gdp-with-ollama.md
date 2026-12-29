@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/ollama  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/ollama](../../en/integrations/gdp-with-ollama.md)  
-> **MCP `doc_id`:** `gdp-with-ollama` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-ollama` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Kurulu modelleri keşfedin, çıkarımı yerelde çalıştırın ve çıktıların nasıl döneceğini seçin.
 

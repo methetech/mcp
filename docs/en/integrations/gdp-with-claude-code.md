@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/anthropic/claude-code  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/anthropic/claude-code](../../tr/integrations/gdp-with-claude-code.md)  
-> **MCP `doc_id`:** `gdp-with-claude-code` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-claude-code` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Pair Claude Code terminal workflows with GDP Desktop local policy, multi-agent coordination, proof verification, and seamless handoffs to ChatGPT, Codex, or Antigravity.
 

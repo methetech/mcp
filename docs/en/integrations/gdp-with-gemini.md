@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/google/gemini  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/google/gemini](../../tr/integrations/gdp-with-gemini.md)  
-> **MCP `doc_id`:** `gdp-with-gemini` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-gemini` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Connect Gemini CLI and MCP-capable Gemini workflows to your local repositories with GDP Desktop policies, structured file packs, and cross-provider continuity.
 

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/microsoft  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/microsoft](../../en/integrations/gdp-with-microsoft.md)  
-> **MCP `doc_id`:** `gdp-with-microsoft` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-microsoft` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 GDP ile seçili değişiklikleri GitHub’a yayımlayın, izinli Azure VM’lerini inceleyin ve kapsamı belirlenmiş WSL2 kontrollerini çalıştırın.
 

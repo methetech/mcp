@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/tr/gdp#tools  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp#tools](../../en/reference/gdp-tools-visual.md)  
-> **MCP `doc_id`:** `gdp-tools-visual` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-visual` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-30
 
 GÖRSEL VARLIK VE EKRAN GÖRÜNTÜSÜ grubundaki 9 GDP aracı: list_images, inspect_image, read_image, read_images, read_image_region, compare_images, capture_page_image, transform_image_asset, submit_image_asset.
 

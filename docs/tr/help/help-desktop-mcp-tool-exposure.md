@@ -2,9 +2,9 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-desktop-mcp-araclarini-secmek/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/choose-gdp-desktop-mcp-tools/](../../en/help/help-desktop-mcp-tool-exposure.md)  
-> **MCP `doc_id`:** `help-desktop-mcp-tool-exposure` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
+> **MCP `doc_id`:** `help-desktop-mcp-tool-exposure` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-30
 
-106 araçlık kaynak katalog anlık görüntüsü her yapay zekâ istemcisinde aynı değildir. Etkin görünürlük düğüm yeteneği, istemci politikası ve yerel izinlere bağlıdır.
+108 araçlık kaynak katalog anlık görüntüsü her yapay zekâ istemcisinde aynı değildir. Etkin görünürlük düğüm yeteneği, istemci politikası ve yerel izinlere bağlıdır.
 
 ---
 
@@ -16,11 +16,11 @@ Windows GDP Desktop’ta **Settings → MCP Tools** bölümünü açın—veya *
 
 **Hosted MCP Tool Catalog Explorer** içinde araçları hızla daraltmak için **Settings** üst çubuğundaki kompakt arama kutusunu ve satır içi filtreleri kullanın. Tek tek araç anahtarlarını ve **Automatically enable newly added hosted MCP tools** (`tools.auto_enable_new`) ayarını inceleyin. Bir aracın görünürlüğünü değiştirmek depoyu onaylamaz, çalışma alanını seçmez veya yürütme politikasını aşmaz.
 
-Bazı araçlar bağlı yerel düğümün **yeteneklerine bağlıdır (capability-gated)**: örneğin `local_model` (`local.inference.v1`) ve yerel uygulama ailesi (`inspect_local_app`, `manage_local_app_session`, `manage_local_app_assets`, `run_local_app_script`; `local.app_bridge.v1`). Keşfedilebilirlik, yerel çalışma zamanının hazır olduğunu ya da yürütme izni bulunduğunu kanıtlamaz.
+Bazı araçlar bağlı yerel düğümün **yeteneklerine bağlıdır (capability-gated)**: örneğin `local_model` (`local.inference.v1`), yerel uygulama ailesi (`inspect_local_app`, `manage_local_app_session`, `manage_local_app_assets`, `run_local_app_script`; `local.app_bridge.v1`) ve düğüm aracılı bulut yüzeyleri (`inspect_cloudflare_*` / `manage_cloudflare_*` ile `inspect_google_cloud` / `manage_google_cloud`; `provider.inspect.v1` ve `provider.change.v1`). Keşfedilebilirlik, yerel çalışma zamanının hazır olduğunu ya da yürütme izni bulunduğunu kanıtlamaz.
 
-## 106 GDP aracı her yapay zekâ istemcisinde her zaman kullanılabilir mi?
+## 108 GDP aracı her yapay zekâ istemcisinde her zaman kullanılabilir mi?
 
-Hayır. 28 Aralık 2026 kaynak katalog anlık görüntüsünde 106 araç yer alır; çağıran istemciye etkin görünürlük veya yürütme yetkisi garantisi değildir.
+Hayır. 30 Aralık 2026 kaynak katalog anlık görüntüsünde 108 araç yer alır; çağıran istemciye etkin görünürlük veya yürütme yetkisi garantisi değildir.
 
 Sunuluyorsa oturumunuzdaki etkin canlı kataloğu okumak için `inspect_server` kullanın. Tam bir araç ve depo için `inspect_authority`, etkin şema ve veri sınırları için `inspect_limits` kullanın. Bunlar salt okunur kontrollerdir; yetki verilmesi veya yürütme kaydı değildir.
 
@@ -42,4 +42,4 @@ Hazır ayarı değiştirdikten veya GDP Node’u güncelledikten sonra etkin ara
 
 - Linux’ta MCP katalog ön ayarlarını, bağlam sınırlarını ve cihaz bazlı araç ayarlarını GDP Web **Ayarlar** üzerinden yönetin veya `gdp tools list` ile yerelde doğrulayın.
 
-> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-07
+> **Yüzey:** `desktop` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-30

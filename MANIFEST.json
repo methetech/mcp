@@ -11,31 +11,31 @@
     "search_docs",
     "read_docs"
   ],
-  "corpus_sha256": "319aa20ca730058aff1a5a5ddc1553c4bb1be997d10a3523a612b84bc2af8d90",
-  "overview_sha256": "17b94214e3e259fd7061520dc4e6a13f7a40744823ec1aac5ecc6f307d8da9e1",
+  "corpus_sha256": "2e1c525f6a15f490b83c5fba557909d595bff46285e9fe5b6e37a3826459f455",
+  "overview_sha256": "b62b3c647c004864d320da24dbeab4f4909fdb42c32db2b8fab22261cd13e2ce",
   "index_sha256": {
-    "en": "aaf8dcba54d96346807b600af58cbadeb062e3630388f2944196d8a2e2833dc1",
-    "tr": "36e1caaad9b6259cf53056d960693fb8ac63abe6cf6df72a3b9c69c1fbe6c9f7",
-    "feed": "79e8d6d1dbde7b8fd39a67565554e0906ae519b651cd01e9219c0bb5ea4c0978"
+    "en": "93053048197cd55c21d99ae87ab2148749cd727bab257936f2ba7f1f240d08ed",
+    "tr": "3335de60734bafa18f3cc1a5c2cb803b2128c71e586b48fd2842659873600857",
+    "feed": "7c1bbabaeffc6d1c3e45b5aa94e4d8e8599842009ece5abe2135ea20cbedf728"
   },
   "counts": {
-    "en": 227,
-    "tr": 227,
-    "feed": 142
+    "en": 231,
+    "tr": 231,
+    "feed": 146
   },
   "stats": {
-    "gdp_tools": 106,
+    "gdp_tools": 108,
     "gdp_tool_groups": 12,
     "page_faq_suites": 47,
     "with_faq_suites": 37,
-    "gdp_releases": 9
+    "gdp_releases": 13
   },
   "feed_by_family": {
-    "rule": 18,
-    "eval": 71,
+    "rule": 19,
+    "eval": 73,
+    "skill": 17,
     "policy": 6,
     "prompt": 11,
-    "skill": 16,
     "pack": 5,
     "workflow": 7,
     "agent": 5,

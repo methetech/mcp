@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/godot/godot-engine  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/godot/godot-engine](../../tr/integrations/gdp-with-godot-godot-engine.md)  
-> **MCP `doc_id`:** `gdp-with-godot-godot-engine` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-godot-godot-engine` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Connect GDP Desktop to a Godot 4 project. Inspect scene trees and resources, review asset imports, and export using a configured target.
 

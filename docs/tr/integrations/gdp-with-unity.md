@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/unity  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/unity](../../en/integrations/gdp-with-unity.md)  
-> **MCP `doc_id`:** `gdp-with-unity` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-unity` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 GDP’yi kendi cihazınızdaki Unity kurulumuyla kullanın. Seçili projeyle eşleşen editör sürümünü bularak başlayın.
 

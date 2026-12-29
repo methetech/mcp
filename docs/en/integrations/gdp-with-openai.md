@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/openai  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/openai](../../tr/integrations/gdp-with-openai.md)  
-> **MCP `doc_id`:** `gdp-with-openai` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-openai` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Connect ChatGPT via the official GDP Plugin or hosted MCP and coordinate OpenAI Codex locally under GDP Desktop approval, Patch Doctor, and cross-provider continuity.
 

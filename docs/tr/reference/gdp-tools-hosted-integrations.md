@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/tr/gdp#tools  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp#tools](../../en/reference/gdp-tools-hosted-integrations.md)  
-> **MCP `doc_id`:** `gdp-tools-hosted-integrations` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-hosted-integrations` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-30
 
 BARINDIRILAN WEB VE TİCARET BAĞLANTILARI grubundaki 6 GDP aracı: inspect_wix, manage_wix, inspect_google_web, manage_google_web, inspect_google_commerce, manage_google_commerce.
 
@@ -32,11 +32,11 @@ Wix OAuth bağlantısını kurar/keser veya önizlenmiş içerik güncellemeleri
 
 ## inspect_google_web
 
-PageSpeed/CrUX, Search Console, GA4 ve Tag Manager okur; URL ve GTM sağlığını denetler; değişiklikleri önizler.
+PageSpeed/CrUX, Search Console, GA4 ve Tag Manager okur; URL ve GTM sağlığını (duraklatılmış etiketleri eksik gerçek zamanlı uyarılardan ayıran tag_firing_breakdown ile) denetler; değişiklikleri önizler.
 
 - **Politika Sınırı:** Yazma yapmaz; kamuya açık CrUX verisi OAuth kapsamındaki hesap verisinden ayrıdır.
 - **Girdiler:** operation; url, site_url, property_id, hesap/container/workspace kimlikleri veya önizleme alanları.
-- **Çıktılar:** Performans, indeksleme, analitik veya etiket tanıları; önizleme onay özeti.
+- **Çıktılar:** Performans, indeksleme, analitik veya etiket tetiklenme tanıları; önizleme onay özeti.
 - **İş Akışı Rolü:** Değişiklikten önce web performansı ve büyümeyi teşhis et.
 - **Kullanım rehberi:** Google ile web performansı ve ölçüm denetimi (`help-google-web-measurement`)
 

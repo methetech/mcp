@@ -2,13 +2,13 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/download  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/indir](../../tr/reference/gdp-download.md)  
-> **MCP `doc_id`:** `gdp-download` · **Collection:** `reference` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-download` · **Collection:** `reference` · **Updated:** 2026-12-30
 
-Official GDP v1.0.9.0 download links, install commands (Store/winget, DMG/install.sh, .deb/install.sh), platform notes, and FAQ.
+Official GDP v1.0.13.0 download links, install commands (Store/winget, DMG/install.sh, .deb/install.sh), platform notes, and FAQ.
 
 ---
 
-Git Diff Patcher (GDP) distributes native packages for **Windows**, **macOS (Apple Silicon)**, and **Linux (x86_64)**. Latest stable release: **v1.0.9.0**.
+Git Diff Patcher (GDP) distributes native packages for **Windows**, **macOS (Apple Silicon)**, and **Linux (x86_64)**. Latest stable release: **v1.0.13.0**.
 
 ## Windows (GDP Desktop + Node)
 

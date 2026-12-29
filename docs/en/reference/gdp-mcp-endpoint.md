@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/mcp  
 > **Turkish Version:** [https://mcp.methe.tech/tr/gdp/mcp](../../tr/reference/gdp-mcp-endpoint.md)  
-> **MCP `doc_id`:** `gdp-mcp-endpoint` · **Collection:** `reference` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-mcp-endpoint` · **Collection:** `reference` · **Updated:** 2026-12-30
 
 4-step OAuth 2.1 connection contract, trust boundaries, and endpoint FAQ for https://mcp.methe.tech/gdp/mcp.
 

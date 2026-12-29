@@ -2,26 +2,26 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/cloudflare-d1-ve-pages-yonetimi/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/manage-cloudflare-d1-and-pages/](../../en/help/help-cloudflare-d1-pages.md)  
-> **MCP `doc_id`:** `help-cloudflare-d1-pages` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
+> **MCP `doc_id`:** `help-cloudflare-d1-pages` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-30
 
-Pages projenizi ve D1 veritabanınızı denetleyin, şema ve migrasyon durumunu inceleyin, ardından sınırlı değişiklikleri önizleyip onaylayın.
+Pages projelerini ve D1 şemalarını denetleyin, toplu salt okunur SQL çalıştırın; migrasyonları, koşullu D1 SQL yazımlarını, yerel gizli değişkenleri ve Pages dağıtımlarını önizleyip uygulayın.
 
 ---
 
 ## Bağlantıyı seçin ve altyapıyı denetleyin
 
-Çevrimiçi GDP Node’da `inspect_cloudflare_d1_pages` ve `manage_cloudflare_d1_pages` araçlarını keşfedin. Yalnızca yerelde onaylanmış Cloudflare Platform bağlantısını kullanın; kesin `node_id` ve bağlantı kimliğini belirtin (tek etkin bağlantı normal okumalarda otomatik seçilebilir). `audit_project_stack` ile kesin Pages projesini ve isteğe bağlı D1 veritabanı kimliğini seçin. Proje yapılandırmasını, özel alan adlarını, D1 envanterini, şemayı, migrasyon defterini ve Time Travel yer imini inceleyin.
+Çevrimiçi GDP Node’da yerelde onaylı Cloudflare Platform bağlantısıyla `inspect_cloudflare_d1_pages` ve `manage_cloudflare_d1_pages` araçlarını kullanın (tek etkin bağlantı okumalarda otomatik seçilir). `audit_project_stack` ile kesin Pages `project_name` ve isteğe bağlı D1 `database_id` belirterek proje ayarlarını, son dağıtımları, özel alan adlarını, D1 envanterini, şemayı, migrasyon defterini ve Time Travel yer imini tek çağrıda inceleyin; dağıtım günlüklerini `list_pages_deployments`, `get_pages_deployment` ve `get_pages_deployment_logs` ile okuyun.
 
-`query_d1_readonly` tek SELECT veya WITH … SELECT sorgusunu, toplulaştırmalar dahil, destekler. Yazma, DDL, PRAGMA ve sistem tabloları reddedilir. Gizli bağların yalnızca adları görülebilir; değerleri gösterilmez. Bir veritabanı için açık yerel D1 izni gerekiyorsa `gdp cloud d1-list` ile durumu kontrol edip `gdp cloud d1-grant <connection_id> <database_id>` çalıştırın; süresi dolan OAuth oturumu için bildirilen `connection_id` ile `change_cloud` (`reconnect_provider`) akışını başlatın.
+`query_d1_readonly` ile parametreli tek bir `SELECT` / `WITH … SELECT` (`sql` + `bind_values`) çalıştırabilir veya `queries` dizisiyle 1 ila 4 salt okunur sorguyu tek turda toplu yürütebilirsiniz. Yazma, DDL, `PRAGMA` ve sistem tabloları reddedilir; gizli değişkenlerin yalnızca adları döner. Yerel D1 izinlerini `gdp cloud d1-list` / `gdp cloud d1-grant <connection_id> <database_id>` ile yönetin.
 
-## Veritabanı veya dağıtım değişikliğini önizleyin
+## Veritabanı, binding veya dağıtım değişikliğini önizleyin
 
-İnceleme aracındaki uygun `preview_*` işlemini kullanın: veritabanı oluşturma, depo sınırındaki sıralı SQL migrasyonları, Time Travel geri yükleme, Pages projesi oluşturma, bağ güncelleme, dağıtım tetikleme/geri alma veya alan adı ekleme. Yeni bir UUID v4 `request_id` ve açık bağlantı seçin. Ortamı, kesin hedefi, SQL dosyalarını veya bağ değişikliklerini ve SHA-256 değerini inceleyin. Wrangler ile oluşturulmuş ve `d1_migrations` tablosu `sha256` sütunu olmadan `(id, name, applied_at)` kullanan mevcut D1 veritabanlarında önizleme mevcut geçmişi bozmadan eski defter şemasını (`wrangler_legacy_no_sha256`) algılayıp korur ve `checksum_verification_supported: false` bilgisini açıkça raporlar; uyumsuz özel tablolar önizlemede güvenli biçimde reddedilir. Rastgele SQL yazımıyla sınırı aşmayın; erişim anahtarlarını sohbete koymayın.
+Yeni bir UUID v4 `request_id` (ve isteğe bağlı `preview_ttl_seconds`, varsayılan `86400` sn / 24 saat) ile `inspect_cloudflare_d1_pages` üzerinde özet-bağlı plan üretin: `preview_d1_create_database`, `preview_d1_apply_migrations` (mevcut Wrangler `(id, name, applied_at)` defterlerini bozmadan korur), `preview_d1_restore_bookmark`, `preview_d1_row_change`, `preview_d1_conditional_sql` (veritabanı saati korumaları ve önkoşullar için özel **Koşullu D1 SQL Değişiklikleri** rehberine bakın), `preview_pages_create_project`, `preview_pages_update_bindings` (`delete_env_vars` ve yalnızca yerel `local_secret_var_names`), `preview_pages_trigger_deployment`, `preview_pages_rollback_deployment` veya `preview_pages_add_domain`.
 
-İstenen etki için kesin SHA-256 özetini yerelde `gdp cloud review` (yerel onay arayüzü) veya `gdp cloud pending` / `gdp cloud approve <request_id> --sha256 <hash>` ile onaylayın, ardından aynı istek kimliği ve SHA-256 ile `manage_cloudflare_d1_pages` üzerindeki uygun uygulama işlemini çağırın. Üretim ve yıkıcı işlemler yerelde açık hash onayı gerektirir; önizleme sağlayıcıyı değiştirmez. Dağıtım ve geri alma gerçek harici etkilerdir, yalnızca Git yaması değildir.
+`local_secret_var_names` içindeki gizli değerler asla sohbete veya MCP’ye yazılmaz; yalnızca yerel `127.0.0.1` onay ekranında toplanır (veya `manage_google_cloud` ile cihaz üstünde döndürülür), DPAPI ile mühürlenip uygulama anında doğrudan Cloudflare’e iletilir ve yerelden hemen silinir. Eşleşen `request_id` ve `sha256` ile `manage_cloudflare_d1_pages` üzerinden yerelde onaylayarak veya geri alınabilir gizli olmayan işlemler için etkin **Güvenli Bulut Otopilotu** yetkisiyle uygulayın.
 
 ## Etkiyi doğrulayın ve güvenle kurtarın
 
-Aynı istek için `get_change_receipt` sonucunu ve güncel şema, migrasyon defteri, yer imi veya dağıtım/yapılandırma kanıtını okuyun. Kesilmiş ya da uygulanmış fakat doğrulanmamış migrasyonda SQL’i tekrar çalıştırmadan defter, şema sayımları ve yer imini uzlaştırın. Zaman aşımına uğrayan migrasyonu körlemesine tekrarlamayın. Erişim veya sağlayıcı durumu belirsizse önizlemede kalıp eksik kanıtı belirtin.
+Aynı `request_id` için `get_change_receipt` kaydını okuyun; ardından canlı şemayı, satır durumunu, Time Travel yer imini veya hizmet veren Pages URL’sini bağımsız doğrulayın. Yarıda kesilen D1 migrasyonlarında `get_change_receipt(reconcile=true)` kullanarak SQL’i tekrar çalıştırmadan defteri, şema sayımlarını ve yer imini uzlaştırın.
 
-> **Yüzey:** `cloud` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-28
+> **Yüzey:** `cloud` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-30

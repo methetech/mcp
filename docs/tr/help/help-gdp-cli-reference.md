@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/gdp-cli-komut-referansi/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/gdp-cli-command-reference/](../../en/help/help-gdp-cli-reference.md)  
-> **MCP `doc_id`:** `help-gdp-cli-reference` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
+> **MCP `doc_id`:** `help-gdp-cli-reference` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-30
 
 Windows, macOS ve Linux’ta desteklenen tüm gdp alt komutları, genel bayraklar (--json, --quiet, --no-color) ve sıfır TCP’li yerel IPC aktarım sınırları.
 
@@ -86,7 +86,10 @@ gdp mcp | mcp tokens [--rotate local|gateway]
 gdp cloud pending [--all]
 gdp cloud review [--no-browser]
 gdp cloud approve <request_id> --sha256 <hash>
+gdp cloud approve --all-pending [--include-destructive]
 gdp cloud reject <request_id>
+gdp cloud token-connect [--no-browser]
+gdp cloud autopilot status | set <strict|safe_prod_auto|full_cloud_hmb> | lease [--hours 24] | revoke
 gdp cloud d1-list
 gdp cloud d1-grant <connection_id> <database_id>
 gdp open web | open docs | open settings | open <yol> [--line <n>]
@@ -113,4 +116,4 @@ gdp completion powershell | bash | zsh
 - Linux, `gdp-node.service` kullanıcı servisinin arkasında `$XDG_RUNTIME_DIR/gdp/core.sock` (yedek `~/.local/state/gdp/core.sock`) soketini kullanır.
 - `gdp completion bash` veya `gdp completion zsh` ile kabuk tamamlamasını etkinleştirin.
 
-> **Yüzey:** `cross-surface` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-28
+> **Yüzey:** `cross-surface` · **Kategori:** `reference` · **Kaynak Doğrulama:** 2026-12-30

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp#tools  
 > **Turkish Version:** [https://mcp.methe.tech/tr/gdp#tools](../../tr/reference/gdp-tools-publish.md)  
-> **MCP `doc_id`:** `gdp-tools-publish` · **Collection:** `reference` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-publish` · **Collection:** `reference` · **Updated:** 2026-12-30
 
 9 GDP tools in GIT PUBLICATION & NEWSROOM: probe_git_publication_admission, request_git_publication, inspect_git_publication, sync_upstream, inspect_newsroom, compose_newsroom_draft, inspect_wire, compose_wire_story, record_wire_story.
 

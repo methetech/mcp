@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/wix  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/wix](../../en/integrations/gdp-with-wix.md)  
-> **MCP `doc_id`:** `gdp-with-wix` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-wix` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Wix hesabınızı GDP’ye bağlayın, yetkili sitenizi bulun ve kaynakları inceledikten sonra yapmak istediğiniz değişiklikleri onaylayın.
 

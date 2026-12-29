@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/google/business-profile  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/google/business-profile](../../tr/integrations/gdp-with-google-business-profile.md)  
-> **MCP `doc_id`:** `gdp-with-google-business-profile` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-google-business-profile` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Inspect the right Google Business Profile location, check reviews and local performance, and review public replies or hours before updating them.
 

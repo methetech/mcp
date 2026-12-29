@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/blender  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/blender](../../tr/integrations/gdp-with-blender.md)  
-> **MCP `doc_id`:** `gdp-with-blender` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-blender` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Inspect a local scene, capture the viewport and verify asset exports in your workspace.
 

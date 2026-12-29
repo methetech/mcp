@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/epic-games  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/epic-games](../../en/integrations/gdp-with-epic-games.md)  
-> **MCP `doc_id`:** `gdp-with-epic-games` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-epic-games` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Projenize uygun Unreal Engine ortamını bulun ve GDP üzerinden kullanılabilen yerel editör iş akışlarını inceleyin.
 

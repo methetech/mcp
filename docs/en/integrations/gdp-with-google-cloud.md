@@ -2,13 +2,13 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/google/cloud  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/google/cloud](../../tr/integrations/gdp-with-google-cloud.md)  
-> **MCP `doc_id`:** `gdp-with-google-cloud` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-google-cloud` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
-Inspect Compute Engine instances and project settings. Review the exact change to a VM before applying it through an approved GDP Node.
+Discover multi-project Google Cloud connections, inspect Billing, enabled APIs, ETag-guarded IAM, Compute Engine VMs, Cloud Run, Secret Manager metadata, OAuth brands and Apps Script, and rotate shared secrets on-device without exposing secret values to MCP.
 
 ---
 
-**Compute Engine and projects** — Inspect Compute Engine instances and project settings. Review the exact change to a VM before applying it through an approved GDP Node.
+**Projects, IAM, Compute, Cloud Run & Secrets** — Discover multi-project Google Cloud connections, inspect Billing, enabled APIs, ETag-guarded IAM, Compute Engine VMs, Cloud Run, Secret Manager metadata, OAuth brands and Apps Script, and rotate shared secrets on-device without exposing secret values to MCP.
 
 ## Technical Connection Profile
 
@@ -16,7 +16,7 @@ Inspect Compute Engine instances and project settings. Review the exact change t
 - **Channel:** `GDP Node · Google Cloud API`
 - **Authentication:** Scoped Google connection
 - **Authority:** Node and project policy · exact approval for changes
-- **Key GDP Tools:** `inspect_cloud`, `change_cloud`
+- **Key GDP Tools:** `inspect_google_cloud`, `manage_google_cloud`, `inspect_cloud`, `change_cloud`
 - **Google Cloud documentation:** https://docs.cloud.google.com/compute/docs/overview (Follow the GDP setup below to try this workflow on your own resource.)
 
 ## How It Works
@@ -45,11 +45,11 @@ Use an online GDP Node with an approved Google Cloud connection for the project 
 
 ### 2. 2. Identify the resource
 
-Select the authorized project and connection. For a VM, confirm the instance name and zone.
+Discover authenticated local gcloud accounts or select an approved project connection; confirm the exact project ID, IAM role/member, service, or VM zone.
 
 ### 3. 3. Run the first inspection
 
-List Compute Engine instances and verify the target’s current state before preparing a change.
+Run discover_local_gcp or get_project_billing / list_enabled_services / list_instances to verify live project state before preparing any preview.
 
 ## Example Starter Prompts
 

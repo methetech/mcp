@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/microsoft/wsl2  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/microsoft/wsl2](../../en/integrations/gdp-with-microsoft-wsl2.md)  
-> **MCP `doc_id`:** `gdp-with-microsoft-wsl2` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-microsoft-wsl2` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Windows’ta GDP ile izinli WSL2 kontrollerini çalıştırın. Yerel kullanıcı depoyu, dağıtımı, root olmayan kullanıcıyı ve izinli işlemleri belirler.
 

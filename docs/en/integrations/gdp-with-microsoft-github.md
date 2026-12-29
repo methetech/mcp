@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/microsoft/github  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/microsoft/github](../../tr/integrations/gdp-with-microsoft-github.md)  
-> **MCP `doc_id`:** `gdp-with-microsoft-github` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-microsoft-github` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Review the patch and checks, choose the exact files to publish, then confirm which commit reached your GitHub branch. Supported nodes can also create a private remote for a new local repository.
 

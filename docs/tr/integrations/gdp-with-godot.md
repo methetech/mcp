@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/godot  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/godot](../../en/integrations/gdp-with-godot.md)  
-> **MCP `doc_id`:** `gdp-with-godot` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-godot` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Açık kaynaklı Godot Engine’i cihazınızda GDP ile kullanın. Sahne incelemesinden veya dışa aktarmadan önce projeyi ve editörü doğrulayın.
 

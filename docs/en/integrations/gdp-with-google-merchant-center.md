@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/google/merchant-center  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/google/merchant-center](../../tr/integrations/gdp-with-google-merchant-center.md)  
-> **MCP `doc_id`:** `gdp-with-google-merchant-center` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-google-merchant-center` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Find why items were disapproved, compare eligible products or reports, and preview the exact catalog change before applying it.
 

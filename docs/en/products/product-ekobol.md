@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/products/ekobol/  
 > **Turkish Version:** [https://methe.tech/urunler/ekobol/](../../tr/products/product-ekobol.md)  
-> **MCP `doc_id`:** `product-ekobol` · **Collection:** `products` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `product-ekobol` · **Collection:** `products` · **Updated:** 2026-12-30
 
 Ekobol is an R&D commerce infrastructure designed to help small retailers coordinate inventory, catalogue, pricing, orders and marketplace operations. These are development objectives, not a general-availability or supported-connector commitment.
 

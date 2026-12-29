@@ -258,7 +258,7 @@ Yes. List the connections on your GDP Node and select the connection ID for the 
 
 ### When is local approval required?
 
-Production and destructive changes require local approval of the exact preview on the GDP device.
+Production changes follow exact local SHA-256 approval or your configured Safe Cloud Autopilot lease on the GDP device; destructive and apex/MX/NS DNS actions always require explicit human approval.
 
 ### Does a preview change Cloudflare?
 

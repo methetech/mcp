@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/google  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/google](../../en/integrations/gdp-with-google.md)  
-> **MCP `doc_id`:** `gdp-with-google` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-google` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Gemini ve Antigravity’yi GDP’ye bağlayın. Google Cloud sanal makinelerini, Search Console, Google Analytics ve Merchant Center iş akışlarını inceleyin.
 
@@ -42,7 +42,7 @@ Geniş kod tabanındaki çok dosyalı etkileşimleri Gemini ile izleyin, planı 
 
 ## Ürün ve Araç Sayfaları
 
-- **Google Cloud** (`gdp-with-google-cloud`): Compute Engine sanal makinelerini ve proje ayarlarını inceleyin. VM değişikliğini onaylı GDP Node üzerinden uygulamadan önce tam olarak neyin değişeceğini görün. — https://mcp.methe.tech/gdp/ile/google/cloud
+- **Google Cloud** (`gdp-with-google-cloud`): Çok projeli Google Cloud bağlantılarını keşfedin; Faturalandırma, etkin API’ler, ETag korumalı IAM, Compute Engine VM’leri, Cloud Run, Secret Manager üst verisi, OAuth markaları ve Apps Script projelerini inceleyin; gizli değerleri MCP’ye taşımadan cihaz üstü sır rotasyonu yapın. — https://mcp.methe.tech/gdp/ile/google/cloud
 - **Search Console** (`gdp-with-google-search-console`): Google’ın bir URL hakkında ne bildirdiğini ve hangi standart adresi seçtiğini görün. Mülkünüzün tıklamalarını, gösterimlerini ve arama sorgularını karşılaştırın. — https://mcp.methe.tech/gdp/ile/google/search-console
 - **Google Analytics** (`gdp-with-google-analytics`): Seçtiğiniz mülk ve dönem için GA4 raporlarını okuyun. Yayın veya ölçüm kontrolü sırasında son etkinliği gerçek zamanlı verilerle inceleyin. — https://mcp.methe.tech/gdp/ile/google/analytics
 - **PageSpeed Insights** (`gdp-with-google-pagespeed-insights`): Herkese açık bir URL’yi Lighthouse ile ölçün ve mevcut gerçek kullanıcı verilerini CrUX üzerinden görün. Neyi düzelteceğinize karar vermeden önce veri kapsamını ve cihazı kontrol edin. — https://mcp.methe.tech/gdp/ile/google/pagespeed-insights

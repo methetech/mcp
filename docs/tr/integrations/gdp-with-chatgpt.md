@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/openai/chatgpt  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/openai/chatgpt](../../en/integrations/gdp-with-chatgpt.md)  
-> **MCP `doc_id`:** `gdp-with-chatgpt` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-chatgpt` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 ChatGPT’yi onaylı Git Diff Patcher eklentisi veya yönetilen MCP uç noktasıyla yerel Git depolarınıza bağlayın; GDP Desktop politikası ve doğrulanabilir farklarla çalışın.
 

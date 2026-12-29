@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/cloudflare  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/cloudflare](../../tr/integrations/gdp-with-cloudflare.md)  
-> **MCP `doc_id`:** `gdp-with-cloudflare` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-cloudflare` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Inspect Cloudflare Pages, D1 and Workers through GDP. Preview changes, review production approvals and verify deployment, storage and edge settings.
 
@@ -43,7 +43,7 @@ Review a Pages project and, when you provide a D1 database ID, see its schema an
 ## Product and tool pages
 
 - **Pages** (`gdp-with-cloudflare-pages`): Inspect releases, project settings and bindings. Preview a deploy or rollback. — https://mcp.methe.tech/gdp/with/cloudflare/pages
-- **D1** (`gdp-with-cloudflare-d1`): Inspect schemas and migration history. Preview SQL migrations or recovery to a Time Travel bookmark. — https://mcp.methe.tech/gdp/with/cloudflare/d1
+- **D1** (`gdp-with-cloudflare-d1`): Inspect schemas and migration history. Preview ordered SQL migrations, conditional parameterized D1 mutations, or Time Travel recovery. — https://mcp.methe.tech/gdp/with/cloudflare/d1
 - **Workers** (`gdp-with-cloudflare-workers`): Inspect Workers, routes and storage. Preview a version upload or activation. — https://mcp.methe.tech/gdp/with/cloudflare/workers
 
 > Independent integration built by Me the Tech. Not affiliated with or endorsed by Cloudflare.
@@ -70,7 +70,7 @@ Yes. List the connections on your GDP Node and select the connection ID for the 
 
 ### When is local approval required?
 
-Production and destructive changes require local approval of the exact preview on the GDP device.
+Production changes follow exact local SHA-256 approval or your configured Safe Cloud Autopilot lease on the GDP device; destructive and apex/MX/NS DNS actions always require explicit human approval.
 
 ### Does a preview change Cloudflare?
 

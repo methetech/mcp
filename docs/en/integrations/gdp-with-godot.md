@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/godot  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/godot](../../tr/integrations/gdp-with-godot.md)  
-> **MCP `doc_id`:** `gdp-with-godot` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-godot` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Use the open-source Godot Engine with GDP on your device. Verify the project and editor before inspecting scenes or preparing exports.
 

@@ -2,13 +2,86 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/releases  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/surum-notlari](../../tr/reference/gdp-releases.md)  
-> **MCP `doc_id`:** `gdp-releases` · **Collection:** `reference` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-releases` · **Collection:** `reference` · **Updated:** 2026-12-30
 
-Complete changelog across all 9 published GDP releases including v1.0.9.0 (new features, improvements, fixes, security).
+Complete changelog across all 13 published GDP releases including v1.0.13.0 (new features, improvements, fixes, security).
 
 ---
 
-Official Git Diff Patcher (GDP) release history (9 published releases). Latest release: **v1.0.9.0**.
+Official Git Diff Patcher (GDP) release history (13 published releases). Latest release: **v1.0.13.0**.
+
+## v1.0.13 (Build 1.0.13.0 · 2026-12-29 · 21.3 MB)
+
+*GDP Core for Windows — 1.0.13.0 (synchronized with macOS & Linux 1.0.13.0)*
+
+### New
+
+- Safe Cloud Autopilot & Unified Settings: configure Cloudflare Safe Prod Autopilot, timed leases, 24h default preview TTL (up to 7d via preview_ttl_seconds), and circuit-breaker limits in GDPShell Settings, GDP Web, or gdp cloud autopilot.
+- Persistent Cloudflare API Token & Multi-Op Approvals: enroll a local DPAPI-sealed scoped Cloudflare token via gdp cloud token-connect, extend OAuth TTL to 30m, and approve pending Cloudflare + GCP previews together on one local 127.0.0.1 review screen.
+- Conditional Atomic D1 SQL Mutations: preview and apply parameterized single-statement D1 INSERT/UPDATE/DELETE queries with DB-clock guards, multi-table EXISTS, just-in-time preconditions, and automatic Time Travel bookmarks.
+- Google Cloud Console & On-Device Secret Sync: inspect multi-project GCP Billing, Services, ETag-guarded IAM, Cloud Run, Secret Manager metadata (names only), OAuth brands, Apps Script, and rotate shared secrets on-device across GCP Secret Manager, Cloudflare Pages, and Apps Script without MCP secret exposure.
+
+### Fixed
+
+- Native workerd/Miniflare/esbuild Tests in Kernel PSEC: scoped virtual roots and short AppContainer scratch temp pass local workerd D1 suites with zero PSEC weakening.
+- Clean Quit GDP & Smaller Package: flush outbox before shutdown quiesce and prune unused runtime modules (39 files, 21.31 MB MSIX).
+
+### Security
+
+- Preserved fail-closed Kernel PSEC isolation, zero secret exposure, DPAPI/Keychain/Secret Service custody, and zero-dev-leak packaging.
+
+## v1.0.12 (Build 1.0.12.0 · 2026-12-29 · 21.1 MB)
+
+*GDP Core for Windows — 1.0.12.0*
+
+### New
+
+- Faster Startup & Lower Idle Overhead: lazy-loaded capability executors and zero-import capability manifest cut cold resident startup latency by ~70% and avoid loading unused cloud/provider modules at idle.
+- Lower Idle Cloud & Local IPC Cost: extended resident workspace re-advertise cadence (180s -> 600s) and long-poll window (35s -> 40s), throttled background-window shell polling and idle terminal refreshes, and reduced Account-mode daemon wakeups across Windows, macOS, and Linux.
+- Tri-Platform Zero-Bloat Packaging: trimmed unused Python stdlib extensions from Windows MSIX, excluded Windows-only Core/Release modules from macOS & Linux bundles, and replaced Linux SecretStorage + cryptography wheel with pure jeepney + OpenSSL 3 ctypes across all three platforms.
+
+### Fixed
+
+- Reliable Quit GDP & Faster Filesystem Reads: hardened local shutdown teardown so Quit GDP exits cleanly without hanging, and expanded bounded multi-file read and repo intelligence capabilities.
+
+### Security
+
+- Preserved fail-closed OS kernel isolation (Windows PSEC, macOS Seatbelt, Linux bubblewrap), OS-attested MSIX package identity, DPAPI / macOS Keychain / FreeDesktop Secret Service (RFC 2409 DH + HKDF-SHA256 + OpenSSL 3 AES-128-CBC) secret protection, and zero-dev-leak packaging across all platforms.
+
+## v1.0.11 (Build 1.0.11.0 · 2026-12-27 · 21.2 MB)
+
+*GDP Core for Windows — 1.0.11.0*
+
+### New
+
+- Unified Single-Runtime Package (~70% Smaller): consolidated GDP Core, control, and Node runtimes into one shared runtime backed by bundled OpenSSL 3—cutting installed disk footprint from ~180 MB to ~55 MB, shrinking Store downloads from ~68 MB to ~21 MB, speeding up startup, and enabling shared RAM pages across GDP processes.
+- External Agent Runtime V2 (Codex & Antigravity): multi-home disk indexer and read-only timeline observer sorted by real timestamps, surfacing session titles, message counts, published thought summaries, and masked tool/command timelines without sending a message.
+
+### Fixed
+
+- Local Page Capture on Windows 11 & Chrome 159+: resolved Python 3.12+ temporary-directory ACL restrictions and modern Chrome launcher-stub timing races so local preview PNG captures succeed reliably while preserving exact loopback origin isolation.
+- Clearer Local Preview Diagnostics: unreachable preview ports and non-2xx responses now return explicit precondition messages instead of generic internal errors.
+
+### Security
+
+- Preserved fail-closed OS kernel isolation (Windows PSEC, macOS Seatbelt, Linux bubblewrap), OS-attested MSIX package identity, DPAPI/Keychain secret protection, and zero-dev-leak Store packaging.
+
+## v1.0.10 (Build 1.0.10.0 · 2026-12-27 · 68.3 MB)
+
+*GDP Core for Windows — 1.0.10.0*
+
+### New
+
+- First-Class Unity & Blender Local App Bridge: exact project-version matching (prevents unintended Unity upgrades), Unity C# Domain Reload port recovery, crash-safe .cs/.meta cleanup, expanded safe app script extensions, and Blender/Unity export provenance manifests.
+- Unified Cloudflare Platform v2: additive OAuth scopes and controlled D1, Pages, Workers, R2, KV, DNS, WAF, Cache, and Turnstile operations with production SHA-256 approvals and trigger-aware atomic D1 migrations.
+- C# Patch Guard: deterministic offline C# syntax validation, corruption/conflict detection, and per-file SHA-256 provenance during patch apply.
+
+### Fixed
+
+- Windows PSEC Virtual Root: scoped temporary drive roots allow Wrangler/esbuild builds inside the kernel AppContainer without granting parent-directory traversal.
+- GitHub Remote Bootstrap: uses host-side gh credential helper with idempotent origin reuse and clear auth diagnostics.
+- D1 Atomic Migrations: removes D1-forbidden PRAGMA calls and supports zero-replay receipt reconciliation.
+- Desktop Theme Isolation: eliminates RichEdit color leakage across Diff Preview, Patch Input, Terminal, and detached windows.
 
 ## v1.0.9 (Build 1.0.9.0 · 2026-12-25 · 67.3 MB)
 

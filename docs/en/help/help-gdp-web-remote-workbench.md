@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/help/gdp/use-gdp-web-remote-workbench/  
 > **Turkish Version:** [https://methe.tech/yardim/gdp/gdp-web-uzak-calisma-tezgahini-kullanmak/](../../tr/help/help-gdp-web-remote-workbench.md)  
-> **MCP `doc_id`:** `help-gdp-web-remote-workbench` · **Collection:** `help` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `help-gdp-web-remote-workbench` · **Collection:** `help` · **Updated:** 2026-12-30
 
 How GDP Web (gdp.methe.tech) acts as the primary visual workbench for macOS and Linux and as a synchronized remote console for Windows while respecting local device security pins.
 
@@ -30,7 +30,7 @@ Inside **GDP Web → Inspect**, you can execute the complete review and verifica
 
 GDP Web is intentionally designed with an asymmetric trust boundary: it makes **stopping** work effortless from anywhere, while preventing any remote browser session from silently weakening local machine security:
 
-- **What you CAN do remotely from GDP Web:** Engage **Emergency Pause** immediately, cancel running terminal checks, reject incoming patches, rename or disconnect devices, switch `Cloud Sync v1` preferences (theme, language, rollback retention), and inspect audit logs and activity receipts.
+- **What you CAN do remotely from GDP Web:** Engage **Emergency Pause** immediately, cancel running terminal checks, reject incoming patches, rename or disconnect devices, switch `Cloud Sync v1` preferences (theme, language, rollback retention), configure synchronized device automation settings (including **Cloudflare Safe Autopilot Mode**, timed leases, preview TTLs, and circuit-breaker thresholds for the displayed account’s device), and inspect audit logs and activity receipts.
 - **What stays pinned strictly on the local device:** Local security invariants (`Local Security Policy · Pinned`) and local execution policies (`Local Policy · Persistent`) — including `gateway_approval_policy`, `privacy_context_mode`, `automation.isolation_profile`, **Hold My Beer** opt-in, **Blocked Commands**, and adding a brand-new unapproved local filesystem path — require direct confirmation on the physical machine (GDP Desktop, macOS Menu Bar, Linux Tray, or local `gdp` CLI).
 
-> **Surface:** `cross-surface` · **Category:** `how-to` · **Source Reviewed:** 2026-12-26
+> **Surface:** `cross-surface` · **Category:** `how-to` · **Source Reviewed:** 2026-12-30

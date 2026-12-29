@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/cloudflare/workers  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/cloudflare/workers](../../tr/integrations/gdp-with-cloudflare-workers.md)  
-> **MCP `doc_id`:** `gdp-with-cloudflare-workers` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-cloudflare-workers` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Inspect deployed Workers and their routes. Preview version uploads and activations, and inspect the R2 and KV resources used by the application.
 
@@ -68,7 +68,7 @@ Check the connection status and inspect the target resource. For a change, revie
 
 ## Local Security & Authority Boundaries
 
-- Production and destructive changes require local approval of the exact preview on the GDP device.
+- Production changes follow exact local SHA-256 approval or your configured Safe Cloud Autopilot lease on the GDP device; destructive and apex/MX/NS DNS actions always require explicit human approval.
 - Cloudflare permissions and the node’s connection policy limit the available operations.
 
 > Independent integration built by Me the Tech. Not affiliated with or endorsed by Cloudflare.

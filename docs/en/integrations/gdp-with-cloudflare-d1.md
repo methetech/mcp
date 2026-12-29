@@ -2,13 +2,13 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/cloudflare/d1  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/cloudflare/d1](../../tr/integrations/gdp-with-cloudflare-d1.md)  
-> **MCP `doc_id`:** `gdp-with-cloudflare-d1` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-cloudflare-d1` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
-Inspect the D1 schema and migration ledger, preview SQL migrations from your repository and review Time Travel recovery for the exact database.
+Inspect the D1 schema and migration ledger, preview ordered repository SQL migrations or guarded single-statement D1 mutations (DB-clock, multi-table EXISTS, and CAS preconditions), and review Time Travel recovery.
 
 ---
 
-**Schema, migrations & recovery** — Inspect the D1 schema and migration ledger, preview SQL migrations from your repository and review Time Travel recovery for the exact database.
+**Schema, migrations, conditional SQL & recovery** — Inspect the D1 schema and migration ledger, preview ordered repository SQL migrations or guarded single-statement D1 mutations (DB-clock, multi-table EXISTS, and CAS preconditions), and review Time Travel recovery.
 
 ## Technical Connection Profile
 
@@ -68,7 +68,7 @@ Check the connection status and inspect the target resource. For a change, revie
 
 ## Local Security & Authority Boundaries
 
-- Production and destructive changes require local approval of the exact preview on the GDP device.
+- Production changes follow exact local SHA-256 approval or your configured Safe Cloud Autopilot lease on the GDP device; destructive and apex/MX/NS DNS actions always require explicit human approval.
 - Cloudflare permissions and the node’s connection policy limit the available operations.
 
 > Independent integration built by Me the Tech. Not affiliated with or endorsed by Cloudflare.

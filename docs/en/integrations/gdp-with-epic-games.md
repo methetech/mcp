@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/epic-games  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/epic-games](../../tr/integrations/gdp-with-epic-games.md)  
-> **MCP `doc_id`:** `gdp-with-epic-games` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-epic-games` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Find the Unreal Engine environment for your project and see which local editor workflows are available through GDP.
 

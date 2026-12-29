@@ -2,13 +2,13 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/indir  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/download](../../en/reference/gdp-download.md)  
-> **MCP `doc_id`:** `gdp-download` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-download` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-30
 
-Windows (Store/winget), macOS (DMG/install.sh) ve Linux (.deb/install.sh) için resmi GDP v1.0.9.0 indirme linkleri, kurulum komutları ve SSS.
+Windows (Store/winget), macOS (DMG/install.sh) ve Linux (.deb/install.sh) için resmi GDP v1.0.13.0 indirme linkleri, kurulum komutları ve SSS.
 
 ---
 
-Git Diff Patcher (GDP) **Windows**, **macOS (Apple Silicon)** ve **Linux (x86_64)** için yerel paketler sunar. Güncel kararlı sürüm: **v1.0.9.0**.
+Git Diff Patcher (GDP) **Windows**, **macOS (Apple Silicon)** ve **Linux (x86_64)** için yerel paketler sunar. Güncel kararlı sürüm: **v1.0.13.0**.
 
 ## Windows (GDP Desktop + Node)
 

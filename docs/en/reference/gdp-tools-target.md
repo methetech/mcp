@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp#tools  
 > **Turkish Version:** [https://mcp.methe.tech/tr/gdp#tools](../../tr/reference/gdp-tools-target.md)  
-> **MCP `doc_id`:** `gdp-tools-target` · **Collection:** `reference` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-target` · **Collection:** `reference` · **Updated:** 2026-12-30
 
 13 GDP tools in NODE, IDENTITY & POLICY: list_gdp_nodes, select_gdp_node, get_selected_gdp_node, inspect_caller_identity, inspect_server, search_tools, inspect_tool, inspect_authority, inspect_limits, explain_policy_decision, validate_tool_call, preview_tool_call, compile_invocation_plan.
 

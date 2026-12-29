@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/microsoft/wsl2  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/microsoft/wsl2](../../tr/integrations/gdp-with-microsoft-wsl2.md)  
-> **MCP `doc_id`:** `gdp-with-microsoft-wsl2` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-microsoft-wsl2` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Use GDP on Windows to run permitted WSL2 checks. The local operator sets the repository, distribution, non-root user and allowed operations.
 

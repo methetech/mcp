@@ -1,25 +1,23 @@
-# Google Cloud Compute ve proje kaynaklarını inceleyin ve yönetin
+# Google Cloud Compute Engine sanal makinelerini inceleyin ve yönetin
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/google-cloud-compute-inceleme-ve-yonetim/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/inspect-and-manage-google-cloud-compute/](../../en/help/help-google-cloud-compute.md)  
-> **MCP `doc_id`:** `help-google-cloud-compute` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-28
+> **MCP `doc_id`:** `help-google-cloud-compute` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-30
 
-VM kaynaklarını, kotayı, faturalandırma bağlantısını ve imajları okuyun; kesin Compute veya proje değişikliklerini önizleyip maliyet varsayımı olmadan kayıtları doğrulayın.
+Compute Engine filolarını, makine türlerini, diskleri ve kotaları inceleyin; SHA-256 onaylı VM veya proje değişikliklerini önizleyip sağlayıcı ve konuk etkilerini doğrulayın.
 
 ---
 
-## Kesin Google Cloud projesini ve politikayı inceleyin
+## Compute Engine envanterini ve maliyet sınırlarını inceleyin
 
-Yerelde onaylı Google Cloud bağlantısı bulunan çevrimiçi düğümde list_instances ve get_instance için `inspect_provider_inventory` veya `inspect_cloud` kullanın. Makine türleri, bölgesel kotalar, iç içe sanallaştırma politikası, hizmet durumu, faturalandırma bağlantısı, desteklenen genel imaj çözümleme ve kaynak listelerini (disk, snapshot, ağ ve subnet) inceleyin. Kesin zone, VM ve kaynak kimliklerini seçin. Faturalandırma bağlantısı Free Trial uygunluğunu, kredi bakiyesini veya karttan sıfır harcamayı kanıtlamaz; değişiklik onayından önce maliyet ve kota ayrıca kontrol edilmelidir.
+Çevrimiçi bir GDP Node üzerinde onaylı Google Cloud bağlantınızla `inspect_provider_inventory` veya `inspect_cloud` (`list_instances`, `get_instance`) çağırarak Compute Engine VM filolarını, makine türlerini, bölgesel kotaları, iç içe sanallaştırma politikasını, genel imajları, diskleri, snapshot’ları ve ağları inceleyin. Çoklu `gcloud` proje keşfi, Faturalandırma, IAM, Cloud Run, Secret Manager üst verisi, Apps Script ve cihaz üstü sağlayıcılar arası sır rotasyonu için özel **Google Cloud Console ve Sır Rotasyonu** rehberine (`inspect_google_cloud` / `manage_google_cloud`) bakın. Bağlı faturalandırma Free Trial uygunluğunu, kredi bakiyesini veya sıfır kart harcamasını kanıtlamaz; onay öncesinde kota ve maliyeti ayrıca doğrulayın.
 
-## Compute veya proje değişikliğini önizleyip yetkilendirin
+## VM veya proje altyapı değişikliklerini önizleyip yetkilendirin
 
-create_instance, start_instance veya stop_instance için preview_vm_change kullanın. Oluşturma kesin genel imaj adını (yalnızca family değil), makine türünü, subnet ve disk boyutunu gerektirir; tedarik modelini ve maliyeti inceleyin. Tanımlı hizmet/organizasyon politikası, disk, snapshot, ağ ve silme işlemleri ya da sınırlandırılmış yapılandırılmış konuk işlemleri için preview_project_change kullanın. Bunlar güvenlik veya maliyet açısından önemli sonuçları olabilen harici etkilerdir, Git işlemleri değildir.
+VM, disk, snapshot veya ağ değişikliği öncesinde yeni bir UUID v4 `request_id` (ve isteğe bağlı `preview_ttl_seconds`, varsayılan `86400` sn / 24 saat) ile `inspect_cloud` (`preview_vm_change`, `preview_project_change`) kullanarak hedefe bağlı 64 karakterlik SHA-256 onay özeti üretin. Kesin hedefi yerel `127.0.0.1` onay ekranında inceleyin (bekleyen Cloudflare ve GCP önizlemeleri `gdp cloud review` ile birlikte onaylanabilir) ve eşleşen `request_id` ile `sha256` kullanarak `change_cloud` (`apply_vm_change`, `apply_project_change`) üzerinden uygulayın.
 
-Yerel onaydan sonra `change_cloud` ile eşleşen apply_vm_change veya apply_project_change ve kesin önizleme SHA-256 değerini kullanın. Aynı niyet için aynı istek kimliğini koruyun. Faturalandırma bağlantısından veya başarılı önizlemeden onay çıkarımı yapmayın.
+## Konuk ve sağlayıcı etkilerini bağımsız doğrulayın
 
-## Sağlayıcı ve konuk etkilerini bağımsız doğrulayın
+`inspect_cloud` üzerinde `get_vm_change_receipt` veya `get_project_change_receipt` kaydını okuyun; ardından canlı örnek durumunu yeniden sorgulayın. Yapılandırılmış Compute konuk işlemleri (`run_guest_command`, `open_guest_rdp`, sınırlı dosya aktarımı) kayıtlı VM hedefine ve yerel onaya bağlıdır; RDP istemcisinin açılması veya API `200` yanıtı konuk servisin sağlıklı olduğunu tek başına kanıtlamaz. Yarıda kesilen işlemleri tekrarlamadan önce kesin `request_id` üzerinden uzlaştırın.
 
-get_vm_change_receipt veya get_project_change_receipt ve ardından güncel kaynak durumunu okuyun. Yapılandırılan konuk işlemleri, kesin kayıtlı hedefe ve yerel onaya bağlı sınırlı run_guest_command, open_guest_rdp ve küçük konuk dosyası yükleme/indirmeyi kapsar; RDP istemcisi açılması etkileşimli bağlantı kanıtı değildir. Sağlayıcı kabulünü konuk betiği veya hizmet başarısı saymayın. Belirsiz sonuçları uzlaştırın, çözülmemiş değişikliği tekrar etmeyin.
-
-> **Yüzey:** `cloud` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-28
+> **Yüzey:** `cloud` · **Kategori:** `how-to` · **Kaynak Doğrulama:** 2026-12-30

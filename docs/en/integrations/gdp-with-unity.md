@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/unity  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/unity](../../tr/integrations/gdp-with-unity.md)  
-> **MCP `doc_id`:** `gdp-with-unity` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-unity` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Use GDP with the Unity installation on your own device. Start by matching the editor version to the selected project.
 

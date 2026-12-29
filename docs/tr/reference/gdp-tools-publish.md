@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/tr/gdp#tools  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp#tools](../../en/reference/gdp-tools-publish.md)  
-> **MCP `doc_id`:** `gdp-tools-publish` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-publish` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-30
 
 GİT YAYINI VE YAYIN AKIŞI grubundaki 9 GDP aracı: probe_git_publication_admission, request_git_publication, inspect_git_publication, sync_upstream, inspect_newsroom, compose_newsroom_draft, inspect_wire, compose_wire_story, record_wire_story.
 

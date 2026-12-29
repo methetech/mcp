@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/yardim/gdp/sandbox-ve-git-hatalarini-gidermek/  
 > **İngilizce Sürüm:** [https://methe.tech/help/gdp/troubleshoot-sandbox-and-git-errors/](../../en/help/help-troubleshoot-git-and-sandbox-errors.md)  
-> **MCP `doc_id`:** `help-troubleshoot-git-and-sandbox-errors` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `help-troubleshoot-git-and-sandbox-errors` · **Koleksiyon:** `help` · **Güncelleme:** 2026-12-30
 
 Wsl/E_ACCESSDENIED (4294967295), invalid_argv0, bubblewrap sınama hataları, yol çiti engelleri, satır uyuşmazlıkları ve engellenen Git yayınlama kontrolleri için doğrulanmış çözümler.
 
@@ -16,6 +16,7 @@ GDP, çekirdek korumalı alanı (sandbox) reddini genel bir komut hatası gibi g
 - **`Kernel sandbox refused launch (phase=invalid_argv0)`:** Gerçek bir yürütülebilir program yerine kabuk yerleşik komutu (`clear`, `cd`, `dir` veya `&&` / `|` zincirleri) doğrudan gönderildiğinde oluşur. GDP yalnızca kabuksuz, sınırlandırılmış programları doğrudan çalıştırır; açık program komutları (`git status`, `npm test`, `pytest`) kullanın veya terminal hattını temizlemek için `Ctrl+L` / `gdp checks clear` kullanın.
 - **`bubblewrap (bwrap) not installed` veya `unprivileged user namespaces disabled` (Linux):** Paket yöneticinizden `bubblewrap` kurun ve `/proc/sys/kernel/unprivileged_userns_clone` değerinin kullanıcı ad alanlarına izin verdiğini doğrulayın; kısıtlı kapsayıcı ortamlarında bilinçli olarak `native_guarded` profilini seçin.
 - **`LOCAL_POLICY_DENIED` veya `network_required` engeli:** **Acil Duraklatmanın** kapalı olduğunu, komut önekinin **Engellenen Komutlar** listesinde bulunmadığını ve komut dış ağ gerektiriyorsa (örneğin paket indirme) `automation.sandbox_allow_network` ayarının açık olup `fortress` izolasyonunun etkin olmadığını doğrulayın.
+- **`windows_psec_v1` içinde yerel `workerd`, Miniflare, Wrangler veya `esbuild` SQLite testleri:** GDP `1.0.13.0+` sürümü kapsamlı sanal sürücü kökü ve kısa AppContainer geçici dizinini otomatik sağladığından yerel Cloudflare Workers/Pages D1 testleri üst dizin yalıtımı gevşetilmeden Çekirdek PSEC içinde çalışır. Özel bir test aracı `%TEMP%` dışında onaylanmamış bir dizin zorluyorsa geçici klasör bayrağını depo içi bir çalışma dizinine yönlendirin.
 
 ## Yol çiti ve korunan dosya retlerini giderin
 
@@ -35,4 +36,4 @@ Bir yama veya seçici Git yayınlama adımı ön kontrol aşamasında reddedildi
 - **Seçici yayınlama sırasında kirli çalışma ağacı veya sahnelenmiş çakışma:** İncele’de veya `gdp repo status` ile `git status` çıktısını kontrol edin, `paths` listesinin yalnızca hedeflediğiniz dosyaları kapsadığını doğrulayın ve `request_git_publication` çağrısından önce `probe_git_publication_admission` çalıştırın.
 - **`gateway_result_timeout`:** Uzak çağrı aktarım yanıtını beklerken zaman aşımına uğramıştır; bu yerel komutun başarısız olduğu veya durduğu anlamına **gelmez**. Değişiklik yapan bir işlemi tekrar denemeden önce mutlaka `inspect_operation` veya `gdp checks list` ile canlı yerel durumu kontrol edin.
 
-> **Yüzey:** `cross-surface` · **Kategori:** `troubleshooting` · **Kaynak Doğrulama:** 2026-12-26
+> **Yüzey:** `cross-surface` · **Kategori:** `troubleshooting` · **Kaynak Doğrulama:** 2026-12-30

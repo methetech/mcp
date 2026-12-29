@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/wix  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/wix](../../tr/integrations/gdp-with-wix.md)  
-> **MCP `doc_id`:** `gdp-with-wix` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-wix` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Connect your Wix account through GDP to find an authorized site, review its resources, and approve only the changes you intend to make.
 

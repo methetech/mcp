@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/epic-games/unreal-engine  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/epic-games/unreal-engine](../../tr/integrations/gdp-with-epic-games-unreal-engine.md)  
-> **MCP `doc_id`:** `gdp-with-epic-games-unreal-engine` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-epic-games-unreal-engine` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Use GDP Desktop with Unreal Engine 5 to inspect levels and actors, review editor diagnostics, and run supported asset workflows in your project.
 

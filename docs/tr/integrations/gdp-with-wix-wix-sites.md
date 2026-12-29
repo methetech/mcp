@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/wix/wix-sites  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/wix/wix-sites](../../en/integrations/gdp-with-wix-wix-sites.md)  
-> **MCP `doc_id`:** `gdp-with-wix-wix-sites` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-wix-wix-sites` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 Yetki verdiğiniz Wix sitelerinde sayfaları, CMS koleksiyonlarını ve mağaza kaynaklarını inceleyin. İçerik, medya veya yayın değişikliğini uygulamadan önce önizleyin.
 

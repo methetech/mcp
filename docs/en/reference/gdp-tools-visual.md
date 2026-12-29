@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp#tools  
 > **Turkish Version:** [https://mcp.methe.tech/tr/gdp#tools](../../tr/reference/gdp-tools-visual.md)  
-> **MCP `doc_id`:** `gdp-tools-visual` · **Collection:** `reference` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-visual` · **Collection:** `reference` · **Updated:** 2026-12-30
 
 9 GDP tools in VISUAL ASSETS & PAGE CAPTURE: list_images, inspect_image, read_image, read_images, read_image_region, compare_images, capture_page_image, transform_image_asset, submit_image_asset.
 

@@ -258,7 +258,7 @@ Evet. GDP Node üzerindeki bağlantıları listeleyin ve doğru hesabın bağlan
 
 ### Yerel onay ne zaman gerekir?
 
-Canlı ortamı etkileyen ve yıkıcı değişiklikler için işlemin tam önizlemesi GDP cihazında onaylanır.
+Canlı ortam değişiklikleri GDP cihazındaki değişikliğe özel yerel SHA-256 onayına veya yapılandırdığınız Güvenli Bulut Otopilotu yetkisine uyar; yıkıcı işlemler ve apex/MX/NS DNS kayıtları her zaman açık insan onayı gerektirir.
 
 ### Önizleme Cloudflare’da değişiklik yapar mı?
 

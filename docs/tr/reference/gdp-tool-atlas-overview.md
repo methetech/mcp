@@ -1,20 +1,20 @@
-# GDP Tool Atlas — 106 Araç ve İş Akışı Reçeteleri
+# GDP Tool Atlas — 108 Araç ve İş Akışı Reçeteleri
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/tr/gdp#tools  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp#tools](../../en/reference/gdp-tool-atlas-overview.md)  
-> **MCP `doc_id`:** `gdp-tool-atlas-overview` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tool-atlas-overview` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-30
 
-106 GDP MCP aracının tam grup dizini ve 6 çekirdek mühendislik iş akışı reçetesi.
+108 GDP MCP aracının tam grup dizini ve 6 çekirdek mühendislik iş akışı reçetesi.
 
 ---
 
-Git Diff Patcher (GDP) barındırılan MCP kontrol düzleminde tanımlı **106 yapısal aracın** (12 grup) tam kataloğu ve çok adımlı iş akışı reçeteleri.
+Git Diff Patcher (GDP) barındırılan MCP kontrol düzleminde tanımlı **108 yapısal aracın** (12 grup) tam kataloğu ve çok adımlı iş akışı reçeteleri.
 
 ## Katalog Kapsamı
 
-- **Belgelenen araçlar:** 106
+- **Belgelenen araçlar:** 108
 - **Geçmiş yerel dispatcher referans sayısı:** 88
-- **Gözlemlenen hesaba özel Gateway kataloğu (28 Aralık 2026):** 106
+- **Gözlemlenen hesaba özel Gateway kataloğu (30 Aralık 2026):** 108
 - **Canlı MCP Uç Noktası:** `https://mcp.methe.tech/gdp/mcp`
 
 Bu sayılar ürün kataloğu ve yayınlanmış kaynak metaverisini gösterir; her hesaba veya çalışma alanına sunulan araçlar değildir. OAuth sonrası canlı tools/list sonucunu ve yerel politikayı kontrol edin.
@@ -67,7 +67,7 @@ Bu sayılar ürün kataloğu ve yayınlanmış kaynak metaverisini gösterir; he
 
 - `list_repos` — GDP Desktop sekmelerinde açık olan yetkili kod depolarını ve kalıcı repo_id kimliklerini listeler.
 - `repo_summary` — Seçili kod deposunun aktif dalını, HEAD commit özetini ve çalışma ağacı durumunu tek çağrıda özetler.
-- `inspect_task_context` — Belirli bir yazılım görevi için depo üst verisi, akıllı dosya paketi içerikleri, kontrol özetleri ve kuyruk durumunu tek seferde toplar.
+- `inspect_task_context` — Belirli bir yazılım görevi için Git durumunu, akıllı dosya paketi içeriklerini, kontrol/kuyruk özetlerini, runtime_policy politikasını ve sıfır yazmalı continuity_pulse ile coordination_pulse özetlerini tek seferde toplar.
 - `suggest_file_pack` — Bir görev için en yüksek sinyali veren minimal depo dosya yollarını dosya içeriği aktarmadan önerir.
 - `list_files` — Yetkili depodaki dosya yollarını alt klasör, desen, derinlik ve girdi sınırlarına göre listeler.
 - `read_file` — Tek bir depo dosyasını isteğe bağlı satır aralığı ve bayt üst sınırıyla okur.
@@ -78,7 +78,7 @@ Bu sayılar ürün kataloğu ve yayınlanmış kaynak metaverisini gösterir; he
 - `git_status` — Seçili deponun aktif dalını, HEAD commitini ve staged, unstaged ile izlenmeyen dosya durumlarını okur.
 - `git_diff` — Seçili depodaki staged veya unstaged değişikliklerin birleşik Git diff çıktısını ya da kısa istatistiğini okur.
 - `scout_read_batch` — 1 ila 8 salt okunur araçtan oluşan toplu bir sorgunun execute_plan ile tek seferde çalıştırılıp çalıştırılamayacağını denetler.
-- `execute_plan` — Bağımsız sunulan 1 ila 8 salt okunur GDP aracını sınırlı bir grupta yürütür. Hesap Modu aynı depo içinde veri bağlama ve birleştirmeyi destekleyebilir; Gateway anlık görüntü modu bunlar olmadan bağımsız okumaları destekler.
+- `execute_plan` — Bağımsız sunulan 1 ila 8 salt okunur GDP aracını (46 desteklenen işlem) alan daraltma (project, project_items), toplulaştırma ve Hesap Modunda aynı depo içi read_only_dataflow_v1 bağlama/birleştirme yetenekleriyle tek grupta yürütür.
 
 ### GÖRSEL VARLIK VE EKRAN GÖRÜNTÜSÜ (9) — `gdp-tools-visual`
 
@@ -123,10 +123,10 @@ Bu sayılar ürün kataloğu ve yayınlanmış kaynak metaverisini gösterir; he
 
 ### SÜREKLİLİK, KOORDİNASYON VE AJANLAR (15) — `gdp-tools-coordinate`
 
-- `discover_contexts` — Yetkili depo içinde kayıtlı çalışma bağlamlarını (görevler, kalıcı çalışma hatları ve son kontrol noktaları) arar veya listeler.
+- `discover_contexts` — Tek bir depoda, birden çok repo_ids listesinde veya tüm yetkili çalışma alanlarında (scope="all_authorized") kayıtlı çalışma bağlamlarını (görevler, çalışma hatları ve son kontrol noktaları) arar ya da listeler.
 - `inspect_continuity` — Seçili depodaki kalıcı Lane kaydını, aktif Segmenti, soy zincirini ve en son anlam kontrol noktasını okur.
-- `resume_context` — Kalıcı bir GDP çalışma hattını yeni bir yapay zeka sohbetinde kaldığı yerden sürdürür veya yeni bir hat başlatır.
-- `checkpoint_context` — Aktif çalışma hattında hedef, kararlar, elenen seçenekler, varsayımlar, plan ve sonraki adımı kalıcı kontrol noktası olarak kaydeder.
+- `resume_context` — Kalıcı bir GDP çalışma hattını yeni bir yapay zeka sohbetinde kaldığı yerden sürdürür, add_repo_ids ile eşlikçi depolar bağlar veya çok depolu yeni bir hat başlatır.
+- `checkpoint_context` — Aktif çalışma hattında hedef, kararlar, elenen seçenekler, varsayımlar, plan, eşlikçi add_repo_ids depoları ve sonraki adımı kalıcı kontrol noktası olarak kaydeder.
 - `complete_context` — Kayıtlı bir GDP süreklilik görevini lane ID, task ID ve mevcut bir kontrol noktası kimliğiyle tamamlandı olarak işaretler.
 - `recall_context` — Tüm sohbet geçmişini yüklemeden belirli kontrol noktalarını veya segment geçmişini isteğe bağlı olarak geri çağırır.
 - `inspect_workspace_coordination` — Seçili depodaki ekip koordinasyon başlıklarını, mesajlarını, dikkat kayıtlarını ve aktif dosya/sembol sahipliklerini okur.
@@ -151,12 +151,14 @@ Bu sayılar ürün kataloğu ve yayınlanmış kaynak metaverisini gösterir; he
 - `compose_wire_story` — Wire üzerindeki belirli bir kaydı seçilen biçime uygun, okunaklı özet taslağına dönüştürür.
 - `record_wire_story` — Güncel bir Newsroom adayı için hazırlanan özet metni özel dahili Wire günlüğüne kaydeder.
 
-### BULUT VE ALTYAPI KÖPRÜLERİ (4) — `gdp-tools-cloud`
+### BULUT VE ALTYAPI KÖPRÜLERİ (6) — `gdp-tools-cloud`
 
 - `inspect_cloud` — Çevrimiçi bir GDP düğümündeki yerel onaylı Google Cloud veya Cloudflare bağlantılarını, D1 şemalarını, sınırlı satır sorgularını ve VM/proje değişiklik önizlemelerini okur.
 - `change_cloud` — Yerel onaylı bulut OAuth bağlantılarını başlatır/kapatır veya SHA-256 onaylı Google Cloud VM ve proje değişikliklerini iletir.
 - `inspect_provider_inventory` — Belirtilen çevrimiçi GDP düğümündeki onaylı Google Cloud bağlantılarını ve en fazla 100 Compute Engine VM örneğinin durumunu okur.
 - `manage_azure_vms` — İzin listeli Azure VM envanteri, R0-R5 risk planlaması, onay talebi, Managed Run Command çalıştırma ve uzlaştırma için birleşik Azure köprüsü.
+- `inspect_google_cloud` — Çevrimiçi GDP düğümündeki doğrulanmış yerel gcloud hesaplarını ve GCP projelerini keşfeder; faturalandırma, etkin API’ler, IAM politikaları, hizmet hesapları, Cloud Run servisleri, Secret Manager üst verisi (yalnızca adlar), OAuth markaları ve Apps Script projelerini inceler; ya da Google Cloud ve sağlayıcılar arası sır rotasyonu değişikliklerini önizler.
+- `manage_google_cloud` — Önceden önizlenmiş bir Google Cloud değişikliğini kesin onay SHA-256 özetiyle çevrimiçi GDP düğümünde uygular (proje kaydı, API açma/kapatma, ETag korumalı IAM bağları, Secret Manager kapsayıcıları, GCP + Cloudflare Pages + Apps Script arasında cihaz üstü CSPRNG sır rotasyonu veya Apps Script dosya güncellemesi) ya da izinli Console ekranını yerel tarayıcıda açar.
 
 ### HESAP VE GERİ BİLDİRİM (2) — `gdp-tools-identity`
 
@@ -175,16 +177,16 @@ Bu sayılar ürün kataloğu ve yayınlanmış kaynak metaverisini gösterir; he
 
 - `inspect_wix` — Yetkili Wix siteleri, uygulamaları, ürünler, siparişler, CMS, sayfalar, SEO, randevular ve ilgili kaynakları inceler; tipli değişiklikleri önizler.
 - `manage_wix` — Wix OAuth bağlantısını kurar/keser veya önizlenmiş içerik güncellemeleri, medya içe aktarımı ve site yaşam döngüsü değişiklikleri uygular.
-- `inspect_google_web` — PageSpeed/CrUX, Search Console, GA4 ve Tag Manager okur; URL ve GTM sağlığını denetler; değişiklikleri önizler.
+- `inspect_google_web` — PageSpeed/CrUX, Search Console, GA4 ve Tag Manager okur; URL ve GTM sağlığını (duraklatılmış etiketleri eksik gerçek zamanlı uyarılardan ayıran tag_firing_breakdown ile) denetler; değişiklikleri önizler.
 - `manage_google_web` — Artımlı Google yetenek paketlerini yetkilendirir veya önizlenmiş Search Console site haritası ve GTM taslak/yayın değişikliklerini uygular.
 - `inspect_google_commerce` — Merchant API v1 ürünleri, retleri, raporları ve promosyonları; Business Profile konumları, değerlendirmeleri, performansı, yerel gönderileri ve soru-cevapları inceler.
 - `manage_google_commerce` — Önizlenmiş Merchant ürün/promosyon güncellemeleri veya Business Profile değerlendirme yanıtı, gönderi ve çalışma saati değişikliklerini uygular.
 
 ### CLOUDFLARE PLATFORMU (6) — `gdp-tools-cloudflare`
 
-- `inspect_cloudflare_d1_pages` — D1 şema, migration ve Time Travel bookmark; Pages proje, alan adı ve binding bilgilerini inceler; değişiklikleri önizler ve alındıları okur.
-- `manage_cloudflare_d1_pages` — Onaylı D1 veritabanı oluşturma, depo sınırlı migration, bookmark geri yükleme, Pages proje/binding/dağıtım/alan adı işlemlerini uygular.
+- `inspect_cloudflare_d1_pages` — D1 şema, migration, salt okunur SQL grupları ve Time Travel yer imlerini; Pages proje, alan adı, dağıtım/günlük ve binding bilgilerini inceler; tek satır CAS, parametreli koşullu D1 SQL (veritabanı saati ve çoklu tablo EXISTS korumalı) veya Pages değişikliklerini yapılandırılabilir preview_ttl_seconds (varsayılan 24 saat) ile önizler.
+- `manage_cloudflare_d1_pages` — Onaylı D1 veritabanı oluşturma, depo sınırlı migration, yer imi geri yükleme, tek satır CAS veya parametreli koşullu D1 SQL yazımları ve Pages proje/binding/dağıtım/alan adı işlemlerini uygular.
 - `inspect_cloudflare_workers_storage` — Workers, route, KV namespace/key ve R2 bucket/object bilgilerini inceler; çalışma zamanını denetler, değişiklikleri önizler ve alındıları okur.
 - `manage_cloudflare_workers_storage` — Önizlenmiş Worker sürüm yükleme/etkinleştirme, route güncelleme, KV namespace/key değişiklikleri ve R2 bucket oluşturma işlemlerini uygular.
-- `inspect_cloudflare_edge` — Zone, DNS, önbellek, SSL, WAF, yönlendirme, Turnstile sitekey, analitik ve denetim kayıtlarını inceler; edge değişikliklerini önizler.
-- `manage_cloudflare_edge` — İncelenmiş DNS, önbellek, zone, WAF, yönlendirme ve Turnstile değişikliklerini uygular.
+- `inspect_cloudflare_edge` — Zone, DNS (RFC 9460 SVCB/HTTPS DNS-AID kayıtları dahil), önbellek, SSL, WAF, yönlendirme, Turnstile sitekey, analitik ve denetim kayıtlarını inceler; çoklu URL yapay zekâ ajan hazırlık denetimi (audit_agent_readiness) çalıştırır; yapılandırılabilir preview_ttl_seconds ile edge değişikliklerini önizler.
+- `manage_cloudflare_edge` — İncelenmiş DNS (SVCB/HTTPS dahil), önbellek temizleme/ayar, zone, WAF, yönlendirme ve Turnstile değişikliklerini uygular.

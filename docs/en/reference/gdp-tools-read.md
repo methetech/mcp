@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp#tools  
 > **Turkish Version:** [https://mcp.methe.tech/tr/gdp#tools](../../tr/reference/gdp-tools-read.md)  
-> **MCP `doc_id`:** `gdp-tools-read` · **Collection:** `reference` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-read` · **Collection:** `reference` · **Updated:** 2026-12-30
 
 14 GDP tools in REPOSITORY READ & BATCH PLANS: list_repos, repo_summary, inspect_task_context, suggest_file_pack, list_files, read_file, read_files, read_folder, read_context, search_repo, git_status, git_diff, scout_read_batch, execute_plan.
 
@@ -32,11 +32,11 @@ Returns a structural snapshot of the selected repository including active branch
 
 ## inspect_task_context
 
-Collects a bounded workspace snapshot for a coding goal: repo metadata, deterministic file pack contents, check summaries, and queue status.
+Collects a bounded workspace snapshot for a coding goal: Git state, deterministic file pack contents, check/queue summaries, runtime_policy, and zero-write continuity_pulse and coordination_pulse metadata.
 
 - **Policy Boundary:** Read-only compound snapshot capped to 1-12 files inside authorized repo boundaries; never executes commands or writes files.
 - **Inputs:** Required: task_text. Optional: paths, max_paths (1-12), include_files, include_checks, include_queues, repo_id.
-- **Outputs:** Repository state, selected file contents with SHA-256 fingerprints, recent check runs, and queue counts.
+- **Outputs:** Repository state, selected file contents with SHA-256 fingerprints, recent check runs, queue counts, runtime_policy, continuity_pulse, and coordination_pulse.
 - **Workflow Role:** Primary entry point to ground an AI client in real local code and check state in a single round trip.
 - **How-to guide:** Collect repository context and execute read-only batches (`help-repository-context-batches`)
 
@@ -142,10 +142,10 @@ Checks whether a proposed batch of 1 to 8 read-only tools is eligible for single
 
 ## execute_plan
 
-Runs 1 to 8 independently exposed read-only GDP tools in a bounded batch. Account Mode can support same-repository binding and joins; Gateway snapshot mode supports independent reads without binding or joins.
+Runs 1 to 8 independently exposed read-only GDP tools (46 supported operations) in a bounded batch with field projection (project, project_items), aggregation, and Account Mode same-repository read_only_dataflow_v1 binding and inner joins.
 
 - **Policy Boundary:** Closed allowlist of read-only tools only; write, shell, or hidden operations are structurally rejected.
-- **Inputs:** Required: calls (1-8 typed read operations). Optional: promote_steps, join, mode, max_promoted_bytes, catalog_sha256, goal.
-- **Outputs:** Unified bounded evidence object with per-step projected outputs, all_ok, and completeness flags.
+- **Inputs:** Required: calls (1-8 typed read operations with sibling project/project_items/bind). Optional: promote_steps, join, mode, max_promoted_bytes, catalog_sha256, goal.
+- **Outputs:** Unified bounded evidence object with per-step projected outputs, all_ok, requested_output_complete, and partial-source flags.
 - **Workflow Role:** Cuts multi-step codebase discovery from 8 separate AI turns down to one fast, deterministic round trip.
 - **How-to guide:** Collect repository context and execute read-only batches (`help-repository-context-batches`)

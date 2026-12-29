@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/products/academic-article-and-media-analysis-platform/  
 > **Turkish Version:** [https://methe.tech/urunler/akademik-makale-ve-medya-analiz-platformu/](../../tr/products/product-academic-article-and-media-analysis-platform.md)  
-> **MCP `doc_id`:** `product-academic-article-and-media-analysis-platform` · **Collection:** `products` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `product-academic-article-and-media-analysis-platform` · **Collection:** `products` · **Updated:** 2026-12-30
 
 The R&D platform is designed to follow claims across academic and media sources, retain citation paths and compare contradictory evidence. Published design objectives and pilot applications do not establish general availability or automated verification accuracy.
 

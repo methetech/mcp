@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/tr/gdp#tools  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp#tools](../../en/reference/gdp-tools-execute.md)  
-> **MCP `doc_id`:** `gdp-tools-execute` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-tools-execute` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-30
 
 YAMA KABULÜ VE TERMİNAL KONTROLLERİ grubundaki 13 GDP aracı: submit_patch, doctor_patch, submit_reviewer_reply, submit_suggested_checks, list_incoming_patches, list_suggested_checks, list_check_runs, read_check_run_output, await_gdp_cycle, inspect_operation, cancel_operation, list_activity_feed, inspect_restart_requirements.
 

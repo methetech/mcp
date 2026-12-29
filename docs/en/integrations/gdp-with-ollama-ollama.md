@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with/ollama/ollama  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile/ollama/ollama](../../tr/integrations/gdp-with-ollama-ollama.md)  
-> **MCP `doc_id`:** `gdp-with-ollama-ollama` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-ollama-ollama` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Use the Ollama models already installed on your GDP device. Start with one inference, then run and monitor a batch while controlling which results can leave the device.
 

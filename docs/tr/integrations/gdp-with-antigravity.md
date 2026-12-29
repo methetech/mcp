@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/ile/google/antigravity  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/with/google/antigravity](../../en/integrations/gdp-with-antigravity.md)  
-> **MCP `doc_id`:** `gdp-with-antigravity` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-antigravity` · **Koleksiyon:** `integrations` · **Güncelleme:** 2026-12-30
 
 GDP Antigravity eklentisini GitHub’dan kurun. OAuth ile bağlanın; görev sürekliliği, Agora koordinasyonu, çoklu düğüm yönlendirmesi ve doğrulanabilir Git yayınıyla çalışın.
 

@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/with  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/ile](../../tr/integrations/gdp-with-ecosystem.md)  
-> **MCP `doc_id`:** `gdp-with-ecosystem` · **Collection:** `integrations` · **Updated:** 2026-12-26
+> **MCP `doc_id`:** `gdp-with-ecosystem` · **Collection:** `integrations` · **Updated:** 2026-12-30
 
 Use GDP as a shared control plane across compatible AI clients, local applications and authorized cloud or web services. Saved checkpoints preserve knowledge and evidence, not execution authority. Discover the live tools and verify each target and its permissions before acting.
 
@@ -29,9 +29,9 @@ Authorized clients can discover Task/Lane checkpoints and resume under local pol
 - **Godot Foundation** (`gdp-with-godot`): Use the open-source Godot Engine with GDP on your device. Verify the project and editor before inspecting scenes or preparing exports. — https://mcp.methe.tech/gdp/with/godot
 
 - **Pages** (Deployments & bindings, `gdp-with-cloudflare-pages`): Inspect releases, project settings and bindings. Preview a deploy or rollback. — https://mcp.methe.tech/gdp/with/cloudflare/pages
-- **D1** (Schema, migrations & recovery, `gdp-with-cloudflare-d1`): Inspect schemas and migration history. Preview SQL migrations or recovery to a Time Travel bookmark. — https://mcp.methe.tech/gdp/with/cloudflare/d1
+- **D1** (Schema, migrations, conditional SQL & recovery, `gdp-with-cloudflare-d1`): Inspect schemas and migration history. Preview ordered SQL migrations, conditional parameterized D1 mutations, or Time Travel recovery. — https://mcp.methe.tech/gdp/with/cloudflare/d1
 - **Workers** (Versions, routes & storage, `gdp-with-cloudflare-workers`): Inspect Workers, routes and storage. Preview a version upload or activation. — https://mcp.methe.tech/gdp/with/cloudflare/workers
-- **Google Cloud** (Compute Engine and projects, `gdp-with-google-cloud`): Inspect Compute Engine instances and project settings. Review the exact change to a VM before applying it through an approved GDP Node. — https://mcp.methe.tech/gdp/with/google/cloud
+- **Google Cloud** (Projects, IAM, Compute, Cloud Run & Secrets, `gdp-with-google-cloud`): Discover multi-project Google Cloud connections, inspect Billing, enabled APIs, ETag-guarded IAM, Compute Engine VMs, Cloud Run, Secret Manager metadata, OAuth brands and Apps Script, and rotate shared secrets on-device without exposing secret values to MCP. — https://mcp.methe.tech/gdp/with/google/cloud
 - **Search Console** (Indexing, search performance and sitemaps, `gdp-with-google-search-console`): Find what Google reports about a URL, inspect the selected canonical, and compare clicks, impressions and search queries for your property. — https://mcp.methe.tech/gdp/with/google/search-console
 - **Google Analytics** (GA4 reports and realtime, `gdp-with-google-analytics`): Read GA4 reports for a selected property and period, then use realtime data to check recent activity during a release or tracking review. — https://mcp.methe.tech/gdp/with/google/analytics
 - **PageSpeed Insights** (Lighthouse and CrUX, `gdp-with-google-pagespeed-insights`): Measure a public URL with Lighthouse and see available real-user data from CrUX. Check the scope and device before deciding what to fix. — https://mcp.methe.tech/gdp/with/google/pagespeed-insights
