@@ -2,15 +2,24 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/blogum/hizmet-olarak-ajan-aaas/  
 > **İngilizce Sürüm:** [https://methe.tech/blog/agent-as-a-service/](../../en/blog/blog-agent-as-a-service.md)  
-> **MCP `doc_id`:** `blog-agent-as-a-service` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-12-28
+> **MCP `doc_id`:** `blog-agent-as-a-service` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-12-30
 
-Ajanların görev alması, beklemesi, devam etmesi ve insan denetimi altında sonuç üretmesi üzerine bir mimari görüşü.
+Yetki ve politika kontrollü yapay zeka ajanlarının yazılımı manuel SaaS panellerinden insan onaylı sonuç üretimine nasıl taşıdığı üzerine mimari inceleme.
 
 ---
 
-## Kapsam notu
+## Hizmet Olarak Ajan (AaaS) nedir?
 
-Bu Şubat 2026 yazısı kavramsal bir mimari görüşüdür, mevcut ticari ürünün tüm eylemleri otomatik gerçekleştirebildiği taahhüdü değildir. GDP'de eylemler bağlantı, yetki, yerel politika ve gerektiğinde kullanıcı onayına tabidir; checkpoint bağlamı eylemin gerçekleştiğini kanıtlamaz.
+**Hizmet Olarak Ajan (AaaS)**, kullanıcıların bir arayüzde manuel tıklama yapmak yerine akıl yürütme, sınırlı bellek, araç erişimi ve açık insan onay kapılarına sahip politika kontrollü yapay zeka ajanlarına doğrudan somut sonuçlar devrettiği yazılım modelidir. Geleneksel SaaS'ta işi tek tek kullanıcı yürütürken, AaaS'te kullanıcı yönetici rolüne geçer; yetki sınırları, denetim izi ve geri dönülmez işlemler yerel veya kurumsal politika altında tutulur.
+
+| Boyut | Geleneksel SaaS | Hizmet Olarak Ajan (AaaS) |
+|---|---|---|
+| **Temel değer birimi** | Arayüz ve araç erişimi | Doğrulanmış tamamlanmış sonuçlar |
+| **İnsan rolü** | Sekmeler arası manuel operatör | Hedef koyan ve onay kapılarını yöneten yönetici |
+| **Fiyatlama yönü** | Kullanıcı başı / sabit abonelik | Sonuç odaklı ve sınırlı işlem gücü |
+| **Kontrol sınırı** | Ekran bazlı rol yetkileri | En az yetki ilkesi, önizleme ve denetim makbuzları |
+
+Politika kontrollü yerel yürütmenin pratikte nasıl çalıştığını incelemek için [Git Diff Patcher (GDP)](https://mcp.methe.tech/tr/gdp) ve [AgentOps Kontrol Düzlemi](https://methe.tech/hizmetler/yapay-zeka-operasyonlari-kontrol/agentops-ve-yapay-zeka-kontrol-duzlemi) sayfalarına göz atabilirsiniz.
 
 ## Manuel Araç Çağının Sonu
 
@@ -53,3 +62,17 @@ Dikkate alınması gereken bir diğer nokta da aşırı bağımlılık riskidir.
 Geleceğe baktığımda, ajanların insanlar için çalışmasının ötesinde, birbirleriyle de koordine olduğu bir gelecek görüyorum. Ajandan ajana ekonomisine doğru ilerliyoruz. Kişisel asistan ajanınız, bir uçuş rezervasyonu yapmak için bir seyahat acentesinin sistemiyle pazarlık yapabilir veya proje yönetimi ajanınız, bir hatayı düzeltmek için uzmanlaşmış bir kodlama ajanını işe alabilir. Bu, sorunları herhangi bir insanın tek başına çözebileceğinden çok daha hızlı çözebilen bir otonom hizmetler ağı oluşturur. İş hızı artacaktır çünkü toplantılar, e-postalar ve karşılıklı görüşmeler gibi insan iletişiminin yarattığı sürtünme, uygulama aşamasından çıkarılır.
 
 Benim odağım daha yakın vadede. Me the Tech'in altyapısını, ajanların birbirleriyle otonom şekilde koordine olabilecekleri bir sisteme dönüştürüyorum. Çeviri ajanı zaten SEO ajanını besliyor, SEO ajanı da dağıtım hattını tetikliyor. Hedef, tek bir yazı yazmam ve bir ajan filosunun gerisini halletmesi: doğrulama, optimizasyon ve dağıtım, ilk komuttan sonra bir düğmeye daha dokunmadan. Henüz o noktada değilim, ama yakınım. Bunun yaratıcı çıktıda devasa bir patlamaya yol açacağına inanıyorum. Bir fikri bitmiş bir ürüne dönüştürme maliyeti neredeyse sıfıra düştüğünde, asla mümkün olmadığını düşündüğümüz şeyleri göreceğiz. Ajan çağı başladı ve bu gücü kendi geleceğinizi şekillendirmek için nasıl kullanacağınızı görmek beni heyecanlandırıyor.
+
+## AaaS hakkında sık sorulan sorular
+
+### Hizmet Olarak Ajan (AaaS) ile SaaS arasındaki temel fark nedir?
+
+Geleneksel SaaS kullanıcıya bir kontrol paneli verir ve uygulama yükünü insana bırakır. AaaS ise akıl yürütme modellerini tipli araçlar ve onay kapılarıyla birleştirerek çok adımlı işleri planlar, uygular ve kritik yan etkileri insan onayına sunar.
+
+### Otonom ajanlar üretim ortamında nasıl güvende tutulur?
+
+En az yetki ilkesiyle araç erişimi sınırlandırılır, salt-okunur inceleme ile yazma işlemleri ayrılır, canlı değişikliklerden önce doğrulanabilir önizleme (ör. SHA-256 mühürlü onay) şart koşulur ve checkpoint kayıtları yürütme kanıtı yerine bağlam özeti olarak ele alınır.
+
+## Kapsam ve editöryal not
+
+Bu Şubat 2026 yazısı (özet ve karşılaştırma tablosu 30 Aralık 2026'da güncellendi) kavramsal bir mimari görüşüdür; mevcut ticari ürünün tüm eylemleri otomatik gerçekleştirebildiği taahhüdü değildir. [GDP](https://mcp.methe.tech/tr/gdp) üzerinde her eylem aktif bağlantı, yetki, yerel politika ve gerektiğinde açık kullanıcı onayına tabidir; checkpoint bağlamı eylemin gerçekleştiğini kanıtlamaz.

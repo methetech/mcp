@@ -2,13 +2,31 @@
 
 > **Canonical Live Page:** https://mcp.methe.tech/gdp/releases  
 > **Turkish Version:** [https://mcp.methe.tech/gdp/surum-notlari](../../tr/reference/gdp-releases.md)  
-> **MCP `doc_id`:** `gdp-releases` · **Collection:** `reference` · **Updated:** 2026-12-30
+> **MCP `doc_id`:** `gdp-releases` · **Collection:** `reference` · **Updated:** 2026-12-31
 
-Complete changelog across all 13 published GDP releases including v1.0.13.0 (new features, improvements, fixes, security).
+Complete changelog across all 14 published GDP releases including v1.0.14.0 (new features, improvements, fixes, security).
 
 ---
 
-Official Git Diff Patcher (GDP) release history (13 published releases). Latest release: **v1.0.13.0**.
+Official Git Diff Patcher (GDP) release history (14 published releases). Latest release: **v1.0.14.0**.
+
+## v1.0.14 (Build 1.0.14.0 · 2026-12-31 · 21.5 MB)
+
+*GDP Core for Windows — 1.0.14.0 (synchronized with macOS & Linux 1.0.14.0)*
+
+### New
+
+- Persistent Hibernating WebSocket Wake: Account-mode resident loops now hold a pure-stdlib TLS WebSocket wake channel with 45s edge-handled keepalive pings, 55m clean rotation, instant wake-on-work push, and automatic fail-open to 80s HTTPS long-poll—sharply cutting idle network wakeups and cloud overhead across Windows, macOS, and Linux.
+- 80s Idle Long-Poll Window: extended Account and Gateway idle long-poll windows to 80 seconds while keeping sub-10 ms local shutdown/abort interruption and strict lease safety margins.
+- Cloudflare Pages GitHub Integration & Diagnostics: preview_pages_create_project supports GitHub repository source and build configuration, pages_delete_domain supports safe domain removal, and Pages deployment failure logs expose richer allowlisted diagnostics.
+
+### Fixed
+
+- Cross-Platform Runtime Boundary Parity: removed Windows-only core imports from gdp_node CLI and GCP console operations so Windows, macOS arm64, and Linux x86_64 share identical strict runtime boundaries.
+
+### Security
+
+- Preserved fail-closed OS kernel isolation (Windows PSEC, macOS Seatbelt, Linux bubblewrap), DPAPI/Keychain/Secret Service custody, zero secret exposure over WebSocket or logs, and zero-dev-leak tri-platform packaging.
 
 ## v1.0.13 (Build 1.0.13.0 · 2026-12-29 · 21.3 MB)
 

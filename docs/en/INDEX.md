@@ -36,9 +36,9 @@
 - [GDP Tools: HOSTED WEBSITE & COMMERCE CONNECTORS (6 Tools)](./reference/gdp-tools-hosted-integrations.md) — 6 GDP tools in HOSTED WEBSITE & COMMERCE CONNECTORS: inspect_wix, manage_wix, inspect_google_web, manage_google_web, inspect_google_commerce, manage_google_commerce. ([live](https://mcp.methe.tech/gdp#tools))
 - [GDP Tools: CLOUDFLARE PLATFORM (6 Tools)](./reference/gdp-tools-cloudflare.md) — 6 GDP tools in CLOUDFLARE PLATFORM: inspect_cloudflare_d1_pages, manage_cloudflare_d1_pages, inspect_cloudflare_workers_storage, manage_cloudflare_workers_storage, inspect_cloudflare_edge, manage_cloudflare_edge. ([live](https://mcp.methe.tech/gdp#tools))
 - [GDP MCP Endpoint & OAuth 2.1 Connection Contract](./reference/gdp-mcp-endpoint.md) — 4-step OAuth 2.1 connection contract, trust boundaries, and endpoint FAQ for https://mcp.methe.tech/gdp/mcp. ([live](https://mcp.methe.tech/gdp/mcp))
-- [Download & Install GDP — Windows, macOS & Linux](./reference/gdp-download.md) — Official GDP v1.0.13.0 download links, install commands (Store/winget, DMG/install.sh, .deb/install.sh), platform notes, and FAQ. ([live](https://mcp.methe.tech/gdp/download))
+- [Download & Install GDP — Windows, macOS & Linux](./reference/gdp-download.md) — Official GDP v1.0.14.0 download links, install commands (Store/winget, DMG/install.sh, .deb/install.sh), platform notes, and FAQ. ([live](https://mcp.methe.tech/gdp/download))
 - [GDP Pricing & Gateway Plans (Free, Lite, Plus, Pro, Enterprise)](./reference/gdp-pricing.md) — Full comparison of Free ($0), Lite ($2/mo), Plus ($5/mo), Pro ($10/mo), and Enterprise Gateway plans with 0% AI model markup and pricing FAQ. ([live](https://mcp.methe.tech/gdp/pricing))
-- [GDP Release Notes & Changelog](./reference/gdp-releases.md) — Complete changelog across all 13 published GDP releases including v1.0.13.0 (new features, improvements, fixes, security). ([live](https://mcp.methe.tech/gdp/releases))
+- [GDP Release Notes & Changelog](./reference/gdp-releases.md) — Complete changelog across all 14 published GDP releases including v1.0.14.0 (new features, improvements, fixes, security). ([live](https://mcp.methe.tech/gdp/releases))
 
 ## GDP × AI Ecosystem Integrations (37)
 
@@ -240,18 +240,20 @@
 - [FAQ: All 29 Engineering & Commerce Service Pages](./faq/faq-services-details.md) — 176 page-specific answered questions across 29 source sections. ([live](https://methe.tech/services/))
 - [FAQ: About Me the Tech & Core Team](./faq/faq-company-and-team.md) — 12 page-specific answered questions across 2 source sections. ([live](https://methe.tech/about/))
 
-## Engineering Blog (6)
+## Engineering Blog (7)
 
-- [Google Antigravity User Manual 2026](./blog/blog-google-antigravity-user-manual-2026.md) — Google Antigravity is a central mission control where autonomous agents execute the entire development cycle from editor to terminal via planning artifacts, allowing me to manage my projects from an architectural layer. ([live](https://methe.tech/blog/google-antigravity-user-manual-2026/))
+- [Google Antigravity User Manual 2026](./blog/blog-google-antigravity-user-manual-2026.md) — Why does typing iz miss İzmir? Set up your first project, review the agent’s plan and test the fix in a browser. ([live](https://methe.tech/blog/google-antigravity-user-manual-2026/))
 - [Blog](./blog/blog-index.md) — Dated technical articles; not current product instructions or provider guarantees. ([live](https://methe.tech/blog/))
 - [5 Checkpoints for AI Quality Control in 2026](./blog/blog-5-checkpoints-for-ai-quality-control-in-2026.md) — Effective quality control requires a transition where we move beyond subjective text evaluation to enforce strict structural contracts and validate reasoning pauses while demanding explicit contextual grounding. ([live](https://methe.tech/blog/5-checkpoints-for-ai-quality-control-in-2026/))
-- [Google Antigravity Tips for Faster, More Reliable Coding](./blog/blog-antigravity-tips.md) — Follow a reading-time bug from the first prompt to a passing test, choose a model for each job and catch a broken link that returns HTTP 200. ([live](https://methe.tech/blog/antigravity-tips/))
-- [Agent as a Service (AaaS)](./blog/blog-agent-as-a-service.md) — An architecture perspective on agents that receive work, wait, resume and deliver outcomes under human oversight. ([live](https://methe.tech/blog/agent-as-a-service/))
-- [How to verify a public web release](./blog/blog-verify-a-public-web-release.md) — Use the source revision, deployment identity and a public readback to verify what visitors receive after a web release. ([live](https://methe.tech/blog/verify-a-public-web-release/))
+- [Google Antigravity Tips for Faster, More Reliable Coding](./blog/blog-antigravity-tips.md) — Diagnose slow Antigravity sessions fast, follow a reading-time bug to a passing test, pick the right Gemini or Claude model, and manage quotas cleanly. ([live](https://methe.tech/blog/antigravity-tips/))
+- [Agent as a Service (AaaS)](./blog/blog-agent-as-a-service.md) — How policy-governed AI agents move software from manual SaaS dashboards to outcome-based execution under explicit human approval. ([live](https://methe.tech/blog/agent-as-a-service/))
+- [How to Verify a Public Web Release](./blog/blog-verify-a-public-web-release.md) — A 5-layer production readback protocol covering deployment provenance, edge cache headers, version-skew protection, SEO surface checks, and instant rollback receipts. ([live](https://methe.tech/blog/verify-a-public-web-release/))
+- [Google Search Console, GA4, GTM & Merchant Center via MCP: A Field Guide](./blog/blog-google-search-console-ga4-gtm-mcp-guide.md) — Replace five browser tabs and account-switching friction with a single 4-plane URL audit, multi-account OAuth isolation, and SHA-256-guarded changes. ([live](https://methe.tech/blog/google-search-console-ga4-gtm-mcp-guide/))
 
-## Open Source & Prompts (4)
+## Open Source & Prompts (5)
 
 - [The Lab](./source/lab-overview.md) — The Lab brings together Blog, Source and Feed public releases. ([live](https://methe.tech/lab/))
+- [Git Diff Patcher for Antigravity](./source/source-git-diff-patcher-for-antigravity.md) — GDP’s thin, hosted-first plugin for Google Antigravity: Streamable HTTP OAuth MCP config, an always-on local-native rule, and six portable workflow skills. ([live](https://methe.tech/source/git-diff-patcher-for-antigravity/))
 - [Source](./source/source-index.md) — Published source material and the independent MIT-licensed Antigravity plugin; each release has its own terms. ([live](https://methe.tech/source/))
 - [SRM Engine: System Prompt for AI Image Generation](./source/source-srm-engine.md) — A published system prompt asking a compatible image-capable model to interpret materials, camera and scene structure in XML. ([live](https://methe.tech/source/srm-engine/))
 - [Git Diff Patcher for Antigravity — MIT Plugin](./source/source-gdp-agy.md) — Independent GDP Antigravity plugin installable directly from GitHub, with connection modes and authority boundaries. ([live](https://github.com/methetech/gdp-agy))

@@ -2,7 +2,7 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/cerez-politikasi/  
 > **İngilizce Sürüm:** [https://methe.tech/cookie-policy/](../../en/legal/legal-cookie.md)  
-> **MCP `doc_id`:** `legal-cookie` · **Koleksiyon:** `legal` · **Güncelleme:** 2026-12-28
+> **MCP `doc_id`:** `legal-cookie` · **Koleksiyon:** `legal` · **Güncelleme:** 2026-12-30
 
 Çerez ve tarayıcı depolama tercihleri sizin kontrolünüzde.
 
@@ -41,7 +41,9 @@ Bu liste yukarıdakinden daha uzun ve bundan gurur duyuyorum.
 
 ## Peki Ya Analitik?
 
-Cloudflare Web Analytics çerezsiz ve toplu trafik ölçümüne odaklıdır. Buna rağmen site analitik betiğini yalnızca Analitik kategorisine izin verdiğinizde yükler. Analitik iznini reddetmeniz sitenin temel işlevlerini engellemez.
+Cloudflare Web Analytics ve isteğe bağlı indirme telemetrisi çerezsizdir ve yalnızca Analitik kategorisine izin verdiğinizde etkinleşir. Analitik iznini reddetmeniz sitenin temel işlevlerini engellemez.
+
+Bunun dışında yazı ve rehber okunma sayaçları, cihazınıza çerez veya localStorage yazmadan birinci parti, çerezsiz toplu sayaç olarak çalışır. Aynı gün içindeki tekrarların filtrelenmesi, sunucu anahtarlı ve geri döndürülemez günlük bir özetle (HMAC-SHA256) yapılır; ham IP adresi saklanmaz ve günler arası takip yapılmaz. Yerel ziyaretçi belirteci (`mtt_vid`) yalnızca oturum kapalıyken açıkça **Beğen** veya **Yardımcı oldu** düğmesine tıkladığınızda oluşturulur.
 
 ## Tasarımda Veri Minimalizmi
 

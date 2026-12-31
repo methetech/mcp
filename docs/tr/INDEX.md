@@ -36,9 +36,9 @@
 - [GDP Araçları: BARINDIRILAN WEB VE TİCARET BAĞLANTILARI (6 Araç)](./reference/gdp-tools-hosted-integrations.md) — BARINDIRILAN WEB VE TİCARET BAĞLANTILARI grubundaki 6 GDP aracı: inspect_wix, manage_wix, inspect_google_web, manage_google_web, inspect_google_commerce, manage_google_commerce. ([live](https://mcp.methe.tech/tr/gdp#tools))
 - [GDP Araçları: CLOUDFLARE PLATFORMU (6 Araç)](./reference/gdp-tools-cloudflare.md) — CLOUDFLARE PLATFORMU grubundaki 6 GDP aracı: inspect_cloudflare_d1_pages, manage_cloudflare_d1_pages, inspect_cloudflare_workers_storage, manage_cloudflare_workers_storage, inspect_cloudflare_edge, manage_cloudflare_edge. ([live](https://mcp.methe.tech/tr/gdp#tools))
 - [GDP MCP Uç Noktası ve OAuth 2.1 Bağlantı Sözleşmesi](./reference/gdp-mcp-endpoint.md) — https://mcp.methe.tech/gdp/mcp uç noktası için 4 adımlı OAuth 2.1 bağlantı sözleşmesi, güven sınırları ve uç nokta SSS. ([live](https://mcp.methe.tech/tr/gdp/mcp))
-- [GDP İndirme ve Kurulum — Windows, macOS ve Linux](./reference/gdp-download.md) — Windows (Store/winget), macOS (DMG/install.sh) ve Linux (.deb/install.sh) için resmi GDP v1.0.13.0 indirme linkleri, kurulum komutları ve SSS. ([live](https://mcp.methe.tech/gdp/indir))
+- [GDP İndirme ve Kurulum — Windows, macOS ve Linux](./reference/gdp-download.md) — Windows (Store/winget), macOS (DMG/install.sh) ve Linux (.deb/install.sh) için resmi GDP v1.0.14.0 indirme linkleri, kurulum komutları ve SSS. ([live](https://mcp.methe.tech/gdp/indir))
 - [GDP Fiyatlandırma ve Gateway Planları (Free, Lite, Plus, Pro, Kurumsal)](./reference/gdp-pricing.md) — %0 yapay zekâ model komisyonuyla Free ($0), Lite ($2/ay), Plus ($5/ay), Pro ($10/ay) ve Kurumsal plan karşılaştırması, Gateway Token limitleri ve SSS. ([live](https://mcp.methe.tech/gdp/fiyatlandirma))
-- [GDP Sürüm Notları ve Değişiklik Geçmişi](./reference/gdp-releases.md) — GDP v1.0.13.0 dahil tüm yayınlanmış 13 sürümün yeni özellik, iyileştirme, hata düzeltme ve güvenlik notları. ([live](https://mcp.methe.tech/gdp/surum-notlari))
+- [GDP Sürüm Notları ve Değişiklik Geçmişi](./reference/gdp-releases.md) — GDP v1.0.14.0 dahil tüm yayınlanmış 14 sürümün yeni özellik, iyileştirme, hata düzeltme ve güvenlik notları. ([live](https://mcp.methe.tech/gdp/surum-notlari))
 
 ## GDP ile AI Ekosistem Entegrasyonları (37)
 
@@ -240,18 +240,20 @@
 - [SSS: Tüm 29 Mühendislik ve Ticaret Hizmet Sayfası](./faq/faq-services-details.md) — 176 adet sayfa bazlı yanıtlanmış soru (29 kaynak bölüm). ([live](https://methe.tech/hizmetler/))
 - [SSS: Me the Tech Hakkında ve Çekirdek Ekip](./faq/faq-company-and-team.md) — 12 adet sayfa bazlı yanıtlanmış soru (2 kaynak bölüm). ([live](https://methe.tech/hakkimda/))
 
-## Mühendislik Blogu (6)
+## Mühendislik Blogu (7)
 
-- [Google Antigravity Kullanım Kılavuzu 2026](./blog/blog-google-antigravity-user-manual-2026.md) — Google Antigravity, otonom ajanların planlama adımları üzerinden editörden terminale kadar tüm geliştirme döngüsünü bizzat yürüttüğü, yazılım projelerimi bir mimari katmandan yönetmemi sağlayan merkezi bir görev kontrol merkezidir. ([live](https://methe.tech/blogum/google-antigravity-kullanim-kilavuzu-2026/))
+- [Google Antigravity Kullanım Kılavuzu 2026](./blog/blog-google-antigravity-user-manual-2026.md) — Arama kutusuna iz yazınca İzmir neden çıkmıyor? İlk projeyi açmaktan ajanın yazdığı kodu tarayıcıda sınamaya kadar birlikte ilerleyelim. ([live](https://methe.tech/blogum/google-antigravity-kullanim-kilavuzu-2026/))
 - [Blog](./blog/blog-index.md) — Tarihli teknik yazılar; güncel ürün talimatı ve sağlayıcı garantisi değildir. ([live](https://methe.tech/blogum/))
 - [2026'da Yapay Zeka Kalite Kontrolü İçin 5 Madde](./blog/blog-5-checkpoints-for-ai-quality-control-in-2026.md) — Etkili bir kalite kontrol süreci, öznel metin değerlendirmesinin ötesine geçtiğim, katı yapısal kuralları uyguladığım ve net bağlamsal temellere dayanırken akıl yürütme aşamalarını doğruladığım bir dönüşüm gerektiriyor. ([live](https://methe.tech/blogum/2026da-yapay-zeka-kalite-kontrolu-icin-5-madde/))
-- [Google Antigravity İpuçları ve Performans Rehberi](./blog/blog-antigravity-tips.md) — Bir okuma süresi hatasını ilk mesajdan son teste kadar izleyin, işe uygun modeli seçin ve 200 yanıtının gizlediği bozuk bağlantıyı bulun. ([live](https://methe.tech/blogum/antigravity-ipuclari/))
-- [Hizmet Olarak Ajan (AaaS)](./blog/blog-agent-as-a-service.md) — Ajanların görev alması, beklemesi, devam etmesi ve insan denetimi altında sonuç üretmesi üzerine bir mimari görüşü. ([live](https://methe.tech/blogum/hizmet-olarak-ajan-aaas/))
-- [Bir web yayını nasıl doğrulanır?](./blog/blog-verify-a-public-web-release.md) — Web yayını sonrasında ziyaretçilerin ne gördüğünü kaynak revizyonu, dağıtım kimliği ve canlı URL üzerinden doğrulayın. ([live](https://methe.tech/blogum/web-yayinini-dogrulama/))
+- [Google Antigravity İpuçları ve Performans Rehberi](./blog/blog-antigravity-tips.md) — Yavaşlayan Antigravity oturumlarını hızla ayrıştırın, okuma süresi hatasını teste kadar izleyin, doğru Gemini veya Claude modelini seçin ve kotaları yönetin. ([live](https://methe.tech/blogum/antigravity-ipuclari/))
+- [Hizmet Olarak Ajan (AaaS)](./blog/blog-agent-as-a-service.md) — Yetki ve politika kontrollü yapay zeka ajanlarının yazılımı manuel SaaS panellerinden insan onaylı sonuç üretimine nasıl taşıdığı üzerine mimari inceleme. ([live](https://methe.tech/blogum/hizmet-olarak-ajan-aaas/))
+- [Bir Web Yayını Nasıl Doğrulanır?](./blog/blog-verify-a-public-web-release.md) — Dağıtım kökeni, uç önbellek başlıkları, sürüm kayması koruması, çift dilli SEO denetimi ve anlık geri dönüş kanıtlarını kapsayan 5 katmanlı canlı doğrulama protokolü. ([live](https://methe.tech/blogum/web-yayinini-dogrulama/))
+- [MCP ile Google Search Console, GA4, GTM ve Merchant Center Rehberi](./blog/blog-google-search-console-ga4-gtm-mcp-guide.md) — Beş ayrı sekme ve hesap değiştirme angaryasını 13 saniyelik 4 cepheli URL denetimine, çoklu hesap OAuth izolasyonuna ve SHA-256 korumalı değişikliklere indirin. ([live](https://methe.tech/blogum/google-search-console-ga4-gtm-mcp-rehberi/))
 
-## Açık Kaynak ve Sistem İstemleri (4)
+## Açık Kaynak ve Sistem İstemleri (5)
 
 - [Atölye](./source/lab-overview.md) — Atölye; Blog, Kaynak ve Feed kamusal yayınlarını bir araya getirir. ([live](https://methe.tech/atolye/))
+- [Antigravity için Git Diff Patcher](./source/source-git-diff-patcher-for-antigravity.md) — GDP’nin Google Antigravity için ince, barındırılan odaklı eklentisi: Streamable HTTP OAuth MCP yapılandırması, yerel-doğal çalışma kuralı ve altı taşınabilir iş akışı becerisi. ([live](https://methe.tech/kaynak/antigravity-icin-git-diff-patcher/))
 - [Kaynak](./source/source-index.md) — Yayımlanmış kaynak materyali ve bağımsız MIT lisanslı Antigravity eklentisi; her yayının kendi koşulları geçerlidir. ([live](https://methe.tech/kaynak/))
 - [SRM Engine: Yapay Zeka Görsel Üretimi için Sistem Komutu](./source/source-srm-engine.md) — Uyumlu görsel girdi destekleyen bir modelden PBR materyalleri, kamera ve sahne düzenini XML biçiminde yorumlamasını isteyen yayınlanmış sistem istemi. ([live](https://methe.tech/kaynak/srm-engine/))
 - [Antigravity için Git Diff Patcher — MIT Eklentisi](./source/source-gdp-agy.md) — Doğrudan GitHub’dan kurulabilen bağımsız GDP Antigravity eklentisi; bağlantı modları ve yetki sınırları. ([live](https://github.com/methetech/gdp-agy))

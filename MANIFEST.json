@@ -11,16 +11,16 @@
     "search_docs",
     "read_docs"
   ],
-  "corpus_sha256": "2e1c525f6a15f490b83c5fba557909d595bff46285e9fe5b6e37a3826459f455",
-  "overview_sha256": "b62b3c647c004864d320da24dbeab4f4909fdb42c32db2b8fab22261cd13e2ce",
+  "corpus_sha256": "5e500648b595eafe70a26f0748ff79fd74b04dd47758fa29119b50b6aac1f9a7",
+  "overview_sha256": "698828e55e0c258d518839bb014a0951aa960d3fb171eab3cd1bab1bfd9414fd",
   "index_sha256": {
-    "en": "93053048197cd55c21d99ae87ab2148749cd727bab257936f2ba7f1f240d08ed",
-    "tr": "3335de60734bafa18f3cc1a5c2cb803b2128c71e586b48fd2842659873600857",
+    "en": "f57031e22f15dfbd5c53c85b362ec47cffbaf0a42c32e960df8c528baec8f6f2",
+    "tr": "895d60cfbf321f09fd1ab86ce3b153c3812ca28caa935505c63e43019a8c80f0",
     "feed": "7c1bbabaeffc6d1c3e45b5aa94e4d8e8599842009ece5abe2135ea20cbedf728"
   },
   "counts": {
-    "en": 231,
-    "tr": 231,
+    "en": 233,
+    "tr": 233,
     "feed": 146
   },
   "stats": {
@@ -28,7 +28,7 @@
     "gdp_tool_groups": 12,
     "page_faq_suites": 47,
     "with_faq_suites": 37,
-    "gdp_releases": 13
+    "gdp_releases": 14
   },
   "feed_by_family": {
     "rule": 19,

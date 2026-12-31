@@ -2,13 +2,31 @@
 
 > **Canlı Kanonik Sayfa:** https://mcp.methe.tech/gdp/surum-notlari  
 > **İngilizce Sürüm:** [https://mcp.methe.tech/gdp/releases](../../en/reference/gdp-releases.md)  
-> **MCP `doc_id`:** `gdp-releases` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-30
+> **MCP `doc_id`:** `gdp-releases` · **Koleksiyon:** `reference` · **Güncelleme:** 2026-12-31
 
-GDP v1.0.13.0 dahil tüm yayınlanmış 13 sürümün yeni özellik, iyileştirme, hata düzeltme ve güvenlik notları.
+GDP v1.0.14.0 dahil tüm yayınlanmış 14 sürümün yeni özellik, iyileştirme, hata düzeltme ve güvenlik notları.
 
 ---
 
-Git Diff Patcher (GDP) resmi sürüm geçmişi (13 yayınlanmış sürüm). Güncel sürüm: **v1.0.13.0**.
+Git Diff Patcher (GDP) resmi sürüm geçmişi (14 yayınlanmış sürüm). Güncel sürüm: **v1.0.14.0**.
+
+## v1.0.14 (Build 1.0.14.0 · 2026-12-31 · 21.5 MB)
+
+*Windows için GDP Core — 1.0.14.0 (macOS ve Linux 1.0.14.0 eşzamanlı sürümü)*
+
+### Yeni
+
+- Kalıcı Uyuyan WebSocket Uyanma Kanalı: Hesap modundaki arka plan döngüsü artık 45 sn kenar ping, 55 dk temiz rotasyon, anlık iş bildirimi ve WebSocket kapalıysa otomatik 80 sn HTTPS uzun yoklamaya geçiş özellikli saf stdlib TLS WebSocket kanalı kullanır; Windows, macOS ve Linux genelinde boşta ağ ve bulut yükünü ciddi biçimde azaltır.
+- 80 sn Boşta Uzun Yoklama Penceresi: Hesap ve ağ geçidi boşta yoklama penceresi 80 saniyeye çıkarılırken <10 ms yerel durdurma/iptal tepkiselliği ve kiralama güvenlik payı korundu.
+- Cloudflare Pages GitHub Kaynağı ve Derleme Tanıları: preview_pages_create_project artık GitHub depo kaynağı ve derleme ayarlarını destekler; pages_delete_domain ile güvenli alan adı kaldırma ve başarısız Pages derleme günlüklerinde daha kapsamlı tanılama eklendi.
+
+### Düzeltildi
+
+- Çapraz Platform Çalışma Zamanı Sınır Eşitliği: gdp_node CLI ve GCP konsol işlemlerindeki yalnızca Windows içe aktarmaları temizlenerek Windows, macOS arm64 ve Linux x86_64 arasında birebir çalışma zamanı sınır eşitliği sağlandı.
+
+### Güvenlik
+
+- Fail-closed işletim sistemi çekirdek yalıtımı (Windows PSEC, macOS Seatbelt, Linux bubblewrap), DPAPI/Keychain/Secret Service sır koruması, WebSocket ve günlüklerde sıfır sır sızıntısı ve sıfır geliştirici sızıntılı paketleme korundu.
 
 ## v1.0.13 (Build 1.0.13.0 · 2026-12-29 · 21.3 MB)
 

@@ -2,791 +2,448 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/blogum/google-antigravity-kullanim-kilavuzu-2026/  
 > **İngilizce Sürüm:** [https://methe.tech/blog/google-antigravity-user-manual-2026/](../../en/blog/blog-google-antigravity-user-manual-2026.md)  
-> **MCP `doc_id`:** `blog-google-antigravity-user-manual-2026` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-12-28
+> **MCP `doc_id`:** `blog-google-antigravity-user-manual-2026` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-12-29
 
-Google Antigravity, otonom ajanların planlama adımları üzerinden editörden terminale kadar tüm geliştirme döngüsünü bizzat yürüttüğü, yazılım projelerimi bir mimari katmandan yönetmemi sağlayan merkezi bir görev kontrol merkezidir.
+Arama kutusuna iz yazınca İzmir neden çıkmıyor? İlk projeyi açmaktan ajanın yazdığı kodu tarayıcıda sınamaya kadar birlikte ilerleyelim.
 
 ---
 
-## Bu yazının tarihi ve güncel GDP bağlantısı
+## İlk oturumda ne yapacağız?
 
-Bu, Nisan 2026 döneminden bir saha yazısıdır; 28 Aralık 2026 incelemesinde Google'ın güncel model adları, kotaları, fiyatları, menüleri veya IDE davranışları doğrulanmadı. Aşağıdaki sürüme bağlı ayrıntıları güncel talimat veya kapasite garantisi olarak kullanmayın. Sağlayıcı izinlerini, kota ve güvenlik sınırlarını koruyun. GDP'nin bağımsız MIT lisanslı Antigravity eklentisi [GitHub](https://github.com/methetech/gdp-agy) üzerinden yayımlanır; yönetilen OAuth MCP uç noktası `https://mcp.methe.tech/gdp/mcp` kullanır. Barındırılan GDP hizmeti ayrı ve Google onayı ima edilmez. Güncel ürün yönergeleri için [Yardım](https://methe.tech/yardim/) bölümüne bakın.
+Bir arama kutusuna `iz` yazdığınızda **İzmir** çıksın istiyorsunuz. Peki `ığ` yazınca **Iğdır** çıkıyor mu? JavaScript'te birkaç satırda yazacağınız bir filtre ikisini de gözden kaçırabilir. Antigravity'yi ilk kez deneyecek olsam bu örnekle başlardım. Ajanın sorunu çözüp çözmediğini anlamak için kutuya iki harf yazmak yetiyor.
 
-## Antigravity'nin Ajan Odaklı Paradigmasını Anlamak
+Önce hatayı bir testle göstereceğiz. Ardından ajanın planını okuyup tek dosyada değişiklik yapmasını isteyeceğiz. Sonucu tarayıcıda kendimiz de deneyeceğiz. Bilgisayarınızda Git ve [yerleşik test aracını](https://nodejs.org/api/test.html) destekleyen güncel bir Node.js sürümü olması yeterli. Tarayıcı adımı için Python 3 veya kullandığınız bir yerel web sunucusu iş görür. Örnekte npm paketi kurmayacağız.
 
-Google Antigravity'yi geleneksel IDE kavramından çok daha ötede bir deneyim olarak görüyorum. Burası otonom ajanların planlama ve kodlama gibi ağır işleri üstlendiği bir görev kontrol merkezi. Bu platformu kullanırken artık sadece kod yazmıyorum. Editörde rahatça gezinebilen, terminale komut gönderebilen ve yaptıklarını doğrulamak için web'de arama yapabilen dijital bir ekibi yönetiyorum.
+**29 Aralık 2026 güncellemesi.** Bu yazının 8 Nisan'daki ilk sürümünde editörle Agent Manager arasında geçiş yapıyorduk. Google, [19 Mayıs'ta Antigravity 2.0'ı](https://antigravity.google/blog/introducing-google-antigravity-2/) ayrı bir masaüstü uygulaması olarak çıkardı. Aşağıda bu uygulamanın Software Engineering ekran düzenini kullanıyorum. Uygulama, terminal ve editör eklentilerinin [sürüm notları](https://antigravity.google/docs/changelog/) ayrı tutuluyor.
 
-Bu sistemin merkezinde Uygulama Planı ve Görev Listesi yer alıyor. Bunlar sadece metin dosyaları değil. Sürekli kod detaylarında kaybolmadan projenin kontrolünü elinizde tutmanızı sağlayan stratejik denetim noktaları. Manuel kodlamadan ajanları yönetmeye geçiş, köklü bir zihniyet değişimi gerektiriyor. Tek tek tuğla dizen bir usta olmaktan çıkıp, genel planlara onay veren bir mimara dönüşüyorsunuz.
+## Masaüstü uygulaması mı, terminal mi, editör mü?
 
-Platform, geliştirme döngüsünü toparlamak için özel bir Ajan Yöneticisi arayüzü kullanıyor. Bu sayede bir özelliğin başlangıçtan bitişe tüm aşamalarını tek bir ekranda görebiliyorsunuz. Editör ile Ajan Yöneticisi arasında geçiş yapmak Cmd+E kısayoluna basmak kadar anlık. Ajan arayüzü içindeyken terminali açmak ise sadece Cmd/Ctrl+J gerektiriyor. Ajan sizin yerinize tüm bu araçlar arasındaki bağlamı hafızasında tuttuğu için, pencereler arası geçişlerin yarattığı o zihinsel yorgunluk tamamen ortadan kalkıyor.
+İlk denemede **Antigravity App** ile başlayın. Aynı pencerede konuşmanın yanına planı, terminali veya denediğiniz sayfayı açabilirsiniz. Bir proje oluşturarak ajanın hangi klasörlerde çalışacağını belirlersiniz. Her konuşmada o proje için ayrı bir görev verebilirsiniz.
 
-Tam olarak kavramamın biraz zaman aldığı asıl detay şuydu: Antigravity sıradan bir otomatik tamamlama asistanı değil. Projenizi okuyor. Mimarinizi anlıyor. Size bir plan sunuyor. Onaylarsanız bu planı dosyalarınızda, terminalde ve hatta bir tarayıcıda bizzat uyguluyor. Size düşen tek rol denetlemek. Siz Uygulama Planı'nı inceliyor ve onaylıyorsunuz, yönlendirdiğiniz ajan da gerisini hallediyor. Antigravity'yi bugüne kadar denediğim diğer tüm yapay zeka asistanlarından ayıran şey tam olarak bu kusursuz geri bildirim döngüsü.
+- **Terminalde çalışıyorsanız** [Antigravity CLI](https://antigravity.google/docs/cli/using/) kullanın. Programı proje klasöründe `agy` yazarak açarsınız. Eğik çizgiyle başlayan komutları açılan sohbet satırına yazın.
+- **Editörünüzden ayrılmak istemiyorsanız** kullandığınız editörün eklentisini kurun. Örneğin [VS Code eklentisinde](https://antigravity.google/docs/ide/extensions/vscode/) kodunuz açıkken yan panelden ajanla konuşabilirsiniz.
+- **Kendi bilgisayarınızdan uzaktaysanız** [web uygulamasından](https://antigravity.google.com/) eşleştirdiğiniz makineye bağlanabilir veya bulutta bir oturum açabilirsiniz. İkisinde de aynı dosyaları göreceğinizi varsaymayın. Yazının sonunda bu farkı örnekle ele alacağız.
+
+Model değiştirmenin hızınıza etkisini ölçmek, kota uyarısını çözmek veya Swarm ile tek ajanı karşılaştırmak için [Google Antigravity İpuçları](https://methe.tech/blogum/antigravity-ipuclari/) yazısına geçebilirsiniz. Burada tek bir işi başından sonuna kadar götüreceğiz.
+
+## Antigravity'yi kurun ve hesabınızı kontrol edin
+
+1. [Google'ın kurulum sayfasında](https://antigravity.google/docs/getting-started/) işletim sisteminizi seçin. Windows'ta işlemcinize uygun kurulum dosyasını çalıştırın. macOS'te disk görüntüsünü açıp uygulamayı Applications klasörüne sürükleyin. Linux'ta dağıtımınıza göre Debian paketini veya AppImage dosyasını kullanabilirsiniz.
+2. Uygulamayı açıp **Sign in** seçeneğine tıklayın. Tarayıcıda oturum açtıktan sonra uygulamaya dönüp seçili hesaba bakın. İş hesabınızın planı ve erişebildiği araçlar kişisel hesabınızdan farklı olabilir.
+3. **Settings → General → Interface Layout** altında **Software Engineering** düzenini seçin. İlk denemede diğer ayarları olduğu gibi bırakabilirsiniz.
+
+Terminal sürümünü de kullanacaksanız kurulum sayfasındaki CLI sekmesini izleyin. Yeni bir terminal açıp `agy --version` çalıştırın. Birazdan kullanacağımız diğer iki aracı `node --version` ve `git --version` ile ayrı ayrı kontrol edin.
 
 <div class="article-troubleshoot">
 
-### Hızlı Referans
+### Uygulama açılıyor ama terminal agy komutunu tanımıyor
 
 <div class="troubleshoot-issues-block">
 
-<div class="troubleshoot-subheading">Olası Sorunlar</div>
+<div class="troubleshoot-subheading">Belirti</div>
 
-- Ajan Yöneticisi ekranı ile kod editörü birbirinden tamamen kopuk gibi
-- Ajanı ne zaman serbest bırakıp ne zaman müdahale edeceğinizi kestiremiyorsunuz
-- Farklı oturumlar arasında oturumun bağlamı kayboluyor gibi geliyor
+Terminalde `agy: command not found` benzeri bir hata görüyorsunuz.
 
 </div>
 
 <div class="troubleshoot-actions-block">
 
-<div class="troubleshoot-subheading">Çözüm Adımları</div>
+<div class="troubleshoot-subheading">Ne yapmalı?</div>
 
-- Editör ve Ajan arayüzü arasında anında geçiş yapmak için Cmd+E kısayolunu kullanın
-- Ajanın yazdığı kodları doğrudan yürütmesine izin vermeden önce Uygulama Planı'nı mutlaka inceleyin
-- Ajanın bağlamı temiz tutabilmesi için her yeni özelliğe sıfırdan yeni bir oturumla başlayın
+Önce CLI kurulumunu yaptığınızdan emin olun. Yeni bir terminalde macOS veya Linux için `command -v agy`, PowerShell için `Get-Command agy` çalıştırın. Sonuç alamazsanız [PATH ayarlarını](https://antigravity.google/docs/cli/troubleshooting/) inceleyin. Tarayıcıda giriş yaptığınız halde uygulama giriş ekranında kalıyorsa [oturum açma sorunlarına](https://antigravity.google/docs/troubleshooting/) bakın.
 
 </div>
 
 </div>
 
-## Çoklu Ajan İş Akışlarına Alışmak
+## Projeyi açın ve dosyaların nerede değişeceğini seçin
 
-Günlük proje geliştirme döngümde yaşadığım en köklü değişimlerden biri çoklu ajan iş akışlarına geçmek oldu. Antigravity aynı anda birden fazla görevi yürütmeyi destekliyor. Ana editörünüzü kilitlemeden paralel işlemler yürütebiliyorsunuz. Bir ajana uzun soluklu ve kapsamlı bir görev verdiğimde çıktıyı bekleyerek vakit kaybetmiyorum. Hemen başka bir ajan başlatıyor veya kodun farklı bir bölümüne odaklanıyorum.
+Deneme projelerinizi tuttuğunuz klasörde bir terminal açın. Daha önce `city-search` adında bir klasör oluşturduysanız bu deneme için başka bir ad seçin.
 
-Bu yetenek özellikle üçüncü taraf modelleri entegre ederken parlıyor. Antigravity bir VSCode temeli üzerinde koştuğu için resmi Codex eklentisini doğrudan kullanıyorum. Bu sayede GPT-5.4 gibi amiral gemisi modellerini Gemini ile aynı ortama çekiyorum. OpenAI'ın amiral gemisi modelleri ağır kod yazımında inanılmaz yetenekli. Ancak çıktı üretme hızında bazen Gemini'ın gerisinde kalabiliyorlar. Codex karmaşık bir özelliği kodlarken, ben aynı anda yerel Gemini ajanını kullanarak dokümantasyon yazıyor veya farklı bir servisi yeniden yapılandırıyorum. Aslında iki büyük rakibi tek bir çalışma alanında birleştiriyorum.
+```bash
+git init city-search
+cd city-search
+git status --short --branch
+```
 
-Sıklıkla başvurduğum pratik bir iş akışı var. Aynı projede ajanlara farklı roller atamak. Gemini'ın hızından ve kod tabanını derinlemesine tarama yeteneğinden yararlanarak ilk mimari planlamayı ve kod incelemesini ona bırakıyorum. Plan onaylandıktan sonra asıl kodlama aşamasını Codex ajanına devrediyorum. Bu ikili otonom strateji hem hızlı planlama hem de titiz bir yürütme sunarak genel üretim hızımı ciddi şekilde artırıyor.
+Uygulamanın sol tarafında **New Project** simgesine, ardından **Add Folder** düğmesine basın. `city-search` klasörünü seçin ve **Create** ile projeyi oluşturun. Ben ilk mesajda ajandan şunu isterdim.
+
+```text
+Bulunduğun klasörü, Git dalını ve gördüğün dosyaları göster.
+Henüz ilk commit yapılmadıysa bunu belirt.
+Dosyalarda değişiklik yapma.
+```
+
+Uygulama çalışma yerini sorunca **Local** seçin. Terminalde baktığınız dosyalarla ajanın değişiklik yapacağı dosyalar artık aynı yerde olmalı. Yeni oluşturduğunuz depoda henüz dosya ve commit bulunmaması normal.
+
+**New Worktree** seçeneği konuşma için ayrı bir Git çalışma dizini açar. İlk commit'ten sonra iki çözümü karşılaştırmak isterseniz bunu deneyin. Testi de değişikliğin yapıldığı dizinde çalıştırın. Birden fazla klasör eklediyseniz Git dışında kalan klasörlerin iki oturum tarafından da kullanılabileceğini unutmayın. [Projeler ve çalışma dizinleri](https://antigravity.google/docs/projects/)
 
 <div class="article-troubleshoot">
 
-### Hızlı Referans
+### Çalışma dizini seçimi karşıma çıkmadı
 
 <div class="troubleshoot-issues-block">
 
-<div class="troubleshoot-subheading">Olası Sorunlar</div>
+<div class="troubleshoot-subheading">Belirti</div>
 
-- Uzun süren ajan görevlerini beklemek geliştirme hızını kesiyor
-- Daha yavaş çalışan modeller ana geliştirme akışını kilitliyor
-- Planlama ve kodlama aşamaları için farklı türde akıl yürütme becerilerine ihtiyaç duyuyorsunuz
+Yeni konuşma doğrudan proje klasöründe başladı.
 
 </div>
 
 <div class="troubleshoot-actions-block">
 
-<div class="troubleshoot-subheading">Çözüm Adımları</div>
+<div class="troubleshoot-subheading">Ne yapmalı?</div>
 
-- İlk ajan arka planda çalışırken yeni bir editör sekmesi açın ve ikinci bir ajanı otonom başlatın
-- Ağır kodlama görevlerini Gemini ile senkronize yürütmek için resmi Codex eklentisini kullanın
-- Hızlı mimari analizleri Gemini'a devredin ve derinlemesine kod uygulamasını Codex modeline atayın
+Knowledge Work düzeninde uygulama proje klasörlerinde çalışır. Software Engineering düzenindeyseniz doğru Git deposunu açtığınızı kontrol edin. Bu örnekte Local yeterli.
 
 </div>
 
 </div>
 
-## Optimize Edilmiş İş Akışları İçin Stratejik Model Seçimi
+## Modeli seçin ve kalan kotanıza bakın
 
-Antigravity'nin verimliliği tamamen o anki göreviniz için seçtiğiniz modele bağlı. Nisan 2026 itibarıyla platform, Google Vertex Model Garden aracılığıyla özenle seçilmiş bir zeka havuzu sunuyor. Bu kendi API anahtarınızı getirdiğiniz bağımsız bir yapılandırma değil. Antigravity ortamdaki entegre modellere güvenerek çalışıyor.
+Mesaj kutusunun yanındaki model seçiciyi açın. Üç şehirlik örnekte ben **Gemini Helium** ile başlardım. Girdiyi ve beklenen sonucu biliyoruz. Testi tekrar çalıştırmak birkaç saniye sürüyor. Sorunun hangi adımda çıktığını görmeden model değiştirmeye gerek yok.
 
-Karmaşık refactor işlemleri veya köklü mimari kararlar için derin bir mantık yürütmeye ihtiyaç duyuyorsam adresim belli Gemini 3.1 Pro. Bu model devasa bir kod tabanındaki o ince bağımlılıkları anlamak için gereken bilişsel derinliğe sahip. Diğer taraftan, hızlı döngüler ve birim testleri için Gemini 3.1 Flash'ı kullanıyorum. Çünkü yüksek hızı çok daha çevik bir geri bildirim döngüsü sağlıyor.
+Google'ın 29 Aralık tarihindeki [model tablosuna](https://antigravity.google/docs/models/) göre **Helium** ve **Hydrogen** bütün planlarda var. **Neon** ve **Carbon** için erişim plana bağlı. Uygun hesaplarda **Claude Sonnet 5.5** ve **Claude Opus 5.5** seçeneklerini de görebilirsiniz. High veya Extra gibi seçenekler modelin akıl yürütmeye ne kadar kaynak ayıracağını belirliyor. Bu örnekte mevcut ayarı koruyabilirsiniz.
 
-Vertex üzerinden sunulan üçüncü taraf modelleri kullanmanın da ciddi bir değeri var. Claude Opus 4.6 kurumsal analiz ve sürdürülebilir mantık yürütme konusunda öne çıkıyor. GPT-OSS ise çıkarım süreci üzerinde tam kontrole ihtiyaç duyduğunuz kurulumlar için eşsiz bir açık ağırlıklı esneklik sunuyor.
+Seçicide **Orchestrator** varsa bir modele planlama ve inceleme, diğerine düzenleme ve test işi verebilirsiniz. Örneğin birkaç paketi etkileyen bir değişikliği Neon ile planlayıp Helium ile uygulayabilirsiniz. Bu küçük filtre için tek modelle devam ederdim.
 
-Antigravity ayarlar sekmesinde modeller için Yüksek ve Düşük varyantları barındırıyor. Bu varyantların kontrol ettiği kesin parametreler tek bir resmi dokümanda yayınlanmamış durumda. Bu yüzden çıktı kalitesi ile hız arasındaki doğru dengeyi bulmak adına her iki varyantı da kendi özel iş yükünüzde test etmenizi öneririm.
+Kişisel hesapta **Settings → Usage** ekranından hangi kotayı tükettiğinize ve ne zaman yenileneceğine bakın. CLI'da `/usage` ile kullanım durumunu, `/credits` ile kredi bakiyesini görebilirsiniz. Ek harcamayı açmadan önce [planınızın hangi kullanımları kapsadığını](https://antigravity.google/docs/plans/) kontrol edin.
 
-Ayrıca Gemini API'sini doğrudan kullanırken düşünme düzeyi parametrelerini değiştirmenizi de muhakkak tavsiye ediyorum. 'thinking_level' değerini MEDIUM olarak ayarlamak kapsamlı bir düşünce zincirine ihtiyaç duymayan görevlerde çıktının kalitesini bozmadan tepki süresini muazzam düşürüyor.
+[Google'ın hesap kılavuzu](https://antigravity.google/docs/install/) kişisel Gemini API anahtarı ve Google Cloud bağlantısı seçeneklerini de açıklıyor. Kişisel anahtar eklediğinizde yerel Gemini istekleriniz API hesabınıza yansıyabilir. Bu örnek için Antigravity erişimi olan bir Google hesabı yeterli. Vertex AI ayarı yapmanız veya SDK kurmanız gerekmiyor.
+
+## Ajan hangi komutları çalıştırabilsin?
+
+Uygulamada **Settings → Permissions** ekranını açın. İlk proje için **Request Review** seçiyorum. Terminal yalıtımı destekleniyorsa ajan bu ortamda bazı komutları size sormadan çalıştırabilir. Ağ bağlantısı veya bu ortamın dışına erişim gerektiğinde kararı size bırakabilir.
+
+Bir onay penceresi açıldığında komutu, çalışacağı klasörü ve dokunacağı dosyaları okuyun. Örneğin `node --test search.test.mjs` yerel testi çalıştıracak. Ajan bir veritabanı kurmak veya yerel sayfayı internete açmak isterse hangi adımın bunu gerektirdiğini sorun. Üzerinde çalıştığımız veri bir dizideki üç şehir adından ibaret.
+
+**Auto**, yalıtılmış ortamın dışındaki bazı işlemleri de otomatik değerlendirebilir. **Turbo** terminal yalıtımını kapatır ve dosya erişimini genişletir. CLI'ın başlangıç ayarı değişebildiğinden `/permissions` ile etkin izinleri görün. Mesajda “dosyalara dokunma” diyerek beklentinizi belirtirsiniz. Uygulamanın hangi işlemlere izin vereceğini ayrıca [izin ayarlarından](https://antigravity.google/docs/permissions/) belirlersiniz.
 
 <div class="article-troubleshoot">
 
-### Hızlı Referans
+### Proje Restricted Mode ile açıldı
 
 <div class="troubleshoot-issues-block">
 
-<div class="troubleshoot-subheading">Olası Sorunlar</div>
+<div class="troubleshoot-subheading">Belirti</div>
 
-- Model basit görevlerde çok fazla düşünerek yavaş yanıt veriyor
-- Kullanılan model hızlandıkça üretilen kod kalitesinde düşüş yaşanıyor
-- Belirli bir görev türü için spesifik olarak hangi modeli seçeceğinizi kestiremiyorsunuz
+Projeye ekli bir kanca veya yerel araç çalışmıyor.
 
 </div>
 
 <div class="troubleshoot-actions-block">
 
-<div class="troubleshoot-subheading">Çözüm Adımları</div>
+<div class="troubleshoot-subheading">Ne yapmalı?</div>
 
-- Rutin geliştirme işleri için Gemini Flash modeline geçin veya düşünme seviyesini MEDIUM yapın
-- Mimari düzeydeki kararlar ve karmaşık refactor işleri için Gemini 3.1 Pro tercih edin
-- Maliyet hesabının ikinci planda olduğu derin kod analizleri için Claude Opus 4.6 modelini kullanın
+Klasöre güvenmeden önce depodaki betikleri ve yapılandırmayı okuyun. [Workspace Trust](https://antigravity.google/docs/workspace-trust/) etkinse tek bir klasör yüzünden bütün proje kısıtlanabilir. İşinizle ilgisi olmayan klasörü projeden çıkarabilirsiniz.
 
 </div>
 
 </div>
 
-## Performans Ayarı ve Gecikme Yönetimi
+## Düzeltme istemeden önce hatayı görün
 
-Yavaş çalışan bir editörün yaratıcı akışınızı nasıl baltalayacağını çok iyi biliyorum. Bu yüzden tüm Antigravity kurulumlarımda performans ayarına birincil önceliği veriyorum. Zaman içinde bunu her yeni projemde kullandığım beş adımlı net bir rutine dönüştürdüm.
+Aşağıdaki iki dosyayı `city-search` klasörüne UTF-8 olarak kaydedin. İstediğiniz metin editörünü kullanabilirsiniz. İlk dosya olan `search.mjs` içine bilerek bir hata koydum.
 
-### Adım 1 Doğru Süreç Modunu Seçmek
+```js
+const cities = ['Ankara', 'İzmir', 'Iğdır']
 
-Hızlı Mod tamamen izole ve küçük değişiklikler için yapılandırılmış planlama adımını hızlıca atlamak üzere tasarlandı. Ben bunu küçük refactor süreçleri, anlık kod düzeltmeleri ve tek dosyalık güncellemeler için kullanıyorum. Eğer ufak tefek işlerde gözle görülür bir gecikme yaşıyorsanız, arayüzü Planlama Modu'ndan Hızlı Mod'a geçirmek o gecikmeyi çoğu zaman kökünden çözüyor.
-
-### Adım 2 Hıza Uygun Bir Model Belirlemek
-
-Gemini Flash yüksek hacimli veri işlemek için özel olarak inşa edildi. Sürecinizde hız faktörü derin akıl yürütmeden daha önemliyse aradığınız net cevap her zaman Flash'tır. Antigravity'nin kendi belgeleri de bu durumu destekliyor.
-
-### Adım 3 Diyalog Uzunluklarını Yönetmek
-
-Bir konuşma uzadıkça ajanın arka planda işlemesi gereken veri miktarı da şişiyor. Ben her yeni özellik geliştirmesine sıfırdan ve yepyeni bir oturumla başlamayı alışkanlık edindim. Eğer mevcut oturumda çok fazla geçmiş biriktiyse ajana sadece devraldığı ilerlemeyi madde madde özetletiyorum. Ardından sadece o özet metnini yeni bir oturuma vererek bağlamı taşıyorum.
-
-### Adım 4 MCP ve Entegrasyon Yükünü İzole Etmek
-
-Ağır çalışan MCP sunucuları aşırı yoğun komut dizileri yüzünden ortamda dengesizlik yaratabilir. Sebepsiz bir gecikme tespit ettiğimde, hemen tüm MCP sunucularını kapatıp basit bir test komutuyla ('Merhaba' gibi) sistemin tepki süresini ölçüyorum. Gecikme aniden kayboluyorsa arkaplandaki suçluyu bulmak için o sunucuları süreç içinde tek tek devreye sokuyorum.
-
-### Adım 5 Yerel Kaynak Baskısını Hafifletmek
-
-Antigravity doğrudan kendi cihazınızda çalışan bir masaüstü yazılımı. Devasa repoları endekslemek, arka planda telemetri aktarmak ve kullanmadığınız eklentileri öylece açık tutmak işlemciyi ciddi seviyede yoruyor. Ajanın okuma yetkisini her daim belirli alt dizinlerle sınırlandırıyorum. Kullanmadığım her eklentiyi kapatıyorum. Bulut tabanlı modellerle konuşurken de sistemin kararlılığını artırmak için sadece Vertex küresel uç noktalarını tercih ediyorum.
-
-<div class="article-troubleshoot">
-
-### Hızlı Referans
-
-<div class="troubleshoot-issues-block">
-
-<div class="troubleshoot-subheading">Olası Sorunlar</div>
-
-- Antigravity yüksek donanımlı cihazınızda bile hantal çalışıyor
-- Kod tabanını indeksleme sırasında cihazınızın bellek ve işlemci kullanımı tavan yapıyor
-- Ajanla olan konuşmanız uzadıkça yanıt alma süreleriniz katlanarak düşüyor
-
-</div>
-
-<div class="troubleshoot-actions-block">
-
-<div class="troubleshoot-subheading">Çözüm Adımları</div>
-
-- Tüm MCP sunucularını devre dışı bırakın ve sorunlu sunucuyu tespit edene kadar onları tek tek açın
-- Tüm projenin boş yere indekslenmesini önlemek için ajanın okuma yetkisini belli klasörlerle sınırlayın
-- Diyalog şiştiğinde ajandan durumu özetlemesini isteyin ve işinize yepyeni bir oturumda devam edin
-
-</div>
-
-</div>
-
-## Model Bağlam Protokolü ile Ajan Yeteneklerini Genişletmek
-
-Antigravity'nin asıl potansiyeli, onu Model Bağlam Protokolü (MCP) üzerinden harici araçlarınıza ve veritabanlarınıza bağladığınızda ortaya çıkıyor. MCP aslında ajanınızın zekasıyla kendi altyapınız arasında köprü kurmasına olanak tanıyan bir standart.
-
-Sistemimdeki bağlantıları doğrudan `~/.gemini/antigravity/mcp_config.json` konumundaki dosyam üzerinden tanımlıyorum. Arayüzden gitmek isterseniz yol şöyle; Ayarlar, ardından MCP Sunucularını Yönet, son olarak da Ham Yapılandırmayı Görüntüle. Sisteme bu uzmanlaşmış sunucuları ekleyerek, yönettiğim ajanların veritabanlarını sorgulamasını, dahili API'lere dokunmasını ve bulut kaynaklarımı doğrudan editör üzerinden yönetmesini sağlıyorum.
-
-Örnek olarak iki farklı sunucuyu (biri Google Geliştirici Bilgisi, diğeri ise n8n otomasyonu için) birbirine bağlayan sağlam bir MCP yapılandırmasını inceleyebilirsiniz:
-
-```json
-{
-  "mcpServers": {
-    "google-developer-knowledge": {
-      "serverUrl": "https://developerknowledge.googleapis.com/mcp"
-    },
-    "n8n-mcp": {
-      "command": "node",
-      "args": ["path/to/n8n-mcp/dist/mcp/index.js"],
-      "env": {
-        "MCP_MODE": "stdio",
-        "N8N_API_URL": "http://localhost:5678",
-        "N8N_API_KEY": "YOUR_SECRET"
-      }
-    }
-  }
+export function findCities(input) {
+  const query = input.trim().toLowerCase()
+  return cities.filter(city => city.toLowerCase().includes(query))
 }
 ```
 
-Bu yapılandırmadaki ortam değişkenleri ve dosya yolları konusunda çok titiz olmanızı tavsiye ederim. Yanlış yazılan tek bir harf bile, çözümü saatler süren sessiz bağlantı hatalarına neden olabiliyor.
-
-Antigravity sistemin kalbindeki mantık modelini Ollama gibi yerel alternatiflerle değiştirmenize izin vermiyor. Ancak yerel hizmetlerinizi MCP üzerinden araca ekleyerek bu engeli aşabilirsiniz. Bu hibrit teknik size bulutun üst düzey akıl yürütme becerisini ve yerel sistemin güvenliğini aynı anda sunar. Örneğin, sisteme her zaman canlı dokümantasyon çeken yerel bir MCP sunucusu bağlıyorum. Böylece ajan, hiçbir manuel müdahaleye gerek duymadan API özelliklerinin en güncel haline anında erişiyor.
-
-<div class="article-troubleshoot">
-
-### Hızlı Referans
-
-<div class="troubleshoot-issues-block">
-
-<div class="troubleshoot-subheading">Olası Sorunlar</div>
-
-- MCP sunucusu Antigravity'ye bağlandığı halde komutlarınıza hiçbir yanıt vermiyor
-- Ajan, dahil ettiğiniz MCP sunucusundaki araçları algılamakta zorlanıyor
-- Yerel bir hizmetle yaptığınız entegrasyon ekranda hata vermeden sessizce çöküyor
-
-</div>
-
-<div class="troubleshoot-actions-block">
-
-<div class="troubleshoot-subheading">Çözüm Adımları</div>
-
-- Sistem dosyasındaki (mcp_config.json) ortam değişkenlerinin ve dizin yollarının birebir doğru olduğunu mutlaka iki kez kontrol edin
-- MCP sunucusunu editöre bağlamadan hemen önce bağımsız terminal günlüklerinden sağlıklı çalıştığını teyit edin
-- Yerel hizmetleri bağlarken her zaman localhost URL formatını kullanın ve başlatmadan önce portların açık olduğundan emin olun
-
-</div>
-
-</div>
-
-## Otonom İş Akışlarında Yönetişim ve Güvenlik
-
-Otonom ajanlara cihazımda kod yürütme izni verirken güvenlik kavramını hiçbir zaman şansa bırakmam. Antigravity yeni bir projeye başlarken daima kurduğum kritik koruma katmanları sunuyor.
-
-### Adım 1 Terminal Güvenliğini Sağlamak
-
-Terminal ekranı için her zaman Katı Mod seçeneğini aktif etmenizi öneririm. Katı Mod devreye girdiğinde yalıtım mekanizması otomatik olarak çalışır ve ajanın tetiklediği komutların yetkileri kısıtlanır. Bu önlem hatalı yazılmış devasa bir betiğin yerel dosyalarınızı uçurmasını veya hassas verilerinizi dışarı sızdırmasını kökünden engeller.
-
-Ayrıca, ajanı terminalde veya dosya dizininde kritik bir işlem yapmadan hemen önce sistemden insan onayı isteyecek şekilde ayarlayabilirsiniz. Beklenmedik bir `rm -rf` komutunun tüm projeyi yakacağı üretim ortamlarında ben bu ayarı her zaman açık tutuyorum.
-
-### Adım 2 Tarayıcı Sınırlarını Çizmek
-
-Sistemin entegre tarayıcı aracı, beyaz liste adını verdiğimiz bir izin şemasıyla çalışır. Liste varsayılan olarak yalnızca kendi cihazınızı (localhost) içerecek şekilde gelir. Bu listenin dışına çıkan her URL adresi sizden özel onay talep eder. Ben kendi izin listemi her zaman localhost ve şirket içi iç dokümantasyon ağlarıyla sınırlıyorum. Özellikle yerel hizmetleri MCP üzerinden sisteme kattığınızda bu kural hayati önem taşır. Çünkü ajanın görevi sırasında tamamen güvensiz dış sitelerde gezinmesini istemezsiniz.
-
-### Adım 3 Proje Düzeyinde Kurallar Koymak
-
-Ajanın uymasını istediğim tüm kuralları `AGENTS.md` dosyasına yazıyorum. Küresel çapta bir kural belirleyeceksem de kök dizindeki `~/.gemini/GEMINI.md` dosyasını kullanıyorum. Bu kurallar "asla eval() çalıştırma", "HTTP yanıtlarına kesinlikle güvenlik başlıkları koy" veya "doğrulanmamış kaynaklardan paket indirme" gibi sert direktifler olabilir. Ajanımız her yeni açılışta bu dosyayı okur ve metni değişmez bir kanun olarak kabul eder.
-
-İşte tüm bu proaktif sınırlar sayesinde, cihazımın güvenliğinden en ufak bir taviz vermeden otomasyonun tüm hız ve rahatlığından sonuna kadar faydalanıyorum.
-
-<div class="article-troubleshoot">
-
-### Hızlı Referans
-
-<div class="troubleshoot-issues-block">
-
-<div class="troubleshoot-subheading">Olası Sorunlar</div>
-
-- Ajan size haber vermeden doğrudan sistem üzerinde yıkıcı bir terminal komutu yürütüyor
-- Entegre tarayıcı aracı sizin izniniz olmadan alakasız bir dış web sitesine gidiyor
-- Sistem klasöründeki AGENTS.md dosyasına yazdığınız katı güvenlik kuralları ajan tarafından tamamen göz ardı ediliyor
-
-</div>
-
-<div class="troubleshoot-actions-block">
-
-<div class="troubleshoot-subheading">Çözüm Adımları</div>
-
-- Terminalde yürütülen komutları kontrol altına almak için ayarlar sekmesinden Katı Mod seçeneğini derhal aktif hale getirin
-- Tarayıcının beyaz listesinde dış bağlantılar tutmayın ve listeyi yalnızca kendi cihazınızla sınırlayın
-- İlgili AGENTS.md dosyanızı projenizin tam kök dizininde konumlandırdığınızdan emin olun
-
-</div>
-
-</div>
-
-## Maliyet Optimizasyonu ve Kaynak Yönetimi
-
-Üretken yapay zeka operasyonlarının bütçesini kontrol altında tutmanın her profesyonel geliştirici için bir öncelik olduğunun çok iyi farkındayım. Antigravity tarafında ben aktif kredi tüketimimi doğrudan sistem ayarlarındaki Modeller bölümünden takip ediyorum. Geliştirme ortamımın farkında olmadan belirlenen bütçeyi yakmasını engellemek için her zaman AI Kredi Aşımları engelleyicisini kullanıyorum. Özellikle aylar süren ve yoğun mantık yürüten yapılar inşa ederken bu ayar hayat kurtarıyor.
-
-### Arka Planda Toplu İşlemeyi Kullanmak
-
-Zamanlama açısından aciliyeti olmayan her türlü senaryoda Vertex AI'ın toplu işleme yeteneğinden sonuna kadar faydalanırım. Resmi Gemini Geliştirici API dokümanları toplu iş okumalarının anlık tahmin modeline göre doğrudan yüzde 50 oranında bir maliyet indirimi sağladığını belirtiyor. Acil gözden geçirmeleri, rutin analizleri veya devasa test yazımlarını toplu iş kuyruğuna atarak hızımı asla kesmeden fatura maliyetimi tam yarı yarıya indiriyorum.
-
-### Bağlamı Karşı Tarafta Önbelleğe Almak
-
-Ağ yapılandırmasında Vertex AI size hem örtük bağlam önbelleği hem de isteğe bağlı, doğrudan erişilebilir önbelleğe alma imkanı tanıyor. Bir projeyi günlerce açık tutuyorsam, devasa kod tabanını sistemin önbelleğinde saklamak ajanın tüm mimariyi her defasında sıfırdan sindirmeden doğrudan referanslara yönelmesini sağlıyor. Önbellekten dönen cevaplar sadece yanıt sürenizi kısaltmakla kalmıyor, cebinizdeki jeton maliyetini de muazzam düşürüyor. Ben bu yapıları geniş kapsamlı şablonlar tasarlarken ciddi şekilde etkili buldum.
-
-### Kararlılık ve Hız Dengesi Kurmak
-
-Nisan 2026 itibarıyla güncel olan Gemini API; Standart, Esnek ve Öncelikli adını verdiğimiz üç farklı performans katmanı sunuyor. Sistem varsayılan olarak Standart sürümle gelir. Esnek mod, çok kısa süreli gecikmelerin tolere edilebileceği anlarda harika fiyatlamalar sağlar. Öncelikli mod ise ekstra bir maliyet karşılığında sunucudan kesin ve kesintisiz yanıt süresi garantisi verir. Ben ağır ve rutin okumalarım için Esnek modda çalışıyorum. Anında yanıt beklediğim kod tamamlama süreçlerinde ise doğrudan Öncelikli modu devreye alıyorum.
-
-### Temiz Bir İstem Disiplini
-
-Gereksiz okuma maliyetlerinden kaçınmak için kod ajanına doğrudan ve inanılmaz net komutlar verin. İyi düşünülmüş net bir talimat her zaman birden fazla deneme gerektiren o belirsiz varsayımlardan çok daha uygun maliyetlidir. Toplu iş komutları vermek, önbelleği temiz kullanmak, modeli akıllı seçmek ve istemleri basit tutmak beni her zaman yüksek üretkenliğe itiyor.
-
-*Not Bu kılavuzdaki donanım ve API metrikleri sistemin ilk paylaşıldığı Nisan 2026 değerlerini yansıtmaktadır. Doğrudan canlı maliyetleri görmek için her işe başlamadan önce Vertex AI sayfasına bir göz atabilirsiniz.*
-
-<div class="article-troubleshoot">
-
-### Hızlı Referans
-
-<div class="troubleshoot-issues-block">
-
-<div class="troubleshoot-subheading">Olası Sorunlar</div>
-
-- Ajanı besleyen jeton kredi tüketimi, projede yaptığınız işlem yoğunluğuna kıyasla beklenmedik şekilde yüksek geliyor
-- Önemsiz rutin işlemleri arka planda çözmesi için toplu iş komutu sürecini nasıl etkinleştireceğinizi kestiremiyorsunuz
-- Kök kod tabanınızı önbelleğe aldığınız halde okuma maliyetlerinde hiçbir düşüş gözlemlemiyorsunuz
-
-</div>
-
-<div class="troubleshoot-actions-block">
-
-<div class="troubleshoot-subheading">Çözüm Adımları</div>
-
-- Yapılandırma ayarlarındaki Modeller bölümünü açın ve harcamanızı kontrol etmek için AI Kredi Aşımları limitini kesin bir rakama kilitleyin
-- Gecikmesi tolere edilebilir tüm rutin kod işleriniz için doğrudan Vertex AI Bulk API yapısına geçin
-- Ajanın hızlı önbellek geri dönüşü yapabilmesi için gönderdiğiniz isteklerin birbiriyle uyumlu sağlam bir mimariyi referans aldığından emin olun
-
-</div>
-
-</div>
-
-## Kalıcı Kurallar, İş Akışları ve Ajan Özelleştirme
-
-Antigravity'de benim için en değerli özelliklerden biri kesinlikle dosya tabanlı yapılandırmalarla kalıcı davranışlar tanımlayabilmek. Her yeni projede veya ajanla her yeni diyalogda aynı sıkıcı talimatları tekrar tekrar yazmak yerine, tüm kişisel tercihlerimi ajanın arka planda otomatik okuduğu Markdown dosyalarına kodluyorum.
-
-### Adım 1 Küresel Kuralları Belirlemek
-
-Sistem kökündeki `~/.gemini/GEMINI.md` dosyam tamamen küresel bir talimat seti olarak çalışır. Buraya yazdığım her kelime, Antigravity'de açacağım her yeni projede geçerlidir. Ben bunu daha çok kök prensipler için kullanıyorum; tercih ettiğim temiz kodlama stili, esnemez güvenlik talimatlarım, git commit mesajı formatlarım ve test felsefem hep bu dosyadadır. Ayrıca 1.20.3 sürümünden bu yana Antigravity'nin `AGENTS.md` dosyasından da okuma yapabildiğini belirteyim, bu da kuralları organize etmek için harika bir ikinci alan sunuyor.
-
-### Adım 2 Çalışma Alanı Kurallarını Yönetmek
-
-Projeye has özel davranışlar gerektiğinde, projemin ana dizininde bulunan `.agents/rules/` klasörü içerisinde Markdown dosyaları açıyorum. Bu kurallar sadece ve sadece o projenin içindeyken geçerlidir. Örneğin elimdeki bir Python projesinde, ajanın her fonksiyona kesinlikle tür ipuçları (type hints) eklemesini zorunlu kılan bir kural yazarım. Başka bir React projesinde ise sınıf tabanlı bileşenler yerine fonksiyonel bileşenlerin kullanılmasını zorunlu kılan bambaşka bir talimat verebilirim.
-
-### Adım 3 İş Akışlarını Kurmak
-
-İş akışlarımız `.agents/workflows/` dizininde tutulur. Bunlar ajanın kritik görevler için izlemasını istediğim adım adım prosedürleri tanımlar. Dağıtım kontrol listeleri (deployment checklists), kod inceleme adımları ve sürüm yayınlama planları için burayı kullanıyorum. Ajanı çağırdığınız anda bu akışlara referans vererek her adımı sırayla, eksiksiz yürütmesini sağlayabilirsiniz.
-
-### Ajan Özelleştirme Arayüzü Hatası
-
-2026'nın başlarında 'Ajan Özelleştirmeleri' adlı kullanıcı arayüzü panelinde algılama sorunları olduğunu belirtmem lazım. Sistem bazen kuralları veya iş akışlarını arayüzde doğru listeleyemiyor. Böyle bir şey yaşarsanız arayüzü tamamen es geçin ve `.agents/` klasör yapınızı doğrudan dosya yöneticisi üzerinden manuel yönetin. İnanın bana, dosya tabanlı yaklaşım o grafik arayüzden çok daha güvenilir.
-
-<div class="article-troubleshoot">
-
-### Hızlı Referans
-
-<div class="troubleshoot-issues-block">
-
-<div class="troubleshoot-subheading">Olası Sorunlar</div>
-
-- Ajanınız, özenle GEMINI.md veya AGENTS.md dosyasına yazdığınız kuralları tamamen görmezden geliyor
-- Özelleştirmeler paneline girdiğinizde sistem boş bir çalışma alanı hatası veriyor
-- Sisteme verdiğiniz iş akışı adımları sırayla veya eksiksiz yürütülmüyor
-
-</div>
-
-<div class="troubleshoot-actions-block">
-
-<div class="troubleshoot-subheading">Çözüm Adımları</div>
-
-- GEMINI.md dosyanızın herhangi bir alt klasörde değil, kesinlikle ~/.gemini/GEMINI.md konumunda durduğundan emin olun
-- Hatalı kullanıcı arayüzüne takılmayın ve .agents/rules/ ile .agents/workflows/ klasörlerine doğrudan sistem dizininden erişip yönetin
-- Markdown içindeki iş akışı adımlarınızı net sayılarla numaralandırın ve her adım için ajana kesin bitiş kriterleri sunun
-
-</div>
-
-</div>
-
-## Planlama Modu, Hızlı Mod ve Yapıt Yaşam Döngüsü
-
-Antigravity üzerinde çalışırken Planlama Modu ile Hızlı Mod arasındaki o ince ayrımın en kritik ayar olduğuna inanıyorum. Bu iki modu doğru anladığınızda, sistemle olan her etkileşiminizin hızı, kalitesi ve en önemlisi öngörülebilirliği arşa çıkıyor.
-
-### Ajanın Planlama Modu
-
-Planlama Modu her zaman o devasa, çok dosyalı ve karmaşık mühendislik süreçleri için varsayılan ayarımdır. Bu modu çalıştırdığınızda ajan koda elini bile sürmeden size son derece yapılandırılmış geliştirme yapıtları sunar:
-\- **Uygulama Planı** Dosya dosya neyin değişeceğini gösteren şeffaf bir teklif belgesidir. Ajan tek bir satır kodu bile oynatmadan önce bu planı okur onaylarım.
-\- **Görev Listesi** Plandan çıkarılan bir adım adım kontrol listesidir. Ajan bir yandan çalışırken, arayüzde hangi adımda olduğunu buradan işaretler.
-\- **İzlenecek Yol** Görev bittikten sonra arkada tam olarak neyin, neden değiştiğinin teknik özetidir. İleride kod incelemesi ve projenin dokümantasyonu için hep buraya başvuruyorum.
-Bu üçlü yapıt mimarisine **Görev Grubu** diyoruz. Dev refactor işlemlerinde, baştan aşağı yeni bir özellik test ederken veya ikiden fazla dosyayı etkileyen herhangi bir senaryoda Planlama Modu kesinlikle vazgeçilmezimdir.
-
-### Ajanın Hızlı Modu
-
-Hızlı Mod ise o uzun uzadıya süren planlama seremonisini tek hamlede çöpe atar. Uygulama Planı yazmakla saniye bile kaybetmez ve direkt olarak koda müdahale eder. Nokta atışı tek dosyalık düzeltmelerde, bozuk bir formatı anında düzeltmede, ajana sorduğum hızlı teknik sorularda her zaman Hızlı Modu kullanırım.
-Burada altın kural şu; basit ve önemsiz görevler için asla Planlama Modunu açmayın. Tek satırlık bir düzeltme için sistemin devasa yapıtlar okuyup yazması korkunç bir vakit israfıdır. Tam tersi, devasa ve karmaşık yapısal değişiklikler için de Hızlı Modu kullanmayın. Plansız hareket eden bir sistem projede birbiriyle kopuk kod parçaları ve öngörülemeyen çöküşler yaratır.
-
-### Benim Kişisel İş Akışım
-
-Ben kritik her sisteme mutlaka Planlama Modunda giriyorum. Sistem bana Uygulama Planını sunuyor, dikkatlice okuyup mimari onayı veriyorum ve ajanın koda inmesine müsaade ediyorum. O ağır yapısal işlem tamamen bittiğinde ise küçük revizeler, ufak tasarımsal cilalar ve basit kod düzeltmeleri için direkt Hızlı Moda dönüyorum. Bu iki aşamalı hibrit yapı bana hem keskin bir kontrol imkanı hem de muazzam bir hız veriyor.
-
-<div class="article-troubleshoot">
-
-### Hızlı Referans
-
-<div class="troubleshoot-issues-block">
-
-<div class="troubleshoot-subheading">Olası Sorunlar</div>
-
-- Basit bir metin düzeltmesi için ajanın yaptığı planlama yükü ve süresi inanılmaz boyutlara ulaşıyor
-- Ajan koda müdahale ederken yapıdan tamamen kopuk, parça parça ve alakasız değişiklikler uyguluyor
-- Arayüzdeki görev listesi ajanın arka planda yaptığı asıl çalışmayı ve ilerlemeyi hiçbir şekilde yansıtmıyor
-
-</div>
-
-<div class="troubleshoot-actions-block">
-
-<div class="troubleshoot-subheading">Çözüm Adımları</div>
-
-- Nokta atışı tek dosya düzenlemelerinde, hızlı bilgi taleplerinde ve ufak format işlerinde mutlaka Hızlı Moda geçin
-- Projenizin ikiden fazla noktasını etkileyecek her türlü değişiklik için tereddütsüz Planlama Modunu kullanın
-- Ajanın size sunduğu o Uygulama Planını mutlaka okuyun ve baştan savma duruyorsa kodu reddedip yeni plan isteyin
-
-</div>
-
-</div>
-
-## Model Karşılaştırması, Fiyatlandırma ve Hangisinin Ne Zaman Kullanılacağı
-
-Arka planda çalıştırdığınız zekayı, yani modeli doğru seçmek tam olarak bir satranç hamlesidir; hızı, maliyeti ve akıl yürütme derinliğini iyi dengelemeniz gerekir. Hem Antigravity içinde hem de dışındaki envaiçeşit modeli deneyimlemiş biri olarak kendi pratik kullanım haritamı sunuyorum.
-
-\### Amiral Gemisi Gemini 3.1 Pro Preview
-**Kullandığım Alanlar** Karmaşık ve baştan sona özerk çalışan ajan sınırlarında, ağır refactor operasyonlarında ve derin mimari analizlerde kullanıyorum.
-**Gördüğüm Riskler** Yanıt gecikmesi ve fatura maliyeti yüksektir. Basit bir "merhaba" yazdırırken bile sistemin aşırı düşünmesini engellemek için akıl yürütme seviyesi parametresini kesinlikle kısmanız gerekir.
-**Fiyat Etiketi** Milyon jeton başına yaklaşık; girdi tarafında 2,00$ / çıktı tarafında 12,00$ (200k bağlama kadar veriler Nisan 2026'ya aittir).
-
-\### Seri Ateş Gemini 3.1 Flash Preview
-**Kullandığım Alanlar** Kritik hıza ihtiyaç duyduğum asistan kodlamalarında, devasa verilerin hızlıca taşınması gereken döngülerde ve anlık prototiplerde asla şaşmam.
-**Gördüğüm Riskler** Son derece zeki olsa da, elli farklı adımdan oluşan ultra karmaşık akıl zincirlerinde Pro'nun o sarsılmaz kararlılığını veremez.
-**Fiyat Etiketi** Milyon jeton başına; girdi tarafında 0,50$ / çıktı tarafında 3,00$.
-
-\### Sistematik Güç Claude Opus 4.6 Vertex Üzerinden
-**Kullandığım Alanlar** Ağır kurumsal analizlerde, kesintisiz ve saatler süren sistematik kodlama oturumlarında devrede.
-**Gördüğüm Riskler** Çok basit konularda bile devasa düşünme gücü harcaması maliyetleri roketletebilir. Anthropic bile rutin kod işlerinde 'çaba' parametresini özellikle düşürmemizi tavsiye ediyor.
-**Fiyat Etiketi** Vertex tarafında bölgeye de bağlı olarak; milyon jeton girdi için 5,50$ / çıktı için 27,50$. Sisteme 1.000.000 girdi jetonu ve 128.000 çıktı jetonu kapasitesi veriyor.
-
-\### Ağır Abimiz GPT-OSS 120B Vertex MaaS
-**Kullandığım Alanlar** Kendi donanımınızın çok ötesine geçen o açık kaynak esnekliğini çok uygun bir fiyatla almak istediğimde devreye girer.
-**Gördüğüm Riskler** Ajanın araçlarla iletişim kurmasını sağlayan şema yapısı çok çabuk bozulabiliyor. Harmony adlı format yapısını çok temiz ve dikkatli bir komut sistemiyle kurmanız şart.
-**Fiyat Etiketi** Vertex üzerinde milyon jeton girdi sadece 0,09$ / çıktı tarafı ise 0,36$.
-
-\### Uç Noktadaki Alternatif GPT-OSS 20B
-**Kullandığım Alanlar** Altyapı maliyetini doğrudan sıfıra indirmek istediğim o izole yerel sunucu denemelerinde ve uç noktalarda harika bir seçenektir.
-**Gördüğüm Riskler** Modeli lokalinize indirmek zorundaysanız donanımınız sizi kısıtlar. MXFP4 mimarisinde bile en az 16GB VRAM kapasitesine ihtiyacınız var.
-
-*Buraya not düştüğüm tüm fiyat metrikleri sistemin yayına alındığı Nisan 2026'yı temsil ediyor. Kullanmadan önce sağlayıcılarınızın kendi panellerinden fiyatları teyit edin.*
-
-<div class="article-troubleshoot">
-
-### Hızlı Referans
-
-<div class="troubleshoot-issues-block">
-
-<div class="troubleshoot-subheading">Olası Sorunlar</div>
-
-- Yapay zeka faturanıza ödediğiniz para yaptığınız işin kalitesine kıyasla aklınıza yatmıyor
-- Yeni bir projeye başlarken arka planda hangi modeli kurgulayacağınıza bir türlü karar veremiyorsunuz
-- Claude modelini denediğinizde çok çok basit görevlerde bile beklediğinizden çok daha fazla gecikiyor
-
-</div>
-
-<div class="troubleshoot-actions-block">
-
-<div class="troubleshoot-subheading">Çözüm Adımları</div>
-
-- Anlık ve pratik günlük kodlamalarınız için doğrudan Gemini Flash'ı seçin; Pro ve Claude versiyonlarını yalnızca ağır mimari analizlerde ateşleyin
-- Bütçeniz sınırlıysa hiçbir altyapı riski almadan girdi tarafında sadece 0,09$ yakan GPT-OSS 120B Vertex MaaS yapısını kurgulayın
-- Sistemin gereksiz yere efor harcamasını durdurmak ve hızlandırmak için rutin işlerde Claude'un özel çaba parametresinin seviyesini anında dibe çekin
-
-</div>
-
-</div>
-
-## Claude Opus'u Otonom Kullanım İçin Ayarlamak
-
-Claude Opus 4.6 Antigravity ve Vertex AI içerisindeki performans ve güvenlik dinamikleri çok farklı olduğu için kesinlikle ayrı bir bölümü hak ediyor.
-
-### Çaba Ayarını Kontrol Etmek
-
-Anthropic kendi belgelerinde Opus 4.6'nın varsayılan olarak "daha derin" düşündüğünü açıkça belirtiyor. Eğer bu gücü günlük standart kod üretiminde açık bırakırsanız faturanız ve bekleme süreniz mantıksız şekilde şişer. Sistemdeki en kritik ayar olan **çaba** (effort) parametresi işte burada devreye giriyor. Ben rutin her kod işinde Antigravity arayüzünden bu çaba seviyesini en dibe çekiyor, sadece devasa mimari analizlerde yukarı alıyorum.
-Örnek olarak Vertex AI üzerinden akış (streaming) destekli bir Claude çağrısını inceleyebilirsiniz:
-
-```bash
-MODEL_ID="claude-opus-4-6"
-LOCATION="us-central1"
-PROJECT_ID="YOUR_PROJECT_ID"
-
-curl -X POST \
-  -H "Authorization: Bearer $(gcloud auth print-access-token)" \
-  -H "Content-Type: application/json" \
-  "https://${LOCATION}-aiplatform.googleapis.com/v1/projects/${PROJECT_ID}/locations/${LOCATION}/publishers/anthropic/models/${MODEL_ID}:streamRawPredict" \
-  -d '{
-    "anthropic_version": "vertex-2023-10-16",
-    "messages": [{"role": "user", "content": "Review this architecture for security gaps."}],
-    "max_tokens": 4096,
-    "stream": true
-  }'
+İkinci dosyanın adı `search.test.mjs`. Ankara'yı kontrol amacıyla kullanıyoruz. Bu test geçerse filtre boşlukları temizliyor ve şehrin adını kısmen yazdığımızda da eşleşme buluyor demektir.
+
+```js
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { findCities } from './search.mjs'
+
+test('Ankara', () => {
+  assert.deepEqual(findCities('  ANK '), ['Ankara'])
+})
+
+test('İzmir', () => {
+  assert.deepEqual(findCities('iz'), ['İzmir'])
+})
+
+test('Iğdır', () => {
+  assert.deepEqual(findCities('ığ'), ['Iğdır'])
+})
 ```
 
-### Web Aramasındaki Risk
-
-Claude'un kendine has o web arama yeteneğini (web search) Vertex üzerinden aktif ederseniz sistemin veriyi nasıl işlediğini çok iyi bilmelisiniz. Claude sorduğunuz sorulardan arama niyetleri çıkarıp bunu Anthropic'in belirlediği üçüncü taraf bir sisteme iletir. Google açıkça bu üçüncü tarafın veriyi ne yaptığına dair sorumluluk almadığını yazıyor. Müşteri verileri, tescilli kodlarınız veya dahili şirket sırlarınızla çalışırken bu web aramasını mutlaka tamamen kapalı tutun. Bunu size bir tavsiye olarak değil, doğrudan yazısız bir güvenlik kuralı olarak söylüyorum.
-
-<div class="article-troubleshoot">
-
-### Hızlı Referans
-
-<div class="troubleshoot-issues-block">
-
-<div class="troubleshoot-subheading">Olası Sorunlar</div>
-
-- Claude Opus 4.6'yı basit kodlamalarda kullanmak devasa faturalar kesiyor
-- Kod tabanınız üzerinden yapılan web aramalarının şirket dışına veri sızdırmasından endişe ediyorsunuz
-- Vertex üzerindeki akış (streaming) istekleriniz kopuyor veya zaman aşımından düşüyor
-
-</div>
-
-<div class="troubleshoot-actions-block">
-
-<div class="troubleshoot-subheading">Çözüm Adımları</div>
-
-- Ajanı basit işlerde kurarken hemen o çaba (effort) parametresini dibe vurdurup gereksiz düşünmeyi kesin
-- Projeniz kurumsal gizlilik içeriyorsa üçüncü taraflarla veri paylaşımını kesmek için uygulamanın web arama özelliğini anında devre dışı bırakın
-- Sisteminizin sınırlarını korumak için Vertex kotalarınızı kontrol edin ve en geniş altyapı desteği için her zaman us-central1 bölgesini hedefleyin
-
-</div>
-
-</div>
-
-## GPT-OSS Yerel Dağıtımı ile Vertex MaaS Karşılaştırması
-
-OpenAI sonunda donanım sınırlarımızı zorlayan o açık ağırlıklı (open-weight) GPT-OSS serisini yayınladı. Geliştirici camiasında çokça konuşulan "Antigravity'ye Ollama bağlayabilir miyim?" sorusunun yanıtı tam olarak bu ailede gizli. Antigravity ana beyni Ollama ile değiştirmenize izin vermez ancak GPT-OSS'i kendi sunucunuza kurarak veya Vertex MaaS üzerinden doğrudan sisteme dışarıdan taze bir zeka olarak sokabilirsiniz.
-
-### Kendi Altyapınıza Hızlı Kurulum
-
-OpenAI'ın resmi tarifnamesine göre `transformers` kütüphanesi işi oldukça basit tutuyor:
+Proje klasöründeki terminalden testi çalıştırın.
 
 ```bash
-pip install -U transformers
-
-# Yerel bir sunucu başlatın
-transformers serve
-
-# Sisteme bağlanıp sohbet edin
-transformers chat localhost:8000 --model-name-or-path openai/gpt-oss-20b
+node --test search.test.mjs
 ```
 
-### Donanımın Çizdiği Sınırlar
+**İlk çalıştırmada bir test geçmeli, ikisi başarısız olmalı.** Ankara geçer. İzmir ve Iğdır bulunamaz. Node modülü bulamadığını söylüyorsa arama koduna geçmeden önce dosya adlarına ve import satırındaki `./` kısmına bakın.
 
-Model ailesinin 20B parametreli versiyonunu MXFP4 niceleme tekniğiyle çalıştırırsanız 16GB VRAM gibi makul sınırların içinde kalır. Bu sayede ofisteki RTX 4080 veya 4090 ekran kartınız bile doğrudan ateşleme yapabilir. Ancak sistemi 120B canavarına yükseltirseniz A100 veya H100 kalibresinde 80GB sınıfı kurumsal donanıma ihtiyacınız var.
-
-### Sunum Katmanında vLLM İmzası
-
-Ağırlığı ne olursa olsun bu modeli bir üretim katmanına sürecekseniz alt tarafta **vLLM** çalıştırmanızı kesinlikle öneriyorum. OpenAI uyumlu uç noktası sunması bir yana, sisteme FP8 seviyesinde KV önbellek nicelemesi sağlayarak aynı ekran kartında çok daha geniş bağlam ve hız elde etmenize olanak tanır.
-
-### Alternatif Platform Vertex MaaS
-
-Modelin altyapı yükü gözünüzü korkutuyorsa, Vertex AI altyapısındaki "Hizmet Olarak Model" (MaaS) platformu imdadınıza koşuyor:
+Bu deneme deposunda ilk commit'i hatanın görüldüğü haliyle alıyorum. Birazdan Review ekranında ajanın hangi satırları değiştirdiğini daha kolay göreceğim. Commit'ten önce eklediğiniz dosyaları inceleyin. Git kimlik bilgilerinizi ayarlamanızı isterse dosyaların bir kopyasını saklayıp Git adımlarını sonraya bırakabilirsiniz.
 
 ```bash
-LOCATION="global"
-PROJECT_ID="YOUR_PROJECT_ID"
-
-curl -X POST \
-  -H "Authorization: Bearer $(gcloud auth print-access-token)" \
-  -H "Content-Type: application/json" \
-  -d '{"model":"gpt-oss-120b-maas","messages":[{"role":"user","content":"Explain KV cache quantization."}],"max_tokens":500,"stream":true}' \
-  "https://${LOCATION}-aiplatform.googleapis.com/v1/projects/${PROJECT_ID}/locations/${LOCATION}/endpoints/openapi/chat/completions"
+git add search.mjs search.test.mjs
+git diff --cached
+git commit -m "Reproduce the Turkish city search bug"
 ```
 
-Sistemin algılanan hızını (latency) canlı tutmak için yanıtı toplu beklemek yerine bu şekilde akış (stream) olarak almanız şarttır.
+## Plan isteyin ve yanlış varsayımı düzeltin
+
+Uygulamada `@` yazıp önerilerden iki dosyayı da seçin. [Kodun bir bölümünü veya terminal çıktısını](https://antigravity.google/docs/at-mentions/) mesaja ekleyebilirsiniz. Ben başarısız olan testi seçip şöyle yazardım.
+
+```text
+/plan 'iz' yazınca İzmir, 'ığ' yazınca Iğdır neden bulunamıyor?
+Sorgu da şehir adları da Türkçe. Sonuçta adların yazımını koru.
+Arama kutusu boşsa tüm şehirleri göster.
+Paket ekleme. Yalnızca search.mjs için değişiklik öner.
+Planı incelememi bekle.
+```
+
+[Implementation Plan](https://antigravity.google/docs/implementation-plan/) kartını açın. Koddan önce ajanın neyi doğru sonuç saydığına bakın. “Türkçe karakterleri sadeleştirelim” yazıyorsa şu soruyu sorun. **igdir yazan biri Iğdır'ı bulabilsin mi?** Bizim örneğimizde cevap hayır. Bir seyahat sitesinde evet diyebilirsiniz. Bu karar testlerin sonucunu değiştirir.
+
+Planın ilgili kısmına yorum bırakıp düzeltilmesini isteyin. Beklediğiniz davranışı gördüğünüzde **Proceed** ile devam edin ve ajandan mevcut testleri çalıştırmasını isteyin. [`/plan` komutunun](https://antigravity.google/docs/plan/) bu örnekteki faydası, ürünle ilgili bu kararı kod yazılmadan verebilmeniz.
+
+## Düzeltmeyi okuyun ve eksik testleri ekleyin
+
+Önce `node --test search.test.mjs` komutunu yeniden çalıştırın. İlk üç testin beklenen sonuçları değişmeden geçmesi gerekiyor. Ajanın önerisini karşılaştırabileceğiniz bir çözüm şöyle.
+
+```js
+const cities = ['Ankara', 'İzmir', 'Iğdır']
+
+function key(text) {
+  return text.normalize('NFC').toLocaleLowerCase('tr')
+}
+
+export function findCities(input) {
+  const query = key(input.trim())
+  return cities.filter(city => key(city).includes(query))
+}
+```
+
+Varsayılan küçük harfe çevirme işlemi `İ` harfini küçük `i` ve arkasına eklenen bir nokta olarak yazabiliyor. Arama sırasında `i` ile `z` arasına gözle seçemediğiniz bir karakter giriyor. Türkçede `İ` ile `i`, `I` ile `ı` eşleşir. [Dile göre küçük harfe çevirme](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/toLocaleLowerCase) bu eşleşmeleri uygular. [NFC normalizasyonu](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/normalize) ise tek harfle yazılan `İ` ile ayrı bir `I` ve birleştirici noktadan oluşan yazımı aynı biçime getirir.
+
+Dönüştürdüğümüz metni nerede kullandığımıza dikkat edin. Karşılaştırmayı iki arama anahtarıyla yapıyoruz. Ekrana göndereceğimiz sonuçlarda şehirlerin özgün yazımını koruyoruz. Şimdi aşağıdaki üç testi ajana ekletin veya kendiniz dosyanın sonuna bir kez ekleyin.
+
+```js
+test('NFC', () => {
+  assert.deepEqual(findCities('I\u0307z'), ['İzmir'])
+})
+
+test('igdir', () => {
+  assert.deepEqual(findCities('igdir'), [])
+})
+
+test('empty query', () => {
+  assert.deepEqual(findCities('   '), ['Ankara', 'İzmir', 'Iğdır'])
+})
+```
+
+Bu kez **altı test de geçmeli**. Son test şehirlerin sırasını da denetliyor. Ajan üç şehri tek tek özel koşullarla eşleştirmişse dosyanın bir deneme kopyasına `İzmit` ekleyin. `iz` yazınca iki şehri de bulabilmelisiniz. Asıl örnekteki listeyi olduğu gibi bırakın.
+
+## Aynı aramayı tarayıcıda deneyin
+
+Fonksiyonun testten geçmesi aklımdaki bir soruyu yanıtlamıyor. Sayfa gerçekten o fonksiyonu mu çağırıyor? Aşağıdaki dosyayı `search.mjs` ile aynı klasöre `index.html` adıyla kaydedin.
+
+```html
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Şehir ara</title>
+<label>Şehir <input id="q" type="search"></label>
+<p id="result" role="status"></p>
+<script type="module">
+  import { findCities } from './search.mjs'
+  const q = document.querySelector('#q')
+  const result = document.querySelector('#result')
+  function draw() {
+    result.textContent = findCities(q.value).join(', ') || 'Sonuç yok'
+  }
+  q.addEventListener('input', draw)
+  draw()
+</script>
+</html>
+```
+
+Deneme klasörünün içinde bir [yerel sunucu](https://docs.python.org/3/library/http.server.html) başlatın. Windows'ta Python Launcher kuruluysa `py -m http.server 8000 --bind 127.0.0.1` kullanabilirsiniz. Yalnızca deneme dosyalarının bulunduğu klasörü sunun.
+
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Tarayıcıda `http://127.0.0.1:8000/` adresini açın. Terminal çalışmaya devam etsin. Antigravity App'te ajandan sayfayı yerleşik tarayıcıda denemesini isteyebilirsiniz. Chrome bağlantısı kullanan bir sürümdeyseniz [tarayıcı kurulumuna](https://antigravity.google/docs/browser/) bakın. Desteklenen oturumlarda isteğin başına `/browser` ekleyebilirsiniz.
+
+```text
+http://127.0.0.1:8000/ adresini aç. İlk gördüğün listeyi kaydet.
+Arama kutusuna sırayla iz, ığ ve igdir yaz.
+Her denemede önceki metni sil. En sonunda kutuyu boşalt.
+Her adımda ekranda ne gördüğünü ve varsa konsol hatasını yaz.
+Dosyaları değiştirme. Sayfaya ulaşamazsan tarayıcının hangi
+makinede çalıştığını belirt.
+```
+
+Sırasıyla üç şehri, İzmir'i, Iğdır'ı, **Sonuç yok** yazısını ve yeniden üç şehri görmelisiniz. Bir adımı kendiniz de deneyin. İşiniz bitince sunucuyu çalıştırdığınız terminalde `Ctrl+C` ile durdurun.
 
 <div class="article-troubleshoot">
 
-### Hızlı Referans
+### Arama kutusu görünüyor ama liste boş
 
 <div class="troubleshoot-issues-block">
 
-<div class="troubleshoot-subheading">Olası Sorunlar</div>
+<div class="troubleshoot-subheading">Belirti</div>
 
-- Ajanınızın ana model ayarlarına Ollama'yı yerleştirmeye çalışıyor ancak başarısız oluyorsunuz
-- GPT-OSS'in 20B versiyonunu yerel ortamda denerken kartınızda sürekli VRAM darboğazı oluşuyor
-- Dev 120B modelini kendi sunucunuza kurmanın donanım ve sunum maliyeti çok anlamsız kalıyor
+Node altı testi de geçiyor. Sayfaya yazı yazdığınızda hiçbir şey değişmiyor.
 
 </div>
 
 <div class="troubleshoot-actions-block">
 
-<div class="troubleshoot-subheading">Çözüm Adımları</div>
+<div class="troubleshoot-subheading">Ne yapmalı?</div>
 
-- Sistemin ana modelini kırmaya çalışmak yerine MCP aracılığıyla yerel modellerinizi araca dönüştürüp dışarıdan çağırın
-- Kartınızda kesin olarak 16GB VRAM olduğundan emin olun ve modeli MXFP4 mimarisiyle sıkıştırarak çalıştırın
-- Siyah ekranda sunucu yönetmekle uğraşmamak için doğrudan Vertex MaaS sistemine bağlanarak modeli kiralayın
+Adresin `http://` ile başladığına bakın. Tarayıcı konsolunu ve `search.mjs` isteğini inceleyin. Dosya bulunamadığında, sunucu JavaScript yerine HTML döndürdüğünde veya sunucuyu yanlış klasörde başlattığınızda arama kutusu yine de görünebilir.
 
 </div>
 
 </div>
 
-## Gelişmiş API Yapılandırmaları Toplu İş Küresel ve Önbellek
+## Review ekranında neye bakmalı?
 
-Gemini veya Vertex API altyapıları üzerine sistem kurgularken o ayarları doğru yapılandırmanın en az komutu doğru yazmak kadar kritik olduğuna inanıyorum. Sadece ayarları bilmek bile faturayı inanılmaz seviyelerde tutabiliyor.
+**Overview → Review** yolunu izleyip **Uncommitted** görünümünü seçin. Burada commit için ayırdığınız ve henüz ayırmadığınız dosyaları birlikte görürsünüz. Bir ajan yanıtının altındaki Review bağlantısı o turda yapılanları gösterir. Başlıkta **For Turn** yazıyorsa filtreyi kaldırıp değişikliklerin tamamını inceleyin. [Review ekranının kullanımı](https://antigravity.google/docs/review-changes/)
 
-### Küresel Uç Noktaların Gücü
+İlk olarak test dosyasını açın. `iz` için beklenen sonuç yine `['İzmir']` mi? Sonra fonksiyona bakın. İki taraf da aynı kurala göre mi dönüştürülüyor? Son olarak `index.html` dosyasının az önce okuduğunuz modülü kullandığını kontrol edin. Sayfaya ikinci bir filtre kopyalandıysa bir sonraki düzeltmede test ve tarayıcı birbirinden kopabilir.
 
-Vertex AI resmi olarak **küresel uç noktaların** o lokal bölgelere kıyasla inanılmaz bir erişilebilirlik sağladığını söylüyor. Verinin ülkeden çıkmaması gerektiği o yasal zorunluluklar hariç, her üretim iş yükünde varsayılan olarak doğrudan küresel sistemi kullanıyorum. Bu sizi özellikle yoğun kullanım saatlerinde bölgesel çökmelerden ve 429 hız sınırı (rate limit) hatalarından anında kurtarır.
+Bir satıra yorum bırakacak olsam “Kullanıcı kutuyu temizlediğinde bu satır ne döndürüyor, bunu hangi test kontrol ediyor?” diye sorarım. Ajan bir [Walkthrough](https://antigravity.google/docs/walkthrough/) hazırladıysa yazdıklarını terminal çıktısı ve tarayıcıdaki sonuçlarla karşılaştırın. Çalışan komutu, altı testin sonucunu ve sayfada görülen davranışı özette bulabilmelisiniz.
 
-### Çıkarım Kademeleri Arasındaki İnce Çizgi
+## Doğru dosyaları kaydedin ve hatadan geri dönün
 
-Gemini API sisteminin üç ana kademesi var ve bu üçlü arasındaki dengeyi iyi yönetmelisiniz:
-\- **Standart** Dümdüz varsayılan seçim. Bekleme ve maliyet dengesi sağlar.
-\- **Esnek** İnanılmaz ucuz ama sunucu gecikmeleri değişkendir. Ben bunu her zaman arka plandaki toplu veri işleme süreçleri için kullanıyorum.
-\- **Öncelikli** Saniye bile sekmeden doğrudan yanıt almanız gereken ve kullanıcıların beklediği aktif kurgular için biçilmiş kaftan. Sadece bu kademeyi akıllıca kurgulamak bile ekstra komut girmeden maliyeti yüzde otuz ile elli arasında tıraşlıyor.
+İlk commit'i aldıysanız şu anda iki JavaScript dosyasının değiştiğini ve bir HTML dosyası eklendiğini görmelisiniz. Review ekranında her dosyanın yanındaki artı işaretiyle onu commit'e ekleyin. Listeyi okuyun ve **Include unstaged changes** kutusunu boş bırakın. Aynı işlemi terminalde yapmak isterseniz aşağıdaki komutları tek tek çalıştırın. Son komuttan önce değişiklikleri okuyun.
 
-### Bağlamı İşlemek ve Önbelleğe Almak
+```bash
+node --test search.test.mjs
+git status --short
+git add search.mjs search.test.mjs index.html
+git diff --cached
+git commit -m "Fix Turkish city search and add a browser example"
+```
 
-Sistem aynı veriyi defalarca görüyorsa Vertex AI burada otomatik **örtük** önbelleğe alma yapıyor. Ancak siz sistemi yönetirken kodu açıkça **saklanabilir** formata sokarsanız çok daha kesin bir maliyet düşüşü yaratırsınız. Devasa bir kod mimarisine günlerce sorular sorduğumda arkadaki bağlamı açık olarak önbelleğe kilitliyorum. Sistem her soru için taze jeton yakmak yerine daha ucuza tarifelendirdiği kayıtlı jetonlara başvuruyor.
-
-### Toplu İşlemler
-
-Gemini Geliştirici API tarafı devasa okumalar için harika olan **Toplu (Batch) API** mimarisini sunuyor. Zaman sınırım olmayan her türlü test yazımını ve arşiv taramasını doğrudan bu toplu havuza şutluyorum. Maliyet tam yarı yarıya iniyor; tek ödün verdiğim nokta yanıtı anında almamak ki arka planda çalışırken o saniyelerin peşine düşmek son derece saçma.
-
-*Maliyetler dalgalıdır, her zaman en temiz karar için komutu çalıştırmadan önce Vertex AI fiyatlandırma sayfasının güncel sürümüne bakın.*
+Commit ile yerel bir kayıt alırsınız. Push ile commit'leri uzak depoya gönderirsiniz. Sitenin ne zaman güncelleneceği projenizin yayın sürecine bağlıdır. Bu örneği kendi bilgisayarımızda bitiriyoruz. Gerçek bir site için [web yayınını doğrulama rehberine](https://methe.tech/blogum/web-yayinini-dogrulama/) bakabilirsiniz.
 
 <div class="article-troubleshoot">
 
-### Hızlı Referans
+### Ajan kendi düzenlediğim dosyaya da dokundu
 
 <div class="troubleshoot-issues-block">
 
-<div class="troubleshoot-subheading">Olası Sorunlar</div>
+<div class="troubleshoot-subheading">Belirti</div>
 
-- Sisteme istek attıkça Vertex üzerinden sürekli 429 Rate Limit hız sınırı uyarısı alıyorsunuz
-- Aynı mimari belgelerini okutmanıza rağmen önbelleğe alma mekanizması maliyetinizi hiç düşürmüyor
-- Toplu iş komutlarınızın işlem süresi sistemdeki anlık çalışmanızı engelliyor
+Konuşmanın son adımını geri almak, kendi yazdıklarınızı korumak istiyorsunuz.
 
 </div>
 
 <div class="troubleshoot-actions-block">
 
-<div class="troubleshoot-subheading">Çözüm Adımları</div>
+<div class="troubleshoot-subheading">Ne yapmalı?</div>
 
-- Sisteminize gelen trafik yükünü otomatik dengelemek için projedeki uç noktaları küresel formata geçirin
-- Açık bağlam önbellekleme kullanıyorsanız komutunuzdaki referans kodunun her soruda istisnasız birebir aynı olduğundan emin olun
-- Toplu emirleri asla hemen yanıt almanız gereken işlerde kullanmayın ve her zaman arka planda esnek moda bağlayın
+Önce dosyanın kopyasını alın. App'te **Confirm Undo** penceresindeki **Revert file changes** işaretini kaldırırsanız konuşmayı geri alırken dosyalarınız korunur. CLI'daki [`/rewind`](https://antigravity.google/docs/cli/conversations/) dosya değişikliklerini de geri alabilir. Review ekranındaki **Discard unstaged changes** henüz Git'in izlemediği dosyaları anında silebilir. Önce farkları okuyun.
 
 </div>
 
 </div>
 
-## Üretim İçin Uç Bulut ve Hibrit Dağıtım Desenleri
+## Terminalde aynı işe dönün
 
-Yapay zeka sistemlerini ayağa kaldırırken hangi mimaride yayın yapacağınızı seçmek tamamen o verinin yasallığına, sistemin hız limitlerine ve yapının boyutuna bağlıdır.
+`city-search` klasöründe bir terminal açın ve `agy` çalıştırın. CLI oturum açmanızı isterse tarayıcıdaki adımları izleyin. Yeni bir konuşmada üç dosyayı değiştirmeden incelemesini isteyin. Masaüstü uygulamasındaki konuşmayı yeniden yazmanız gerekmiyor.
 
-### Uç Nokta Kurgusu (İzole GPT-OSS)
+- `/diff` ile [değişiklikleri](https://antigravity.google/docs/cli/commands/diff/) inceleyin. Düzeltmeyi commit ettiyseniz commit geçmişine bakın.
+- `/resume` ile [önceki CLI konuşmalarından](https://antigravity.google/docs/cli/commands/resume/) birini seçin. Komutu hangi dizinde çalıştırdığınız önemli. Bir üst klasörden başlatınca farklı bir liste görebilirsiniz.
+- App'te [geçmiş konuşmaları aramak](https://antigravity.google/docs/search/) için Windows veya Linux'ta `Ctrl+K`, macOS'te `Cmd+K` kullanın. Arama kutusuna `igdir` gibi ayırt edici bir kelime yazın.
 
-**Hangi Senaryoda Kusursuz** Verinizin internete asla çıkmaması gereken kurumsal devlet sırrı ayarındaki kapalı projelerde ve 10 milisaniyenin bile altında dönüşe ihtiyaç duyulan sistemlerde mutlak güçtür.
-**Neden Tercih Etmelisiniz** Donanım, veritabanı ve modellerinizin yüzde yüz hakimi olursunuz. Zaten OpenAI açık ağırlıklı GPT-OSS modellerini kendi sağladığı orijinal API üzerinden barındırmıyor, yani mecburen alıp kendi altyapınızda kendi sisteminizi kurmanız gerekiyor.
-**Sistemin Bedeli** Kurulum, güncelleme döngüsü ve donanım limitleri sadece sizin sorununuzdur. Özellikle yüksek trafik dönemlerinde operasyonel ekiplere büyük iş çıkarır.
+Ben bir projeye geri döndüğümde ajana dosyaları açmadan cevaplayamayacağı bir soru soruyorum.
 
-### Bulut Kurgusu (Vertex AI Platformu)
+```text
+search.test.mjs dosyasını ve Git'in güncel durumunu incele.
+'igdir' yazan birinin Iğdır'ı bulması gerekiyor mu?
+Bunu gösteren testi bul. Test dosyasını çalıştır ve
+mevcut kodun bu karara uyup uymadığını söyle.
+```
 
-**Hangi Senaryoda Kusursuz** Sınırsız ölçeklenmeye ihtiyaç duyan milyarlık kurumsal kitleler ve yönetilen sistemler isteyen yapılar.
-**Neden Tercih Etmelisiniz** Tek tıkla küresel uç noktalar aktif olur, yerleşik önbelleğe alma sistemleri devreye girer. Sistemi denetleme, hata ayıklama günlüğü alma ve paneller harikadır.
-**Sistemin Bedeli** İstekler çok fena şiştiği zaman 429 kota kilitlerini yersiniz ve en kötüsü de dışarıya açık web taraması aktifse sağa sola dış veri aktarımı yapan üçüncü partilere yakalanabilirsiniz.
+Ajan “evet” derse kaydettiğiniz ürün kararıyla ajanın varsayımı arasındaki farkı yakalamış oldunuz.
 
-### Melez Hibrit Kurgu (Bulut Zeka ve Yerel Aletler)
+## Proje kurallarını ve tekrarlanan kontrolleri kaydedin
 
-**Hangi Senaryoda Kusursuz** Aklın sınırlarını buluttaki sistem hesaplasın ama benim verilerime, araçlarıma, o hassas yapılarıma dışarıdan asla kimse erişemesin dediğim projeler için tek seçeneğim.
-**Neden Tercih Etmelisiniz** Tam olarak MCP'nin olay yarattığı sistemdir. Devasa mantık bulutta çözülür, cevap dönerken aradaki köprü olarak çalışan yerel otonom MCP sunucunuz sizin araçlarınızı yalnızca sizin güvende tuttuğunuz alanda kullanır.
-**Sistemin Bedeli** Kapsüllerinizdeki o güvenlik kilitleri doğrudan size ait olur. `mcp_config.json` dosyanız sızdırılırsa köprü komple yıkılır.
+Kalıcı olmasını istediğiniz kararı proje kökündeki `AGENTS.md` dosyasına yazın. Dosya zaten varsa önce okuyun ve yalnızca eksik kısmı ekleyin. Buradan sonraki eklemeler isteğe bağlı.
+
+```markdown
+Şehir adlarını karşılaştırırken Türkçe büyük ve küçük harf kurallarını kullan.
+Sonuçlarda şehirlerin özgün yazımını ve sırasını koru.
+Filtreyi değiştirdiğinde node --test search.test.mjs çalıştır.
+```
+
+Gerektiğinde adıyla çağırmak istediğiniz bir inceleme için `.agents/skills/check-city-search/SKILL.md` dosyasını şu içerikle oluşturabilirsiniz.
+
+```markdown
+---
+name: check-city-search
+description: Şehir aramasının davranışı değiştiğinde filtreyi incele.
+---
+
+1. node --test search.test.mjs çalıştır ve sonucu bildir.
+2. Sayfanın kullandığı modülle test edilen modülü karşılaştır.
+3. Tarayıcıda doğrulayamadığın adımları yaz. Dosyaları değiştirme.
+```
+
+Yeni bir konuşmada `/check-city-search` komutunu deneyin. [Kurallar](https://antigravity.google/docs/rules/) proje boyunca geçerli talimatları, [beceriler](https://antigravity.google/docs/skills/) ise belirli bir işin nasıl yapılacağını saklar. Eski Markdown iş akışları için [taşıma kılavuzuna](https://antigravity.google/docs/migration/workflows-to-skills/) bakın. Bir komutun belirli bir olayda otomatik çalışmasını istiyorsanız [kanca](https://antigravity.google/docs/hooks/) kullanabilirsiniz. Etkinleştirmeden önce komutu okuyun ve hata verdiğinde ne olduğunu deneyin.
+
+## Bir araç bağlayın ve işi başka bir ajana devredin
+
+[Model Context Protocol sunucusu](https://antigravity.google/docs/mcp/) ajanın harici bir hizmetteki araçları kullanmasını sağlar. App'te **Plugins → Installed → MCP Servers → Add MCP Server** yolunu izleyin. Sunucuyu kimin işlettiğini ve sizden istediği izinleri kontrol edin. İlk denemede hesabınıza açık projeleri listelemek gibi bir okuma işlemi seçin.
+
+Bir [eklenti](https://antigravity.google/docs/plugins/) sunucu bağlantısını, kuralları ve becerileri bir araya getirebilir. Örneğin Me the Tech'te geliştirdiğimiz bağımsız Git Diff Patcher eklentisi [gdp-agy](https://github.com/methetech/gdp-agy) bu şekilde çalışıyor. Denemek isterseniz CLI üzerinden kurup [Antigravity ile GDP bağlantısı](https://methe.tech/yardim/gdp/antigravity-gdp-baglantisi/) adımlarını izleyin. Eklenti GDP bağlantısını içeriyor. Aynı sunucuyu ikinci kez eklemeniz gerekmiyor.
+
+```bash
+agy plugin install https://github.com/methetech/gdp-agy
+```
+
+Şehir aramasını başka bir ajana devredeceğinizi düşünün. İlk ajandan `igdir` kararını, test ettiği commit'i ve altı testin sonucunu GDP'deki göreve kaydetmesini isteyin. Yeni oturumda aynı GDP hesabıyla bağlanın. İkinci ajandan, değişiklik önermeden önce bu kaydı bulup açık depoyla karşılaştırmasını isteyin.
 
 <div class="article-troubleshoot">
 
-### Hızlı Referans
+### GDP görevi buluyor ama klasörü okuyamıyor
 
 <div class="troubleshoot-issues-block">
 
-<div class="troubleshoot-subheading">Olası Sorunlar</div>
+<div class="troubleshoot-subheading">Belirti</div>
 
-- Geliştirdiğiniz projeye bu dağıtım mimarilerinden hangisinin tam olarak oturduğuna emin değilsiniz
-- Yapılandırdığınız bulut sunucunun dahili şirket veritabanına erişimi teknik olarak sağlanamıyor
-- Çalıştırdığınız sistem ofisteki donanımınızın gücünü aşıp darboğaz yaratıyor
+Kayıtlı kararı görebiliyorsunuz. İlgili depo listede yok.
 
 </div>
 
 <div class="troubleshoot-actions-block">
 
-<div class="troubleshoot-subheading">Çözüm Adımları</div>
+<div class="troubleshoot-subheading">Ne yapmalı?</div>
 
-- Sistemin hızlı yayına girmesi için projeye her zaman Bulut formatıyla başlayın; iş büyüdükçe güvenliği artırmak için Hibrit mimariye taşıyın
-- Şirket içindeki veritabanınızı internete maruz bırakmamak için her zaman MCP köprüsünü aktif kullanıp veriyi buluta dolaylı yansıtın
-- Darboğazdaki sistemi kurtarmak için modeli vLLM sunumunda optimize edip dışa açın veya dev canavarları çalıştırmak için hiç zorlamadan Vertex MaaS kullanın
+Hangi cihazın çevrimiçi olduğunu ve hangi çalışma alanını paylaştığını kontrol edin. GDP üzerinden yerel dosya okumak için yetkili bir GDP Desktop veya Node bağlantısı gerekir. Antigravity kendi yerel editörünü kullanmaya devam edebilir. [Önerilen değişikliği inceleme](https://methe.tech/yardim/gdp/onerilen-degisikligi-inceleme/)
 
 </div>
 
 </div>
 
-## Vertex Ortamında Gözlemlenebilirlik ve Hata Ayıklama
+## İki çözümü dosyaları karıştırmadan deneyin
 
-Herhangi bir yapay zeka uygulamasında işler patladığında, bildiğiniz düz komut ekranındaki geleneksel hata satırlarına (stack trace) bakmak hiçbir işe yaramaz. Sistem devasa kapalı bir kutudur; akıl yürütme döngüsünü konsoldan anlık takip edemezsiniz. Hatayı bulmak için çok daha izlenebilir ve kalıcı bir kayıt mantığı kurmanız şarttır.
+Başta kenara ayırdığımız karara dönelim. Türkçe klavyesi olmayan müşteriler `igdir` yazınca Iğdır'ı bulmak istiyorsa ne yapacağız? Altı testin geçtiği çalışma dizinini olduğu gibi bırakın. Uygulamada tamamlanmış bir yanıtın menüsünden **Fork Conversation → Fork in New Git Worktree** seçin ve ikinci çözümü orada deneyin.
 
-### Pano Üzerinden Modeli Gözlemlemek
+Ajandan Türkçe karakterleri sadeleştirdiğinizde aynı görünen adlara örnek vermesini isteyin. Deneme kopyasında filtreyi değiştirmeden önce yeni beklentiyi teste yazın. İki çözümün `iz`, `ığ`, `igdir` ve boş sorgu için ne döndürdüğünü karşılaştırın. İsterseniz [bir alt ajandan](https://antigravity.google/docs/subagents/) çakışabilecek adları araştırmasını isteyin. Dosyayı düzenleme işini tek ajana verin.
 
-Vertex AI platformu sistemin nasıl sömürüldüğünü, ne gecikmeler yaşandığını ve hata oranlarını anında listeleyen harika bir **model gözlem panosu** bulundurur. Çıktıda bir gecikme olduğunda kod bloklarına değil ilk olarak doğrudan bu panoya bakıyorum. Sorunun benim kod yapımda mı, internette mi yoksa donanım altyapısında mı olduğunu en sert şekilde burası yüzüme vuruyor.
+CLI'da [`/fork`](https://antigravity.google/docs/fork/) ile konuşmayı ayırdığınızda iki konuşma aynı dosyaları kullanmaya devam edebilir. İki düzenlemeyi aynı anda başlatmadan önce `git worktree list` çıktısına ve bulunduğunuz dizine bakın. İki kopyayı da tarayıcıda açacaksanız ikinci sunucuya farklı bir port verin.
 
-### Günlüklerin BigQuery Tarafına Yazılması
+## Başka bir cihazdan devam edin ve sonucu kontrol edin
 
-Uygulama her çuvalladığında arkadaki tüm yük isteklerini (request payload) alıp kelimesi kelimesine BigQuery tablosuna döken **istek/yanıt günlüklemesi** olmazsa olmazım. Ciddi üretim işlerinde bu sistemi tamamen şu üç prensip üzerine oturtuyorum:
+[Remote Control](https://antigravity.google/docs/remote-control/) ile ilk bilgisayarı yönetirsiniz. O bilgisayarın açık ve internete bağlı kalması gerekir. [Remote Agents](https://antigravity.google/docs/remote-agents/) ile iş Google'ın yönettiği bir bulut ortamında çalışır. Hesabınıza açık kaynakları projeye ekleyip kurulumu orada kontrol edin. Buluttaki bir tarayıcıya `127.0.0.1` yazdığınızda o tarayıcı sunucuyu kendi çalıştığı ortamda arar.
 
-- **Çıplak Gerçek Hata Ayıklama** Sistem saçmaladığında panoyu açar, hatayı oluşturan o orijinal çağrıyı alır ve hatanın nerede olduğunu bulana kadar arka planda tekrar tekrar okutur aynı döngüye sokarım (replay).
-- **Kör Maliyetleri Ayrıştırmak** Ekibimiz sistemi sömürürken o çağrıların her birine **özel etiketlemeler** ekliyorum. Böylece ay sonundaki fatura kabarırsa o hatayı kimin yazdığı özelliğin taşıdığını net olarak görür ve paraziti projenin içinden sökerim. Bunu iş ortaklarının modellerinde yaparsanız sistem hata veriyor, şimdilik sadece kök Google modelleri tam yetkiyle çalışıyor.
-- **Eksiksiz Uyumluluk Güvenliği** Kurumsal hukuk sınırlarında, projedeki her bir kod veya her bir kelime sorgusunun mutlaka kusursuz bir dosya takibine sahip olması şarttır.
+İşi devrederken dalı ve commit'i, `node --test search.test.mjs` komutunu, altı testin geçmesi gerektiğini ve `igdir` için sonuç beklemediğimizi kaydederim. Projeniz yalnızca kendi bilgisayarınızdaysa buluttaki ajanın aynı deneyi yapabilmesi için dosyaların erişim izni verdiğiniz bir kopyasına ihtiyacı var.
 
-### Yerel Hata Ayıklama Çıkmazı
-
-Antigravity masaüstü uygulamasında o kayıtları rahat okunur formata çevirecek ve tek standartta dizecek sistemler maalesef yok. Sorunu sistem bazlı yerel ortamda çözmeye kalkarsanız terminalin diplerine ve IDE console paneline inip saatlerinizi harcamak zorundasınız. İş hata ayıklamaya geldiğinde bu yükü yerelin üstüne koymak yerine doğrudan bulutun panellerine güvenin.
-
-<div class="article-troubleshoot">
-
-### Hızlı Referans
-
-<div class="troubleshoot-issues-block">
-
-<div class="troubleshoot-subheading">Olası Sorunlar</div>
-
-- Sisteminiz devasa modelden neden alakası bile olmayan saçma sapan bir dönüş aldığını asla açıklayamıyor
-- Maliyetler arttığında hatanın tam olarak ürünün hangi kısmından veya projedeki kimden kaynaklı olduğunu göremiyorsunuz
-- Açık unuttuğunuz denetim ve izleme günlükleri projede çok gürültülü ve masraflı hale gelmiş
-
-</div>
-
-<div class="troubleshoot-actions-block">
-
-<div class="troubleshoot-subheading">Çözüm Adımları</div>
-
-- Sistemin girdiği her çıkmazı tekrar inceleyebilmek (replay) için mutlaka BigQuery alanındaki istek listelemesini açık modda tutun
-- Kimin ne kadar yük yarattığını izlemek için faturaya dahil edilen API isteklerini ekibe, özelliğe ve projelere özel ayrı ayrı etiketleyin
-- O büyük izleme kayıtlarını her projeye yaymayın, sadece üretime açık dış API kod bloğuna kısıtlayın test kısımlarında sistemi devreden çıkarın
-
-</div>
-
-</div>
-
-## Araç Zincirine Ayak Uydurmak Kırılgan Şema Değişiklikleri
-
-Yapay zeka ekosistemi kırılım hızıyla değişiyor. Sistemi kurup arkanızı dönerseniz iki yıl içinde kodlarınızdaki görünmeyen çatlaklar (breaking changes) her şeyi fena bozacaktır. Kendi sistemimde tespit ettiğim ve sizin de bilmeniz gereken teknik depremleri buraya katalogluyorum.
-
-### Gemini API Güncellemeleri
-
-- Sistemimizdeki en güçlü silah olan `gemini-3-pro-preview` takma adı 2026'da fişi çekilerek komple **kapatıldı**. Sistem bu kodu açık olarak artık `gemini-3.1-pro-preview` modeline sallıyor. Projenizde eski kod katı kodlanmış (hardcoded) halde duruyorsa teknik yönlendirme yüzünden sistem çalışabilir ama yaşanacak sessiz karakter kaymalarını ve hataları önlemek için doğrudan kod bloğunu 3.1 ile güncelleyin.
-- v1beta tarafındaki Interactions API'sinde faturalandırma motorunun parçaladığı `total_reasoning_tokens` bölümünün ismi doğrudan `total_thought_tokens` olarak değişti. Sürüm yayınlarında yazan kocaman o **kırılgan değişiklik** uyarısını gördüyseniz, arkadaki tüm telemetri kayıt boru hattınızı güncellemeniz şart.
-
-### Antigravity'nin Mimari Çatlakları
-
-- Sistem 1.20.3 güncellemesi sonrasında projede yalnızca GEMINI.md okumayı bıraktı ve **AGENTS.md** gibi bir alternatifi tamamen sistem okumalarına dahil etti.
-- Eski versiyonlardaki adımlar arasında ajanları duraklatan o ince **Otomatik Devam Etme** ayarı sistemden koparıldı; yapay zeka artık varsayılan olarak her projede son hızla durmadan çalışıyor.
-- Uzun, devasa sohbet konularının belleğe inmesi tarafında çok harika bir **yükleme hızı yapılandırması** olduğu iddia edildi; ama kullanıcı arayüzü çok uzun muhabbetlerde halen deli gibi kasıyor.
-- Şirket forumlarındaki iddialara göre yapay zekanın satır içi okuma yapmasını sağlayan **"Komut desteğinin kesilmesi"** durumu ortaya çıktı. Sadece bu satır içi komutlardan yürüyen bir yapı üzerine sistem kurguluyorsanız kodun çökmeme garantisini sağlamak için her paketten sonra sistemi gerileme (regression) testine bağlayın.
-
-### Claude Opus Tarafı
-
-- Anthropic sistemde çok kilit olan o güçlü **çaba** (effort) sınırını doğrudan kullanılabilir parametre olarak ekledi. Eğer bu parametreyi kod içinde düşük tutmazsanız sistemde çalışan kod çok derin düşünmeye ve arka tarafta paranızı hızlı yakmaya mahkumdur.
-- Vertex ekosistemine giren Claude bağlantıları direkt web aramasını (web search) devreye soktu. Veriler tescilliyse dış platforma o verileri servis etmeden önce şirketteki kod okuyan tüm veri güvenlikçi yazılımcıları sisteme toplayıp okyanusa neler aktığını kontrol ettirin.
-
-### GPT-OSS Gerçeği
-
-- OpenAI yayınladığı GPT-OSS motorlarının o bilinen **ChatGPT pencerelerinden veya resmi API üzerinden bağlanmadığını** kanıtladı. Üreteceğiniz sistem ya gidip o dev modeli kapalı ofis bilgisayarında kuracak ya da Vertex MaaS altyapısına bağlanacak. Sistemin tamamını yekpare OpenAI kütüphenesinde döndürüyorsanız bağlama kodlarınız tamamen boşa çıkacaktır.
-
-<div class="article-troubleshoot">
-
-### Hızlı Referans
-
-<div class="troubleshoot-issues-block">
-
-<div class="troubleshoot-subheading">Olası Sorunlar</div>
-
-- Arkadaşların son yayınladığı model yamasından sonra çalışan her şey aniden sessizce çöktü
-- Firmanın parayı yakan o faturalandırma işlemi hatalı ve tamamen alakasız veri analizleri veriyor
-- Otonom olarak çalışan ajanınız siz dur veya bekle demeden kod bloğu içindeki tüm o yapılandırılmış mimari adımlarını sonuna kadar zorluyor
-
-</div>
-
-<div class="troubleshoot-actions-block">
-
-<div class="troubleshoot-subheading">Çözüm Adımları</div>
-
-- Sert formattaki o eski model etiketlerini son versiyonları ile temizleyin; sistem ne kodlarsa kodlasın yeni bir Gemini yamasından sonra projeyi teste sokmayı kural haline getirin
-- Modeldeki o devasa ismi değişen total_thought_tokens bölümündeki sistem loglarını hızlıca temizleyin
-- Sürüm notlarında kapatılan o 'otomatik devam' komutunun yerine sistem içinde kontrol için farklı sınırlama parametreleri arayın
-
-</div>
-
-</div>
+Son kontrolüm arama kutusunu temizlemek. Üç şehir de ilk yazımı ve sırasıyla geri gelmeli. İlk iki başarısız test bize İzmir ve Iğdır'ın bulunamadığını söylemişti. Kutuyu temizleyerek bir şeyi daha sınadık. Kullanıcı sonuç bulamadığında sayfayı yenilemeden yeniden arama yapabiliyor.

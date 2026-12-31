@@ -2,15 +2,17 @@
 
 > **Canlı Kanonik Sayfa:** https://methe.tech/blogum/antigravity-ipuclari/  
 > **İngilizce Sürüm:** [https://methe.tech/blog/antigravity-tips/](../../en/blog/blog-antigravity-tips.md)  
-> **MCP `doc_id`:** `blog-antigravity-tips` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-12-29
+> **MCP `doc_id`:** `blog-antigravity-tips` · **Koleksiyon:** `blog` · **Güncelleme:** 2026-12-30
 
-Bir okuma süresi hatasını ilk mesajdan son teste kadar izleyin, işe uygun modeli seçin ve 200 yanıtının gizlediği bozuk bağlantıyı bulun.
+Yavaşlayan Antigravity oturumlarını hızla ayrıştırın, okuma süresi hatasını teste kadar izleyin, doğru Gemini veya Claude modelini seçin ve kotaları yönetin.
 
 ---
 
 ## Antigravity yavaşsa önce neyi ölçmeli?
 
-Bu yazının ilk sürümünde Antigravity'yi açtıktan sonra 30 saniye beklemenizi ve modele bir “merhaba” göndermenizi öneriyordum. Bugün o mesajı şöyle yazardım.
+**Google Antigravity yavaşlıyor veya donuyorsa** ilk iş rastgele GPU bayraklarını kurcalamak değil; önce üç darboğazı birbirinden ayırmaktır: (1) uzun konuşma veya açık diff/tarayıcı panellerinden kaynaklanan **arayüz gecikmesi**, (2) izin veya MCP tur sürelerinden gelen **ilk yanıt/araç gecikmesi** ve (3) onay bekleyen ya da port tutan **arka plan komutları**.
+
+Ayarları değiştirmeden önce boş bir “merhaba” yerine bağlantıyı ve dosya erişimini tek seferde sınayan somut bir mesaj gönderin:
 
 ```text
 Bu yazının okuma süresi nereden geliyor?
@@ -23,7 +25,7 @@ farklı sonuç çıkabilir mi? Dosyaları değiştirmeden göster.
 
 Bu örneği özellikle seçtim. Bu yazının eski kaynak dosyasının başında `readTime` alanı vardı. Değerini değiştirip sayfayı yenilediğinizde ekrandaki süre aynı kalıyordu. Çünkü hem liste hem de yazı sayfası süreyi Markdown gövdesinden yeniden hesaplıyor. Ajanın bulduğu ilk sayı, değiştirmesi gereken sayı olmayabilir.
 
-**29 Aralık 2026 güncellemesi.** İlk yayın 24 Şubat'tı. Aşağıdaki komutları kullanırken masaüstü uygulaması (App), terminal (CLI) ve editör ayrımına dikkat edin. Sürüm ve hesap farklarını [Google'ın değişiklik kaydından](https://antigravity.google/docs/changelog/) kontrol edebilirsiniz.
+**30 Aralık 2026 güncellemesi.** İlk yayın 24 Şubat'tı. Aşağıdaki komutları kullanırken masaüstü uygulaması (App), terminal (CLI) ve editör ayrımına dikkat edin. Sürüm ve hesap farklarını [Google'ın değişiklik kaydından](https://antigravity.google/docs/changelog/) kontrol edebilirsiniz. Antigravity'yi yerel Git yama incelemesi ve çoklu MCP iş akışlarıyla kullanıyorsanız [Antigravity'yi GDP'ye bağlama](https://methe.tech/yardim/gdp/antigravity-gdp-baglantisi/) rehberine ve [GDP genel bakışına](https://mcp.methe.tech/tr/gdp) göz atabilirsiniz.
 
 ## İlk beş dakikada sorunu ayırın
 
@@ -312,3 +314,17 @@ agy -p "Değişen dosyaları ve eksik testleri listele. Düzenleme yapma." --out
 Bir program bu çıktıyı kullanacaksa test komutunun gerçek çıkış kodunu ayrıca okuyun. Ajanın düzgün bir JSON döndürmesi ile testin geçmesi farklı olaylar. [CLI çıktıları](https://antigravity.google/docs/cli/headless/) · [Değişiklik inceleme](https://antigravity.google/docs/review-changes/)
 
 Okuma süresini düzelten ajan bana “bitti” dediğinde önce blog listesini açacağım. Yazının kaç dakika sürdüğüne bakacağım. Sonra yazıyı açacağım. Aynı rakamı görüyor muyum? Dili değiştirip o dilin listesine döndüğümde de iki sayı tutuyor mu? Bu dört tıklama, işi tarif ederken yazdığım ilk cümlenin gerçekten karşılanıp karşılanmadığını gösteriyor.
+
+## Google Antigravity hakkında sık sorulan sorular
+
+### Google Antigravity neden yavaşlıyor veya donuyor?
+
+Yavaşlamaların çoğu üç nedenden birine dayanır: çok uzun konuşmalar veya açık diff/tarayıcı panellerinin yarattığı arayüz gecikmesi, araç ve MCP tur süreleri ya da onay bekleyen veya geliştirme sunucusu portu tutan arka plan komutları. Önce araç gerektirmeyen yeni bir sohbette yazma hızını sınayarak arayüz gecikmesini model veya izin gecikmesinden ayırın ve güncel sürümde olduğunuzu doğrulayın (App 2.40.1+ aşırı arka plan disk yazımını düzeltti).
+
+### GPU başlatma bayrakları Google Antigravity'yi hızlandırır mı?
+
+Güvenilir biçimde hayır. Genel GPU bayrakları, farklı donanımlarda tekrarlanabilir bir kazanç sunmadan sürücü düzeltmelerini devre dışı bırakır. Bayrak değiştirmek yerine aynı commit üzerinde ilk yanıt, ilk araç çağrısı ve geçen ilk test süresini ölçün; ağır diff/tarayıcı panellerini kapatın ve `/compact` kullanın.
+
+### Google Antigravity'de hangi modeli seçmeliyim?
+
+Rutin düzeltmeler, birim testleri ve kapsamı net düzenlemeler için tüm planlarda açık olan **Gemini Helium** ile başlayın. Eşzamanlılık, mimari sınırlar veya bağımsız ikinci görüş gereken zor kararlarda uygun ücretli planlardaki **Gemini Neon**, **Carbon** ya da **Claude Opus 5.5 / Sonnet 5.5** modellerine geçin; planlama ile uygulamayı ayırmak için **Orchestrator** kullanın.

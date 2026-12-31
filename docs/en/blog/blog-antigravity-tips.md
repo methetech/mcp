@@ -2,15 +2,17 @@
 
 > **Canonical Live Page:** https://methe.tech/blog/antigravity-tips/  
 > **Turkish Version:** [https://methe.tech/blogum/antigravity-ipuclari/](../../tr/blog/blog-antigravity-tips.md)  
-> **MCP `doc_id`:** `blog-antigravity-tips` · **Collection:** `blog` · **Updated:** 2026-12-29
+> **MCP `doc_id`:** `blog-antigravity-tips` · **Collection:** `blog` · **Updated:** 2026-12-30
 
-Follow a reading-time bug from the first prompt to a passing test, choose a model for each job and catch a broken link that returns HTTP 200.
+Diagnose slow Antigravity sessions fast, follow a reading-time bug to a passing test, pick the right Gemini or Claude model, and manage quotas cleanly.
 
 ---
 
 ## What to measure when Antigravity feels slow
 
-In the first version of this article I suggested waiting 30 seconds after launch and sending a quick hello to warm up the model. Today I would spend that first message on something like this.
+If **Google Antigravity feels slow or freezes**, do not start by tweaking random GPU flags. Separate three bottlenecks first: (1) **UI lag** from long conversations or open diff/browser panels, (2) **first-token/tool latency** from permissions or MCP round trips, and (3) **stalled background commands** waiting for input or holding a dev server port.
+
+Before touching settings, send a concrete diagnostic prompt instead of a throwaway "hello":
 
 ```text
 Where does the reading time on this post come from?
@@ -23,7 +25,7 @@ Either message tells me the connection works. The second also tells me whether t
 
 I picked this example because the original source of this very post had a field called `readTime`. You could change the number, reload the page and see exactly the same estimate. The listing and the article both calculate it from the Markdown body at build time. The first plausible number the agent finds can be a wonderfully convincing dead end.
 
-**Updated December 29, 2026.** I published the original on February 24. When trying a command, check whether you are in the desktop App, the terminal (CLI) or an editor. Google keeps a [separate release history for each](https://antigravity.google/docs/changelog/).
+**Updated December 30, 2026.** I published the original on February 24. When trying a command, check whether you are in the desktop App, the terminal (CLI) or an editor. Google keeps a [separate release history for each](https://antigravity.google/docs/changelog/). If you pair Antigravity with local Git review and multi-tool MCP workflows, see [Connect Google Antigravity to GDP](https://methe.tech/help/gdp/connect-antigravity-to-gdp/) and the [GDP overview](https://mcp.methe.tech/gdp).
 
 ## A five-minute performance check
 
@@ -312,3 +314,17 @@ agy -p "List changed files and untested cases. Do not edit." --output-format jso
 If a script consumes that response, capture the test command's actual exit status separately. Valid JSON tells you the response can be parsed. You still need a test result. [CLI output formats](https://antigravity.google/docs/cli/headless/) · [Reviewing changes](https://antigravity.google/docs/review-changes/)
 
 When the agent finishes fixing reading time, I will open the blog listing first. I will read the estimate, open the article, and check whether the number agrees. Then I will switch languages and go back to the other listing. Those four clicks answer the question I put in the very first message.
+
+## Frequently asked questions about Google Antigravity
+
+### Why is Google Antigravity slow or freezing?
+
+Most slowdowns come from one of three causes: UI lag from very long conversations or open diff/browser panels, tool and MCP round-trip latency, or a background command waiting for approval or holding a dev-server port. Test typing in a fresh chat with no tools first to isolate UI lag from model or permission latency, and verify you are on a recent build (App 2.40.1+ fixed excessive background disk writes).
+
+### Do GPU launch flags speed up Google Antigravity?
+
+Not reliably. Blanket GPU flags override driver workarounds without reproducible cross-machine gains. Measure time to first response, first tool call, and first passing test on the same commit instead, and use `/compact` or close heavy diff/browser panels before changing launch flags.
+
+### Which model should I choose in Google Antigravity?
+
+Start with **Gemini Helium** for routine fixes, unit tests, and well-scoped edits (available on all plans). Switch to **Gemini Neon**, **Carbon**, or **Claude Opus 5.5 / Sonnet 5.5** (on eligible paid plans) when a bug involves concurrency, architecture boundaries, or an independent second opinion, or use **Orchestrator** to separate planning from execution.

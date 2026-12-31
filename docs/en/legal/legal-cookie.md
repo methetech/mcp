@@ -2,7 +2,7 @@
 
 > **Canonical Live Page:** https://methe.tech/cookie-policy/  
 > **Turkish Version:** [https://methe.tech/cerez-politikasi/](../../tr/legal/legal-cookie.md)  
-> **MCP `doc_id`:** `legal-cookie` · **Collection:** `legal` · **Updated:** 2026-12-28
+> **MCP `doc_id`:** `legal-cookie` · **Collection:** `legal` · **Updated:** 2026-12-30
 
 Cookie and browser-storage preferences remain under your control.
 
@@ -41,7 +41,9 @@ This list is longer than the one above, and I'm proud of that.
 
 ## But What About Analytics?
 
-Cloudflare Web Analytics is cookie-free and focused on aggregate traffic measurement. Even so, this site loads its analytics script only after you allow the Analytics category. Rejecting analytics does not block the site's essential functions.
+Cloudflare Web Analytics and optional download telemetry are cookie-free and load only after you allow the Analytics category. Rejecting analytics does not block the site's essential functions.
+
+Separately, article and guide view counters operate as first-party, cookieless aggregate counters without writing cookies or localStorage to your device. Daily duplicate suppression uses an irreversible, server-keyed daily hash (HMAC-SHA256) so raw IP addresses are never stored and visits cannot be linked across days. A local visitor token (`mtt_vid`) is created only if you explicitly click **Like** or **Helpful** while signed out.
 
 ## Data Minimalism by Design
 
